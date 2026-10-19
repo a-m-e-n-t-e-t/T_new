@@ -4,15 +4,25 @@
 
 ## Статистика
 
-- **Total hypotheses:** 2 (на 2026-10-19 v1.0-f.6)
+- **Total hypotheses:** 3 (на 2026-10-19 v1.0-f.7)
 - **Pending:** 0
 - **Testing:** 0
-- **Accepted:** 2 (H1 + Meta_H2)
+- **Accepted:** 3 (H1 + Meta_H2 + H3)
 - **Rejected:** 0
-- **Acceptance rate:** 100% (2/2)
+- **Acceptance rate:** 100% (3/3)
 - **Meta-hypotheses:** 1 (Meta_H2 — предлагается пользователю для ручного включения в промт v5.1 per AI-N12)
 
 ## Активные гипотезы
+
+### H3 (accepted 2026-10-19T19:00:00Z)
+
+**Название:** Интеграция детального анализа T-800 от внешнего ИИ (Алиса v10.1) в архив
+
+**Кратко:** Пользователь загрузил HTML-файл (2.7 MB) — 11 итераций проектирования T-800 от Алисы (Yandex GPT). Финал v10.1 с 8 исправленными ошибками. T-800 в архиве расширен 15+ полями: Am-241 → Стирлинг, иридиевое покрытие, 3-слойная броня, GR801+SOT-MRAM, 3-уровневый привод, ионогель-суперкапы, LT-SOFC, Ni-63, маскировка, стоимость $3.65M. Все новые данные помечены "pending web-verification".
+
+**Файл:** [hypotheses/accepted/H3_integrate_external_T-800_analysis.md](accepted/H3_integrate_external_T-800_analysis.md)
+
+**Применено:** T-800 в archive/current/archive.json расширен; оригинал сохранён в concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html; сравнительный анализ в concepts/comparative_analysis_T-800.md.
 
 ### Meta_H2 (accepted 2026-10-19T18:30:00Z, meta=true)
 

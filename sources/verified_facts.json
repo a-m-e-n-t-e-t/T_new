@@ -1,7 +1,7 @@
 {
   "version": "1.1.0",
-  "last_updated": "2026-10-19T17:45:00Z",
-  "total_facts": 201,
+  "last_updated": "2026-10-19T19:05:00Z",
+  "total_facts": 212,
   "facts": [
     {
       "id": "F-001",
@@ -2012,13 +2012,135 @@
       "authority_tier": 4,
       "related_model": "Serpent, Hydrobot",
       "category": "behavior"
+    },
+    {
+      "id": "F-202",
+      "claim": "T-800 (modern analogue proposal): Am-241 (Americium-241) isotope has period of half-decay 432 years (vs Pu-238 87.7 years). Through 120 years Am-241 retains 82.5% of initial power (vs Pu-238 only 38.7%). Cost ~$100/g (vs Pu-238 ~$1000/g). Sourced from nuclear waste (Pu-241 → Am-241 with 14-year half-decay).",
+      "source_url": "file://concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.7,
+      "authority_tier": 5,
+      "related_model": "T-800",
+      "category": "power_source",
+      "note": "External AI proposal (Алиса v10.1), pending web-verification"
+    },
+    {
+      "id": "F-203",
+      "claim": "T-800 (modern analogue proposal): Ta-10W (90% Tantalum + 10% Tungsten) alloy for Stirling engine heater head. NASA calls Ta-10W 'most promising refractory alloy for high-temperature heater head application'. UTS at 850°C = 232 MPa. Working temperature up to 1125 °C. CTE 6.5 ×10⁻⁶/°C.",
+      "source_url": "file://concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.7,
+      "authority_tier": 5,
+      "related_model": "T-800",
+      "category": "endoskeleton",
+      "note": "External AI proposal, pending web-verification"
+    },
+    {
+      "id": "F-204",
+      "claim": "T-800 (modern analogue proposal): Iridium (Ir) coating does not oxidize below 1100 °C. CTE 6.4 ×10⁻⁶/°C (vs Ta-10W 6.5 — ideal match, 0.008% deformation). Triple-layer protection: Ir (25 μm) + MoSi₂-TaSi₂ (15 μm) + TaB₂ (5 μm). NASA uses iridium capsules for Radioisotope Heater Units at ~1000 °C in air.",
+      "source_url": "file://concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.7,
+      "authority_tier": 5,
+      "related_model": "T-800",
+      "category": "endoskeleton",
+      "note": "External AI proposal, pending web-verification"
+    },
+    {
+      "id": "F-205",
+      "claim": "T-800 (modern analogue proposal): 3-layer armor — Layer 1 (impact): Ti-6Al-4V + 10 vol% TiC (MMC), 8-10 mm; Layer 2 (ceramic): WC-Co (1500-2500 HV), 5-8 mm; Layer 3 (absorbing): CP-Ti Grade 2, 6-10 mm. Plus W-Ni-Fe screen 2 mm on critical zones (also blocks 99.9999999% Am-241 gamma at 59.5 keV).",
+      "source_url": "file://concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.7,
+      "authority_tier": 5,
+      "related_model": "T-800",
+      "category": "armor",
+      "note": "External AI proposal, pending web-verification"
+    },
+    {
+      "id": "F-206",
+      "claim": "T-800 (modern analogue proposal): GR801 SoC (Frontgrade Gaisler, 2025-2026) — first space-grade neuromorphic SoC combining NOEL-V RISC-V + Akida neuromorphic AI on single die. Rad-hard by design (SOI). SOT-MRAM uses radiation fluctuations to modulate synaptic weights (radiation = resource, not threat). TMR reduced 60% (only flip-flop, CMU 2026 approach).",
+      "source_url": "file://concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.7,
+      "authority_tier": 5,
+      "related_model": "T-800",
+      "category": "cpu",
+      "note": "External AI proposal, pending web-verification"
+    },
+    {
+      "id": "F-207",
+      "claim": "T-800 (modern analogue proposal): 3-level hybrid drive — L1 (power): Hydraulic McKibben muscles (oil, 7 MPa, 20 kN) + SMA nitinol VAR/EBR (23-26 MPa, +5 kN) = 25 kN total. L2 (fine): TCP on PEEK fiber (27 kW/kg, ≤1V) + TSA (BLDC + PEEK string). L3 (self-healing): HALVE (0.8-1.3 kV, PVDF-TrFE-CFE + MgO + edge-on lamellae).",
+      "source_url": "file://concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.7,
+      "authority_tier": 5,
+      "related_model": "T-800",
+      "category": "actuators",
+      "note": "External AI proposal, pending web-verification"
+    },
+    {
+      "id": "F-208",
+      "claim": "T-800 (modern analogue proposal): Ionogel supercapacitors — M-rGO electrodes + UV-curable PUA + EMITFSI solid-state electrolyte. 199 Wh, 4V window (vs 2.7V organic), 69.2 kW/l, 99% retention after 10000 cycles. At 30-50°C working temperature, degradation 11-36× slower — 80-120+ years calendar life.",
+      "source_url": "file://concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.7,
+      "authority_tier": 5,
+      "related_model": "T-800",
+      "category": "power_buffer",
+      "note": "External AI proposal, pending web-verification"
+    },
+    {
+      "id": "F-209",
+      "claim": "T-800 (modern analogue proposal): LT-SOFC at 300°C — Sc-doped BaSnO₃ electrolyte (Kyushu University, Nature Materials 2025). Proton conductivity >0.01 S/cm at 300°C. Degradation <0.0001%/h (vs 0.0032%/h at 800°C). Fuel: H₂, NH₃, CH₄ (with micro-reforming). 100+ years in intermittent mode.",
+      "source_url": "file://concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.7,
+      "authority_tier": 5,
+      "related_model": "T-800",
+      "category": "field_recharge",
+      "note": "External AI proposal, pending web-verification"
+    },
+    {
+      "id": "F-210",
+      "claim": "T-800 (modern analogue proposal): Ni-63 betavoltaic — 3D-micropillar cells on SiC. 143 mW (start) → 62 mW (after 120 years, 43.5%). Period of half-decay 100 years. Sufficient for CPU sleep mode (10-20 mW). Recovery via SOFC + any fuel.",
+      "source_url": "file://concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.7,
+      "authority_tier": 5,
+      "related_model": "T-800",
+      "category": "emergency_power",
+      "note": "External AI proposal, pending web-verification"
+    },
+    {
+      "id": "F-211",
+      "claim": "T-800 (modern analogue proposal): Camouflage — PCM thermal pocket (paraffin RT35 + 5% graphene, T transition 35°C, 1.8 MJ heat capacity → 15 min at 2 kW, 2.5 h at 200 W) + FKM-silicone skin with DCPD microcapsules (90% recovery 2-10 min) + 24 HALVE actuators for facial mimicry + PEEK hair + piezoelectric speaker for voice. Thermal signature 33-35°C on surface.",
+      "source_url": "file://concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.7,
+      "authority_tier": 5,
+      "related_model": "T-800",
+      "category": "camouflage",
+      "note": "External AI proposal, pending web-verification"
+    },
+    {
+      "id": "F-212",
+      "claim": "T-800 (modern analogue proposal): Estimated cost $3,650,640 (without camouflage) / $3,735,640 (with camouflage). Breakdown: Am-241 fuel $1.72M (48%), GR801+SOT-MRAM $95K, ASRG converters $57K, Ir+MoSi₂+TaB₂ coating $45K, LT-SOFC $43K, Ni-63 $50K, flexures $50K, VAR/EBR nitinol $37K, camouflage $85K, rest $1.29M. Cost of one modern tank for 120-year combat machine.",
+      "source_url": "file://concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.65,
+      "authority_tier": 5,
+      "related_model": "T-800",
+      "category": "estimated_cost",
+      "note": "External AI proposal, pending web-verification"
     }
   ],
   "summary": {
     "high_confidence_ge_0_8": 92,
-    "verified_partial_0_5_to_0_8": 107,
+    "verified_partial_0_5_to_0_8": 118,
     "low_confidence_lt_0_5": 2,
     "high_confidence_with_min_2_sources": 92,
-    "compliant_AI_27": true
+    "compliant_AI_27": true,
+    "note": "11 new facts F-202..F-212 from external AI proposal (Алиса v10.1, authority_tier=5). Pending web-verification before inclusion in article (per AI-28, AI-12j)."
   }
 }

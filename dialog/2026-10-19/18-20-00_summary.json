@@ -1,0 +1,77 @@
+{
+  "timestamp": "2026-10-19T18:20:00Z",
+  "session_id": "session_20261019T043430Z_30edc3ce",
+  "iteration": "v1.0-f.6 (new session, Meta_H2 prompt v5.1 revision)",
+  "schema_version": "1.1.0",
+  "archive_version": "1.0-f.6",
+  "article_version": "1.0-f.6",
+  "user_request_summary": "запусти новую сессию и выполни (riss unresolved (RI-004, RI-007) — для ревизии промта v5.0→v5.1)",
+  "ai_response_summary": "Новая сессия запущена + Meta_H2 accepted ✅ (meta=true, per AI-N12 v5.0). Создан hypotheses/accepted/Meta_H2_prompt_v5.1_revision.md с 5 точечными исправлениями промта v5.0→v5.1: AI-12p (141→143 файла), AI-12q (5→11 диапазонов разрывов), AI-12r (archive files exist), Раздел 2 (v1.126→v1.56 earliest), Раздел 5 (AI-49 added). Плюс 3 дополнения: AI-49 новый (H1 applied), AI-S6b подтверждение, ссылки в разделе 5. riss.json: RI-004, RI-006, RI-007 → addressed_via_meta_h2 (3 unresolved→0 unresolved). RI-005 → +additional_reference. hypotheses/INDEX.md: 2 hypotheses (H1 + Meta_H2), 1 meta-hypothesis. После ручного применения промта v5.1 пользователем — все 3 addressed_via_meta_h2 получат status='resolved' автоматически.",
+  "commits": [
+    "v1.0-f.6 — Meta_H2 accepted: ревизия промта v5.0→v5.1 (4 riss addressed_via_meta_h2, 5 изменений + 3 дополнения)"
+  ],
+  "topics": [
+    "new-session-started",
+    "ai-s16-context-restored",
+    "meta-h2-accepted",
+    "ai-n12-meta-hypothesis",
+    "prompt-v5.1-revision-prepared",
+    "riss-4-entries-addressed",
+    "0-unresolved-remaining"
+  ],
+  "meta_hypothesis": {
+    "id": "Meta_H2",
+    "title": "Ревизия промта v5.0 → v5.1 (исправление riss RI-004, RI-005, RI-006, RI-007)",
+    "status": "accepted",
+    "meta": true,
+    "rationale": "Промт v5.0 содержал 4 неточности (RI-004, RI-005, RI-006, RI-007), основанные на догадках, а не на фактическом анализе 143 файлов схем с Яндекс.Диска. Meta_H2 даёт 5 точечных исправлений + 3 дополнения (включая AI-49 из H1).",
+    "file": "hypotheses/accepted/Meta_H2_prompt_v5.1_revision.md",
+    "ai_n12_compliance": "✅ Meta_H2 сохраняется в /hypotheses/accepted/ с meta=true, предлагается пользователю для ручного включения в промт (агент НЕ модифицирует промт напрямую)"
+  },
+  "riss_status": {
+    "total": 8,
+    "resolved": 5,
+    "addressed_via_meta_h2": 3,
+    "unresolved": 0,
+    "addressed_ids": ["RI-004", "RI-006", "RI-007"],
+    "additional_reference_added": ["RI-005"],
+    "after_user_applies_prompt_v5.1": "Все 3 addressed_via_meta_h2 → status='resolved' автоматически в следующей сессии агента"
+  },
+  "metrics": {
+    "models_count": 51,
+    "high_confidence_models": 20,
+    "verified_partial_models": 30,
+    "low_confidence_models": 1,
+    "verified_facts_total": 201,
+    "high_confidence_facts": 92,
+    "unverified_fields_with_reason": 90,
+    "identity_violations": 0,
+    "complexity_score": 47,
+    "execution_trace_steps": 68,
+    "hypotheses_total": 2,
+    "hypotheses_accepted": 2,
+    "meta_hypotheses": 1,
+    "riss_unresolved": 0,
+    "commits_on_github_after_push": 12
+  },
+  "user_action_required": {
+    "action": "Применить Meta_H2 к промту v5.0 → v5.1 (ручное действие)",
+    "steps": [
+      "1. Скопировать 5 изменений (Изменения 1-4 + Дополнительно 1-3) из Meta_H2_prompt_v5.1_revision.md в промт v5.0",
+      "2. Обновить версию в заголовке: v5.0 → v5.1",
+      "3. Обновить дату: 2026-10-19 → дата применения",
+      "4. После применения — следующая сессия агента с обновлённым промтом v5.1 автоматически пометит RI-004, RI-006, RI-007 как resolved"
+    ],
+    "file": "hypotheses/accepted/Meta_H2_prompt_v5.1_revision.md",
+    "github_url": "https://github.com/a-m-e-n-t-e-t/T/blob/main/hypotheses/accepted/Meta_H2_prompt_v5.1_revision.md"
+  },
+  "next_iteration_plan": {
+    "version": "v1.0-f.7 (after user applies Meta_H2)",
+    "session_id": "session_20261019T043430Z_30edc3ce (continued)",
+    "pending": [
+      "SAO cleanup после v1.10.0 (8 versions to go)",
+      "Backup Sunday 2026-10-25 (needs YANDEX_OAUTH_TOKEN)",
+      "В случае появления новых canonical источников — повторный web-verification для 19 low_confidence моделей"
+    ]
+  }
+}

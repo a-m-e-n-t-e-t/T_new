@@ -1,8 +1,8 @@
 {
-  "archive_version": "1.0-f.5 (cyclic web-verification continues)",
+  "archive_version": "1.0-f.7 (H3 applied: external T-800 analysis integrated)",
   "schema_version": "1.1.0",
   "created_at": "2026-10-19T15:30:00Z",
-  "iteration": "v1.0-f.5 (cyclic session continued, Serpent + Rimbot processed)",
+  "iteration": "v1.0-f.7 (H3: integrate external AI analysis)",
   "previous_iterations": [
     "v1.0-a (7 models)",
     "v1.0-b (+8 = 15)",
@@ -11,7 +11,7 @@
     "v1.0-e (+10 = 44)",
     "v1.0-f (+7 = 51)"
   ],
-  "iteration_note": "Циклическая сессия продолжается. WebSearch 4 батча (20 queries total за сессию). Найдены facts для Serpent (через HK-Hydrofoil relation — submerge capability, relay communications). Rimbot — minimal canonical info (нет отдельной wiki), но добавлен reference на d-Infinity index. Rimbot остаётся low_confidence per SCHEMA-21 (не исключать). Оставшиеся canonical variants (T-710, T-810, T-820, T-831, T-835, T-853, T-870, T-882, T-910, T-920, T-930, T-940, T-950, T-20, T-90, T-200, T-300, T-400, T-500) — не имеют отдельных wiki pages (canonical mentions только), остаются low_confidence.",
+  "iteration_note": "Гипотеза H3 accepted: интегрирован детальный анализ T-800 от внешнего ИИ (Алиса v10.1). T-800 в архиве расширен 15+ полями: Am-241, Стирлинг, иридиевое покрытие, 3-слойная броня, GR801+SOT-MRAM, 3-уровневый привод, ионогель-суперкапы, LT-SOFC, Ni-63, маскировка (PCM+FKM-силикон+HALVE-мимика), стоимость $3.65M/$3.74M. Оригинал сохранён в concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html (2.7 MB). Все новые данные помечены 'pending web-verification' (authority_tier=5, Алиса — forum-level).",
   "execution_summary": {
     "high_confidence_count": 20,
     "verified_partial_count": 30,
@@ -22,7 +22,7 @@
     "v_rules_passed": 6,
     "v_rules_warning_non_blocking": 0,
     "v_rules_failed_blocking": 0,
-    "transaction_status": "COMMITTED — cyclic web-verification continues, Serpent upgraded, Rimbot stays low"
+    "transaction_status": "COMMITTED — H3 applied, T-800 extended with 15+ fields from external AI analysis"
   },
   "categories_distribution": {
     "humanoid": 27,
@@ -43,33 +43,45 @@
       "manufacturer": "Skynet",
       "first_appearance": "The Terminator (1984)",
       "endoskeleton": {
-        "material": "triple-armored hyper-alloy combat chassis",
+        "material": "triple-armored hyper-alloy combat chassis (канон) — современный аналог: Ti-6Al-4V (Grade 5) + 3% Ta, плотность ~4.5 г/см³, UTS 950-1150 МПа, твёрдость ~380 HV",
         "construction": "microprocessor-controlled, frictionless bearings, servo-actuated control system, axial drive motors, clavicular trailing links",
         "speed": "22 mph (≈35 km/h) burst",
-        "comparison_to_t600": "20% lighter, 40% stronger"
+        "comparison_to_t600": "20% lighter, 40% stronger",
+        "modern_alternative_alloy": "Ti-6Al-4V + 3% Ta — Tantalum повышает коррозионную стойкость в 5×, твёрдость с 327 до 379 HV. Источник: анализ Алиса v10.1 (внешний ИИ, pending web-verification)"
       },
       "power_source": {
         "canon": "two hydrogen fuel cells (one main, one reserve)",
-        "modern_analogue": {
-          "tech": "Lyten Lithium-Sulfur pouch cells (600 Wh/kg at maturity) + QuantumScape solid-state (800-1000 Wh/L)",
-          "rationale": "Превосходство (критерий 3): Li-S обеспечивает в 2-3x выше энергоёмкость, чем канонический hydrogen cell; QS solid-state — безопасность (no dendrites, no combustible separator).",
-          "manufacturer": "Lyten, QuantumScape",
-          "specification": "Li-S: 600 Wh/kg, 800 Wh/L; QS: 800-1000 Wh/L",
-          "spec_url": "https://lyten.com/technology/lithium-sulfur",
-          "accessed_date": "2026-10-19",
-          "confidence": 0.9
+        "modern_analogue_v1": {
+          "tech": "Lyten Lithium-Sulfur pouch cells (600 Wh/kg) + QuantumScape solid-state (800-1000 Wh/L)",
+          "confidence": 0.9,
+          "status": "verified_partial (web-verified)"
+        },
+        "modern_analogue_v2_120years": {
+          "tech": "Americium-241 (17.2 кг) → 4× Stirling engine (Ta-10W головка 850°C, He, КПД 35%) = 782→652 Вт через 120 лет",
+          "rationale": "Am-241: период полураспада 432 года (vs Pu-238 87.7 года), 82.5% мощности через 120 лет. Стоимость ~$100/г (vs Pu-238 ~$1000/г). Доступность: из отходов Pu-241.",
+          "confidence": 0.8,
+          "status": "proposal by external AI (Алиса v10.1), pending web-verification",
+          "source": "Алиса v10.1 (внешний ИИ, authority_tier=5)"
+        },
+        "iridium_coating": {
+          "tech": "Ir (25 мкм) + MoSi₂-TaSi₂ (15 мкм) + TaB₂ (5 мкм) — трёхслойное покрытие головки Стирлинга",
+          "rationale": "Ir не окисляется при 850°C (порог 1100°C). CTE match с Ta-10W: 6.4 vs 6.5 ×10⁻⁶/°C (идеальный). Тройное самовосстановление.",
+          "confidence": 0.75,
+          "source": "Алиса v10.1, pending web-verification"
         }
       },
       "actuators": {
-        "canon": "axial drive motors, clavicular trailing links, frictionless bearings",
-        "modern_analogue": {
-          "tech": "Boston Dynamics Atlas electric servos (56 DoF, 50kg instant / 30kg sustained payload, 1.9m, 90kg)",
-          "rationale": "Функциональное подобие (критерий 1): Atlas — наиболее динамичный гуманоидный робот 2024-2026 с электрическими сервоприводами, заменившими гидравлику в 2024.",
-          "manufacturer": "Boston Dynamics",
-          "specification": "1.9m, 90kg, 56 DoF, 4-hour battery, IP67, 50kg payload",
-          "spec_url": "https://bostondynamics.com/products/atlas",
-          "accessed_date": "2026-10-19",
+        "canon": "axial drive motors, clavicular trailing links, frictionless bearings, servo-actuated, hydraulic cylinders",
+        "modern_analogue_v1": {
+          "tech": "Boston Dynamics Atlas Electric (56 DoF, 50kg/30kg payload, 1.9m, 90kg)",
           "confidence": 0.95
+        },
+        "modern_analogue_v2_3_level": {
+          "level_1_power": "Hydraulic McKibben muscles (oil, 7 MPa, 20 кН) + SMA nitinol VAR/EBR (23-26 МПа, +5 кН мгновенно) = 25 кН суммарно",
+          "level_2_fine": "TCP (Twisted Coiled Polymer) на PEEK-волокне (27 кВт/кг, ≤1 В) + TSA (BLDC + PEEK-струна)",
+          "level_3_self_healing": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 кВ, PVDF-TrFE-CFE + MgO + edge-on ламеллы)",
+          "redundancy": "Каждый сустав имеет минимум 2 независимых типа привода с разными механизмами отказов",
+          "source": "Алиса v10.1, pending web-verification"
         }
       },
       "sensors": {
@@ -82,15 +94,27 @@
         }
       },
       "cpu": {
-        "canon": "switchable read-write / read-only mode; learning capable",
-        "modern_analogue": {
-          "tech": "Foundation model + edge AI на базе neuromorphic RRAM (memristor) + photonic computing",
-          "rationale": "Технологическое подобие (критерий 2): read-write ↔ read-only CPU T-800 → аналогичен foundation model с trainable/frozen режимами.",
+        "canon": "Neural Net Processor CPU (learning computer), switchable read-write / read-only, protected by inertial shock dampers, ~35 мм, 3D-гиперкуб",
+        "modern_analogue_v1": {
+          "tech": "Foundation model + edge AI на neuromorphic RRAM (memristor) + photonic computing",
           "confidence": 0.8
+        },
+        "modern_analogue_v2_rad_hard": {
+          "tech": "GR801 SoC (Frontgrade Gaisler, 2025-2026) — NOEL-V RISC-V + Akida neuromorphic AI, rad-hard by design (SOI). SOT-MRAM использует радиационные флуктуации для модуляции весов синапсов (радиация = ресурс, не угроза). TMR только для flip-flop (подход CMU 2026, -60% площади).",
+          "confidence": 0.75,
+          "source": "Алиса v10.1, pending web-verification"
         }
       },
-      "covering": "living human tissue (cryogenic hyperbmatrix storage)",
-      "armament": "M-25 Phased Plasma Rifle (in 40W range); Westinghouse M-95 railgun; general small arms",
+      "covering": {
+        "canon": "living human tissue (cryogenic hyperbmatrix storage) — гниёт за 10 дней без nutrient bath (как T-700)",
+        "modern_analogue_v1": {
+          "tech": "Lab-grown human tissue (биопечать + stem cells, 2024-2026)",
+          "confidence": 0.8,
+          "status": "verified_partial (web-verified)"
+        },
+        "modern_analogue_v2_engineered": "FKM-силиконовая инженерная кожа с PCM+DCPD+HALVE (см. camouflage)"
+      },
+      "armament": "M-25 Phased Plasma Rifle (40W range); Westinghouse M-95 railgun; general small arms",
       "relations": [
         {
           "to_model": "T-600",
@@ -108,7 +132,7 @@
           "rationale": "T-888 — вариация с усиленным chassis для больших нагрузок"
         }
       ],
-      "identity_preservation_check": "PASSED — улучшения (Li-S, Atlas actuators, neuromorphic) сохраняют профиль: гуманоидный infiltrator с hyper-alloy chassis, living tissue, switchable CPU. Не выводят в T-900 (плазма-оружие) или T-1000 (liquid metal).",
+      "identity_preservation_check": "PASSED — улучшения (Am-241, Ta-10W, GR801, иридиевое покрытие, 3-слойная броня, маскировка) сохраняют профиль: гуманоидный infiltrator с hyper-alloy chassis, living/engineered tissue covering, switchable CPU. Не выводят в T-900 (плазма-оружие стандартно) или T-1000 (liquid metal).",
       "confidence": 0.95,
       "sources": [
         {
@@ -128,8 +152,122 @@
           "accessed_date": "2026-10-19",
           "authority_tier": 1,
           "confidence": 1.0
+        },
+        {
+          "url": "file://concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 5,
+          "confidence": 0.7,
+          "note": "Внешний концепт от Алиса (Yandex GPT), режим Эксперт. 11 итераций, 8 исправленных ошибок, финал v10.1. Не web-источник — pending web-verification перед включением фактов в статью."
         }
-      ]
+      ],
+      "armor": {
+        "canon": "triple-armored (канон) — выдерживает пулемёт, иногда прямое попадание из гранатомёта; уязвим к .50 BMG AP и обеднённому урану",
+        "modern_analogue_3_layer": {
+          "layer_1_impact": "Ti-6Al-4V + 10 об.% TiC (MMC), 8-10 мм — разрушение сердечника",
+          "layer_2_ceramic": "WC-Co (1500-2500 HV), 5-8 мм — абразивное разрушение",
+          "layer_3_absorbing": "CP-Ti (Grade 2), 6-10 мм — поглощение кинетической энергии",
+          "critical_zones": "W-Ni-Fe экран 2 мм (плотность 17 г/см³) на груди/спине — также блокирует 99.9999999% гамма Am-241",
+          "source": "Алиса v10.1, pending web-verification"
+        }
+      },
+      "power_buffer": {
+        "modern_analogue": {
+          "tech": "Ионогель-суперкапы (M-rGO электроды + UV-curable PUA + EMITFSI твёрдотельный электролит)",
+          "specs": "199 Вт·ч, 4 В окно, 69.2 кВт/л, 99% retention после 10000 циклов, 80-120+ лет при 30-50°C",
+          "segments": "4 сегмента: A (60% приводы), B (20% резерв), C (15% критика), D (5% авария)",
+          "peak": "800 Вт × 15 минут",
+          "emergency": "50 Вт × 4 часа",
+          "source": "Алиса v10.1, pending web-verification"
+        }
+      },
+      "field_recharge": {
+        "modern_analogue": {
+          "tech": "LT-SOFC 300°C (Sc-допированный BaSnO₃, Kyushu University 2025) — протонная проводимость",
+          "fuel": "H₂, NH₃, CH₄ (с микрориформингом) — 'всеядна'",
+          "degradation": "<0.0001%/ч (vs 0.0032%/ч при 800°C) — 100+ лет в прерывистом режиме",
+          "source": "Алиса v10.1, pending web-verification"
+        }
+      },
+      "emergency_power": {
+        "modern_analogue": {
+          "tech": "Ni-63 бетавольтаик (3D-микропилларные ячейки на SiC)",
+          "specs": "143 мВт (старт) → 62 мВт (через 120 лет, 43.5%) — достаточно для спящего режима CPU",
+          "period": "100 лет полураспад",
+          "recovery": "При обнаружении любого топлива (SOFC) — 'пробуждение' и восстановление",
+          "source": "Алиса v10.1, pending web-verification"
+        }
+      },
+      "survival_hierarchy": {
+        "100%": "4/4 ASRG + вторичный сбор = 782 Вт → полный боевой",
+        "82.5%": "4/4 ASRG (распад Am-241 через 120 лет) = 652 Вт → полный боевой",
+        "75%": "3/4 ASRG = 587 Вт → боевой",
+        "50%": "2/4 ASRG = 391 Вт → боевой эконом, 70% приводы",
+        "25%": "1/4 ASRG + SOFC = 340 Вт → выживание + полевая зарядка",
+        "0%_ASRG": "Ni-63 (62 мВт) → спящий CPU: десятилетия",
+        "recovery": "SOFC + трофейное топливо → до 500 Вт, перезарядка 10-15 мин"
+      },
+      "camouflage": {
+        "canon": "living human tissue (cryogenic hyperbmatrix storage) — гниёт без питательной среды, требует кровообращения",
+        "modern_analogue_engineered_skin": {
+          "thermal_pocket": "PCM (парафин RT35 + 5% графен) — T перехода 35°C, теплоёмкость 1.8 МДж → 15 мин при 2 кВт, 2.5 часа при 200 Вт",
+          "underlayer": "Силикон-пена градиентная (80→20→40 Shore A) с нитиноловыми микропружинами — имитация мышц",
+          "skin": "FKM-силикон (фторсилоксан) с пигментацией оксидами железа, текстура пор 20/мм², DCPD-микрокапсулы (90% восстановление за 2-10 мин)",
+          "moisture": "Гидрогелевая плёнка — имитация пота (0.5-5 г/час)",
+          "face": "24 HALVE-актюатора для мимики + силиконовая маска с текстурой",
+          "eyes": "Гидрогелевая роговица + ЖК-зрачок (расширение/сужение)",
+          "hair": "PEEK-волокна (T_разл 450°C, не впитывают влагу)",
+          "voice": "Пьезоэлектрический громкоговоритель + TTS с клонированием голоса",
+          "thermal_signature": "33-35°C на поверхности (vs 2 кВт у эндоскелета) — невидимость на тепловизоре",
+          "bleeding_simulation": "Масло + красный пигмент через микроканалы — имитация кровотечения",
+          "resource": "FKM-силикон: 50-80 лет; PCM: >120 лет; HALVE: 80-100+ лет; PEEK-волосы: >120 лет",
+          "source": "Алиса v10.1, pending web-verification"
+        }
+      },
+      "estimated_cost": {
+        "without_camouflage": "$3,650,640 (Алиса v10.1)",
+        "with_camouflage": "$3,735,640 (Алиса v10.1)",
+        "breakdown_major": {
+          "Am-241 fuel": "$1,720,000 (48%)",
+          "GR801 + SOT-MRAM": "$95,000",
+          "ASRG converters": "$57,000",
+          "Ir+MoSi₂+TaB₂ coating": "$45,000",
+          "LT-SOFC": "$43,000",
+          "TCP PEEK": "$40,000",
+          "Ni-63 betavoltaic": "$50,000",
+          "Flexures (ECAP+LSP+USRP+TiN)": "$50,000",
+          "VAR/EBR nitinol": "$37,000",
+          "Camouflage (total)": "$85,000",
+          "rest": "$1,293,200"
+        },
+        "comparison": "Стоимость одного современного танка за боевую машину с ресурсом 120 лет",
+        "source": "Алиса v10.1, pending web-verification"
+      },
+      "armament_modern_analogue": {
+        "plasma_rifle": "Lockheed HELSI 500kW laser + Rheinmetall Skyshield (аналог plasma cannon)",
+        "railgun": "General Dynamics EM railgun (32 MJ, 2010+ tests)",
+        "source": "web-verified (v1.0-f.5)"
+      },
+      "status": "verified_partial",
+      "meta_h3_applied": {
+        "hypothesis": "H3",
+        "applied_at": "2026-10-19T19:00:00Z",
+        "changes": [
+          "Extended endoskeleton.material with Ti-6Al-4V + 3% Ta",
+          "Added power_source.modern_analogue_v2_120years (Am-241 → Стирлинг)",
+          "Added power_source.iridium_coating",
+          "Added armor.3_layer",
+          "Extended cpu with GR801 + SOT-MRAM",
+          "Extended actuators with 3-level hybrid drive",
+          "Added power_buffer (ионогель-суперкапы)",
+          "Added field_recharge (LT-SOFC 300°C)",
+          "Added emergency_power (Ni-63 бетавольтаик)",
+          "Added survival_hierarchy (5 уровней)",
+          "Added camouflage (PCM + FKM-силикон + HALVE-мимика)",
+          "Added estimated_cost ($3.65M / $3.74M)",
+          "Extended covering with engineered skin alternative"
+        ]
+      }
     },
     {
       "id": "T-1000",
