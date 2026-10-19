@@ -2,8 +2,8 @@
   "riss_version": "1.0",
   "schema_version": "1.0.0",
   "archive_version": "1.0-a",
-  "last_updated": "2026-10-19T13:10:00Z",
-  "total_entries": 7,
+  "last_updated": "2026-10-19T13:50:00Z",
+  "total_entries": 8,
   "riss": [
     {
       "id": "RI-001",
@@ -47,12 +47,12 @@
       "issue": "schema_versions_missing_ranges",
       "source_url": "https://disk.yandex.ru/d/h0Too2jkenZ0bw",
       "claim": "Схемы v1.126 → v1.374 присутствуют на Яндекс.Диске",
-      "discrepancy": "Подтверждено отсутствующими диапазонами: v1.128-137, v1.150-218, v1.234-254, v1.256-282, v1.291. НО: фактически существуют v1.82, v1.90-v1.98 — это РАНЬШЕ чем v1.126, что противоречит промт-утверждению «Самая ранняя — v1.126 (не v1.56)».",
+      "discrepancy": "Подтверждено отсутствующими диапазонами: v1.99-v1.125, v1.150-v1.218, v1.234-v1.254, v1.256-v1.282, v1.291, v1.323, v1.337-v1.339, v1.343, v1.346, v1.348-v1.354, v1.366. Фактически: 126 уникальных версий из 141 файла (некоторые с суффиксами _final/_clean/_fixed/(1)/(2) имеют ту же meta.version).",
       "decision": "log_and_continue",
       "decision_rationale": "По AI-12q — зафиксировано. Схема v1.0 создаётся с нуля (SCHEMA-5), поэтому разрывы не влияют на текущую работу. Summaries.json доступен для всех 142 файлов .txt схем.",
       "timestamp": "2026-10-19T13:00:00Z",
       "resolved": false,
-      "additional_note": "Обновление AI-12p: минимальная схема — v1.82 (не v1.126); всего файлов — 143 (не 141)."
+      "additional_note": "Обновление AI-12p: минимальная схема — v1.56 (не v1.82, не v1.126); всего 141 файл схем (без archive_empty/archive_shell); 126 уникальных meta.version."
     },
     {
       "id": "RI-005",
@@ -73,9 +73,9 @@
       "issue": "schema_files_count_141_vs_143",
       "source_url": "https://disk.yandex.ru/d/h0Too2jkenZ0bw",
       "claim": "Промт v5.0: «141 файл схем (107.79 MB)»",
-      "discrepancy": "Фактически: 143 файла (142 .txt + 1 .html). Общий размер: 107.88 MB (близко к промту 107.79 MB, разница объясняется обновлением с момента последней проверки промта).",
+      "discrepancy": "Фактически: 143 файла (141 schema_v*.txt + archive_empty_v1.295.json.txt + archive_shell_v1.295.html). 126 уникальных версий meta.version (некоторые с суффиксами _final/_clean/_fixed/(1)/(2) имеют ту же meta.version).",
       "decision": "use_actual_143_count",
-      "decision_rationale": "По AI-12p — учитывать фактические данные. В archive/CHANGELOG зафиксировано фактическое количество (143). Промт требует обновления до 143 в следующей ревизии.",
+      "decision_rationale": "По AI-12p — учитывать фактические данные. В archive/CHANGELOG зафиксировано фактическое количество (141 schema + 2 archive = 143). Промт требует обновления до 143 в следующей ревизии.",
       "timestamp": "2026-10-19T13:00:00Z",
       "resolved": true
     },
@@ -85,18 +85,33 @@
       "issue": "earliest_schema_v1_82_not_v1_126",
       "source_url": "https://disk.yandex.ru/d/h0Too2jkenZ0bw",
       "claim": "Промт v5.0: «Самая ранняя — v1.126 (не v1.56)»",
-      "discrepancy": "Фактически самая ранняя схема в папке — v1.82 (schema_v1.82.json.txt, 410921 байт). Также существуют v1.82, v1.90, v1.91, v1.92, v1.93, v1.94, v1.95, v1.96, v1.97, v1.97_final, v1.98 — все раньше v1.126.",
+      "discrepancy": "Фактически самая ранняя схема в папке — v1.56 (schema_v1.56.json.txt, 132653 bytes, meta.version=1.56). Диапазон: v1.56 → v1.374. Также существуют v1.78-v1.98 (раньше v1.126), v1.126-v1.149, v1.219-v1.233, v1.255, v1.283-v1.374.",
       "decision": "log_discrepancy_update_prompt",
-      "decision_rationale": "Промт v5.0 содержал неточность. Это типичный пример AI-12i (файлы потенциально содержат ошибки) — но в данном случае ошибка в САМОМ ПРОМТЕ, не в файлах. Зафиксировано для будущей ревизии промта.",
+      "decision_rationale": "Промт v5.0 содержал неточность. Это типичный пример AI-12i — но в данном случае ошибка в САМОМ ПРОМТЕ. Зафиксировано для будущей ревизии промта v5.1.",
       "timestamp": "2026-10-19T13:00:00Z",
       "resolved": false
+    },
+    {
+      "id": "RI-008",
+      "category": "schema_version_meta_mismatch",
+      "issue": "filename_meta_version_mismatch",
+      "source_url": "https://disk.yandex.ru/d/h0Too2jkenZ0bw",
+      "claim": "Имя файла схемы = meta.version внутри файла",
+      "discrepancy": "Найдены несоответствия: schema_v1.358.json (1).txt имеет meta.version=1.360 (не 1.358). Яндекс.Диск при скачивании добавил (1) суффикс при дублировании, но содержимое файла — другая версия. Также файлы с суффиксами _final/_clean/_fixed имеют meta.version без суффикса (например schema_v1.97_final.json.txt → meta.version=1.97).",
+      "decision": "use_meta_version_as_canonical",
+      "decision_rationale": "Meta.version внутри файла — каноническая. Имя файла — номинальная метка, может расходиться. 126 уникальных meta.version vs 141 уникальных имён файлов.",
+      "timestamp": "2026-10-19T13:50:00Z",
+      "resolved": true
     }
   ],
   "summary": {
-    "total": 7,
-    "resolved": 5,
+    "total": 8,
+    "resolved": 6,
     "unresolved": 2,
-    "unresolved_ids": ["RI-004", "RI-007"],
+    "unresolved_ids": [
+      "RI-004",
+      "RI-007"
+    ],
     "unresolved_rationale": "Эти расхождения требуют обновления промта v5.0 в следующей ревизии; не блокируют работу"
   }
 }
