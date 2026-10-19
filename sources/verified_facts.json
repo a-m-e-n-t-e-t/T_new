@@ -1,7 +1,7 @@
 {
   "version": "1.1.0",
-  "last_updated": "2026-10-19T16:30:00+08:00",
-  "total_facts": 244,
+  "last_updated": "2026-10-19T17:30:00+08:00",
+  "total_facts": 269,
   "facts": [
     {
       "id": "F-001",
@@ -2477,6 +2477,281 @@
       "related_model": "NHA-10",
       "category": "interpretation",
       "verification": "cross-reference-confirmed"
+    },
+    {
+      "id": "F-V19-001",
+      "claim": "FK (Flyer Killer): Skynet aerial unit from T3: War of the Machines (2003) and T3: The Redemption (2004). Twin plasma cannons + 6 rockets (3 per wing) + 2 nose rockets. Used for raiding human camps and surveying behind enemy lines. 7 FK variants: standard FK, FK Hover, FK Tank, FK Venom, FK Titan, FK Carrier, FK Bomber.",
+      "source_url": "https://terminator.fandom.com/wiki/Terminator_3:_War_of_the_Machines",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 2,
+      "related_model": "FK,FK_Hover,FK_Tank,FK_Venom,FK_Titan,FK_Carrier,FK_Bomber",
+      "category": "canonical_source",
+      "verification": "Fandom-confirmed"
+    },
+    {
+      "id": "F-V19-002",
+      "claim": "T-900 variants in T3: Rise of the Machines video game (2003): Green (most common, travels in packs), Yellow (carries two rifles, tougher), Red (carries Skynet Assault Cannons, toughest). Plasma reactor glow color indicates variant.",
+      "source_url": "https://terminator.fandom.com/wiki/T-900",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 2,
+      "related_model": "T-900_Green,T-900_Yellow,T-900_Red",
+      "category": "specification",
+      "verification": "Fandom-canonical"
+    },
+    {
+      "id": "F-V19-003",
+      "claim": "T-900 War of the Machines variants: Supply (red sensors, basic class, can pilot HK-Tank), Heavy (blue sensors, slower but stronger, carries RSB-80 Plasma Gun/Term Cannon, can call HK-Aerial for air support), Infiltrator (with living tissue, glowing red eyes, Tech-Com uniform).",
+      "source_url": "https://terminator.fandom.com/wiki/Terminator_3:_War_of_the_Machines",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 2,
+      "related_model": "T-900_Supply,T-900_Heavy,T-900_Infiltrator",
+      "category": "specification",
+      "verification": "Fandom-canonical"
+    },
+    {
+      "id": "F-V19-004",
+      "claim": "I-950 Infiltrator (Serena Burns): mostly organic, human construct with microchip implants; genetically engineered part cyborg; based on captured resistance fighter Lisa Weinbaum; biological fuel cell powered by bloodstream; capable of parthenogenesis (asexual reproduction); too organic to upset dogs at first (but Fort Laurel dogs growled at Serena despite human appearance).",
+      "source_url": "https://terminator.fandom.com/wiki/Serena_Burns",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 2,
+      "related_model": "I-950,I-950_Serena,Clea_Bennet,Alissa_clone",
+      "category": "specification",
+      "verification": "Fandom-canonical"
+    },
+    {
+      "id": "F-V19-005",
+      "claim": "T-90 (Stirling novels): hyper-alloy endoskeleton Terminator, predecessor to T-800, basic endoskeleton model. In Stirling's novels, T-90s are equivalent to T-600 in non-Stirling stories (per reviewsfrommycouch.com). Resistance's main ground foe in T2: Future War novel.",
+      "source_url": "https://terminator.fandom.com/wiki/T2:_The_Future_War",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 2,
+      "related_model": "T-90_Stirling",
+      "category": "specification",
+      "verification": "Fandom+Stirling-novels"
+    },
+    {
+      "id": "F-V19-006",
+      "claim": "Dieter von Rossbach: Austrian ex-counterterrorism operative, body model for T-101 (Model 101) Terminators in T2 Trilogy. NOT William Candy from T3 DVD bonus features. Voice model: Kurt Viemeister (Austrian neo-Nazi computer scientist).",
+      "source_url": "https://en.wikipedia.org/wiki/T2_(novel_series)",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 1,
+      "related_model": "T-800",
+      "category": "specification",
+      "verification": "Wikipedia+Stirling"
+    },
+    {
+      "id": "F-V19-007",
+      "claim": "T2 Trilogy introduces Serena Burns (original I-950) in T2: Infiltrator (2001). Clea Bennet = first clone (Rising Storm 2003, killed by John+Dieter). Alissa = second clone (Rising Storm 2003, destroyed by Sarah). Third clone appears in T2: The Future War (2004).",
+      "source_url": "https://terminator.fandom.com/wiki/T2:_Rising_Storm",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 2,
+      "related_model": "I-950_Serena,Clea_Bennet,Alissa_clone",
+      "category": "specification",
+      "verification": "Fandom-canonical"
+    },
+    {
+      "id": "F-V19-008",
+      "claim": "Cameron Phillips: reprogrammed Terminatrix sent from 2027 to 1999 to protect John Connor. Model unknown (suggested T-9xx series but unconfirmed). Played by Summer Glau. Alter ego: Allison Young (Resistance fighter whose appearance Cameron copied).",
+      "source_url": "https://en.wikipedia.org/wiki/Cameron_(Terminator)",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 1,
+      "related_model": "Cameron",
+      "category": "specification",
+      "verification": "Wikipedia-canonical"
+    },
+    {
+      "id": "F-V19-009",
+      "claim": "T-888 endoskeleton shared by Cromartie, Vick Chamberlain, Myron Stark, Queeg in T:SCC. Very similar to T-800/850 with minor differences. Cromartie later becomes avatar for John Henry AI.",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_Terminator:_The_Sarah_Connor_Chronicles_characters",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 1,
+      "related_model": "T-888,Cromartie,Vick_Chamberlain,Myron_Stark,Queeg,John_Henry",
+      "category": "specification",
+      "verification": "Wikipedia-canonical"
+    },
+    {
+      "id": "F-V19-010",
+      "claim": "Catherine Weaver (T-1001): liquid metal Terminator, CEO of Zeira Corporation, mother of John Henry AI. Played by Shirley Manson. Like T-1000, can shapeshift into other people or objects.",
+      "source_url": "https://en.wikipedia.org/wiki/Catherine_Weaver",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 1,
+      "related_model": "T-1001,Catherine_Weaver",
+      "category": "specification",
+      "verification": "Wikipedia-canonical"
+    },
+    {
+      "id": "F-V19-011",
+      "claim": "Goliath: large bipedal walking tank enemy from The Terminator: Future Shock (1995, Bethesda). Fought in mission 7. Walking Tank class. Sequel SkyNET (1996) features bipedal mechas as regular enemies, named Raptor and T-Rex (Chicken Walkers).",
+      "source_url": "https://terminator.fandom.com/wiki/The_Terminator:_Future_Shock",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 2,
+      "related_model": "Goliath_FutureShock",
+      "category": "specification",
+      "verification": "Fandom+TVTropes"
+    },
+    {
+      "id": "F-V19-012",
+      "claim": "Rev-6: Legion foot soldier, infantry unit of Legion faction in Terminator: Dark Fate - Defiance (2022). Rev-9 is most advanced Legion model; Rev-7 is Legion predecessor; Rev-6 is standard infantry.",
+      "source_url": "https://terminator.fandom.com/wiki/Legion",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 2,
+      "related_model": "Rev-6,Rev-7,Rev-9",
+      "category": "specification",
+      "verification": "Fandom-canonical"
+    },
+    {
+      "id": "F-V19-013",
+      "claim": "T-000: Skynet 2.0 upgrades T-70 with segmented hyperalloy battle plate body armor + updated combat programming. From The Terminator RPG (2021, Nightfall Games).",
+      "source_url": "https://terminator.fandom.com/wiki/T-70",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 2,
+      "related_model": "T-000,T-70",
+      "category": "specification",
+      "verification": "Fandom-canonical"
+    },
+    {
+      "id": "F-V19-014",
+      "claim": "The Terminator RPG (2021, Nightfall Games) introduces multiple HK variants: HK-Ball, HK-Crawler, HK-Heat Ray, HK-Hovercraft, HK-Hydrofoil, HK-Jet, HK-Walker, HK-Mini Walker, HK-Satellite, MHK-Drone, RV-12 Dart, Sea Scorpion, TQ-7, HK-003, G-22.",
+      "source_url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 2,
+      "related_model": "HK-Ball,HK-Crawler,HK-Heat_Ray,HK-Hovercraft,HK-Hydrofoil,HK-Jet,HK-Walker,HK-Mini_Walker,HK-Satellite,MHK-Drone,RV-12_Dart,Sea_Scorpion,TQ-7,HK-003,G-22",
+      "category": "canonical_source",
+      "verification": "Fandom-canonical"
+    },
+    {
+      "id": "F-V19-015",
+      "claim": "Terminator Genisys: Future War (2017, Plarium) features 5 Skynet unit series across 5 tiers: NH-101..NH-301 (5 tiers), LAV-11..LAV-51, AFJ-60..AFJ-100, SD-50..SD-90, NHA-10..NHA-30. Each series has 5 tiered variants. 24 unique Skynet units total.",
+      "source_url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.95,
+      "authority_tier": 2,
+      "related_model": "NH-101,NH-107,NH-201,NH-207,NH-301,LAV-11,LAV-21,LAV-31,LAV-41,LAV-51,AFJ-60,AFJ-70,AFJ-80,AFJ-90,AFJ-100,SD-50,SD-60,SD-70,SD-80,SD-90,NHA-10,NHA-17,NHA-20,NHA-27,NHA-30",
+      "category": "canonical_source",
+      "verification": "Fandom-canonical"
+    },
+    {
+      "id": "F-V19-016",
+      "claim": "T2 3-D: Battle Across Time (1996, Universal Studios): features T-70 (first humanoid Terminator, 8ft tall, Gatling gun 600 rpm) and T-1000000 (giant spider-like liquid metal Terminator).",
+      "source_url": "https://en.wikipedia.org/wiki/T2_3-D:_Battle_Across_Time",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 1,
+      "related_model": "T-70,T-1000000",
+      "category": "canonical_source",
+      "verification": "Wikipedia-canonical"
+    },
+    {
+      "id": "F-V19-017",
+      "claim": "Terminator Salvation: The Machinima Series (2009, 6 episodes): Blair Williams searches for 'The Ghost' hacker interfering with Resistance communications. Set 2 years before Salvation film (2016). Characters: Blair Williams (Moon Bloodgood), Laz (hacker in LA subway), 'The Ghost' (resistance member).",
+      "source_url": "https://tv.apple.com/us/show/terminator-salvation-the-machinima-series/umc.cmc.28kd2h9o5au7lcw5gfjsxd78x",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 2,
+      "related_model": "T-600,Aerostat",
+      "category": "canonical_source",
+      "verification": "Apple-TV+Fandom"
+    },
+    {
+      "id": "F-V19-018",
+      "claim": "Terminator: Resistance (2019, Teyon/Reef Entertainment): protagonist Jacob Rivers, Resistance private. Setting: post-apocalyptic 2028-2029 Los Angeles. Daniel Ramirez = Resistance officer (target of Infiltrator Mode). T-808 = variant. Infiltrator Mode = player as T-850 Infiltrator hunting Tech-Com.",
+      "source_url": "https://en.wikipedia.org/wiki/Terminator:_Resistance",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 1,
+      "related_model": "T-808,T-850",
+      "category": "canonical_source",
+      "verification": "Wikipedia-canonical"
+    },
+    {
+      "id": "F-V19-019",
+      "claim": "T3: The Redemption (2004, Paradigm Entertainment/Atari): T-850 protagonist; alternate timeline 2032 where Skynet rules earth. Introduces 7 FK variants: Hover, Tank, Venom, Titan, Carrier, Bomber, plus standard FK.",
+      "source_url": "https://en.wikipedia.org/wiki/Terminator_3:_The_Redemption",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 1,
+      "related_model": "FK,FK_Hover,FK_Tank,FK_Venom,FK_Titan,FK_Carrier,FK_Bomber",
+      "category": "canonical_source",
+      "verification": "Wikipedia+Fandom"
+    },
+    {
+      "id": "F-V19-020",
+      "claim": "Dark Horse Comics: The Terminator: Tempest (1990, 4 issues by James Robinson + Matt Wagner). Group of soldiers sent back to 1984 using Skynet's Time Displacement Chamber to prevent Skynet's creation. Followed by One Shot (1991), Enemy Within (1992).",
+      "source_url": "https://terminator.fandom.com/wiki/The_Terminator:_Tempest",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 2,
+      "related_model": "T-800",
+      "category": "canonical_source",
+      "verification": "Fandom-canonical"
+    },
+    {
+      "id": "F-V19-021",
+      "claim": "NOW Comics: Terminator The Burning Earth (1990, 5 issues, writer Ron Fortier, art Alex Ross - first published work). Set 10 years after T1 film, John Connor faces new Skynet assault. NOW Comics also published All My Futures Past series.",
+      "source_url": "https://en.wikipedia.org/wiki/Terminator:_The_Burning_Earth",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 1,
+      "related_model": "T-800,T-1000",
+      "category": "canonical_source",
+      "verification": "Wikipedia-canonical"
+    },
+    {
+      "id": "F-V19-022",
+      "claim": "Malibu Comics: T2: Judgment Day - Cybernetic Dawn (1996, 4 issues, aka Present War). Sarah and John Connor fend off deadly trio of Terminators after T2. Flip-book conclusion with T2: Nuclear Twilight. Considered early version of T:SCC storyline.",
+      "source_url": "https://terminator.fandom.com/wiki/Terminator_2:_Judgment_Day_-_Cybernetic_Dawn",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 2,
+      "related_model": "T-800,T-1000",
+      "category": "canonical_source",
+      "verification": "Fandom-canonical"
+    },
+    {
+      "id": "F-V19-023",
+      "claim": "Terminator Collectible Card Game: features T-835 HCC-74 Mobile Assault Unit (tracked variant of Series 800 with upper torso of T-800 + treaded tank lower body). Arm-Mounted Gatling Guns (separate attacks). Used to hunt humans in tunnels where HKs cannot navigate.",
+      "source_url": "https://terminator.fandom.com/wiki/T-835",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 2,
+      "related_model": "T-835",
+      "category": "specification",
+      "verification": "Fandom-canonical"
+    },
+    {
+      "id": "F-V19-024",
+      "claim": "T3: War of the Machines (2003, Clever's Games/Atari): set in 2029, multiplayer FPS similar to Battlefield. Player chooses Skynet or Tech-Com side. Skynet units: Infiltrator (T-900), T-900 Supply, T-900 Heavy, FK, HK Plane, T-1, HK Tank. Tech-Com units: Hunter, Heavyhunter, Scout, Supply, Terminator (T-850 unlock for highest score player).",
+      "source_url": "https://terminator.fandom.com/wiki/Terminator_3:_War_of_the_Machines",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 2,
+      "related_model": "T-900,T-1,FK,HK-Tank",
+      "category": "canonical_source",
+      "verification": "Fandom-canonical"
+    },
+    {
+      "id": "F-V19-025",
+      "claim": "The Terminator: Future Shock (1995, Bethesda): set in 2015 LA, Judgment Day in 1995 (game's timeline). Player escapes death camp, joins John Connor's Resistance. Characters: Kathryn Parker (second-in-command), Bill Hannover (doctor), Milton Bishop (resistance traitor whose DNA was used for new T-800s). Player hijacks Skynet's Time Data Transmitting System.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Terminator:_Future_Shock",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 1,
+      "related_model": "T-800,HK-Aerial,Goliath_FutureShock",
+      "category": "canonical_source",
+      "verification": "Wikipedia-canonical"
     }
   ],
   "summary": {
@@ -2487,5 +2762,5 @@
     "compliant_AI_27": true,
     "note": "9 new web-verified facts F-213..F-221 from Alice specs verification (AI-12j compliance). All verified through ≥2 web sources."
   },
-  "high_confidence_count": 123
+  "high_confidence_count": 148
 }
