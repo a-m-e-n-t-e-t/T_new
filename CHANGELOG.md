@@ -2,6 +2,21 @@
 
 Все значимые изменения проекта. Формат: `Keep a Changelog`, даты ISO-8601 UTC+0 (AI-47).
 
+
+## [v1.0-a.1] — 2026-10-19T14:00:00Z
+
+### Изменено
+- **Все 143 файла концепций теперь в репозитории** (по запросу пользователя)
+- Перемещены из gitignored `.cache/schema_concepts/` в `concepts/schema_concepts/`
+- Размер репозитория увеличился на ~109 MB (143 файла схем, каждый ~129 KB - 1.3 MB)
+- `.cache/` удалён как пустая директория
+
+### Обновлено
+- `riss.json` RI-002 → resolved (all_143_files_in_repository)
+- `summaries.json` исправлен: version_range теперь использует minor как integer (не decimal), добавлены все 126 версий по возрастанию
+- Добавлена запись RI-008: filename_meta_version_mismatch (schema_v1.358.json (1).txt → meta.version=1.360)
+- `concepts/README.md` — обновлено описание (требуется обновление)
+
 ## [v1.0-a] — 2026-10-19
 
 ### Добавлено

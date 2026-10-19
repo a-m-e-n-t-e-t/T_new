@@ -7,8 +7,8 @@
 ```
 concepts/
 ├── html_concepts/      # 43 HTML файлов (9.4 MB) — концепции моделей
-├── schema_concepts/    # summaries.json (65 KB) — извлечённые top-level keys
-│                       # оригиналы в .cache/schema_concepts/ (gitignored по AI-45 Шаг 2)
+├── schema_concepts/    # 143 файла схем (109 MB) + summaries.json (93 KB)
+│                       # ВСЕ файлы в репозитории (по запросу пользователя 2026-10-19)
 └── README.md (этот файл)
 ```
 

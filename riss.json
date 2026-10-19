@@ -25,10 +25,11 @@
       "source_url_2": "https://disk.yandex.ru/d/h0Too2jkenZ0bw",
       "claim": "43 HTML файла (9.30 MB) и 141 файл схем (107.79 MB) доступны для скачивания",
       "discrepancy": "WebFetch на disk.yandex.ru/d/* возвращал страницу логина Yandex ID (требует JS для рендера SPA). Решение: Yandex Public REST API (cloud-api.yandex.net/v1/disk/public/resources) предоставляет метаданные и прямые download URLs через поле 'file' без авторизации.",
-      "decision": "concepts_downloaded_via_public_api",
-      "decision_rationale": "Все 43 HTML скачаны (9.4 MB в /concepts/html_concepts/). Все 143 файла схем скачаны (109 MB оригиналов в .cache/schema_concepts/, summaries.json 65 KB в /concepts/schema_concepts/). Согласно AI-45 Шаг 2 — оригиналы после анализа перемещены в .cache/ (gitignored).",
-      "timestamp": "2026-10-19T13:00:00Z",
-      "resolved": true
+      "decision": "all_143_files_in_repository",
+      "decision_rationale": "По запросу пользователя — все 143 файла концепций (43 HTML + 141 схема + archive_shell_v1.295.html + archive_empty_v1.295.json.txt) теперь хранятся в репозитории в concepts/html_concepts/ и concepts/schema_concepts/. Оригиналы схем перемещены из gitignored .cache/ в concepts/schema_concepts/ (109 MB в репозитории).",
+      "timestamp": "2026-10-19T14:00:00Z",
+      "resolved": true,
+      "additional_note": "Структура: concepts/html_concepts/ (43 HTML, 9.4 MB) + concepts/schema_concepts/ (143 файла схем, 109 MB + summaries.json 93 KB для быстрого обзора)."
     },
     {
       "id": "RI-003",

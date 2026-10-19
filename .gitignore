@@ -9,8 +9,7 @@
 .cache/
 
 # === CONCEPTS (опционально gitignored, если пользователь захочет) ===
-# concepts/html_concepts/*.html  # раскомментировать если не хотим хранить в git
-# .cache/schema_concepts/*.txt   # уже выше в .cache/
+# concepts/ — все файлы концепций хранятся в git (HTML + схемы)
 
 # === BUILD ARTIFACTS ===
 *.log
