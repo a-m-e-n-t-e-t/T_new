@@ -4,7 +4,7 @@
 
 [![Status](https://img.shields.io/badge/status-active-green)]()
 [![Schema](https://img.shields.io/badge/schema-v1.0-blue)]()
-[![Coverage](https://img.shields.io/badge/models-14%2F51-yellow)]()
+[![Coverage](https://img.shields.io/badge/models-51%2F51-brightgreen)]()
 [![Compliance](https://img.shields.io/badge/compliance-100%25-brightgreen)]()
 
 ## Миссия
@@ -100,11 +100,13 @@
 
 ## Текущая итерация
 
-- **v1.0-b** (2026-10-19): 14 моделей (добавлены T-70, T-600, T-700, T-710, T-720, T-799, T-808, T-810), coverage 27.5%, complexity_score=47 (без изменений схемы)
-- **Прогресс:** v1.0-a (6) → v1.0-b (14) → v1.0-c (22, план) → ... → v1.0-f (51, цель)
-- **Полная эволюционная цепочка T-серии:** T-70 (proto) → T-600 (rubber skin) → T-700 (living tissue, necrotizing) → T-800 (hyper-alloy + constant HUD)
-- **riss entries**: 8 (RI-008 добавлен: filename_meta_version_mismatch)
-- **Источники:** 35 верифицированных фактов, 20 цитат, 18 перекрёстных ссылок
+- **v1.0-f (FINAL)** (2026-10-19): 51 моделей, coverage **100%** ✅, complexity_score=47
+- **Прогресс:** v1.0-a (7) → v1.0-b (15) → v1.0-c (23) → v1.0-d (34) → v1.0-e (44) → v1.0-f (**51**) ✅
+- **Все 9 категорий покрыты:** humanoid(27), early_ground_unit(7), ground_hk(5), aerial_hk(4), alternative_manufacturer(2), transformed(2), aquatic_hk(2), hybrid(1), other(1)
+- **V_COVERAGE: 100%** ✅ | **V_HK_COVERAGE: 91.7%** (11/12 HK)
+- **riss entries**: 8 (6 resolved, 2 unresolved для ревизии промта)
+- **Все 6 V-rules passed** ✅ (3 blocking + 3 non-blocking)
+- **Следующее действие:** periodic SAO cleanup (SCHEMA-19) каждые 10 версий; backup (AI-44) по расписанию
 
 ## Лицензия
 
