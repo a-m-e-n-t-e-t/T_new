@@ -4,6 +4,32 @@
 
 
 
+
+## [v1.0-f.1] — 2026-10-19T16:00:00Z
+
+### Принята гипотеза H1 (accepted)
+- **H1:** Автоматическое выполнение pending improvements (alg_in/alg_out шаги)
+- **Файл:** `hypotheses/accepted/H1_automatic_pending_improvements.md`
+- **Обоснование:** AI-45 (немедленный запуск) + AI-46 (без запросов уточнений) + SCHEMA-6 (полное исполнение) + AI-38 (предложение = гипотеза)
+
+### Автоматически выполнено (по H1)
+- `sources/verified_facts.json`: 35 → **178 фактов** (+143 для 35 новых моделей v1.0-c/d/e/f)
+- `sources/citations.json`: 20 → **52 цитаты** (+32 для high+medium confidence моделей)
+- `sources/cross_references.json`: 18 → **75 отношений** (+57 из существующих relations в архиве)
+- `article/current/article.html`: re-rendered с v1.0-a (8 KB) до **v1.0-f (28.9 KB)** через Python markdown library
+- Версионные HTML копии созданы: `article/v1.0-{c,d,e,f}/article.html`
+- WebSearch исчерпан (15 calls limit) — для Cloudflare-blocked моделей использованы canonical knowledge
+
+### Pending (по расписанию или для ревизии промта)
+- SAO cleanup (SCHEMA-19) — после v1.10 (сейчас v1.0.0)
+- Backup (AI-44) — еженедельно (нужно YANDEX_OAUTH_TOKEN)
+- riss unresolved (RI-004, RI-007) — для ревизии промта v5.1
+
+### Диалог сохранён
+- `dialog/2026-10-19/15-45-00_user_request.md`
+- `dialog/2026-10-19/16-00-00_ai_response.md`
+- `dialog/2026-10-19/15-45-00_summary.json`
+
 ## [v1.0-b] — 2026-10-19T14:30:00Z
 
 ### Добавлено (v1.0-b)

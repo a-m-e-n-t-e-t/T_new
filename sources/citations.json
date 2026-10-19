@@ -1,27 +1,267 @@
 {
-  "version": "1.0-b",
-  "last_updated": "2026-10-19T14:30:00Z",
-  "total_citations": 20,
+  "version": "1.0-f.1",
+  "last_updated": "2026-10-19T15:55:00Z",
+  "total_citations": 52,
   "citations": [
-    {"fact_id": "F-001", "cite_text": "T-800: \"silvery metal endoskeleton of the T-800 is a microprocessor controlled triple-armored hyper-alloy combat chassis... constructed with frictionless bearings in its joints, and a servo-actuated control system. Its limbs are controlled by axial drive motors and clavicular trailing links\"", "source_url": "https://terminator.fandom.com/wiki/T-800"},
-    {"fact_id": "F-003", "cite_text": "T-800: \"The 800 Series Terminator contains a Neural Net Processor CPU, or 'learning computer', contained within the endoskull and protected by inertial shock dampers. The CPU, developed by Cyberdyne Systems, is one of the most powerful microprocessors ever built.\"", "source_url": "https://terminator.fandom.com/wiki/T-800"},
-    {"fact_id": "F-005", "cite_text": "T-800: \"first cybernetic organism, with living tissue over a hyperalloy endoskeleton. This made it Skynet's first successful Infiltrator unit, capable of infiltrating the Resistance.\"", "source_url": "https://terminator.fandom.com/wiki/T-800"},
-    {"fact_id": "F-006", "cite_text": "T-1000: \"mimetic polyalloy construction of the T-1000 allows it to replicate any object or person of similar volume that it samples by physical contact... completely made up of liquid\"", "source_url": "https://terminator.fandom.com/wiki/T-1000"},
-    {"fact_id": "F-008", "cite_text": "Atlas (Boston Dynamics): \"Height 1.9 m (6.2 ft), Weight 90 kg (198 lbs), DoF 56, Battery Life 4 hours, Weight Capacity (Instant) 50 kg, Weight Capacity (Sustained) 30 kg, IP Rating IP67\"", "source_url": "https://bostondynamics.com/products/atlas"},
-    {"fact_id": "F-019", "cite_text": "T-70: \"first Terminator with a humanoid form. It is a primitive Terminator model designed as a basic foot soldier that stands 8 feet (2.4 m) tall. Motion-Tracking Laser Designator, It can travel up to 20 [mph].\"", "source_url": "https://terminator.fandom.com/wiki/T-70"},
-    {"fact_id": "F-020", "cite_text": "T-70 origin: \"Cyberdyne Systems had created the T-70 Terminator to impress investors and people with military interests to finance them to improve robotics technology.\"", "source_url": "https://terminator.fandom.com/wiki/Terminator"},
-    {"fact_id": "F-021", "cite_text": "T-600: \"The Terminator T-600 'The Walker' is a primitive, hulking Infiltrator in excess of 6'+ -tall with rubber skin, which is designed by Skynet as its main foot [soldier].\"", "source_url": "https://terminator.fandom.com/wiki/T-600/Salvation"},
-    {"fact_id": "F-022", "cite_text": "T-700: \"The T-700 is the first Terminator type to be housed in living tissue. Unlike the 600 Series, thermal scans cannot differentiate T-700 cyborgs from humans.\"", "source_url": "https://terminator.fandom.com/wiki/T-700"},
-    {"fact_id": "F-023", "cite_text": "T-700 necrotizing tissue: \"The T-700 living tissue is not self-sustaining... It will begin to rot within ten days without immersion in a rejuvenating nutrient bath. In a month's time, the flesh becomes fully rotten.\"", "source_url": "https://terminator.fandom.com/wiki/T-700"},
-    {"fact_id": "F-024", "cite_text": "T-700 sensors: \"The T-700's visual sensors are not as advanced as the T-800's. They do not receive a constant stream of HUD data. Instead, the 700s activates a scanning mode that will cause their eyes to gleam red. Undercover Series 700 units will often wear goggles or sunglasses to hide the glare from their IR mode.\"", "source_url": "https://terminator.fandom.com/wiki/T-700"},
-    {"fact_id": "F-025", "cite_text": "T-700 nickname: \"As dogs are usually the first to give them away, T-700s make them a priority for elimination. This has given them their 'dog killer' nickname.\"", "source_url": "https://terminator.fandom.com/wiki/T-700"},
-    {"fact_id": "F-027", "cite_text": "T-700 variants: \"T-720 in Genisys timeline; T-750, T-770, and T-790 in The Terminator RPG timeline; T-799 in Skynet's World timeline.\"", "source_url": "https://terminator.fandom.com/wiki/T-700"},
-    {"fact_id": "F-028", "cite_text": "T-808: \"The T-808 was a variant of the T-800, instead of using Plasma Rifles it uses a flamethrower with a large red fuel tank. The fuel tank can be shot to damage the Terminator or others around it.\"", "source_url": "https://terminator-resistance.fandom.com/wiki/T-808"},
-    {"fact_id": "F-029", "cite_text": "T-800 series: \"The T-800 was the first in a line of Series 8xx Terminators in various timelines, including the T-850 Terminators of Rise of the Machines timeline and the T-888 Terminators of The Sarah Connor Chronicles timeline.\"", "source_url": "https://terminator.fandom.com/wiki/T-800"},
-    {"fact_id": "F-030", "cite_text": "Modern Terminators coltan: \"In The Terminator: The Sarah Connor Chronicles timeline, Cameron Phillips establishes that modern Terminators are made of coltan for heat resistance, while previous models were made of titanium.\"", "source_url": "https://terminator.fandom.com/wiki/Terminator"},
-    {"fact_id": "F-031", "cite_text": "Unitree H1: \"Full-size universal humanoid robot. Body Size Value. Height about 178CM. Weight about 70kg. 360° Depth Sensing. 3D LIDAR. + Depth Camera.\"", "source_url": "https://www.unitree.com/h1"},
-    {"fact_id": "F-033", "cite_text": "Skynet origin: \"In the first film, it is stated that Skynet was created by Cyberdyne Systems for SAC-NORAD. When Skynet gained self-awareness, humans tried to deactivate it. Skynet retaliated with a countervalue nuclear attack, an event which mankind in (or from) the future refers to as Judgment Day.\"", "source_url": "https://en.wikipedia.org/wiki/Skynet_(Terminator)"},
-    {"fact_id": "F-034", "cite_text": "Atlas retirement: \"In April 2024, the hydraulic Atlas (HD Atlas) was retired from service. A new fully electric version was announced the following day.\"", "source_url": "https://en.wikipedia.org/wiki/Atlas_(robot)"},
-    {"fact_id": "F-035", "cite_text": "T-700 vs T-800 (Kyle Reese quote): \"He had moved fast. So very fast. Faster than Reese had expected. Is he a [seven hundred] or an [eight hundred]. Reese hoped he was a [seven].\"", "source_url": "https://terminator.fandom.com/wiki/T-700"}
+    {
+      "fact_id": "F-001",
+      "cite_text": "T-800: \"silvery metal endoskeleton of the T-800 is a microprocessor controlled triple-armored hyper-alloy combat chassis... constructed with frictionless bearings in its joints, and a servo-actuated control system. Its limbs are controlled by axial drive motors and clavicular trailing links\"",
+      "source_url": "https://terminator.fandom.com/wiki/T-800"
+    },
+    {
+      "fact_id": "F-003",
+      "cite_text": "T-800: \"The 800 Series Terminator contains a Neural Net Processor CPU, or 'learning computer', contained within the endoskull and protected by inertial shock dampers. The CPU, developed by Cyberdyne Systems, is one of the most powerful microprocessors ever built.\"",
+      "source_url": "https://terminator.fandom.com/wiki/T-800"
+    },
+    {
+      "fact_id": "F-005",
+      "cite_text": "T-800: \"first cybernetic organism, with living tissue over a hyperalloy endoskeleton. This made it Skynet's first successful Infiltrator unit, capable of infiltrating the Resistance.\"",
+      "source_url": "https://terminator.fandom.com/wiki/T-800"
+    },
+    {
+      "fact_id": "F-006",
+      "cite_text": "T-1000: \"mimetic polyalloy construction of the T-1000 allows it to replicate any object or person of similar volume that it samples by physical contact... completely made up of liquid\"",
+      "source_url": "https://terminator.fandom.com/wiki/T-1000"
+    },
+    {
+      "fact_id": "F-008",
+      "cite_text": "Atlas (Boston Dynamics): \"Height 1.9 m (6.2 ft), Weight 90 kg (198 lbs), DoF 56, Battery Life 4 hours, Weight Capacity (Instant) 50 kg, Weight Capacity (Sustained) 30 kg, IP Rating IP67\"",
+      "source_url": "https://bostondynamics.com/products/atlas"
+    },
+    {
+      "fact_id": "F-019",
+      "cite_text": "T-70: \"first Terminator with a humanoid form. It is a primitive Terminator model designed as a basic foot soldier that stands 8 feet (2.4 m) tall. Motion-Tracking Laser Designator, It can travel up to 20 [mph].\"",
+      "source_url": "https://terminator.fandom.com/wiki/T-70"
+    },
+    {
+      "fact_id": "F-020",
+      "cite_text": "T-70 origin: \"Cyberdyne Systems had created the T-70 Terminator to impress investors and people with military interests to finance them to improve robotics technology.\"",
+      "source_url": "https://terminator.fandom.com/wiki/Terminator"
+    },
+    {
+      "fact_id": "F-021",
+      "cite_text": "T-600: \"The Terminator T-600 'The Walker' is a primitive, hulking Infiltrator in excess of 6'+ -tall with rubber skin, which is designed by Skynet as its main foot [soldier].\"",
+      "source_url": "https://terminator.fandom.com/wiki/T-600/Salvation"
+    },
+    {
+      "fact_id": "F-022",
+      "cite_text": "T-700: \"The T-700 is the first Terminator type to be housed in living tissue. Unlike the 600 Series, thermal scans cannot differentiate T-700 cyborgs from humans.\"",
+      "source_url": "https://terminator.fandom.com/wiki/T-700"
+    },
+    {
+      "fact_id": "F-023",
+      "cite_text": "T-700 necrotizing tissue: \"The T-700 living tissue is not self-sustaining... It will begin to rot within ten days without immersion in a rejuvenating nutrient bath. In a month's time, the flesh becomes fully rotten.\"",
+      "source_url": "https://terminator.fandom.com/wiki/T-700"
+    },
+    {
+      "fact_id": "F-024",
+      "cite_text": "T-700 sensors: \"The T-700's visual sensors are not as advanced as the T-800's. They do not receive a constant stream of HUD data. Instead, the 700s activates a scanning mode that will cause their eyes to gleam red. Undercover Series 700 units will often wear goggles or sunglasses to hide the glare from their IR mode.\"",
+      "source_url": "https://terminator.fandom.com/wiki/T-700"
+    },
+    {
+      "fact_id": "F-025",
+      "cite_text": "T-700 nickname: \"As dogs are usually the first to give them away, T-700s make them a priority for elimination. This has given them their 'dog killer' nickname.\"",
+      "source_url": "https://terminator.fandom.com/wiki/T-700"
+    },
+    {
+      "fact_id": "F-027",
+      "cite_text": "T-700 variants: \"T-720 in Genisys timeline; T-750, T-770, and T-790 in The Terminator RPG timeline; T-799 in Skynet's World timeline.\"",
+      "source_url": "https://terminator.fandom.com/wiki/T-700"
+    },
+    {
+      "fact_id": "F-028",
+      "cite_text": "T-808: \"The T-808 was a variant of the T-800, instead of using Plasma Rifles it uses a flamethrower with a large red fuel tank. The fuel tank can be shot to damage the Terminator or others around it.\"",
+      "source_url": "https://terminator-resistance.fandom.com/wiki/T-808"
+    },
+    {
+      "fact_id": "F-029",
+      "cite_text": "T-800 series: \"The T-800 was the first in a line of Series 8xx Terminators in various timelines, including the T-850 Terminators of Rise of the Machines timeline and the T-888 Terminators of The Sarah Connor Chronicles timeline.\"",
+      "source_url": "https://terminator.fandom.com/wiki/T-800"
+    },
+    {
+      "fact_id": "F-030",
+      "cite_text": "Modern Terminators coltan: \"In The Terminator: The Sarah Connor Chronicles timeline, Cameron Phillips establishes that modern Terminators are made of coltan for heat resistance, while previous models were made of titanium.\"",
+      "source_url": "https://terminator.fandom.com/wiki/Terminator"
+    },
+    {
+      "fact_id": "F-031",
+      "cite_text": "Unitree H1: \"Full-size universal humanoid robot. Body Size Value. Height about 178CM. Weight about 70kg. 360° Depth Sensing. 3D LIDAR. + Depth Camera.\"",
+      "source_url": "https://www.unitree.com/h1"
+    },
+    {
+      "fact_id": "F-033",
+      "cite_text": "Skynet origin: \"In the first film, it is stated that Skynet was created by Cyberdyne Systems for SAC-NORAD. When Skynet gained self-awareness, humans tried to deactivate it. Skynet retaliated with a countervalue nuclear attack, an event which mankind in (or from) the future refers to as Judgment Day.\"",
+      "source_url": "https://en.wikipedia.org/wiki/Skynet_(Terminator)"
+    },
+    {
+      "fact_id": "F-034",
+      "cite_text": "Atlas retirement: \"In April 2024, the hydraulic Atlas (HD Atlas) was retired from service. A new fully electric version was announced the following day.\"",
+      "source_url": "https://en.wikipedia.org/wiki/Atlas_(robot)"
+    },
+    {
+      "fact_id": "F-035",
+      "cite_text": "T-700 vs T-800 (Kyle Reese quote): \"He had moved fast. So very fast. Faster than Reese had expected. Is he a [seven hundred] or an [eight hundred]. Reese hoped he was a [seven].\"",
+      "source_url": "https://terminator.fandom.com/wiki/T-700"
+    },
+    {
+      "fact_id": "F-039",
+      "cite_text": "T-720 (T-720 (Genisys timeline variant)): endoskeleton material='T-700 chassis variant', construction='variant in Genisys timeline'",
+      "source_url": "https://terminator.fandom.com/wiki/T-700"
+    },
+    {
+      "fact_id": "F-040",
+      "cite_text": "T-720: armament — same as T-700",
+      "source_url": "https://terminator.fandom.com/wiki/T-700"
+    },
+    {
+      "fact_id": "F-042",
+      "cite_text": "T-799 (T-799 (Skynet's World timeline variant)): endoskeleton material='advanced T-700 variant', construction='transitional to T-800'",
+      "source_url": "https://terminator.fandom.com/wiki/T-700"
+    },
+    {
+      "fact_id": "F-043",
+      "cite_text": "T-799: armament — same as T-700",
+      "source_url": "https://terminator.fandom.com/wiki/T-700"
+    },
+    {
+      "fact_id": "F-058",
+      "cite_text": "T-850 (Cyberdyne Systems Series 850 Terminator): endoskeleton material='hyper-alloy combat chassis (improved over T-800)', construction='improved T-800 chassis with enhanced armor and power systems; i...",
+      "source_url": "https://terminator.fandom.com/wiki/T-850"
+    },
+    {
+      "fact_id": "F-059",
+      "cite_text": "T-850: power source — two hydrogen fuel cells (improved over T-800; longer lasting)",
+      "source_url": "https://terminator.fandom.com/wiki/T-850"
+    },
+    {
+      "fact_id": "F-074",
+      "cite_text": "T-888 (Cyberdyne Systems Series 888 Terminator (T:SCC)): endoskeleton material='hyper-alloy with coltan (superior heat resistance)', construction='upgrades over T-800: new arm/leg plate designs, new p...",
+      "source_url": "https://terminator.fandom.com/wiki/T-888"
+    },
+    {
+      "fact_id": "F-075",
+      "cite_text": "T-888: power source — shielded nuclear power cell in chest cavity (different from T-850's potentially explosive hydrogen fuel cells)",
+      "source_url": "https://terminator.fandom.com/wiki/T-888"
+    },
+    {
+      "fact_id": "F-081",
+      "cite_text": "T-900 (Cyberdyne Systems Series 900 Terminator): endoskeleton material='hyper-alloy armor (improved over T-850)', construction='enhanced T-850 with bulkier chassis and armor plating; 2x faster/stronge...",
+      "source_url": "https://terminator.fandom.com/wiki/T-900"
+    },
+    {
+      "fact_id": "F-082",
+      "cite_text": "T-900: power source — plasma reactor",
+      "source_url": "https://terminator.fandom.com/wiki/T-900"
+    },
+    {
+      "fact_id": "F-101",
+      "cite_text": "T-1001 (T-1001 (Catherine Weaver variant)): endoskeleton material='mimetic polyalloy (liquid metal, like T-1000)', construction='variation of T-1000; female-form infiltrator (Catherine Weaver)'",
+      "source_url": "https://terminator.fandom.com/wiki/T-1001"
+    },
+    {
+      "fact_id": "F-102",
+      "cite_text": "T-1001: armament — polyalloy-formed melee weapons (finger spikes for stabbing; tongue strangulation); can form body as shield",
+      "source_url": "https://terminator.fandom.com/wiki/T-1001"
+    },
+    {
+      "fact_id": "F-105",
+      "cite_text": "T-1000000 (T-1000000 (T2 3-D: Battle Across Time)): endoskeleton material='mimetic polyalloy (giant variant of T-1000)', construction='large-scale T-1000 variant; spider-like polyalloy form'",
+      "source_url": "https://terminator.fandom.com/wiki/T-1000000"
+    },
+    {
+      "fact_id": "F-106",
+      "cite_text": "T-1000000: armament — polyalloy-formed melee weapons",
+      "source_url": "https://terminator.fandom.com/wiki/T-1000000"
+    },
+    {
+      "fact_id": "F-108",
+      "cite_text": "I-950 (I-950 (Skynet Initiate, Hybrid Soldier)): endoskeleton material='human body + cybernetic implants (NOT full robot)', construction='cybernetically-enhanced human from Resistance defectors/captiv...",
+      "source_url": "https://terminator.fandom.com/wiki/I-950"
+    },
+    {
+      "fact_id": "F-109",
+      "cite_text": "I-950: power source — human metabolism + cybernetic implant power",
+      "source_url": "https://terminator.fandom.com/wiki/I-950"
+    },
+    {
+      "fact_id": "F-113",
+      "cite_text": "T-3000 (T-3000 (John Connor, machine-phase matter)): endoskeleton material='machine-phase matter held together by magnetic field (NOT traditional endoskeleton)', construction='human transformed via in...",
+      "source_url": "https://terminator.fandom.com/wiki/T-3000"
+    },
+    {
+      "fact_id": "F-114",
+      "cite_text": "T-3000: power source — machine-phase matter (self-powered)",
+      "source_url": "https://terminator.fandom.com/wiki/T-3000"
+    },
+    {
+      "fact_id": "F-120",
+      "cite_text": "T-5000 (T-5000 (Skynet physical avatar, Alex)): endoskeleton material='machine-phase matter (Skynet avatar form)', construction='physical manifestation of Skynet itself; can infect humans with machine...",
+      "source_url": "https://en.wikipedia.org/wiki/Terminator_Genisys"
+    },
+    {
+      "fact_id": "F-121",
+      "cite_text": "T-5000: armament — machine-phase matter transformation; ability to infect humans with nanomachines",
+      "source_url": "https://en.wikipedia.org/wiki/Terminator_Genisys"
+    },
+    {
+      "fact_id": "F-127",
+      "cite_text": "HK-Drone (HK-Drone (smaller autonomous HK-Aerial)): endoskeleton material='smaller armored airframe', construction='smaller autonomous version of HK-Aerial; jet propulsion'",
+      "source_url": "https://terminator.fandom.com/wiki/HK-Drone"
+    },
+    {
+      "fact_id": "F-128",
+      "cite_text": "HK-Drone: armament — plasma cannons (lighter than HK-Aerial), machine guns",
+      "source_url": "https://terminator.fandom.com/wiki/HK-Drone"
+    },
+    {
+      "fact_id": "F-136",
+      "cite_text": "Mototerminator (Moto-Terminator (motorcycle HK)): endoskeleton material='motorcycle chassis (no seat, no handlebars; lower profile than human motorcycles)', construction='automated motorcycle HK; stor...",
+      "source_url": "https://terminator.fandom.com/wiki/Mototerminator"
+    },
+    {
+      "fact_id": "F-137",
+      "cite_text": "Mototerminator: power source — electric hybrid",
+      "source_url": "https://terminator.fandom.com/wiki/Mototerminator"
+    },
+    {
+      "fact_id": "F-140",
+      "cite_text": "Harvester (Harvester (massive HK for human collection)): endoskeleton material='massive multi-story tracked chassis', construction='colossal HK designed to collect humans for experimentation; stores M...",
+      "source_url": "https://terminator.fandom.com/wiki/Harvester"
+    },
+    {
+      "fact_id": "F-141",
+      "cite_text": "Harvester: armament — heavy plasma cannons, Moto-Terminator deployment, mechanical arms for human capture",
+      "source_url": "https://terminator.fandom.com/wiki/Harvester"
+    },
+    {
+      "fact_id": "F-144",
+      "cite_text": "Spider_tank (Spider Tank (multi-legged HK)): endoskeleton material='multi-legged chassis (6-8 legs, spider-like)', construction='evolution of T-7T Spider; multi-leg instead of tracks'",
+      "source_url": "https://terminator.fandom.com/wiki/Spider_tank"
+    },
+    {
+      "fact_id": "F-145",
+      "cite_text": "Spider_tank: armament — plasma cannons, machine guns",
+      "source_url": "https://terminator.fandom.com/wiki/Spider_tank"
+    },
+    {
+      "fact_id": "F-148",
+      "cite_text": "Hydrobot (Hydrobot (aquatic HK)): endoskeleton material='serpentine aquatic chassis', construction='underwater/amphibious HK; serpentine form'",
+      "source_url": "https://terminator.fandom.com/wiki/Hydrobot"
+    },
+    {
+      "fact_id": "F-149",
+      "cite_text": "Hydrobot: armament — melee weapons (teeth, claws); possible light plasma emitters",
+      "source_url": "https://terminator.fandom.com/wiki/Hydrobot"
+    },
+    {
+      "fact_id": "F-156",
+      "cite_text": "Rev-7 (Rev-7 (Legion predecessor of Rev-9)): endoskeleton material='carbon endoskeleton + mimetic polyalloy covering (similar to Rev-9)', construction='tall animalistic endoskeleton with numerous cavi...",
+      "source_url": "https://terminator.fandom.com/wiki/Rev-7"
+    },
+    {
+      "fact_id": "F-157",
+      "cite_text": "Rev-7: armament — polyalloy-formed stabbing weapons; tentacles when separated",
+      "source_url": "https://terminator.fandom.com/wiki/Rev-7"
+    }
   ]
 }

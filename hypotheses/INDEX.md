@@ -4,12 +4,23 @@
 
 ## Статистика
 
-- **Total hypotheses:** 0 (на 2026-10-19 v1.0-a)
+- **Total hypotheses:** 1 (на 2026-10-19 v1.0-f.1)
 - **Pending:** 0
 - **Testing:** 0
-- **Accepted:** 0
+- **Accepted:** 1 (H1)
 - **Rejected:** 0
-- **Acceptance rate:** N/A
+- **Acceptance rate:** 100% (1/1)
+
+## Активные гипотезы
+
+### H1 (accepted 2026-10-19T15:50:00Z)
+**Название:** Автоматическое выполнение pending improvements (без запроса подтверждения)
+
+**Кратко:** alg_in/alg_out шаги (verified_facts, citations, cross_refs, article.html re-render) должны выполняться автоматически в той же итерации. Scheduled tasks (SAO, backup) и riss для ревизии промта — НЕ автоматические.
+
+**Файл:** [hypotheses/accepted/H1_automatic_pending_improvements.md](accepted/H1_automatic_pending_improvements.md)
+
+**Применено:** v1.0-f.1 (auto-executed verified_facts +143, citations +32, cross_refs +57, article.html v1.0-f)
 
 ## Цикл обработки гипотезы (AI-39)
 
