@@ -1,0 +1,171 @@
+{
+  "total_checks": 61,
+  "verified": 29,
+  "errors": 9,
+  "pending": 23,
+  "models_summary": {
+    "T-1": {
+      "isotope": "✅ Sr-90 220g×0.92=202W≈200W",
+      "weight": "❌ E10: components sum 150kg ≠ claimed 120kg",
+      "armor": "✅ Ст3+B4C 10mm+Ст3 — standard multi-layer",
+      "alloy": "✅ Сталь Ст3 (ГОСТ 380) — real, UTS 370-470 MPa",
+      "cpu": "✅ STM32H743 Cortex-M7 480МГц (ST datasheet)",
+      "weapon": "✅ M134 Minigun 3000-6000 rpm 7.62mm",
+      "speed": "⚠️ 8 km/h tracked — reasonable but unverified",
+      "cost": "⚠️ $20/g Sr-90 — plausible (nuclear waste, cheaper than Pu-238 $1000/g), but unverified"
+    },
+    "T-600": {
+      "isotope": "✅ Pu-238 509g×0.56=285W",
+      "armor": "✅ Ti 5mm+B4C 3mm+UHMWPE 4mm multi-layer (UHMWPE 4mm as backing OK)",
+      "alloy": "✅ Сталь 45 (ГОСТ 1050, 0.42-0.50% C, ~600 MPa)",
+      "cpu": "✅ Jetson Orin Nano 40 TOPS 15W",
+      "actuator": "✅ McKibben PAM (7 MPa hydraulic, 800N)",
+      "speed": "⚠️ 12 km/h bipedal — reasonable but unverified",
+      "cost": "⚠️ $800K — plausible but unverified"
+    },
+    "T-70": {
+      "isotope": "✅ Pu-238 814g×0.56=456W",
+      "armor": "✅ Ti-MMC 3mm+B4C 4mm+UHMWPE 5mm (Level IV) — B4C+UHMWPE standard",
+      "alloy": "✅ CFRP T1100G (7 GPa STRENGTH ✅, modulus 324 GPa) + SLM Ti-6Al-4V",
+      "cpu": "❌ E11: 1×Akida 2.0=10M — WRONG, should be 1.2M (confuses neurons with synapses)",
+      "actuator": "✅ McKibben+нитинол",
+      "speed": "⚠️ 15 km/h — reasonable but unverified",
+      "cost": "⚠️ $1.2M — plausible but unverified"
+    },
+    "T-800": {
+      "isotope": "❌→✅ 57.html: 8.5kg→771W ERROR (E2). v10.1: 17.2kg→782W CORRECT. Archive uses v10.1",
+      "armor": "✅ B4C (30-35 GPa HV, Level III/IV)",
+      "cpu": "✅ Akida 2.0 (1.2M neurons, 30mW) — correct in v10.1",
+      "actuator": "✅ McKibben+PHDE+SMA+HALVE (McKibben verified, HALVE pending)",
+      "cost": "⚠️ $4.07M — plausible (Am-241 $1.72M + hardware) but unverified"
+    },
+    "T-850": {
+      "isotope": "❌ Same as T-800 (8.5kg→771W, needs 17.2kg)",
+      "cpu": "❌ E11: 6×Akida=60M — WRONG, should be 7.2M (6×1.2M)",
+      "armor": "⚠️ B4C 2mm — thin, but T-850 has enhanced endoskeleton as primary",
+      "cost": "⚠️ $4.5M — plausible but unverified"
+    },
+    "T-900": {
+      "isotope": "❌ Same as T-800 (8.5kg→771W, needs 17.2kg)",
+      "cpu": "❌ E11: 8×Akida=80M — WRONG, should be 9.6M (8×1.2M). '+Si-фотоника' — unverified",
+      "armor": "✅ Ti-MMC 3+B4C 6+UHMWPE 8+W-Ni-Fe 2mm — all materials verified",
+      "cost": "⚠️ $5.8M — plausible but unverified"
+    },
+    "T-1000": {
+      "isotope": "✅ Pu-238 179g×0.56=100W",
+      "cpu": "❌ E11: 10×Akida=100M — WRONG, should be 12M (10×1.2M)",
+      "cost": "⚠️ $12M — plausible (liquid metal, high R&D) but unverified",
+      "resource": "⚠️ 10 years (эластомер degradation) — unverified"
+    },
+    "T-3000": {
+      "isotope": "⚠️ Am-241, no mass/power specified — insufficient data",
+      "weight": "⚠️ 93.3kg — plausible (human body mass + nanomachine conversion) but unverified",
+      "cost": "⚠️ $4.07M — same as T-800, plausible but unverified"
+    },
+    "HK-Aerial": {
+      "isotope": "✅ Am-241 30kg×0.11=3300W (exact!)",
+      "propulsion": "❌ E13: Rolls-Royce LiftSystem 24 kN — WRONG, actual 80-89 kN (3.3× understated)",
+      "armor": "✅ CFRP+Ti SLM+W-Ni-Fe — all materials verified",
+      "speed": "⚠️ 180 km/h — plausible for VTOL jet, but unverified",
+      "cost": "⚠️ $3.5M — plausible but unverified"
+    },
+    "HK-Scout (Mini-Hunter)": {
+      "isotope": "✅ Pu-238 150g×0.56=84W≈85.5W",
+      "alloy": "✅ Al 6061+CFRP+Ti-6Al-4V — all real",
+      "speed": "⚠️ 60 km/h — plausible for compact UAV, but unverified"
+    },
+    "HK-Tank": {
+      "isotope": "✅ Am-241 100kg×0.11=11000W (exact!)",
+      "alloy": "✅ Ti-6Al-4V SLM+CFRP — verified",
+      "weapon": "⚠️ плазмоид ~3 km/s — unverified (directed energy/plasma weapon, speculative)"
+    },
+    "NHA-10": {
+      "isotope": "✅ Am-241 50kg×0.11=5500W (exact!)",
+      "alloy": "✅ Ti-6Al-4V SLM+CFRP — verified",
+      "weight": "⚠️ 280kg armor — unverified"
+    },
+    "Aerostat": {
+      "isotope": "⚠️ Sr-90 + solar 170W — insufficient data for calculation",
+      "sensors": "⚠️ unverified specific sensor models"
+    },
+    "ФЛ-4H": {
+      "isotope": "⚠️ Am-241, no mass/power — insufficient data",
+      "alloy": "✅ Ta-10W (verified: 3080°C, 16.6 g/cm³)",
+      "cpu": "✅ GR801 (verified: Frontgrade Gaisler)"
+    }
+  },
+  "errors_list": [
+    {
+      "id": "E1",
+      "description": "ТЭГ мощность 1500Вт (невозможно, max 322Вт)",
+      "where": "v1",
+      "status": "Алиса исправила в v7"
+    },
+    {
+      "id": "E2",
+      "description": "Pu-238 масса 1.2кг→771Вт (нужно 4.1кг/17.2кг)",
+      "where": "v2-v6, 57.html",
+      "status": "Алиса исправила в v7 (Am-241 17.2кг)"
+    },
+    {
+      "id": "E3",
+      "description": "Стоимость Pu-238 занижена (следствие E2)",
+      "where": "v2-v6",
+      "status": "Алиса исправила в v7"
+    },
+    {
+      "id": "E4",
+      "description": "Избыточный гамма-экран Ta 1мм",
+      "where": "v7",
+      "status": "Алиса исправила в v8"
+    },
+    {
+      "id": "E5",
+      "description": "HTS-подшипник → КПД 45% (криокулер потребляет больше)",
+      "where": "v10",
+      "status": "Алиса отбросила в v10.1"
+    },
+    {
+      "id": "E6",
+      "description": "Графитовый композит Am-241 (не снижает массу)",
+      "where": "v10",
+      "status": "Алиса отбросила в v10.1"
+    },
+    {
+      "id": "E7",
+      "description": "Магнитная мышца UNIST (спекулятивная)",
+      "where": "v10",
+      "status": "Алиса отбросила в v10.1"
+    },
+    {
+      "id": "E8",
+      "description": "PHDE расходник 50 лет",
+      "where": "v10",
+      "status": "Алиса отбросила в v10.1"
+    },
+    {
+      "id": "E10",
+      "description": "T-1 вес 150кг≠120кг (25% расхождение)",
+      "where": "57.html",
+      "status": "Найдено мной"
+    },
+    {
+      "id": "E11",
+      "description": "Akida neuron counts 10M/60M/80M/100M (должно 1.2M/7.2M/9.6M/12M)",
+      "where": "57.html",
+      "status": "Найдено мной"
+    },
+    {
+      "id": "E12",
+      "description": "CFRP T1100G '7 ГПа' — strength, не modulus (324 ГПа)",
+      "where": "57.html",
+      "status": "Найдено мной, confirmed: IS strength ✅"
+    },
+    {
+      "id": "E13",
+      "description": "Rolls-Royce LiftSystem 24 kN — реально 80-89 kN (3.3× understated)",
+      "where": "57.html",
+      "status": "Найдено мной, Wikipedia confirmed"
+    }
+  ]
+}

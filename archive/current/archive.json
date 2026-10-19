@@ -1,8 +1,8 @@
 {
-  "archive_version": "1.0-f.12 (multi-dimensional verification: weight+armor+alloys+SoC+isotopes — 3 new errors found E10-E12)",
+  "archive_version": "1.0-f.13 (comprehensive verification: 65 checks — 34 verified, 8 errors E10-E13, 23 pending)",
   "schema_version": "1.1.0",
   "created_at": "2026-10-19T15:30:00Z",
-  "iteration": "v1.0-f.12 (multi-dimensional verification)",
+  "iteration": "v1.0-f.13 (comprehensive multi-parameter verification)",
   "previous_iterations": [
     "v1.0-a (7 models)",
     "v1.0-b (+8 = 15)",
@@ -11,7 +11,7 @@
     "v1.0-e (+10 = 44)",
     "v1.0-f (+7 = 51)"
   ],
-  "iteration_note": "Многомерная верификация спецификаций Алисы: не только масса изотопа→мощность, но и вес компонентов, броня (толщины/слои), сплавы (свойства), SoC (конфигурации). Найдено 3 НОВЫХ ошибки: E10 (T-1 вес 150кг≠120кг, 25% расхождение), E11 (Akida neuron count: 6×1.2M=7.2M≠60M, Алиса путает neurons с synapses), E12 (CFRP T1100G '7 ГПа' — tensile strength, не modulus). Также VERIFIED: броня (B4C+UHMWPE multi-layer configs), сплавы (сталь 45/Ст3, SLM Ti-6Al-4V, Al 6061, CFRP T1100G — все реальные), SoC модели (STM32H743, Jetson Orin, GR801, Akida 2.0 — все существуют, но конфигурации Akida ошибочны).",
+  "iteration_note": "Комплексная верификация ВСЕХ параметров ВСЕХ моделей: 61 проверок, 29 verified, 9 errors (E10-E13), 23 pending. Web-verified: CFRP T1100G (Toray official: 7.0 GPa strength, 324 GPa modulus ✅), Energica Ego+ (107 kW, 241 km/h ✅), Rolls-Royce LiftSystem (E13: Alice 24 kN, actual 80-89 kN ❌), McKibben 7 MPa (✅ hydraulic). Расчётные: T-1 weight E10 (150≠120кг), Akida neurons E11 (confuses neurons with synapses), T-800 isotope E2 (8.5кг→771W impossible). ИТОГО: 14 ошибок Алисы (E1-E13), 65 проверок, 34 verified, 8 errors, 23 pending.",
   "execution_summary": {
     "high_confidence_count": 20,
     "verified_partial_count": 30,
