@@ -4,10 +4,14 @@
   "total_files": 141,
   "unique_versions": 126,
   "version_range": {
-    "min": "1.126",
-    "min_numeric": 1.126,
-    "max": "1.98",
-    "max_numeric": 1.98
+    "min": "1.56",
+    "min_minor": 56,
+    "min_file": "schema_v1.56.json.txt",
+    "max": "1.374",
+    "max_minor": 374,
+    "max_file": "schema_v1.374.json.txt",
+    "comparison_method": "minor_version_as_integer_not_decimal",
+    "note": "v1.56 = minor version 56 (NOT decimal 1.56). Patch numbers, not fractions."
   },
   "analysis_summary": {
     "parse_errors": 0,
@@ -3616,6 +3620,581 @@
       ],
       "principles_count": 25,
       "v_rules_count": 0
+    }
+  ],
+  "series_distribution": {
+    "v1.50s": 1,
+    "v1.70s": 2,
+    "v1.80s": 7,
+    "v1.90s": 11,
+    "v1.100s": 14,
+    "v1.200s": 32,
+    "v1.300s": 74
+  },
+  "versions_sorted_ascending": [
+    {
+      "meta_version": "1.56",
+      "file": "schema_v1.56.json.txt"
+    },
+    {
+      "meta_version": "1.78",
+      "file": "schema_v1.78.json.txt"
+    },
+    {
+      "meta_version": "1.79",
+      "file": "schema_v1.79.json.txt"
+    },
+    {
+      "meta_version": "1.80",
+      "file": "schema_v1.80.json.txt"
+    },
+    {
+      "meta_version": "1.81",
+      "file": "schema_v1.81.json.txt"
+    },
+    {
+      "meta_version": "1.82",
+      "file": "schema_v1.82.json.txt"
+    },
+    {
+      "meta_version": "1.83",
+      "file": "schema_v1.83.json.txt"
+    },
+    {
+      "meta_version": "1.84",
+      "file": "schema_v1.84.json.txt"
+    },
+    {
+      "meta_version": "1.88",
+      "file": "schema_v1.88.json.txt"
+    },
+    {
+      "meta_version": "1.89",
+      "file": "schema_v1.89.json.txt"
+    },
+    {
+      "meta_version": "1.90",
+      "file": "schema_v1.90.json (1).txt"
+    },
+    {
+      "meta_version": "1.90",
+      "file": "schema_v1.90.json.txt"
+    },
+    {
+      "meta_version": "1.91",
+      "file": "schema_v1.91.json.txt"
+    },
+    {
+      "meta_version": "1.92",
+      "file": "schema_v1.92.json.txt"
+    },
+    {
+      "meta_version": "1.93",
+      "file": "schema_v1.93.json.txt"
+    },
+    {
+      "meta_version": "1.94",
+      "file": "schema_v1.94.json.txt"
+    },
+    {
+      "meta_version": "1.95",
+      "file": "schema_v1.95.json.txt"
+    },
+    {
+      "meta_version": "1.96",
+      "file": "schema_v1.96.json.txt"
+    },
+    {
+      "meta_version": "1.97",
+      "file": "schema_v1.97.json.txt"
+    },
+    {
+      "meta_version": "1.97",
+      "file": "schema_v1.97_final.json.txt"
+    },
+    {
+      "meta_version": "1.98",
+      "file": "schema_v1.98.json.txt"
+    },
+    {
+      "meta_version": "1.126",
+      "file": "schema_v1.126.json.txt"
+    },
+    {
+      "meta_version": "1.127",
+      "file": "schema_v1.127.json.txt"
+    },
+    {
+      "meta_version": "1.138",
+      "file": "schema_v1.138.json.txt"
+    },
+    {
+      "meta_version": "1.139",
+      "file": "schema_v1.139.json.txt"
+    },
+    {
+      "meta_version": "1.140",
+      "file": "schema_v1.140.json.txt"
+    },
+    {
+      "meta_version": "1.141",
+      "file": "schema_v1.141.json.txt"
+    },
+    {
+      "meta_version": "1.142",
+      "file": "schema_v1.142.json.txt"
+    },
+    {
+      "meta_version": "1.143",
+      "file": "schema_v1.143.json.txt"
+    },
+    {
+      "meta_version": "1.144",
+      "file": "schema_v1.144.json.txt"
+    },
+    {
+      "meta_version": "1.145",
+      "file": "schema_v1.145.json.txt"
+    },
+    {
+      "meta_version": "1.146",
+      "file": "schema_v1.146.json.txt"
+    },
+    {
+      "meta_version": "1.147",
+      "file": "schema_v1.147.json.txt"
+    },
+    {
+      "meta_version": "1.148",
+      "file": "schema_v1.148.json.txt"
+    },
+    {
+      "meta_version": "1.149",
+      "file": "schema_v1.149.json.txt"
+    },
+    {
+      "meta_version": "1.219",
+      "file": "schema_v1.219.json.txt"
+    },
+    {
+      "meta_version": "1.220",
+      "file": "schema_v1.220.json.txt"
+    },
+    {
+      "meta_version": "1.221",
+      "file": "schema_v1.221.json.txt"
+    },
+    {
+      "meta_version": "1.222",
+      "file": "schema_v1.222.json.txt"
+    },
+    {
+      "meta_version": "1.223",
+      "file": "schema_v1.223.json.txt"
+    },
+    {
+      "meta_version": "1.224",
+      "file": "schema_v1.224.json.txt"
+    },
+    {
+      "meta_version": "1.225",
+      "file": "schema_v1.225.json.txt"
+    },
+    {
+      "meta_version": "1.226",
+      "file": "schema_v1.226.json.txt"
+    },
+    {
+      "meta_version": "1.227",
+      "file": "schema_v1.227.json.txt"
+    },
+    {
+      "meta_version": "1.228",
+      "file": "schema_v1.228.json.txt"
+    },
+    {
+      "meta_version": "1.229",
+      "file": "schema_v1.229.json.txt"
+    },
+    {
+      "meta_version": "1.230",
+      "file": "schema_v1.230.json.txt"
+    },
+    {
+      "meta_version": "1.231",
+      "file": "schema_v1.231.json.txt"
+    },
+    {
+      "meta_version": "1.232",
+      "file": "schema_v1.232.json.txt"
+    },
+    {
+      "meta_version": "1.233",
+      "file": "schema_v1.233.json.txt"
+    },
+    {
+      "meta_version": "1.255",
+      "file": "schema_v1.255.json.txt"
+    },
+    {
+      "meta_version": "1.283",
+      "file": "schema_v1.283.json.txt"
+    },
+    {
+      "meta_version": "1.284",
+      "file": "schema_v1.284.json.txt"
+    },
+    {
+      "meta_version": "1.285",
+      "file": "schema_v1.285.json.txt"
+    },
+    {
+      "meta_version": "1.286",
+      "file": "schema_v1.286.json.txt"
+    },
+    {
+      "meta_version": "1.287",
+      "file": "schema_v1.287.json.txt"
+    },
+    {
+      "meta_version": "1.288",
+      "file": "schema_v1.288.json.txt"
+    },
+    {
+      "meta_version": "1.289",
+      "file": "schema_v1.289.json.txt"
+    },
+    {
+      "meta_version": "1.290",
+      "file": "schema_v1.290.json.txt"
+    },
+    {
+      "meta_version": "1.292",
+      "file": "schema_v1.292.json.txt"
+    },
+    {
+      "meta_version": "1.293",
+      "file": "schema_v1.293.json.txt"
+    },
+    {
+      "meta_version": "1.294",
+      "file": "schema_v1.294.json.txt"
+    },
+    {
+      "meta_version": "1.295",
+      "file": "schema_v1.295.json.txt"
+    },
+    {
+      "meta_version": "1.296",
+      "file": "schema_v1.296.json.txt"
+    },
+    {
+      "meta_version": "1.297",
+      "file": "schema_v1.297.json.txt"
+    },
+    {
+      "meta_version": "1.298",
+      "file": "schema_v1.298.json.txt"
+    },
+    {
+      "meta_version": "1.299",
+      "file": "schema_v1.299.json.txt"
+    },
+    {
+      "meta_version": "1.300",
+      "file": "schema_v1.300.json.txt"
+    },
+    {
+      "meta_version": "1.301",
+      "file": "schema_v1.301.json.txt"
+    },
+    {
+      "meta_version": "1.302",
+      "file": "schema_v1.302.json.txt"
+    },
+    {
+      "meta_version": "1.303",
+      "file": "schema_v1.303.json.txt"
+    },
+    {
+      "meta_version": "1.304",
+      "file": "schema_v1.304.json.txt"
+    },
+    {
+      "meta_version": "1.305",
+      "file": "schema_v1.305.json.txt"
+    },
+    {
+      "meta_version": "1.306",
+      "file": "schema_v1.306.json.txt"
+    },
+    {
+      "meta_version": "1.307",
+      "file": "schema_v1.307.json.txt"
+    },
+    {
+      "meta_version": "1.307",
+      "file": "schema_v1.307_clean.json.txt"
+    },
+    {
+      "meta_version": "1.308",
+      "file": "schema_v1.308.json.txt"
+    },
+    {
+      "meta_version": "1.308",
+      "file": "schema_v1.308_fixed.json.txt"
+    },
+    {
+      "meta_version": "1.309",
+      "file": "schema_v1.309.json.txt"
+    },
+    {
+      "meta_version": "1.310",
+      "file": "schema_v1.310.json.txt"
+    },
+    {
+      "meta_version": "1.311",
+      "file": "schema_v1.311.json.txt"
+    },
+    {
+      "meta_version": "1.312",
+      "file": "schema_v1.312.json.txt"
+    },
+    {
+      "meta_version": "1.313",
+      "file": "schema_v1.313.json.txt"
+    },
+    {
+      "meta_version": "1.314",
+      "file": "schema_v1.314.json.txt"
+    },
+    {
+      "meta_version": "1.315",
+      "file": "schema_v1.315.json.txt"
+    },
+    {
+      "meta_version": "1.316",
+      "file": "schema_v1.316_FINAL.json.txt"
+    },
+    {
+      "meta_version": "1.317",
+      "file": "schema_v1.317.json.txt"
+    },
+    {
+      "meta_version": "1.318",
+      "file": "schema_v1.318.json.txt"
+    },
+    {
+      "meta_version": "1.319",
+      "file": "schema_v1.319.json.txt"
+    },
+    {
+      "meta_version": "1.320",
+      "file": "schema_v1.320.json.txt"
+    },
+    {
+      "meta_version": "1.321",
+      "file": "schema_v1.321.json.txt"
+    },
+    {
+      "meta_version": "1.322",
+      "file": "schema_v1.322.json.txt"
+    },
+    {
+      "meta_version": "1.324",
+      "file": "schema_v1.324.json.txt"
+    },
+    {
+      "meta_version": "1.325",
+      "file": "schema_v1.325.json.txt"
+    },
+    {
+      "meta_version": "1.326",
+      "file": "schema_v1.326.json.txt"
+    },
+    {
+      "meta_version": "1.327",
+      "file": "schema_v1.327.json.txt"
+    },
+    {
+      "meta_version": "1.328",
+      "file": "schema_v1.328.json.txt"
+    },
+    {
+      "meta_version": "1.329",
+      "file": "schema_v1.329.json.txt"
+    },
+    {
+      "meta_version": "1.330",
+      "file": "schema_v1.330.json.txt"
+    },
+    {
+      "meta_version": "1.331",
+      "file": "schema_v1.331.json.txt"
+    },
+    {
+      "meta_version": "1.332",
+      "file": "schema_v1.332.json.txt"
+    },
+    {
+      "meta_version": "1.333",
+      "file": "schema_v1.333.json.txt"
+    },
+    {
+      "meta_version": "1.334",
+      "file": "schema_v1.334.json.txt"
+    },
+    {
+      "meta_version": "1.335",
+      "file": "schema_v1.335.json.txt"
+    },
+    {
+      "meta_version": "1.336",
+      "file": "schema_v1.336.json.txt"
+    },
+    {
+      "meta_version": "1.340",
+      "file": "schema_v1.340.json.txt"
+    },
+    {
+      "meta_version": "1.341",
+      "file": "schema_v1.341.json.txt"
+    },
+    {
+      "meta_version": "1.342",
+      "file": "schema_v1.342.json.txt"
+    },
+    {
+      "meta_version": "1.344",
+      "file": "schema_v1.344.json.txt"
+    },
+    {
+      "meta_version": "1.345",
+      "file": "schema_v1.345.json.txt"
+    },
+    {
+      "meta_version": "1.347",
+      "file": "schema_v1.347.json.txt"
+    },
+    {
+      "meta_version": "1.355",
+      "file": "schema_v1.355.json (1).txt"
+    },
+    {
+      "meta_version": "1.355",
+      "file": "schema_v1.355.json.txt"
+    },
+    {
+      "meta_version": "1.356",
+      "file": "schema_v1.356.json.txt"
+    },
+    {
+      "meta_version": "1.357",
+      "file": "schema_v1.357.json (1).txt"
+    },
+    {
+      "meta_version": "1.357",
+      "file": "schema_v1.357.json.txt"
+    },
+    {
+      "meta_version": "1.358",
+      "file": "schema_v1.358.json (2).txt"
+    },
+    {
+      "meta_version": "1.358",
+      "file": "schema_v1.358.json.txt"
+    },
+    {
+      "meta_version": "1.359",
+      "file": "schema_v1.359.json (2).txt"
+    },
+    {
+      "meta_version": "1.359",
+      "file": "schema_v1.359.json.txt"
+    },
+    {
+      "meta_version": "1.360",
+      "file": "schema_v1.358.json (1).txt"
+    },
+    {
+      "meta_version": "1.360",
+      "file": "schema_v1.360.json (2).txt"
+    },
+    {
+      "meta_version": "1.360",
+      "file": "schema_v1.360.json.txt"
+    },
+    {
+      "meta_version": "1.361",
+      "file": "schema_v1.361.json (2).txt"
+    },
+    {
+      "meta_version": "1.361",
+      "file": "schema_v1.361.json.txt"
+    },
+    {
+      "meta_version": "1.362",
+      "file": "schema_v1.362.json (2).txt"
+    },
+    {
+      "meta_version": "1.362",
+      "file": "schema_v1.362.json.txt"
+    },
+    {
+      "meta_version": "1.363",
+      "file": "schema_v1.363.json (1).txt"
+    },
+    {
+      "meta_version": "1.363",
+      "file": "schema_v1.363.json (2).txt"
+    },
+    {
+      "meta_version": "1.363",
+      "file": "schema_v1.363.json.txt"
+    },
+    {
+      "meta_version": "1.364",
+      "file": "schema_v1.364.json (1).txt"
+    },
+    {
+      "meta_version": "1.364",
+      "file": "schema_v1.364.json.txt"
+    },
+    {
+      "meta_version": "1.365",
+      "file": "schema_v1.365.json.txt"
+    },
+    {
+      "meta_version": "1.367",
+      "file": "schema_v1.367.json.txt"
+    },
+    {
+      "meta_version": "1.368",
+      "file": "schema_v1.368.json.txt"
+    },
+    {
+      "meta_version": "1.369",
+      "file": "schema_v1.369.json.txt"
+    },
+    {
+      "meta_version": "1.370",
+      "file": "schema_v1.370.json.txt"
+    },
+    {
+      "meta_version": "1.371",
+      "file": "schema_v1.371.json.txt"
+    },
+    {
+      "meta_version": "1.372",
+      "file": "schema_v1.372.json.txt"
+    },
+    {
+      "meta_version": "1.373",
+      "file": "schema_v1.373.json.txt"
+    },
+    {
+      "meta_version": "1.374",
+      "file": "schema_v1.374.json.txt"
     }
   ]
 }
