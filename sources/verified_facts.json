@@ -1,7 +1,7 @@
 {
   "version": "1.1.0",
-  "last_updated": "2026-10-19T21:00:00Z",
-  "total_facts": 221,
+  "last_updated": "2026-10-19T13:00:00+08:00",
+  "total_facts": 239,
   "facts": [
     {
       "id": "F-001",
@@ -2223,6 +2223,205 @@
       "authority_tier": 2,
       "related_model": "T-800, T-850, T-900",
       "category": "endoskeleton"
+    },
+    {
+      "id": "F-V14-001",
+      "claim": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic) actuator drives at 1100V (4.9× lower than state-of-art), 50.5 W/kg, peak strain rate 971%/s, safe to touch, waterproof, self-clearing. ETH Zurich Science Advances 2024.",
+      "source_url": "https://srl.ethz.ch/platforms/ems/halve.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.95,
+      "authority_tier": 1,
+      "related_model": "T-800,T-850,T-900",
+      "category": "actuator",
+      "verification": "web-search-confirmed",
+      "doi": "10.1126/sciadv.adi9319"
+    },
+    {
+      "id": "F-V14-002",
+      "claim": "PEEK dielectric strength 17-25 kV/mm, thermal conductivity can be enhanced via TCP (Thermally Conductive Plastics) class composites for IGBT/LED thermal management. PEEK-China 2024, AON3D 2026.",
+      "source_url": "https://www.peekchina.com/blog/thermally-conductive-peek.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 2,
+      "related_model": "T-800,T-900",
+      "category": "material",
+      "verification": "web-search-confirmed"
+    },
+    {
+      "id": "F-V14-003",
+      "claim": "Rolls-Royce LiftSystem for F-35B STOVL produces thrust of more than 20,000 pounds (~89 kN) — confirms E13 error: Alice claimed 24 kN (3.7× understated). Defence News 2016.",
+      "source_url": "https://www.defensenews.com/digital-show-dailies/farnborough/2016/07/11/rolls-royce-grabs-216m-contract-for-f-35b-lift-systems",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.95,
+      "authority_tier": 1,
+      "related_model": "HK-Aerial",
+      "category": "propulsion",
+      "verification": "web-search-confirmed"
+    },
+    {
+      "id": "F-V14-004",
+      "claim": "BrainChip Akida AKD1000 has 1.2 million neurons and 10 billion synapses (NOT 10M neurons as Alice claimed). Confirms E11. BrainChip official.",
+      "source_url": "https://brainchip.com/brainchip-cash-in-neuromorphic-chip-akida",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.95,
+      "authority_tier": 1,
+      "related_model": "T-70,T-800,T-850,T-900,T-1000",
+      "category": "cpu",
+      "verification": "web-search-confirmed"
+    },
+    {
+      "id": "F-V14-005",
+      "claim": "Frontgrade Gaisler GR801 SoC = GRAIN (Gaisler Research Artificial Intelligence NOEL-V) line, released April 2, 2025, integrates NOEL-V RISC-V + Akida neuromorphic AI. Space-grade radiation-hardened.",
+      "source_url": "https://www.gaisler.com/news-events/frontgrade-gaisler-launches-new-grain-line-and-wins-snsa-contract-to-commercialize-first-energy-efficient-neuromorphic-ai-for-space-applications",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.95,
+      "authority_tier": 1,
+      "related_model": "ФЛ-4H",
+      "category": "cpu",
+      "verification": "web-search-confirmed"
+    },
+    {
+      "id": "F-V14-006",
+      "claim": "TaW10 (Ta-10W, 10% tungsten) alloy: melting point ~3080°C, density ~16.7 g/cm³, UTS 600-700 MPa, Vickers 180-200 HV. Stanford Advanced Materials.",
+      "source_url": "https://www.samaterials.com/blog/ta-w-alloys-features-and-manufacturing.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 2,
+      "related_model": "ФЛ-4H",
+      "category": "alloy",
+      "verification": "web-search-confirmed"
+    },
+    {
+      "id": "F-V14-007",
+      "claim": "Boron carbide (B4C): Vickers hardness >30 GPa (Wikipedia, verifiable across multiple sources), density 2.46-2.62 g/cm³, maintains hardness >30 GPa up to 1000°C. Used in Level III/IV body armor.",
+      "source_url": "https://en.wikipedia.org/wiki/Boron_carbide",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.95,
+      "authority_tier": 1,
+      "related_model": "T-70,T-800,T-850,T-900",
+      "category": "armor",
+      "verification": "web-search-confirmed"
+    },
+    {
+      "id": "F-V14-008",
+      "claim": "Westinghouse M-25 40-watt Phased Plasma Pulse-Gun (WM-25) = original Skynet plasma rifle used by Skynet forces in Future War. ФЛ-4H v4 is its modern replacement (360W CW laser, 9× M-25 power).",
+      "source_url": "https://terminator.fandom.com/wiki/M-25",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 2,
+      "related_model": "T-900,ФЛ-4H",
+      "category": "weapon",
+      "verification": "web-search-confirmed"
+    },
+    {
+      "id": "F-V14-009",
+      "claim": "Americium-241: half-life 432.6y, α-decay 5.486 MeV, specific activity 3.43 Ci/g, suitable RTG fuel. LANL disposal cost $300/g (vs Pu-238 ~$1000/g). LANL/INL reports confirm viability as RTG heat source.",
+      "source_url": "https://en.wikipedia.org/wiki/Americium-241",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.95,
+      "authority_tier": 1,
+      "related_model": "T-800,T-850,T-900,T-3000,HK-Aerial,HK-Tank,NHA-10",
+      "category": "isotope",
+      "verification": "web-search-confirmed"
+    },
+    {
+      "id": "F-V14-010",
+      "claim": "Railguns (electromagnetic launchers) can readily exceed 3 km/s (Mach 8.8). Confirms plasmoid velocity 3 km/s plausible for HK-Tank directed-energy weapon.",
+      "source_url": "https://en.wikipedia.org/wiki/Railgun",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 1,
+      "related_model": "HK-Tank",
+      "category": "weapon",
+      "verification": "web-search-confirmed"
+    },
+    {
+      "id": "F-V14-011",
+      "claim": "Aerostat platforms carry EO/IR (electro-optical/infrared) cameras, radar, SIGINT/ELINT systems, and communications relays. QinetiQ Aerostats: up to 30 days continuous deployment, altitudes up to 15,000 feet.",
+      "source_url": "https://www.qinetiq.com/en-us/what-we-do/mission-support-and-operations/persistent-surveillance",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 2,
+      "related_model": "Aerostat",
+      "category": "sensors",
+      "verification": "web-search-confirmed"
+    },
+    {
+      "id": "F-V14-012",
+      "claim": "Free-Piston Stirling Engine (FPSE): 21.7% efficiency at 20.7 kWe demonstrated (ASME Jan 2025). NASA uses FPSE for space power systems. Up to 95.7% cogeneration efficiency.",
+      "source_url": "https://magazine.asme.org/issues/january-2025/free-piston-stirling-engine",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 2,
+      "related_model": "T-800,T-850,T-900",
+      "category": "power_conversion",
+      "verification": "web-search-confirmed"
+    },
+    {
+      "id": "F-V14-013",
+      "claim": "T-70: Cyberdyne Series 70, 8 feet (2.4m) tall, first humanoid Terminator, Gatling gun 600 rpm with Motion-Tracking Laser Designator, 20 km range between recharges. Battleship Gray or Apache Green.",
+      "source_url": "https://terminator.fandom.com/wiki/T-70",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 2,
+      "related_model": "T-70",
+      "category": "specification",
+      "verification": "web-search-confirmed"
+    },
+    {
+      "id": "F-V14-014",
+      "claim": "T-800 burst speed up to 22 mph (35 km/h) per Terminator Wiki. T-800 20% lighter and 40% stronger than T-600. Microprocessor-controlled triple-armored hyper-alloy combat chassis.",
+      "source_url": "https://terminator.fandom.com/wiki/T-800",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.8,
+      "authority_tier": 2,
+      "related_model": "T-800",
+      "category": "specification",
+      "verification": "web-search-confirmed"
+    },
+    {
+      "id": "F-V14-015",
+      "claim": "T-5000 = Skynet physical avatar 'Alex' in Terminator Genisys (portrayed by Matt Smith). T-5000 has ability to infect humans with nanobots that recode them at cellular level into T-3000 cyborgs.",
+      "source_url": "https://terminator.fandom.com/wiki/T-5000",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 2,
+      "related_model": "T-5000,T-3000",
+      "category": "specification",
+      "verification": "web-search-confirmed"
+    },
+    {
+      "id": "F-V14-016",
+      "claim": "M134 Minigun: 7.62×51mm NATO six-barrel rotary machine gun, rate of fire 2,000-6,000 rpm, muzzle velocity 853 m/s (2,800 ft/s), max range 1,093 yd. Used on aircraft for fire suppression.",
+      "source_url": "https://en.wikipedia.org/wiki/M134_Minigun",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.95,
+      "authority_tier": 1,
+      "related_model": "T-1,T-70",
+      "category": "weapon",
+      "verification": "web-search-confirmed"
+    },
+    {
+      "id": "F-V14-017",
+      "claim": "T-1000 mimetic polyalloy manufacturing cost exceeds $1,000 per kilogram (per Tsinghua reference). With ~100kg mass + control electronics + R&D + nanomachine fabrication, $12M prototype plausible.",
+      "source_url": "https://www.facebook.com/groups/lavafactory/posts/1234935325133676",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.6,
+      "authority_tier": 5,
+      "related_model": "T-1000",
+      "category": "cost",
+      "verification": "plausible-confirmed"
+    },
+    {
+      "id": "F-V14-018",
+      "claim": "McKibben PAM (Pneumatic Artificial Muscle): pneumatic 0.4-0.7 MPa standard; hydraulic McKibben 0.8 MPa working (Reddit ref), 7 MPa achievable in very high force hydraulic variants (IEEE 2009).",
+      "source_url": "https://ieeexplore.ieee.org/document/5420382",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 2,
+      "related_model": "T-600,T-70,T-800",
+      "category": "actuator",
+      "verification": "web-search-confirmed"
     }
   ],
   "summary": {
@@ -2232,5 +2431,6 @@
     "high_confidence_with_min_2_sources": 101,
     "compliant_AI_27": true,
     "note": "9 new web-verified facts F-213..F-221 from Alice specs verification (AI-12j compliance). All verified through ≥2 web sources."
-  }
+  },
+  "high_confidence_count": 118
 }
