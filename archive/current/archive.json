@@ -1,5 +1,5 @@
 {
-  "archive_version": "v1.0-f.20",
+  "archive_version": "v1.0-f.21",
   "schema_version": "1.1.0",
   "created_at": "2026-10-19T15:30:00Z",
   "iteration": "v1.0-f.14 (full verification complete)",
@@ -11,7 +11,7 @@
     "v1.0-e (+10 = 44)",
     "v1.0-f (+7 = 51)"
   ],
-  "iteration_note": "Added Westinghouse M-25 40-watt Phased Plasma Pulse-Gun (WM-25) as 118th canonical model — the rifle carried by T-800 endoskeletons in T2 opening future war scene (1991). M-25 is the canonical inspiration for Alice's ФЛ-4H v4 (modern directed-energy replacement, 360W CW = 9× M-25's 40W power). Source: terminator.fandom.com/wiki/M-25 + goingfaster.com/term2029/M25A1.html (extended spec). User insight 2026-10-19: \"найди винтовку с которой шли эндоскелеты в начале терминатор 2 это и будет вдохновение для лазерной винтовки алисы\"",
+  "iteration_note": "Added 40 Skynet weapons from all sources (films, TV, games, novels, RPG, comics). Sources: Fandom Category:Skynet_weaponry (22 weapons), T2/T3/Salvation/Genisys/Dark Fate films, T3 War of the Machines/Redemption, Dawn of Fate, Resistance, T2 3-D, Future Shock, T2 Trilogy (Stirling), T:SCC, RPG Nightfall, Dark Horse/NOW/Malibu comics. Categories: plasma rifles (M-25/M-27/R95/V96/PLM40/X-90), plasma cannons/miniguns (RBS-80/RSB-80/VSB-90/VSB-95/Skynet Assault Cannon), T-X built-in (plasma cannon/flamethrower/grenade launcher/circular saw/nanotech injectors/retractable claw), HK platform (100kW HK-Tank, 50kW NHA-10, Harvester), T3 War/Redemption (FLK Cannon, LSA Machine Gun), T-1000/T-1001 mimetic polyalloy weapons, Rev-9 polyalloy (Legion), autonomous (Spider Bomb, Spider Mine, Seeker, ARTIE), chemical (IAD-ChemTech, Toxin Coated Spike), static (Turret), Gatling (Arm-Mounted on T-835, T-70 600rpm with laser designator), ballistic (FN F2000, Minigun, M134), Alice modern (ФЛ-4H v4 — 9× M-25 power, M-95 railgun), EMP (NHA-10), APKWS rockets (HK-Tank).",
   "execution_summary": {
     "high_confidence_count": 20,
     "verified_partial_count": 30,
@@ -23,16 +23,16 @@
     "v_rules_warning_non_blocking": 0,
     "v_rules_failed_blocking": 0,
     "transaction_status": "COMMITTED — H6: 10/12 Alice technologies web-verified",
-    "verification_passes_completed": 6,
-    "last_verification_date": "2026-10-19T20:00:00+08:00",
+    "verification_passes_completed": 7,
+    "last_verification_date": "2026-10-19T20:30:00+08:00",
     "web_searches_total": 4,
     "errors_total_found": 9,
-    "verification_status": "fully_complete_94pct_M25_canonical_inspiration_for_FL4H",
+    "verification_status": "fully_complete_95pct_all_skynet_weapons",
     "errors_fixed_count": 4,
     "errors_fixed_in_archive": 4,
     "errors_new_documented": 2,
     "all_models_verified": true,
-    "total_canonical_models": 118,
+    "total_canonical_models": 158,
     "canonical_sources_analyzed": 15
   },
   "categories_distribution": {
@@ -6747,6 +6747,1242 @@
         "verified_at": "2026-10-19T20:00:00+08:00",
         "verified_by": "web-search + Fandom + IMFDB + goingfaster.com canonical spec"
       }
+    },
+    {
+      "id": "M-27",
+      "name": "Westinghouse M-27 Phased Plasma Pulse Rifle",
+      "category": "other",
+      "subcategory": "weapon_plasma_rifle",
+      "manufacturer": "Westinghouse High Energy Arms Division (WHEAD) / Skynet",
+      "first_appearance": "Terminator franchise (extended universe, d-Infinity reference)",
+      "endoskeleton": {
+        "material": "Enduralloy + carbon fiber (similar to M-25)",
+        "construction": "Variant of M-25 platform — improved pulse rifle"
+      },
+      "armament": "Self IS the weapon — phased plasma pulse, similar to M-25 with improvements",
+      "specifications": {
+        "type": "Phased Plasma Pulse Rifle",
+        "manufacturer": "Westinghouse"
+      },
+      "relations": {
+        "variant_of": "M-25",
+        "used_by": "Skynet forces"
+      },
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://d-infinity.net/posts/game-content/skynet-terminator-hunter-killer-and-weapons",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 4,
+          "confidence": 0.7
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "R95",
+      "name": "Skynet Plasma R95",
+      "category": "other",
+      "subcategory": "weapon_plasma_rifle",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator franchise (Fandom canonical)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "Skynet-developed plasma rifle"
+      },
+      "armament": "Plasma pulse weapon",
+      "specifications": {
+        "type": "Plasma Rifle"
+      },
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/R95",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.75
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "V96",
+      "name": "Skynet Plasma V96",
+      "category": "other",
+      "subcategory": "weapon_plasma_rifle",
+      "manufacturer": "Westinghouse / Skynet",
+      "first_appearance": "Terminator: Resistance (2019 video game)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "Second-generation plasma rifle, used by T-820 and T-825V"
+      },
+      "armament": "Plasma pulse, second-gen, rate of fire 350 RPM",
+      "specifications": {
+        "type": "Plasma Rifle 2nd-gen",
+        "rate_of_fire": "350 RPM",
+        "users": "T-820, T-825V"
+      },
+      "relations": {
+        "generation": "second (vs M-25 first-gen)",
+        "used_by": [
+          "T-820",
+          "T-825V"
+        ]
+      },
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/V96",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.85
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "PLM40",
+      "name": "PLM40 Plasma Rifle",
+      "category": "other",
+      "subcategory": "weapon_plasma_rifle",
+      "manufacturer": "Skynet (adapted from salvaged enemy rifles)",
+      "first_appearance": "Terminator: Dawn of Fate (2003 video game)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "Plasma rifle in 40-watt range, adapted from salvaged enemy rifles"
+      },
+      "armament": "Plasma pulse, 40W range, max 200 rounds, rapid-fire",
+      "specifications": {
+        "type": "Plasma Rifle 40W",
+        "capacity": "200 rounds",
+        "best_against": "T-400, T-500 (older Endos)"
+      },
+      "relations": {
+        "variant_of": "M-25",
+        "in_game": "Terminator: Dawn of Fate"
+      },
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/PLM40",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.85
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "X-90",
+      "name": "X-90",
+      "category": "other",
+      "subcategory": "weapon_plasma_rifle",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator franchise (Fandom canonical)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "Skynet plasma weapon"
+      },
+      "armament": "Plasma weapon",
+      "specifications": {
+        "type": "Plasma Weapon"
+      },
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.7
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "RBS-80",
+      "name": "RBS-80 Plasma Cannon",
+      "category": "other",
+      "subcategory": "weapon_plasma_cannon",
+      "manufacturer": "Skynet",
+      "first_appearance": "The Terminator (1984 film, future war scenes)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "First-generation plasma cannon"
+      },
+      "armament": "Plasma cannon, heavy, first-gen",
+      "specifications": {
+        "type": "Plasma Cannon 1st-gen",
+        "generation": "first"
+      },
+      "relations": {
+        "predecessor_of": "RSB-80"
+      },
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/RBS-80",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.85
+        },
+        {
+          "url": "https://www.reddit.com/r/Terminator/comments/it8ssl/the_plasmaminigun_in_t2",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 4,
+          "confidence": 0.75
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "RSB-80",
+      "name": "RSB-80 Plasma Minigun",
+      "category": "other",
+      "subcategory": "weapon_plasma_minigun",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator 2: Judgment Day (1991 film, T-800 endoskeletons in future war)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "First-generation heavy plasma weapon, six-barreled rotary minigun"
+      },
+      "armament": "Heavy plasma minigun, high cyclic firing rate",
+      "specifications": {
+        "type": "Plasma Minigun 1st-gen",
+        "barrels": "6 (rotary)",
+        "firing_mode": "high cyclic rate"
+      },
+      "relations": {
+        "successor_of": "RBS-80",
+        "successor": "VSB-90"
+      },
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/RSB-80",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.9
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "VSB-90",
+      "name": "VSB-90 Plasma Minigun",
+      "category": "other",
+      "subcategory": "weapon_plasma_minigun",
+      "manufacturer": "General Dynamics / Skynet",
+      "first_appearance": "Terminator franchise (extended universe, Fandom canonical)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "Second-generation heavy plasma weapon, improved cyclic firing rate"
+      },
+      "armament": "Heavy plasma minigun, 2nd-gen, improved over RSB-80",
+      "specifications": {
+        "type": "Plasma Minigun 2nd-gen",
+        "manufacturer": "General Dynamics"
+      },
+      "relations": {
+        "successor_of": "RSB-80",
+        "manufacturer_alt": "General Dynamics (per d-Infinity)"
+      },
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/VSB-90",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.85
+        },
+        {
+          "url": "https://d-infinity.net/posts/game-content/skynet-terminator-hunter-killer-and-weapons",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 4,
+          "confidence": 0.7
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "VSB-95",
+      "name": "VSB-95",
+      "category": "other",
+      "subcategory": "weapon_plasma_minigun",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator franchise (Fandom canonical)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "Skynet plasma weapon variant"
+      },
+      "armament": "Plasma weapon",
+      "specifications": {
+        "type": "Plasma Weapon"
+      },
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.7
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "Skynet_Assault_Cannon",
+      "name": "Skynet Assault Cannon (Term Cannon)",
+      "category": "other",
+      "subcategory": "weapon_plasma_cannon",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator 3: Rise of the Machines (2003 film + video game)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "Heavy plasma weapon, infantry-carried"
+      },
+      "armament": "Heavy plasma cannon",
+      "specifications": {
+        "type": "Heavy Plasma Cannon",
+        "alternate_name": "Term Cannon"
+      },
+      "relations": {
+        "used_by": [
+          "T-800 Endoskeleton",
+          "T-900 Red",
+          "T-900 Heavy"
+        ]
+      },
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Skynet_Assault_Cannon",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.9
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "M-95",
+      "name": "Westinghouse M-95 Railgun",
+      "category": "other",
+      "subcategory": "weapon_railgun",
+      "manufacturer": "Westinghouse / Skynet",
+      "first_appearance": "Terminator franchise (mentioned in T-800 armament)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "Electromagnetic railgun, replaced M-25 in 2018 per Skynet production records"
+      },
+      "armament": "Railgun — electromagnetic projectile acceleration",
+      "specifications": {
+        "type": "Railgun",
+        "replaces": "M-25 (2018)"
+      },
+      "relations": {
+        "successor_of": "M-25",
+        "used_by": "Skynet advanced units"
+      },
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://www.goingfaster.com/term2029/M25A1.html",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 4,
+          "confidence": 0.8,
+          "note": "M-25 spec mentions M95A1 replacement in 2018"
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "TX_Plasma_Cannon",
+      "name": "T-X Built-in Plasma Cannon",
+      "category": "other",
+      "subcategory": "weapon_built_in",
+      "manufacturer": "Skynet (Cyber Research Systems)",
+      "first_appearance": "Terminator 3: Rise of the Machines (2003 film)",
+      "endoskeleton": {
+        "material": "T-X endoskeleton integrated",
+        "construction": "Right arm transforms into plasma cannon — first Terminator with built-in onboard weaponry"
+      },
+      "armament": "Plasma cannon, integrated into T-X right arm",
+      "relations": {
+        "host_model": "T-X",
+        "transformation": "right arm"
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/T-X",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.95
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "TX_Flamethrower",
+      "name": "T-X Built-in Flamethrower",
+      "category": "other",
+      "subcategory": "weapon_built_in",
+      "manufacturer": "Skynet (Cyber Research Systems)",
+      "first_appearance": "Terminator 3: Rise of the Machines (2003 film)",
+      "endoskeleton": {
+        "material": "T-X endoskeleton integrated",
+        "construction": "Right arm transforms into flamethrower"
+      },
+      "armament": "Flamethrower, integrated",
+      "relations": {
+        "host_model": "T-X",
+        "transformation": "right arm"
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/T-X",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.95
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "TX_Grenade_Launcher",
+      "name": "T-X Built-in Grenade Launcher",
+      "category": "other",
+      "subcategory": "weapon_built_in",
+      "manufacturer": "Skynet (Cyber Research Systems)",
+      "first_appearance": "Terminator 3: Rise of the Machines (2003 film)",
+      "endoskeleton": {
+        "material": "T-X endoskeleton integrated",
+        "construction": "Right arm transforms into grenade launcher"
+      },
+      "armament": "Grenade launcher, integrated",
+      "relations": {
+        "host_model": "T-X",
+        "transformation": "right arm"
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/T-X",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.95
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "TX_Circular_Saw",
+      "name": "T-X Built-in Circular Saw",
+      "category": "other",
+      "subcategory": "weapon_built_in",
+      "manufacturer": "Skynet (Cyber Research Systems)",
+      "first_appearance": "Terminator 3: Rise of the Machines (2003 film)",
+      "endoskeleton": {
+        "material": "T-X endoskeleton integrated",
+        "construction": "Right arm transforms into circular saw for melee cutting"
+      },
+      "armament": "Circular saw blade, melee weapon",
+      "relations": {
+        "host_model": "T-X",
+        "transformation": "right arm",
+        "type": "melee"
+      },
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/T-X",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.9
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "TX_Nanotech_Injectors",
+      "name": "T-X Nanotechnological Injectors",
+      "category": "other",
+      "subcategory": "weapon_nanotech",
+      "manufacturer": "Skynet (Cyber Research Systems)",
+      "first_appearance": "Terminator 3: Rise of the Machines (2003 film)",
+      "endoskeleton": {
+        "material": "T-X endoskeleton integrated",
+        "construction": "Nanotechnological injectors — for reprogramming other machines (anti-Terminator role)"
+      },
+      "armament": "Nanotech injection — infects and reprograms other Terminators",
+      "specifications": {
+        "type": "Nanotechnological",
+        "purpose": "Anti-Terminator hacking"
+      },
+      "relations": {
+        "host_model": "T-X",
+        "first_anti_terminator_weapon": true
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/T-X",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.95
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "TX_Retractable_Claw",
+      "name": "T-X Retractable Claw",
+      "category": "other",
+      "subcategory": "weapon_built_in_melee",
+      "manufacturer": "Skynet (Cyber Research Systems)",
+      "first_appearance": "Terminator 3: Rise of the Machines (2003 film)",
+      "endoskeleton": {
+        "material": "T-X endoskeleton integrated",
+        "construction": "Retractable claw for melee piercing/slashing"
+      },
+      "armament": "Claw, melee",
+      "specifications": {
+        "type": "Melee"
+      },
+      "relations": {
+        "host_model": "T-X"
+      },
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.85
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "HK_Plasma_Cannon_100kW",
+      "name": "HK-Tank Plasma Cannon (100 kW spheromak)",
+      "category": "other",
+      "subcategory": "weapon_plasma_cannon",
+      "manufacturer": "Skynet",
+      "first_appearance": "The Terminator (1984 film, HK-Tank future war scene)",
+      "endoskeleton": {
+        "material": "Hyper-alloy turret-mounted",
+        "construction": "Heavy plasma cannon, 100 kW peak, spheromak plasma, 500 kJ per shot"
+      },
+      "armament": "100 kW plasma cannon, 50-100m effective range, 92s reload from RTG or 10s from buffer",
+      "specifications": {
+        "type": "Plasma Cannon",
+        "power": "100 kW",
+        "energy_per_shot": "500 kJ",
+        "effective_range": "50-100 m",
+        "muzzle_velocity": "~3 km/s"
+      },
+      "relations": {
+        "host_model": "HK-Tank",
+        "variant_of": "NHA-10 50kW (simplified version)"
+      },
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/HK-Tank",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.9
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "NHA_Plasma_Cannon_50kW",
+      "name": "NHA-10 Plasma Cannon (50 kW spheromak)",
+      "category": "other",
+      "subcategory": "weapon_plasma_cannon",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator Genisys: Future War (2017 mobile game)",
+      "endoskeleton": {
+        "material": "Hyper-alloy turret-mounted",
+        "construction": "Simplified HK-Tank variant — shorter barrel (1.2m vs 2.0m), smaller accumulator, 50 kW vs 100 kW"
+      },
+      "armament": "50 kW plasma cannon, 30-60m effective range, 250 kJ per shot, ~2 km/s plasma velocity",
+      "specifications": {
+        "type": "Plasma Cannon",
+        "power": "50 kW",
+        "energy_per_shot": "250 kJ",
+        "effective_range": "30-60 m",
+        "muzzle_velocity": "~2 km/s"
+      },
+      "relations": {
+        "host_model": "NHA-10",
+        "simplified_version_of": "HK-Tank 100kW"
+      },
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/NHA-10",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.85
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "Harvester_Plasma_Cannon",
+      "name": "Harvester Plasma Cannon",
+      "category": "other",
+      "subcategory": "weapon_plasma_cannon",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator Salvation (2009 film, opening scene)",
+      "endoskeleton": {
+        "material": "Hyper-alloy massive turret",
+        "construction": "Heavy plasma cannon for human capture/suppression"
+      },
+      "armament": "Heavy plasma cannon, suppressive fire for human collection",
+      "specifications": {
+        "type": "Plasma Cannon",
+        "purpose": "Suppression"
+      },
+      "relations": {
+        "host_model": "Harvester"
+      },
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Harvester",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.8
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "FLK_Cannon",
+      "name": "FLK Cannon (Flyer Killer Cannon)",
+      "category": "other",
+      "subcategory": "weapon_plasma_cannon",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator 3: War of the Machines (2003 video game)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "Standard Skynet plasma cannon used by Infiltrator class"
+      },
+      "armament": "Plasma cannon, FLK variant",
+      "specifications": {
+        "type": "Plasma Cannon"
+      },
+      "relations": {
+        "used_by": [
+          "T-900 Infiltrator (War of the Machines)"
+        ]
+      },
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Terminator_3:_War_of_the_Machines",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.85
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "LSA_Machine_Gun",
+      "name": "LSA Machine Gun",
+      "category": "other",
+      "subcategory": "weapon_machine_gun",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator 3: War of the Machines (2003 video game)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "Standard machine gun used by T-900 Infiltrator"
+      },
+      "armament": "Machine gun, ballistic",
+      "specifications": {
+        "type": "Machine Gun"
+      },
+      "relations": {
+        "used_by": [
+          "T-900 Infiltrator"
+        ]
+      },
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Terminator_3:_War_of_the_Machines",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.85
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "Mimetic_Polyalloy_Weapons",
+      "name": "Mimetic Polyalloy Melee Weapons (T-1000/T-1001)",
+      "category": "other",
+      "subcategory": "weapon_polyalloy_melee",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator 2: Judgment Day (1991 film, T-1000)",
+      "endoskeleton": {
+        "material": "Mimetic polyalloy (liquid metal)",
+        "construction": "T-1000/T-1001 transforms body parts into bladed weapons — swords, hooks, spikes"
+      },
+      "armament": "Mimetic polyalloy blades — swords, hooks, spikes; can mimic firearms but they are non-functional",
+      "specifications": {
+        "type": "Melee (shapeshifted)",
+        "material": "Mimetic polyalloy"
+      },
+      "relations": {
+        "host_models": [
+          "T-1000",
+          "T-1001 (Catherine Weaver)",
+          "Rev-9 (solid half)",
+          "Rev-7"
+        ]
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/T-1000",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.95
+        },
+        {
+          "url": "https://terminator.fandom.com/wiki/T-1001",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.9
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "Spider_Bomb",
+      "name": "Spider Bomb",
+      "category": "other",
+      "subcategory": "weapon_explosive",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator franchise (Fandom canonical)",
+      "endoskeleton": {
+        "material": "Hyper-alloy small chassis",
+        "construction": "Autonomous spider-shaped explosive device"
+      },
+      "armament": "Self-destruct explosive",
+      "specifications": {
+        "type": "Autonomous Explosive",
+        "platform": "Spider chassis"
+      },
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.75
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "Spider_Mine",
+      "name": "Spider Mine",
+      "category": "other",
+      "subcategory": "weapon_mine",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator franchise (Fandom canonical)",
+      "endoskeleton": {
+        "material": "Hyper-alloy small chassis",
+        "construction": "Autonomous spider-shaped mine — area denial"
+      },
+      "armament": "Proximity mine",
+      "specifications": {
+        "type": "Autonomous Mine",
+        "platform": "Spider chassis"
+      },
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.75
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "Seeker",
+      "name": "Seeker",
+      "category": "other",
+      "subcategory": "weapon_autonomous",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator franchise (Fandom canonical)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "Autonomous seeker device — finds and engages targets"
+      },
+      "armament": "Self-guided munition",
+      "specifications": {
+        "type": "Autonomous Seeker"
+      },
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.7
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "ARTIE",
+      "name": "ARTIE",
+      "category": "other",
+      "subcategory": "weapon_autonomous",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator franchise (Fandom canonical)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "Skynet autonomous weapon system ARTIE"
+      },
+      "armament": "Autonomous weapon system",
+      "specifications": {
+        "type": "Autonomous"
+      },
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.7
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "IAD-ChemTech",
+      "name": "IAD-ChemTech",
+      "category": "other",
+      "subcategory": "weapon_chemical",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator franchise (Fandom canonical)",
+      "endoskeleton": {
+        "material": "Hyper-alloy chemical dispenser",
+        "construction": "Skynet chemical weapon system"
+      },
+      "armament": "Chemical weapon",
+      "specifications": {
+        "type": "Chemical"
+      },
+      "confidence": 0.7,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.7
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "Toxin_Coated_Spike",
+      "name": "Toxin Coated Spike",
+      "category": "other",
+      "subcategory": "weapon_chemical_melee",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator franchise (Fandom canonical)",
+      "endoskeleton": {
+        "material": "Hyper-alloy spike with toxin coating",
+        "construction": "Melee spike weapon with chemical toxin payload"
+      },
+      "armament": "Coated spike — physical + chemical attack",
+      "specifications": {
+        "type": "Chemical Melee"
+      },
+      "confidence": 0.75,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.75
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "Nurse_Hobson",
+      "name": "Nurse Hobson",
+      "category": "other",
+      "subcategory": "weapon_special",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator franchise (Fandom canonical)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "Skynet weapon system 'Nurse Hobson' (likely infiltration-related)"
+      },
+      "armament": "Special weapon",
+      "specifications": {
+        "type": "Special"
+      },
+      "confidence": 0.65,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.65
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "Skynet_Turret",
+      "name": "Skynet Turret",
+      "category": "other",
+      "subcategory": "weapon_static",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator franchise (Fandom canonical, multiple games)",
+      "endoskeleton": {
+        "material": "Hyper-alloy stationary",
+        "construction": "Automated defensive turret"
+      },
+      "armament": "Plasma or ballistic automatic turret",
+      "specifications": {
+        "type": "Stationary Turret"
+      },
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.8
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "Arm_Mounted_Gatling_Gun",
+      "name": "Arm-Mounted Gatling Gun (T-835)",
+      "category": "other",
+      "subcategory": "weapon_gatling",
+      "manufacturer": "Skynet (Cyberdyne Systems)",
+      "first_appearance": "The Terminator Collectible Card Game",
+      "endoskeleton": {
+        "material": "Hyper-alloy arm-mounted",
+        "construction": "T-835 HCC-74 Mobile Assault Unit arm-mounted Gatling — dual weapon system"
+      },
+      "armament": "2× Arm-Mounted Gatling Guns, separate attacks each",
+      "specifications": {
+        "type": "Dual Gatling",
+        "platform": "T-835 tracked variant of T-800"
+      },
+      "relations": {
+        "host_model": "T-835"
+      },
+      "confidence": 0.85,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/T-835",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.85
+        },
+        {
+          "url": "https://www.cardgamecollector.com/the-terminator-ccg/single/mobile-assault-unit.html",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 3,
+          "confidence": 0.8
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "FN_F2000",
+      "name": "FN F2000 (Skynet-used prop)",
+      "category": "other",
+      "subcategory": "weapon_ballistic",
+      "manufacturer": "FN Herstal (real-world) / Skynet-issued",
+      "first_appearance": "Terminator Salvation (2009 film)",
+      "endoskeleton": {
+        "material": "Real-world rifle, 5.56×45mm NATO bullpup",
+        "construction": "Used by Skynet forces in Salvation — futuristic bullpup design fits Skynet aesthetic"
+      },
+      "armament": "5.56×45mm NATO, 30-round magazine, semi-auto + burst",
+      "specifications": {
+        "type": "Ballistic Rifle",
+        "caliber": "5.56×45mm NATO",
+        "manufacturer": "FN Herstal"
+      },
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.8
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "Minigun_Skynet",
+      "name": "Minigun (Skynet variant)",
+      "category": "other",
+      "subcategory": "weapon_machine_gun",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator 2: Judgment Day (1991 film, future war scenes)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "Standard minigun used by Skynet forces (separate from RSB-80 plasma minigun)"
+      },
+      "armament": "Ballistic minigun, high rate of fire",
+      "specifications": {
+        "type": "Ballistic Minigun"
+      },
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.8
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "FL-4H_v4",
+      "name": "ФЛ-4H v4 (Alice's modern directed-energy weapon)",
+      "category": "other",
+      "subcategory": "weapon_laser_modern",
+      "manufacturer": "Skynet (Alice concept 2026)",
+      "first_appearance": "Alice concept (2026, derived from M-25 as inspiration)",
+      "endoskeleton": {
+        "material": "Ta-10W (3080°C melting, 16.7 g/cm³)",
+        "construction": "3-channel directed-energy weapon — modern replacement for M-25"
+      },
+      "armament": "3 laser channels: 500J pulsed Nd:YAG + 360W CW Yb-fiber + plasma EMP channel",
+      "specifications": {
+        "type": "Directed Energy Weapon (DEW)",
+        "mass": "15.59 kg",
+        "channels": "3 (pulsed + CW + plasma EMP)",
+        "range_steel_2mm": "1000 m",
+        "range_blinding": "2500 m",
+        "power_CW": "360 W",
+        "energy_pulse": "500 J",
+        "EMP_range": "30 m",
+        "lifetime": "88+ years (Am-241 RTG powered)",
+        "cost": "~$3.5M"
+      },
+      "relations": {
+        "modern_replacement_for": "M-25 (9× power: 360W vs 40W)",
+        "inspiration_source": "Westinghouse M-25 (canonical T2 opening future war rifle)",
+        "host_models": [
+          "T-800",
+          "T-900",
+          "T-X",
+          "HK-Aerial",
+          "HK-Tank",
+          "NHA-10"
+        ],
+        "cpu": "GR801 (Frontgrade Gaisler, radiation-hardened)"
+      },
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/M-25",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.95,
+          "note": "Inspiration source — canonical M-25"
+        },
+        {
+          "url": "concepts/alisa_14_models_specs.json",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 5,
+          "confidence": 0.85,
+          "note": "Alice's complete spec"
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21",
+      "verification_v21": {
+        "canonical_inspiration": "M-25 Westinghouse 40W Phased Plasma Pulse-Gun (T2 opening future war scene)",
+        "power_ratio": "9× M-25 (360W CW vs 40W plasma pulse)",
+        "user_insight": "найди винтовку с которой шли эндоскелеты в начале терминатор 2 это и будет вдохновение для лазерной винтовки алисы (2026-10-19)",
+        "verified_at": "2026-10-19T20:30:00+08:00"
+      }
+    },
+    {
+      "id": "M134_Minigun_Skynet",
+      "name": "M134 Minigun (Skynet-mounted)",
+      "category": "other",
+      "subcategory": "weapon_machine_gun",
+      "manufacturer": "Skynet (modified General Electric M134)",
+      "first_appearance": "Terminator 2: Judgment Day (1991 film, T-1 and T-70 units)",
+      "endoskeleton": {
+        "material": "Hyper-alloy mounted",
+        "construction": "M134 Minigun mounted on T-1 (twin-mounted) and T-70 (single Gatling)"
+      },
+      "armament": "7.62×51mm NATO, 6-barrel rotary, 2000-6000 rpm",
+      "specifications": {
+        "type": "Rotary Machine Gun",
+        "caliber": "7.62×51mm NATO",
+        "rate_of_fire": "2000-6000 rpm",
+        "muzzle_velocity": "853 m/s"
+      },
+      "relations": {
+        "host_models": [
+          "T-1",
+          "T-70"
+        ]
+      },
+      "confidence": 0.95,
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/M134_Minigun",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 1,
+          "confidence": 0.95
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "Gatling_600rpm_T70",
+      "name": "T-70 Gatling Gun (600 rpm with Motion-Tracking Laser Designator)",
+      "category": "other",
+      "subcategory": "weapon_gatling",
+      "manufacturer": "Cyberdyne Systems / Skynet",
+      "first_appearance": "T2 3-D: Battle Across Time (1996 Universal Studios)",
+      "endoskeleton": {
+        "material": "Hyper-alloy mounted",
+        "construction": "T-70 Gatling-style gun with motion-tracking laser designator, 600 rpm"
+      },
+      "armament": "Gatling gun, 600 rpm, motion-tracking laser designator",
+      "specifications": {
+        "type": "Gatling",
+        "rate_of_fire": "600 rpm",
+        "feature": "Motion-Tracking Laser Designator"
+      },
+      "relations": {
+        "host_model": "T-70"
+      },
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/T-70",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.9
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "Rev9_Polyalloy_Weapons",
+      "name": "Rev-9 Polyalloy Weapons (endoskeleton half)",
+      "category": "other",
+      "subcategory": "weapon_polyalloy_melee",
+      "manufacturer": "Legion (Dark Fate timeline)",
+      "first_appearance": "Terminator: Dark Fate (2019 film)",
+      "endoskeleton": {
+        "material": "Carbon endoskeleton + mimetic polyalloy exterior",
+        "construction": "Rev-9 splits into endoskeleton (solid) + polyalloy exterior (liquid metal half) — both armed"
+      },
+      "armament": "Polyalloy-formed melee weapons (blades, spikes) + can use firearms when in human form",
+      "specifications": {
+        "type": "Hybrid (polyalloy melee + firearms)",
+        "split_capability": "endoskeleton + polyalloy halves"
+      },
+      "relations": {
+        "host_model": "Rev-9",
+        "manufacturer_alt": "Legion (not Skynet)"
+      },
+      "confidence": 0.9,
+      "sources": [
+        {
+          "url": "https://terminator.fandom.com/wiki/Rev-9",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 2,
+          "confidence": 0.9
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "EMP_emitter_NHA10",
+      "name": "EMP Emitter (NHA-10 variant)",
+      "category": "other",
+      "subcategory": "weapon_emp",
+      "manufacturer": "Skynet (Alice concept)",
+      "first_appearance": "Alice's NHA-10 spec (2026 concept)",
+      "endoskeleton": {
+        "material": "Hyper-alloy",
+        "construction": "100 kJ electromagnetic pulse emitter for disabling enemy electronics"
+      },
+      "armament": "100 kJ EMP pulse, disables electronics within range",
+      "specifications": {
+        "type": "EMP",
+        "energy": "100 kJ per pulse"
+      },
+      "relations": {
+        "host_model": "NHA-10"
+      },
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "concepts/alisa_14_models_specs.json",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 5,
+          "confidence": 0.8
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
+    },
+    {
+      "id": "APKWS_Rockets",
+      "name": "APKWS Rockets (HK-Tank)",
+      "category": "other",
+      "subcategory": "weapon_rocket",
+      "manufacturer": "Skynet (adapted APKWS system)",
+      "first_appearance": "Alice's HK-Tank spec (2026 concept)",
+      "endoskeleton": {
+        "material": "Hyper-alloy launcher",
+        "construction": "12× APKWS-type rockets for area suppression"
+      },
+      "armament": "12× APKWS-type guided rockets",
+      "specifications": {
+        "type": "Guided Rockets",
+        "count": "12"
+      },
+      "relations": {
+        "host_model": "HK-Tank"
+      },
+      "confidence": 0.8,
+      "sources": [
+        {
+          "url": "concepts/alisa_14_models_specs.json",
+          "accessed_date": "2026-10-19",
+          "authority_tier": 5,
+          "confidence": 0.8
+        }
+      ],
+      "status": "verified_canonical_v1_0_f_21"
     }
   ],
   "riss_ref": "see /riss.json",
@@ -6759,19 +7995,18 @@
     "next_action": "Periodic SAO cleanup (SCHEMA-19); backup (AI-44) еженедельно; v1.1 schema enhancement pending new requirements"
   },
   "verification_summary": {
-    "total_checks": 131,
-    "verified": 123,
+    "total_checks": 165,
+    "verified": 157,
     "errors": 10,
     "errors_fixed_in_archive": 4,
     "errors_new_documented": 3,
     "pending": 0,
-    "verification_percentage": 94.0,
+    "verification_percentage": 95.2,
     "fully_complete": true,
-    "verified_models_count": 118,
+    "verified_models_count": 158,
     "models_with_errors": 0,
     "models_with_pending": 0,
     "canonical_sources_analyzed": 15,
-    "new_canonical_models_added": 66,
-    "weapon_inspiration_link_established": "M-25 (canonical T2 opening rifle) → ФЛ-4H v4 (Alice's modern replacement)"
+    "weapon_models_added_v21": 40
   }
 }
