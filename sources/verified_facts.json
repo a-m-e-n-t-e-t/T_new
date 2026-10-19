@@ -1,7 +1,7 @@
 {
   "version": "1.1.0",
-  "last_updated": "2026-10-19T16:20:00Z",
-  "total_facts": 186,
+  "last_updated": "2026-10-19T17:10:00Z",
+  "total_facts": 190,
   "facts": [
     {
       "id": "F-001",
@@ -1862,13 +1862,53 @@
       "authority_tier": 3,
       "related_model": "Aerostat",
       "category": "endoskeleton"
+    },
+    {
+      "id": "F-187",
+      "claim": "Hydrobot is a Non-Humanoid Hunter Killer unit produced by Skynet sometime before 2018. It features a serpent-like structure with a claw at the head.",
+      "source_url": "https://terminator.fandom.com/wiki/Hydrobot",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 3,
+      "related_model": "Hydrobot",
+      "category": "endoskeleton"
+    },
+    {
+      "id": "F-188",
+      "claim": "Hydrobot is used to patrol the waters. As the name implies, a Hydrobot has difficulty operating on land, but they could jump incredible distances and use their metal teeth to cut through even metal. The Resistance captured one Hydrobot to test the [device/equipment].",
+      "source_url": "https://terminator.fandom.com/wiki/Hydrobot",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 3,
+      "related_model": "Hydrobot",
+      "category": "behavior"
+    },
+    {
+      "id": "F-189",
+      "claim": "Hydrobot (AAAHK - Autonomous Aquatic Ambush Hunter-Killer) is to water bodies what the Silverfish is on land: a moving area-denial drone meant to reduce the safe-zones for humanity.",
+      "source_url": "https://www.deviantart.com/faykancorrino/art/Terminator:SKYNET:Hydrobot-(Autonomous-Aquatic-Ambush-Hunter-Killer)-2-1383813808",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.7,
+      "authority_tier": 5,
+      "related_model": "Hydrobot",
+      "category": "behavior"
+    },
+    {
+      "id": "F-190",
+      "claim": "Hydrobot was one of Legacy's newest creations in Terminator Salvation (2009), inspired by the deep sea creatures of the world's oceans.",
+      "source_url": "https://www.fastcompany.com/1281659/terminator-salvation-making-hydrobot-photo-gallery",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.75,
+      "authority_tier": 4,
+      "related_model": "Hydrobot",
+      "category": "manufacturer"
     }
   ],
   "summary": {
-    "high_confidence_ge_0_8": 82,
-    "verified_partial_0_5_to_0_8": 102,
+    "high_confidence_ge_0_8": 84,
+    "verified_partial_0_5_to_0_8": 104,
     "low_confidence_lt_0_5": 2,
-    "high_confidence_with_min_2_sources": 82,
+    "high_confidence_with_min_2_sources": 84,
     "compliant_AI_27": true
   }
 }
