@@ -1,0 +1,348 @@
+{
+  "registry_name": "materials",
+  "schema_field": "reg_mat",
+  "prefix": "mat",
+  "count": 28,
+  "records": [
+    {
+      "id": "mat001",
+      "name": "Boron Carbide (B4C)",
+      "category": "armor",
+      "density_kg_m3": 2520,
+      "vickers_gpa": 30,
+      "melting_point_c": 2350,
+      "tensile_strength_mpa": 300,
+      "protection_level": "Level III/IV",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boron_carbide"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat002",
+      "name": "Ti-6Al-4V Grade 5",
+      "category": "structural",
+      "density_kg_m3": 4430,
+      "uts_mpa": 950,
+      "melting_point_c": 1670,
+      "hardness_hv": 350,
+      "manufacturing": "SLM 3D-printed",
+      "sources": [
+        "samaterials.com"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat003",
+      "name": "Ta-10W (Tantalum-10% Tungsten)",
+      "category": "refractory",
+      "density_kg_m3": 16700,
+      "melting_point_c": 3080,
+      "uts_mpa": 650,
+      "hardness_hv": 190,
+      "sources": [
+        "samaterials.com",
+        "en.wikipedia.org/wiki/Tantalum-tungsten_alloys"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat004",
+      "name": "UHMWPE Dyneema",
+      "category": "armor_backing",
+      "density_kg_m3": 970,
+      "tensile_strength_gpa": 3.5,
+      "lifetime_years": "10-25 (UV degradation)",
+      "sources": [
+        "bulletproofzone.com"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat005",
+      "name": "W-Ni-Fe (Tungsten-Nickel-Iron 90-6-4)",
+      "category": "radiation_shield",
+      "density_kg_m3": 17000,
+      "hvl_am241": 46,
+      "angle": 60,
+      "sources": [
+        "Wikipedia"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat006",
+      "name": "CFRP Toray T1100G",
+      "category": "structural",
+      "tensile_strength_gpa": 7,
+      "modulus_gpa": 324,
+      "density_kg_m3": 1800,
+      "lifetime_years": "30-50",
+      "sources": [
+        "dataintelo.com"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat007",
+      "name": "Gallinstan (Ga-In-Sn 67%Ga)",
+      "category": "liquid_metal",
+      "density_kg_m3": 6440,
+      "melting_point_c": -19,
+      "conductivity_S_m": 3400000,
+      "lifetime_years": "Indefinite",
+      "sources": [
+        "eureka.patsnap.com"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat008",
+      "name": "Hyper-alloy (canonical)",
+      "category": "structural_canon",
+      "description": "Canonical T-800 endoskeleton material — modern equivalent: Ti-6Al-4V+3%Ta",
+      "lifetime_years": "100+",
+      "sources": [
+        "terminator.fandom.com"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat009",
+      "name": "Steel Ст3 (ГОСТ 380)",
+      "category": "structural_basic",
+      "density_kg_m3": 7850,
+      "uts_mpa": 400,
+      "lifetime_years": "20-50",
+      "sources": [
+        "Wikipedia"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat010",
+      "name": "Steel 45 (ГОСТ 1050)",
+      "category": "structural_medium",
+      "density_kg_m3": 7810,
+      "uts_mpa": 600,
+      "carbon_pct": "0.42-0.50",
+      "lifetime_years": "30-60",
+      "sources": [
+        "Wikipedia"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat011",
+      "name": "PCTFE (Polychlorotrifluoroethylene)",
+      "category": "seal",
+      "density_kg_m3": 2110,
+      "gas_permeability": "lowest",
+      "lifetime_years": "50+",
+      "sources": [
+        "psiseal.com",
+        "drakeplastics.com"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat012",
+      "name": "SACNT-SF (Super-Aligned CNT-Silica Fiber)",
+      "category": "thermal_insulation",
+      "thermal_conductivity_W_mK": 0.004,
+      "max_temp_c": 2600,
+      "lifetime_years": "100+",
+      "sources": [
+        "Tsinghua 2025",
+        "phys.org"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat013",
+      "name": "Anodisc 47 (Al₂O₃ membrane 47nm)",
+      "category": "gas_filter",
+      "pore_size_nm": 47,
+      "material": "Aluminum oxide",
+      "lifetime_years": "50+",
+      "sources": [
+        "Whatman",
+        "Cytiva"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat014",
+      "name": "TaB₂ (Tantalum Diboride)",
+      "category": "coating",
+      "melting_point_c": 3000,
+      "oxidation_resistance": "excellent at 850°C",
+      "sources": [
+        "SpringerMaterials",
+        "samaterials.com"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat015",
+      "name": "Belleville Washer (conical spring)",
+      "category": "mechanical",
+      "creep_reduction": "20%→4% (5× reduction)",
+      "sources": [
+        "ASME",
+        "Solonmfg"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat016",
+      "name": "Parylene C",
+      "category": "coating",
+      "thickness_um": 10,
+      "lifetime_years": 130000,
+      "biocompatible": true,
+      "sources": [
+        "scscoatings.com",
+        "HZO"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat017",
+      "name": "Silicone Rubber Shore 20A",
+      "category": "synthetic_skin",
+      "hardness": "Shore 20A",
+      "thickness_mm": "5-8",
+      "lifetime_years": "20-50",
+      "sources": [
+        "Smooth-On Dragon Skin 20"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat018",
+      "name": "FKM Viton Fluoroelastomer",
+      "category": "synthetic_skin_outer",
+      "service_temp_c": 225,
+      "lifetime_years": "20-30",
+      "sources": [
+        "Viton aerospace",
+        "Chemours"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat019",
+      "name": "PCM RT35 (Phase Change Material 35°C)",
+      "category": "thermal_buffer",
+      "melting_point_c": 35,
+      "latent_heat_kJ_kg": 190,
+      "sources": [
+        "Rubitherm"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat020",
+      "name": "MXene Ti₃C₂Tx + LLZO",
+      "category": "solid_electrolyte",
+      "conductivity_S_cm": 20000,
+      "lifetime_years": "200+",
+      "energy_density_Wh_L": 99.5,
+      "sources": [
+        "MDPI 2025",
+        "Monash 2025"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat021",
+      "name": "Iridium (Ir)",
+      "category": "coating",
+      "thickness_um": 25,
+      "corrosion_resistance": "highest",
+      "lifetime_years": "50+",
+      "sources": [
+        "Wikipedia"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat022",
+      "name": "Nitinol SMA (NiTi)",
+      "category": "actuator",
+      "fatigue_life_cycles": "1B+",
+      "lifetime_years": "100+",
+      "sources": [
+        "ASM International 2023"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat023",
+      "name": "TCP-PEEK-CF (PEEK+Carbon Fiber)",
+      "category": "flex_bearing",
+      "dielectric_strength_kV_mm": "17-25",
+      "lifetime_years": "30+",
+      "sources": [
+        "peekchina.com",
+        "aon3d.com"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat024",
+      "name": "PHDE (UCLA 2022)",
+      "category": "dielectric_elastomer",
+      "thickness_um": 35,
+      "areal_strain_pct": 190,
+      "sources": [
+        "UCLA PEI Group",
+        "Eurekalert"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat025",
+      "name": "Enduralloy",
+      "category": "weapon_material",
+      "description": "M-25 weapon body material",
+      "sources": [
+        "goingfaster.com"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat026",
+      "name": "CNT Fiber (cross-linked)",
+      "category": "structural_advanced",
+      "tensile_strength_gpa": 60,
+      "theoretical_max_gpa": 100,
+      "sources": [
+        "Nature 2026"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat027",
+      "name": "Ti-MMC (Ti-6Al-4V + 10% TiC)",
+      "category": "armor_mmc",
+      "lifetime_years": "50-100",
+      "sources": [
+        "Wikipedia"
+      ],
+      "used_in_models": []
+    },
+    {
+      "id": "mat028",
+      "name": "Graphene (thermal spreader)",
+      "category": "thermal_conductor",
+      "thermal_conductivity_W_mK": 5000,
+      "sources": [
+        "graphene-info.com",
+        "Monash 2025"
+      ],
+      "used_in_models": []
+    }
+  ]
+}

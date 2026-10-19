@@ -1,0 +1,154 @@
+{
+  "registry_name": "subsystems",
+  "schema_field": "reg_sub",
+  "prefix": "sub",
+  "count": 12,
+  "records": [
+    {
+      "id": "sub001",
+      "name": "Endoskeleton",
+      "category": "structural",
+      "materials_ref": [
+        "mat002",
+        "mat008",
+        "mat009",
+        "mat010"
+      ],
+      "energy_consumption_W": 0,
+      "heat_generation_W": 0
+    },
+    {
+      "id": "sub002",
+      "name": "Power Source (RTG)",
+      "category": "power",
+      "materials_ref": [
+        "mat005"
+      ],
+      "technologies_ref": [
+        "tec003",
+        "tec008"
+      ],
+      "energy_generation_W": "variable",
+      "heat_generation_W": "variable"
+    },
+    {
+      "id": "sub003",
+      "name": "Armor",
+      "category": "protection",
+      "materials_ref": [
+        "mat001",
+        "mat004",
+        "mat005",
+        "mat027"
+      ],
+      "energy_consumption_W": 0,
+      "heat_generation_W": 0
+    },
+    {
+      "id": "sub004",
+      "name": "CPU/SoC",
+      "category": "computing",
+      "technologies_ref": [
+        "tec001",
+        "tec002",
+        "tec012"
+      ],
+      "energy_consumption_W": "1-20",
+      "heat_generation_W": "0.5-10"
+    },
+    {
+      "id": "sub005",
+      "name": "Actuators",
+      "category": "motion",
+      "technologies_ref": [
+        "tec004",
+        "tec005",
+        "mat022",
+        "mat024"
+      ],
+      "energy_consumption_W": "variable",
+      "heat_generation_W": "variable"
+    },
+    {
+      "id": "sub006",
+      "name": "Sensors",
+      "category": "perception",
+      "technologies_ref": [
+        "tec030",
+        "tec031"
+      ],
+      "energy_consumption_W": "5-30",
+      "heat_generation_W": "3-18"
+    },
+    {
+      "id": "sub007",
+      "name": "Weapons",
+      "category": "armament",
+      "technologies_ref": [
+        "tec026",
+        "tec027",
+        "tec028"
+      ],
+      "energy_consumption_W": "variable",
+      "heat_generation_W": "variable"
+    },
+    {
+      "id": "sub008",
+      "name": "Buffer (Energy Storage)",
+      "category": "storage",
+      "technologies_ref": [
+        "tec010",
+        "tec022",
+        "tec023"
+      ],
+      "energy_capacity_Wh": "variable"
+    },
+    {
+      "id": "sub009",
+      "name": "Cooling System",
+      "category": "thermal",
+      "technologies_ref": [
+        "tec011",
+        "mat028"
+      ],
+      "heat_dissipation_W": "variable"
+    },
+    {
+      "id": "sub010",
+      "name": "Synthetic Skin",
+      "category": "covering",
+      "materials_ref": [
+        "mat017",
+        "mat018",
+        "mat019",
+        "mat016"
+      ],
+      "lifetime_years": "20-50+"
+    },
+    {
+      "id": "sub011",
+      "name": "Electronics",
+      "category": "control",
+      "technologies_ref": [
+        "tec012",
+        "tec013",
+        "tec014",
+        "tec015",
+        "tec016",
+        "tec017"
+      ],
+      "lifetime_years": "50+"
+    },
+    {
+      "id": "sub012",
+      "name": "Radiation Shielding",
+      "category": "protection",
+      "materials_ref": [
+        "mat005"
+      ],
+      "technologies_ref": [
+        "tec017"
+      ]
+    }
+  ]
+}

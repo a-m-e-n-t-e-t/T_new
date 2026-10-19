@@ -1,5 +1,5 @@
 {
-  "archive_version": "v1.43",
+  "archive_version": "v1.44",
   "schema_version": "1.6.0",
   "created_at": "2026-10-19T15:30:00Z",
   "iteration": "v1.0-f.14 (full verification complete)",
@@ -11,7 +11,7 @@
     "v1.0-e (+10 = 44)",
     "v1.0-f (+7 = 51)"
   ],
-  "iteration_note": "OPTIMIZED subsystem parameters for 51 models — each model now has unique, differentiated numerical parameters based on role, mass, era, and specialization. Previously identical models (T-800 variants, T-900 variants, FK variants, HK variants, T:SCC characters, I-950 clones, NHA tiers, early ground units) now have unique mass, power, RTG isotope mass, FPSE count, armor, CPU, actuators, sensors, buffer, cooling, energy balance, and thermal balance values.",
+  "iteration_note": "POPULATED ALL 8 REGISTRIES: materials (28), technologies (31), subsystems (12), errors (11), sao_iterations (43), sources (107), model_relations (71), tech_analogues (158). Previously only models registry was populated. Now all schema v1.6.0 registries have data.",
   "execution_summary": {
     "high_confidence_count": 20,
     "verified_partial_count": 30,
@@ -164097,5 +164097,16 @@
     }
   ],
   "previous_version_artifact": "v1.0-f.37",
-  "version_note": "Version numbering cleaned: removed '0-f' artifact from initial execution. Old: v1.0-f.37 (a→b→c→d→e→f + .37 sub-iterations). New: v1.42 (clean sequential: f=5th iteration + 37 sub = 42). Going forward: v1.43, v1.44, ... (no more '0-f' prefix)."
+  "version_note": "Version numbering cleaned: removed '0-f' artifact from initial execution. Old: v1.0-f.37 (a→b→c→d→e→f + .37 sub-iterations). New: v1.42 (clean sequential: f=5th iteration + 37 sub = 42). Going forward: v1.43, v1.44, ... (no more '0-f' prefix).",
+  "registries_populated": {
+    "models": 158,
+    "materials": 28,
+    "technologies": 31,
+    "subsystems": 12,
+    "errors": 11,
+    "sao_iterations": 51,
+    "sources": 107,
+    "model_relations": 71,
+    "tech_analogues": 158
+  }
 }
