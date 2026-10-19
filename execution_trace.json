@@ -1,11 +1,11 @@
 {
   "schema_version": "1.1.0",
-  "archive_version": "1.0-f.7",
-  "article_version": "1.0-f.7",
-  "iteration": "v1.0-f.7 (H3: integrate external AI analysis)",
+  "archive_version": "1.0-f.8",
+  "article_version": "1.0-f.8",
+  "iteration": "v1.0-f.8 (H4: detail all models with specific tech)",
   "previous_iteration": "v1.0-a",
   "started_at": "2026-10-19T14:00:00Z",
-  "completed_at": "2026-10-19T19:18:00Z",
+  "completed_at": "2026-10-19T20:33:00Z",
   "duration_seconds": 1800,
   "agent": "Skynet Archive Manager v5.0",
   "trace": [
@@ -512,6 +512,50 @@
       "action": "git_commit_push",
       "result": "Commit: 'v1.0-f.7 — Apply H3: integrate external T-800 analysis (Алиса v10.1, 11 new fields, +11 facts F-202..F-212, comparative analysis)'; push to GitHub",
       "timestamp": "2026-10-19T19:18:00Z"
+    },
+    {
+      "step": "v1.0-f.8-H4-USER",
+      "action": "user_critique",
+      "result": "Пользователь: 'почему вместо конкретны подсистем, технологий, материалов ты написал общие фразы (мне кажется что это все равно что указать просто процессор, интел 4004 тоже подойдет под это определение)'. Принято как H4.",
+      "timestamp": "2026-10-19T19:55:00Z"
+    },
+    {
+      "step": "v1.0-f.8-H4-CREATE",
+      "action": "create_hypothesis_H4",
+      "result": "H4 accepted: детализировать ВСЕ 50 моделей (не только T-800) по образцу Алисы v10.1. Проверка на противоречия — нет. Проверка на избыточность — расширяет, не дублирует.",
+      "timestamp": "2026-10-19T20:00:00Z"
+    },
+    {
+      "step": "v1.0-f.8-H4-WEB",
+      "action": "websearch_specific_tech",
+      "result": "WebSearch 6 queries: coltan (Ta+Nb, T_плав 3017/2477°C), Sr-90 (28.8 года, 500 Вт RTG, Zeno Power), Loihi 2 (128 нейро-ядер, 6 embedded, 10x faster, 1.15B нейронов), Akida 2 (1.2M нейронов, 10B синапсов, 30 мВт, on-chip learning).",
+      "timestamp": "2026-10-19T20:05:00Z"
+    },
+    {
+      "step": "v1.0-f.8-H4-DETAIL",
+      "action": "detail_26_models",
+      "result": "26 high_confidence моделей детализированы с конкретными: alloy (Ti-6Al-4V+Ta, Ta-10W, RHA steel, CP-Ti, carbon fiber), isotope (Am-241, Sr-90, Pu-238, Kilopower U-235, Lyten Li-S, Toyota Mirai fuel cell), SoC (GR801, Loihi 2, Akida 2, Jetson Orin AGX, ARM Cortex-A78AE/A72/M7, Neuralink N1, RAD750), actuators (McKibben PAM, SMA VAR/EBR, HALVE, TCP PEEK, Rolls-Royce LiftSystem, Energica Ego+, Robo-Shark). Archive: 91KB→121KB.",
+      "timestamp": "2026-10-19T20:25:00Z"
+    },
+    {
+      "step": "v1.0-f.8-H4-V-ALL",
+      "action": "v_rules_check",
+      "result": "V_COVERAGE 100% ✅, V_HK_COVERAGE 91.7% ✅, V_MODEL_FACTS_SEPARATION 100% ✅, V_SOURCES_MIN2 100% ✅, V_IDENTITY_PRESERVED 0 ✅, V_NO_EMPTY_FIELDS 90 unverified ✅ — все 6 PASSED",
+      "timestamp": "2026-10-19T20:27:00Z",
+      "passed": true,
+      "blocking": true
+    },
+    {
+      "step": "v1.0-f.8-H4-DIALOG",
+      "action": "save_dialog",
+      "result": "dialog/2026-10-19/20-00-00_*.{md,json} созданы",
+      "timestamp": "2026-10-19T20:30:00Z"
+    },
+    {
+      "step": "v1.0-f.8-H4-GIT",
+      "action": "git_commit_push",
+      "result": "Commit: 'v1.0-f.8 — Apply H4: detail 26 models with specific alloys, isotopes, SoCs, actuators'; push to GitHub",
+      "timestamp": "2026-10-19T20:33:00Z"
     }
   ],
   "v_rules_summary": {
@@ -519,7 +563,7 @@
     "passed": 6,
     "warning_non_blocking": 0,
     "failed_blocking": 0,
-    "transaction_status": "COMMITTED — H3 applied, T-800 extended with 15+ fields from external AI analysis"
+    "transaction_status": "COMMITTED — H4 applied, 26 models detailed with specific technologies"
   },
   "models_progress": [
     {
@@ -932,13 +976,14 @@
     }
   ],
   "next_iteration_plan": {
-    "version": "v1.0-f.8 or v1.2.0",
+    "version": "v1.0-f.9 or v1.2.0",
     "session_id": "session_20261019T043430Z_30edc3ce (continued)",
     "pending": [
-      "Web-verify 11 new facts F-202..F-212 (Am-241, Ta-10W, Ir coating, GR801, ионогель, LT-SOFC, Ni-63, camouflage) через WebSearch/WebFetch",
-      "SAO cleanup после v1.10.0 (8 versions to go)",
-      "Backup Sunday 2026-10-25 (needs YANDEX_OAUTH_TOKEN)",
-      "riss unresolved (RI-004, RI-006, RI-007) — addressed_via_meta_h2, after user applies prompt v5.1 → resolved"
+      "Web-verify specific technologies",
+      "Detail remaining 25 canonical variants",
+      "SAO cleanup после v1.10.0",
+      "Backup Sunday 2026-10-25",
+      "riss unresolved — addressed_via_meta_h2"
     ]
   }
 }

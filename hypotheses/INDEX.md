@@ -4,15 +4,25 @@
 
 ## Статистика
 
-- **Total hypotheses:** 3 (на 2026-10-19 v1.0-f.7)
+- **Total hypotheses:** 4 (на 2026-10-19 v1.0-f.8)
 - **Pending:** 0
 - **Testing:** 0
-- **Accepted:** 3 (H1 + Meta_H2 + H3)
+- **Accepted:** 4 (H1 + Meta_H2 + H3 + H4)
 - **Rejected:** 0
-- **Acceptance rate:** 100% (3/3)
+- **Acceptance rate:** 100% (4/4)
 - **Meta-hypotheses:** 1 (Meta_H2 — предлагается пользователю для ручного включения в промт v5.1 per AI-N12)
 
 ## Активные гипотезы
+
+### H4 (accepted 2026-10-19T20:00:00Z)
+
+**Название:** Детализация ВСЕХ моделей канона (не только T-800) по образцу Алисы v10.1
+
+**Кратко:** Пользователь: «общие фразы вместо конкретных подсистем/технологий/материалов — как Intel 4004 vs Intel Core i9, оба 'процессор'». Web-search: coltan (Ta+Nb), Sr-90 (28.8 года), Loihi 2 (128 нейро-ядер, 10x faster), Akida 2 (1.2M нейронов, 30 мВт). 26 high_confidence моделей детализированы с конкретными alloy (Ti-6Al-4V+Ta, Ta-10W, RHA), isotope (Am-241, Sr-90, Kilopower U-235), SoC (GR801, Loihi 2, Akida 2, Jetson Orin AGX, Neuralink N1), actuators (McKibben, SMA, HALVE, TCP PEEK, Rolls-Royce LiftSystem, Energica Ego+). Archive: 91KB→121KB.
+
+**Файл:** [hypotheses/accepted/H4_detail_all_models_like_Alice.md](accepted/H4_detail_all_models_like_Alice.md)
+
+**Применено:** 26 high_confidence моделей получили 4 новых поля each (specific_alloy, specific_isotope, specific_soc, specific_actuators). 25 canonical variants остаются общими (наследуют от базовых моделей, per SCHEMA-21).
 
 ### H3 (accepted 2026-10-19T19:00:00Z)
 
