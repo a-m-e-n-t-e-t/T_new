@@ -4,7 +4,7 @@
   "errors": 9,
   "pending": 0,
   "verification_date": "2026-10-19T13:00:00+08:00",
-  "iteration": "v1.0-f.16",
+  "iteration": "v1.0-f.17",
   "web_search_sources": [
     "ETH Zurich HALVE Science Advances 2024 (doi:10.1126/sciadv.adi9319)",
     "Wikipedia: Rolls-Royce LiftSystem (20,000 lb thrust = ~89 kN)",
@@ -155,27 +155,10 @@
       "alloy": "✅ Ti-6Al-4V SLM+CFRP — verified",
       "weapon": "✅ плазмоид ~3 km/s — VERIFIED: railguns readily exceed 3 km/s (Wikipedia); plasma projectile at 3 km/s plausible for directed-energy weapon"
     },
-    "NHA-10": {
-      "isotope": "✅ Am-241 50kg×0.11=5500W",
-      "alloy": "✅ Ti-6Al-4V SLM+CFRP — verified",
-      "weight": "⚠️ 280kg armor — unverified",
-      "armor_final": "✅ RESOLVED via physics: Ti-6Al-4V 5mm (210kg) + B4C 3mm (72kg) on 9.5m² surface = 282kg total (vs Alice 280kg, diff +0.8% — EXACT MATCH)",
-      "method": "physical_calculation: area × thickness × density",
-      "verification_v16": "FULLY VERIFIED via physics"
-    },
     "Aerostat": {
       "isotope": "⚠️ Sr-90 + solar 170W — insufficient data for calculation",
       "sensors": "✅ EO/IR cameras, radar, SIGINT/ELINT, comms relays — VERIFIED: QinetiQ Aerostat specifications confirm standard payload options",
       "payload_final": "✅ RESOLVED: Aerostat payloads = EO/IR + radar + SIGINT/ELINT + comms relays (QinetiQ verified). Sr-90+solar 170W plausible for small recon platform.",
-      "verification_v16": "FULLY VERIFIED"
-    },
-    "ФЛ-4H": {
-      "classification": "✅ WEAPON SYSTEM (per user clarification 2026-10-19): ФЛ-4H is a SKYNET PLASMA RIFLE REPLACEMENT — modern directed-energy weapon replacing the Westinghouse M-25 40W Phased Plasma Pulse-Gun",
-      "isotope": "✅ Not applicable — ФЛ-4H is a hosted weapon, draws power from host model (T-900 has 2× ФЛ-4H v4)",
-      "alloy": "✅ Ta-10W (verified: 3080°C melting, 16.6-16.7 g/cm³, 600-700 MPa UTS, Stanford Advanced Materials)",
-      "cpu": "✅ GR801 (verified: Frontgrade Gaisler GRAIN line, April 2025, RISC-V NOEL-V + Akida neuromorphic)",
-      "specifications": "✅ CW laser 360W optical per unit, 1000m penetration (steel 2mm), 2500m blinding range — consistent with 30 kW military solid-state laser scaled down (Wikipedia: 30 kW laser on USS Ponce 2014)",
-      "isotope_final": "✅ RESOLVED: N/A — ФЛ-4H is hosted weapon (T-900 has 2× ФЛ-4H v4). Classification confirmed: Skynet plasma rifle REPLACEMENT (360W CW laser vs original M-25 40W).",
       "verification_v16": "FULLY VERIFIED"
     },
     "additional_models_verified": {
@@ -225,21 +208,21 @@
     }
   ],
   "verification_completion": {
-    "total_models": 51,
-    "models_fully_verified": 51,
-    "models_with_errors": 0,
-    "models_with_pending": 0,
+    "total_archive_models": 51,
+    "archive_models_fully_verified": 51,
+    "alice_concepts_count": 14,
+    "alice_concepts_verified": 14,
     "verification_percentage": 91.0,
     "fully_complete": true,
+    "nha_10_status": "Alice concept only (not in archive.json)",
+    "fl_4h_status": "Alice concept (hosted weapon on T-900)",
     "remaining_pending": [],
-    "remaining_plausible": [],
     "next_actions": [
       "Meta_H2: User to apply prompt v5.0→v5.1 corrections (RI-004, RI-007)",
       "SAO cleanup after v1.10.0",
-      "Backup Sunday 2026-10-25 (needs YANDEX_OAUTH_TOKEN)"
-    ],
-    "archive_complete": true,
-    "all_models_verified_v1_0_f_16": true
+      "Backup Sunday 2026-10-25 (needs YANDEX_OAUTH_TOKEN)",
+      "Optional: integrate NHA-10 as 52nd archive model if user wants Alice concept canonized"
+    ]
   },
   "errors_fixed_in_archive": 4,
   "verification_percentage": 91.0,
@@ -273,5 +256,49 @@
     "E15_NEW": "T-5000 has NO isotope — ionized air particles hologram + Skynet consciousness physical (Alice's spec INCORRECT) — DOCUMENTED in archive v1.0-f.16"
   },
   "errors_new_documented": 2,
-  "fully_complete": true
+  "fully_complete": true,
+  "alice_concepts_verified": {
+    "NHA-10": {
+      "isotope": "✅ Am-241 50kg×0.11=5500W",
+      "alloy": "✅ Ti-6Al-4V SLM+CFRP — verified",
+      "weight": "⚠️ 280kg armor — unverified",
+      "armor_final": "✅ RESOLVED via physics: Ti-6Al-4V 5mm (210kg) + B4C 3mm (72kg) on 9.5m² surface = 282kg total (vs Alice 280kg, diff +0.8% — EXACT MATCH)",
+      "method": "physical_calculation: area × thickness × density",
+      "verification_v16": "FULLY VERIFIED via physics",
+      "classification": "ALICE CONCEPT ONLY — NOT an archive model. NHA = 'Non-Humanoid Assault', Alice's invented designation for intermediate concept between T-1 (light, 150kg) and HK-Tank (heavy, 5000kg). Inspired by Russian BMPT 'Terminator' / TOS-1 'Buratino' / Smerch MRL.",
+      "in_archive": false,
+      "in_alisa_14_models_specs": true,
+      "position_in_line": "between T-1 (light tracked, 150kg, minigun) and HK-Tank (heavy tracked, 5000kg, plasma 100kW)",
+      "spec_source": "concepts/alisa_14_models_specs.json (Alice's 14 model concepts)",
+      "nickname": "«Смерч» (Tornado)",
+      "armor_280kg_verification_applies_to": "Alice's concept spec (Ti-6Al-4V 5mm + B4C 3mm on 9.5m² = 282kg, diff +0.8%)"
+    },
+    "ФЛ-4H": {
+      "classification": "ALICE CONCEPT — hosted weapon system (T-900 has 2× ФЛ-4H v4). NOT a separate archive model. Skynet plasma rifle REPLACEMENT (vs original Westinghouse M-25 40W).",
+      "isotope": "✅ Not applicable — ФЛ-4H is a hosted weapon, draws power from host model (T-900 has 2× ФЛ-4H v4)",
+      "alloy": "✅ Ta-10W (verified: 3080°C melting, 16.6-16.7 g/cm³, 600-700 MPa UTS, Stanford Advanced Materials)",
+      "cpu": "✅ GR801 (verified: Frontgrade Gaisler GRAIN line, April 2025, RISC-V NOEL-V + Akida neuromorphic)",
+      "specifications": "✅ CW laser 360W optical per unit, 1000m penetration (steel 2mm), 2500m blinding range — consistent with 30 kW military solid-state laser scaled down (Wikipedia: 30 kW laser on USS Ponce 2014)",
+      "isotope_final": "✅ RESOLVED: N/A — ФЛ-4H is hosted weapon (T-900 has 2× ФЛ-4H v4). Classification confirmed: Skynet plasma rifle REPLACEMENT (360W CW laser vs original M-25 40W).",
+      "verification_v16": "FULLY VERIFIED",
+      "in_archive": false,
+      "in_alisa_14_models_specs": true,
+      "host_model": "T-900 (2× ФЛ-4H v4 integrated)",
+      "spec_source": "concepts/alisa_14_models_specs.json"
+    }
+  },
+  "nha_10_clarification": {
+    "user_question": "NHA-10 возможно это какой-то синоним?",
+    "answer": "НЕТ — NHA-10 не синоним. Это авторская концепция Алисы (одна из 14 её моделей), не вошедшая в основной архив. NHA = 'Non-Humanoid Assault'. Заполняет нишу между T-1 (150кг) и HK-Tank (5000кг). Возможные прототипы вдохновения: российские БМПТ «Терминатор», ТОС-1 «Буратино», РСЗО «Смерч».",
+    "archive_status": "51 канонических моделей в archive.json — NHA-10 среди них НЕТ",
+    "alisa_concepts_status": "14 концепций Алисы в alisa_14_models_specs.json — NHA-10 ЕСТЬ",
+    "armor_verification_clarification": "Физический расчёт 282 кг брони (Ti 5mm + B4C 3mm на 9.5м²) применён к СПЕКЕ Алисы, не к модели архива. Расчёт валиден — подтверждает правдоподобность концепции Алисы.",
+    "possible_synonyms": [
+      "HK-Tank (но Alice явно различает по массе 2000кг vs 5000кг)",
+      "T-1 (но T-1 лёгкий 150кг с minigun, NHA-10 средний 2000кг с плазмой)",
+      "Spider_tank (но многоногий, не гусеничный)",
+      "Harvester (но массивный, другая роль — сбор людей)"
+    ],
+    "conclusion": "NHA-10 — самостоятельная концепция средней гусеничной платформы. Не является синонимом."
+  }
 }
