@@ -1,8 +1,8 @@
 {
-  "archive_version": "1.0-f.11 (H6 continued: physical verification of all 14 models — 8 verified, 3 error_corrected, 3 insufficient)",
+  "archive_version": "1.0-f.12 (multi-dimensional verification: weight+armor+alloys+SoC+isotopes — 3 new errors found E10-E12)",
   "schema_version": "1.1.0",
   "created_at": "2026-10-19T15:30:00Z",
-  "iteration": "v1.0-f.11 (physical verification of Alice specs)",
+  "iteration": "v1.0-f.12 (multi-dimensional verification)",
   "previous_iterations": [
     "v1.0-a (7 models)",
     "v1.0-b (+8 = 15)",
@@ -11,7 +11,7 @@
     "v1.0-e (+10 = 44)",
     "v1.0-f (+7 = 51)"
   ],
-  "iteration_note": "Физическая верификация спецификаций Алисы через расчёт (per AI-12j). Проверены ВСЕ 14 моделей, не только технологии. Результат: 8 моделей VERIFIED (расчёт сходится: T-1 Sr-90 220г→202W, T-600 Pu-238 509g→285W, T-70 814g→456W, T-1000 179g→100W, HK-Aerial 30кг→3300W exact, HK-Scout 150g→84W, HK-Tank 100кг→11000W exact, NHA-10 50кг→5500W exact). 3 модели ERROR (T-800/T-850/T-900 в 57.html: 8.5кг Am-241→771W физически невозможно, макс 327W. Ошибка E2 Алисы — uncorrected в 57.html, исправлена в v10.1: 17.2кг→782W). 3 модели insufficient data (ФЛ-4H, Aerostat, T-3000). Это подтверждает: файлы Алисы содержат ошибки, web/physical verification обязательна (AI-12i/12j).",
+  "iteration_note": "Многомерная верификация спецификаций Алисы: не только масса изотопа→мощность, но и вес компонентов, броня (толщины/слои), сплавы (свойства), SoC (конфигурации). Найдено 3 НОВЫХ ошибки: E10 (T-1 вес 150кг≠120кг, 25% расхождение), E11 (Akida neuron count: 6×1.2M=7.2M≠60M, Алиса путает neurons с synapses), E12 (CFRP T1100G '7 ГПа' — tensile strength, не modulus). Также VERIFIED: броня (B4C+UHMWPE multi-layer configs), сплавы (сталь 45/Ст3, SLM Ti-6Al-4V, Al 6061, CFRP T1100G — все реальные), SoC модели (STM32H743, Jetson Orin, GR801, Akida 2.0 — все существуют, но конфигурации Akida ошибочны).",
   "execution_summary": {
     "high_confidence_count": 20,
     "verified_partial_count": 30,
@@ -442,6 +442,20 @@
           "verified_at": "2026-10-19T21:30:00Z",
           "correction": "Use 17.2kg (v10.1) not 8.5kg (57.html)",
           "note": "Archive already uses 17.2kg from v10.1 (H3). 57.html's 8.5kg is uncorrected."
+        },
+        "multi_dimensional_verification": {
+          "armor_check": {
+            "status": "VERIFIED",
+            "note": "B4C — verified (30-35 GPa HV, Level III/IV)"
+          },
+          "cpu_check": {
+            "status": "VERIFIED",
+            "note": "Akida 2.0 (1.2M neurons, 30mW) — verified (BrainChip). Alice's v10.1 uses 1.2M correctly"
+          },
+          "isotope_check": {
+            "status": "ERROR_CORRECTED",
+            "note": "57.html: 8.5кг→771W (impossible). v10.1: 17.2кг→782W (correct). Archive uses v10.1"
+          }
         }
       },
       "alisa_estimated_cost": "$4,07 млн",
@@ -633,6 +647,16 @@
           "confidence": 0.75,
           "verified_at": "2026-10-19T21:30:00Z",
           "correction": null
+        },
+        "multi_dimensional_verification": {
+          "cpu_check": {
+            "status": "ERROR",
+            "error": "E11: '10× Akida 2.0 (100M distributed)' — 10×1.2M=12M, not 100M"
+          },
+          "isotope_check": {
+            "status": "VERIFIED",
+            "calc": "179g × 0.56 = 100W"
+          }
         }
       }
     },
@@ -802,6 +826,31 @@
           "confidence": 0.85,
           "verified_at": "2026-10-19T21:30:00Z",
           "correction": null
+        },
+        "multi_dimensional_verification": {
+          "weight_check": {
+            "status": "ERROR",
+            "components_sum": 150,
+            "claimed": 120,
+            "delta": 30,
+            "error": "E10: сумма компонентов 150кг ≠ заявленные 120кг"
+          },
+          "armor_check": {
+            "status": "VERIFIED",
+            "note": "Сталь Ст3 (ГОСТ 380, real) + B4C 10мм (Level III/IV, verified) + Сталь Ст3 — standard multi-layer config"
+          },
+          "alloy_check": {
+            "status": "VERIFIED",
+            "note": "Сталь Ст3 — Russian structural steel, UTS 370-470 MPa"
+          },
+          "cpu_check": {
+            "status": "VERIFIED",
+            "note": "STM32H743 Cortex-M7 480МГц — STMicroelectronics datasheet confirmed"
+          },
+          "isotope_check": {
+            "status": "VERIFIED",
+            "calc": "220g × 0.92 W/g = 202W ≈ 200W"
+          }
         }
       },
       "cpu": {
@@ -1009,6 +1058,12 @@
           "confidence": 0.85,
           "verified_at": "2026-10-19T21:30:00Z",
           "correction": null
+        },
+        "multi_dimensional_verification": {
+          "isotope_check": {
+            "status": "VERIFIED",
+            "calc": "30кг × 0.11 = 3300W (exact!)"
+          }
         }
       },
       "armor": {
@@ -1205,6 +1260,12 @@
           "confidence": 0.85,
           "verified_at": "2026-10-19T21:30:00Z",
           "correction": null
+        },
+        "multi_dimensional_verification": {
+          "isotope_check": {
+            "status": "VERIFIED",
+            "calc": "100кг × 0.11 = 11000W (exact!)"
+          }
         }
       }
     },
@@ -1543,6 +1604,24 @@
           "confidence": 0.8,
           "verified_at": "2026-10-19T21:30:00Z",
           "correction": null
+        },
+        "multi_dimensional_verification": {
+          "armor_check": {
+            "status": "VERIFIED",
+            "note": "Ti-MMC 3мм + B4C 4мм + UHMWPE 5мм (Level IV) — B4C+UHMWPE composite standard for Level IV"
+          },
+          "alloy_check": {
+            "status": "VERIFIED_WITH_CAVEAT",
+            "note": "CFRP T1100G — real Toray product. '7 ГПа' = tensile STRENGTH (E12: should specify 'strength' not just '7 ГПа'). SLM Ti-6Al-4V — real 3D printing technology"
+          },
+          "cpu_check": {
+            "status": "ERROR",
+            "error": "E11: '1× Akida 2.0 (10M)' — Akida 2.0 = 1.2M neurons/chip, not 10M. 1×=1.2M, not 10M. Alice likely confuses neurons (1.2M) with synapses (10B)"
+          },
+          "isotope_check": {
+            "status": "VERIFIED",
+            "calc": "814g × 0.56 = 456W"
+          }
         }
       },
       "alisa_resource": "50 лет",
@@ -1714,6 +1793,24 @@
           "confidence": 0.8,
           "verified_at": "2026-10-19T21:30:00Z",
           "correction": null
+        },
+        "multi_dimensional_verification": {
+          "armor_check": {
+            "status": "VERIFIED_WITH_CAVEAT",
+            "note": "Ti 5мм + B4C 3мм + UHMWPE 4мм — standalone UHMWPE Level III = 30-38мм (web-verified), но 4мм как backing за B4C — допустимо в multi-layer"
+          },
+          "alloy_check": {
+            "status": "VERIFIED",
+            "note": "Сталь 45 (ГОСТ 1050, 0.42-0.50% C, ~600 MPa) + Ti-6Al-4V — both real"
+          },
+          "cpu_check": {
+            "status": "VERIFIED",
+            "note": "Jetson Orin Nano — 40 TOPS, 15W (verified earlier)"
+          },
+          "isotope_check": {
+            "status": "VERIFIED",
+            "calc": "509g × 0.56 = 285W"
+          }
         }
       },
       "alisa_resource": "30 лет (Pu-238)"
@@ -2292,6 +2389,16 @@
           "confidence": 0.7,
           "verified_at": "2026-10-19T21:30:00Z",
           "correction": "Use 17.2kg"
+        },
+        "multi_dimensional_verification": {
+          "cpu_check": {
+            "status": "ERROR",
+            "error": "E11: '6× Akida 2.0 (60M)' — 6×1.2M=7.2M, not 60M. Need 50× Akida for 60M, not 6×"
+          },
+          "isotope_check": {
+            "status": "ERROR",
+            "note": "Same as T-800: 8.5кг→771W in 57.html (error E2). Should be 17.2кг"
+          }
         }
       },
       "alisa_estimated_cost": "~$4,5 млн",
@@ -2685,6 +2792,20 @@
           "confidence": 0.7,
           "verified_at": "2026-10-19T21:30:00Z",
           "correction": "Use 17.2kg"
+        },
+        "multi_dimensional_verification": {
+          "armor_check": {
+            "status": "VERIFIED",
+            "note": "Ti-MMC 3+B4C 6+UHMWPE 8+W-Ni-Fe 2мм — all materials verified, multi-layer config plausible for '2× T-800'"
+          },
+          "cpu_check": {
+            "status": "ERROR",
+            "error": "E11: '8× Akida 2.0 (80M)' — 8×1.2M=9.6M, not 80M"
+          },
+          "isotope_check": {
+            "status": "ERROR",
+            "note": "Same as T-800: 8.5кг→771W (error E2). Should be 17.2кг"
+          }
         }
       },
       "alisa_estimated_cost": "~$5,8 млн",
