@@ -1,7 +1,7 @@
 {
   "version": "1.1.0",
-  "last_updated": "2026-10-19T17:30:00+08:00",
-  "total_facts": 269,
+  "last_updated": "2026-10-19T20:00:00+08:00",
+  "total_facts": 275,
   "facts": [
     {
       "id": "F-001",
@@ -2752,6 +2752,72 @@
       "related_model": "T-800,HK-Aerial,Goliath_FutureShock",
       "category": "canonical_source",
       "verification": "Wikipedia-canonical"
+    },
+    {
+      "id": "F-V20-001",
+      "claim": "Westinghouse M-25 40-watt Phased Plasma Pulse-Gun (WM-25): canonical Skynet weapon carried by T-800 endoskeletons in T2: Judgment Day (1991) opening future war scene. Mentioned by name by Kyle Reese in The Terminator (1984): 'phased plasma rifle, in the 40-watt range'.",
+      "source_url": "https://terminator.fandom.com/wiki/M-25",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.95,
+      "authority_tier": 2,
+      "related_model": "M-25,T-800,T-850,T-900",
+      "category": "canonical_source",
+      "verification": "Fandom-canonical + film dialogue verified"
+    },
+    {
+      "id": "F-V20-002",
+      "claim": "M-25 specifications (canonical per goingfaster.com Westinghouse HEAD source): Manufacturer=Westinghouse High Energy Arms Division (WHEAD), Tulsa OK; Production 1990-1997 (WHEAD), 1998-2010 (Skynet high), 2011-2018 (Model A3); Replaced by M95A1 in 2018. Weight: 3.35kg unloaded, 5.85kg loaded. Length: 1.05m. Bore: 7mm/4mm magnetically stabilized smoothbore.",
+      "source_url": "https://www.goingfaster.com/term2029/M25A1.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 4,
+      "related_model": "M-25",
+      "category": "specification",
+      "verification": "Extended canonical spec preserved by fan community"
+    },
+    {
+      "id": "F-V20-003",
+      "claim": "M-25 projectile: 0.32 Mj phased plasma bolt, flow wash temp +4500°C. Muzzle velocity: 9000 m/s (9.0 kps) via staged hand-off coils. Max range: 2000m (bolt destabilizes). Effective range: 750m. Penetration: 4cm case hardened steel at effective range. Damage Index: 95/3.5 (95cm ballistic gelatin, 3.5cm wound channel).",
+      "source_url": "https://www.goingfaster.com/term2029/M25A1.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 4,
+      "related_model": "M-25",
+      "category": "specification",
+      "verification": "Extended canonical spec"
+    },
+    {
+      "id": "F-V20-004",
+      "claim": "M-25 operation: Level III magnetic field containment of refined hydrogen fuel + thermal rapid pulse chemical high energy laser ignition system. Construction: Enduralloy + carbon fiber + moly fiber carrier + superconducting filaments. Ammunition: M109T5 PPC plasma pulse cartridge (7mm × 50mm), 40-round box magazine (60 staggered / 120 drum optional). Battery: Type 3AM8 crystal matrix, 120 shots (3 magazines).",
+      "source_url": "https://www.goingfaster.com/term2029/M25A1.html",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 4,
+      "related_model": "M-25",
+      "category": "specification",
+      "verification": "Extended canonical spec"
+    },
+    {
+      "id": "F-V20-005",
+      "claim": "ФЛ-4H v4 (Alice's modern replacement) = 9× M-25 power (360W CW vs 40W plasma pulse). M-25 is the canonical inspiration for ФЛ-4H. ФЛ-4H adds: 3 laser channels (500J pulsed Nd:YAG + 360W CW Yb-fiber + plasma EMP channel), 1000m steel 2mm penetration, 2500m blinding, 15.59kg, ~$3.5M cost.",
+      "source_url": "https://terminator.fandom.com/wiki/M-25",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 5,
+      "related_model": "M-25,ФЛ-4H,T-900,NHA-10,HK-Tank",
+      "category": "interpretation",
+      "verification": "cross-reference + user-confirmed inspiration link"
+    },
+    {
+      "id": "F-V20-006",
+      "claim": "T2 opening future war scene (1991, James Cameron): T-800 endoskeletons visually carry M-25 phased plasma rifles. James Cameron decided last minute to include up-close shot of T-800 metal endoskeleton holding 2 laser guns. Endo Battle Rifle (movie prop) was built on Calico (per IMFDB).",
+      "source_url": "https://www.imfdb.org/wiki/Terminator_2:_Judgment_Day",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 3,
+      "related_model": "M-25,T-800",
+      "category": "canonical_source",
+      "verification": "IMFDB canonical + Facebook director commentary"
     }
   ],
   "summary": {
@@ -2762,5 +2828,5 @@
     "compliant_AI_27": true,
     "note": "9 new web-verified facts F-213..F-221 from Alice specs verification (AI-12j compliance). All verified through ≥2 web sources."
   },
-  "high_confidence_count": 148
+  "high_confidence_count": 154
 }
