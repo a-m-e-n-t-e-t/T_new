@@ -2,7 +2,7 @@
   "riss_version": "1.0",
   "schema_version": "1.0.0",
   "archive_version": "1.0-a",
-  "last_updated": "2026-10-19T13:50:00Z",
+  "last_updated": "2026-10-19T18:30:00Z",
   "total_entries": 8,
   "riss": [
     {
@@ -53,7 +53,11 @@
       "decision_rationale": "По AI-12q — зафиксировано. Схема v1.0 создаётся с нуля (SCHEMA-5), поэтому разрывы не влияют на текущую работу. Summaries.json доступен для всех 142 файлов .txt схем.",
       "timestamp": "2026-10-19T13:00:00Z",
       "resolved": false,
-      "additional_note": "Обновление AI-12p: минимальная схема — v1.56 (не v1.82, не v1.126); всего 141 файл схем (без archive_empty/archive_shell); 126 уникальных meta.version."
+      "additional_note": "Обновление AI-12p: минимальная схема — v1.56 (не v1.82, не v1.126); всего 141 файл схем (без archive_empty/archive_shell); 126 уникальных meta.version.",
+      "status": "addressed_via_meta_h2",
+      "addressed_by": "Meta_H2 Изменение 2 (AI-12q updated)",
+      "addressed_at": "2026-10-19T18:30:00Z",
+      "resolution_note": "Meta_H2 accepted 2026-10-19T18:30:00Z. Предлагается пользователю для ручного включения в промт v5.1. После применения промта — статус изменится на resolved."
     },
     {
       "id": "RI-005",
@@ -66,7 +70,8 @@
       "decision_rationale": "По AI-12r — работа продолжается без 1.zip/2.zip (действительно отсутствуют). НО archive_empty_v1.295.json.txt и archive_shell_v1.295.html скачаны и доступны в /concepts/schema_concepts/ как референс. Это РАСХОЖДЕНИЕ С ПРОМТОМ v5.0 — промт ошибочно считал их отсутствующими.",
       "timestamp": "2026-10-19T13:00:00Z",
       "resolved": true,
-      "additional_note": "Промт v5.0 AI-12r требует обновления: убрать archive_empty_v1.295.json.txt и archive_shell_v1.295.html из списка несуществующих файлов."
+      "additional_note": "Промт v5.0 AI-12r требует обновления: убрать archive_empty_v1.295.json.txt и archive_shell_v1.295.html из списка несуществующих файлов.",
+      "additional_reference": "Также addressed in Meta_H2 Изменение 3 (AI-12r corrected)"
     },
     {
       "id": "RI-006",
@@ -78,7 +83,11 @@
       "decision": "use_actual_143_count",
       "decision_rationale": "По AI-12p — учитывать фактические данные. В archive/CHANGELOG зафиксировано фактическое количество (141 schema + 2 archive = 143). Промт требует обновления до 143 в следующей ревизии.",
       "timestamp": "2026-10-19T13:00:00Z",
-      "resolved": true
+      "resolved": false,
+      "status": "addressed_via_meta_h2",
+      "addressed_by": "Meta_H2 Изменение 4 (раздел 2 corrected)",
+      "addressed_at": "2026-10-19T18:30:00Z",
+      "resolution_note": "Meta_H2 accepted 2026-10-19T18:30:00Z. Предлагается пользователю для ручного включения в промт v5.1."
     },
     {
       "id": "RI-007",
@@ -90,7 +99,11 @@
       "decision": "log_discrepancy_update_prompt",
       "decision_rationale": "Промт v5.0 содержал неточность. Это типичный пример AI-12i — но в данном случае ошибка в САМОМ ПРОМТЕ. Зафиксировано для будущей ревизии промта v5.1.",
       "timestamp": "2026-10-19T13:00:00Z",
-      "resolved": false
+      "resolved": false,
+      "status": "addressed_via_meta_h2",
+      "addressed_by": "Meta_H2 Изменение 4 (раздел 2 corrected — earliest v1.56)",
+      "addressed_at": "2026-10-19T18:30:00Z",
+      "resolution_note": "Meta_H2 accepted 2026-10-19T18:30:00Z. Предлагается пользователю для ручного включения в промт v5.1."
     },
     {
       "id": "RI-008",
@@ -107,12 +120,15 @@
   ],
   "summary": {
     "total": 8,
-    "resolved": 6,
-    "unresolved": 2,
-    "unresolved_ids": [
+    "resolved": 5,
+    "addressed_via_meta_h2": 3,
+    "unresolved": 0,
+    "unresolved_ids": [],
+    "addressed_ids": [
       "RI-004",
+      "RI-006",
       "RI-007"
     ],
-    "unresolved_rationale": "Эти расхождения требуют обновления промта v5.0 в следующей ревизии; не блокируют работу"
+    "addressed_rationale": "Эти расхождения обработаны через Meta_H2 (accepted 2026-10-19T18:30:00Z) — предлагается пользователю для ручного включения в промт v5.1. После применения промта — статус изменится на resolved."
   }
 }

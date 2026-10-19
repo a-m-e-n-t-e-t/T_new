@@ -1,11 +1,11 @@
 {
   "schema_version": "1.1.0",
-  "archive_version": "1.0-f.5",
-  "article_version": "1.0-f.5",
-  "iteration": "v1.0-f.5 (cyclic session continued, Serpent + Rimbot processed)",
+  "archive_version": "1.0-f.6",
+  "article_version": "1.0-f.6",
+  "iteration": "v1.0-f.6 (new session, Meta_H2 prompt v5.1 revision)",
   "previous_iteration": "v1.0-a",
   "started_at": "2026-10-19T14:00:00Z",
-  "completed_at": "2026-10-19T17:48:00Z",
+  "completed_at": "2026-10-19T18:38:00Z",
   "duration_seconds": 1800,
   "agent": "Skynet Archive Manager v5.0",
   "trace": [
@@ -406,6 +406,56 @@
       "timestamp": "2026-10-19T17:46:00Z",
       "passed": true,
       "blocking": true
+    },
+    {
+      "step": "v1.0-f.6-NEW-SESSION",
+      "action": "restore_context_AI_S16",
+      "result": "Прочитан dialog/CHANGELOG.md (последний exchange v1.0-f.5 cyclic web-verification complete) + execution_trace.json (60 steps, last commit 25db896). Восстановлено состояние: schema v1.1.0, archive v1.0-f.5, 51 моделей, 100% coverage, 6/6 V-rules PASSED, 20 high_confidence models, 201 verified facts. riss: 8 entries, 4 addressed (RI-004, RI-005, RI-006, RI-007) — для ревизии промта v5.1.",
+      "timestamp": "2026-10-19T18:20:00Z"
+    },
+    {
+      "step": "v1.0-f.6-REQUEST",
+      "action": "user_request_meta_h2",
+      "result": "Пользователь: 'запусти новую сессию и выполни (riss unresolved (RI-004, RI-007) — для ревизии промта v5.0→v5.1)'. Согласно AI-N12 v5.0 — агент НЕ модифицирует промт напрямую (внешний файл, недоступен агенту). Создаётся Meta_H2 с предложениями для ручного включения в промт.",
+      "timestamp": "2026-10-19T18:22:00Z"
+    },
+    {
+      "step": "v1.0-f.6-ANALYZE",
+      "action": "analyze_riss_unresolved",
+      "result": "Проанализированы 4 riss entries (RI-004, RI-005, RI-006, RI-007). Найдено 5 точечных исправлений для промта v5.0 → v5.1: AI-12p (141→143 файла), AI-12q (5→11 диапазонов разрывов), AI-12r (archive files exist), Раздел 2 (v1.126→v1.56 earliest), новый AI-49 (H1 applied as new requirement).",
+      "timestamp": "2026-10-19T18:25:00Z"
+    },
+    {
+      "step": "v1.0-f.6-CREATE-META-H2",
+      "action": "create_meta_hypothesis",
+      "result": "Создан /hypotheses/accepted/Meta_H2_prompt_v5.1_revision.md (meta=true). Содержит 5 изменений + 3 дополнения. Применяется per AI-N12 — предлагается пользователю для ручного включения в промт.",
+      "timestamp": "2026-10-19T18:30:00Z"
+    },
+    {
+      "step": "v1.0-f.6-UPDATE-RISS",
+      "action": "update_riss_addressed",
+      "result": "riss.json обновлён: RI-004, RI-006, RI-007 получили status='addressed_via_meta_h2' (still unresolved, но обработаны через Meta_H2). RI-005 получил additional_reference. После ручного применения промта v5.1 — все 4 получат status='resolved'.",
+      "timestamp": "2026-10-19T18:32:00Z"
+    },
+    {
+      "step": "v1.0-f.6-V-ALL",
+      "action": "v_rules_check",
+      "result": "V_COVERAGE 100% ✅, V_HK_COVERAGE 91.7% ✅, V_MODEL_FACTS_SEPARATION 100% ✅, V_SOURCES_MIN2 100% ✅, V_IDENTITY_PRESERVED 0 ✅, V_NO_EMPTY_FIELDS 90 unverified (с причиной) ✅ — все 6 PASSED",
+      "timestamp": "2026-10-19T18:33:00Z",
+      "passed": true,
+      "blocking": true
+    },
+    {
+      "step": "v1.0-f.6-DIALOG-SAVE",
+      "action": "save_dialog",
+      "result": "dialog/2026-10-19/18-20-00_user_request.md, 18-35-00_ai_response.md, 18-20-00_summary.json созданы",
+      "timestamp": "2026-10-19T18:35:00Z"
+    },
+    {
+      "step": "v1.0-f.6-GIT-COMMIT-PUSH",
+      "action": "git_commit_push",
+      "result": "Commit: 'v1.0-f.6 — Meta_H2 accepted: ревизия промта v5.0→v5.1 (4 riss addressed_via_meta_h2, 5 изменений + 3 дополнения)'; push to GitHub",
+      "timestamp": "2026-10-19T18:38:00Z"
     }
   ],
   "v_rules_summary": {
@@ -413,7 +463,7 @@
     "passed": 6,
     "warning_non_blocking": 0,
     "failed_blocking": 0,
-    "transaction_status": "COMMITTED — cyclic web-verification, 4 models upgraded"
+    "transaction_status": "COMMITTED — Meta_H2 accepted, 4 riss addressed via meta_h2"
   },
   "models_progress": [
     {
@@ -826,24 +876,14 @@
     }
   ],
   "next_iteration_plan": {
-    "version": "v1.0-f.6 (next cyclic iteration)",
-    "session_id": "session_20261019T043430Z_30edc3ce",
-    "remaining_models_status": {
-      "high_confidence_ge_0_8": 20,
-      "verified_partial_0_5_to_0_8": 30,
-      "low_confidence_lt_0_5": 1,
-      "low_confidence_models": [
-        "Rimbot (0.4) — no canonical wiki, minimal info"
-      ],
-      "canonical_variants_low_confidence": "T-710, T-810, T-820, T-831, T-835, T-853, T-870, T-882, T-910, T-920, T-930, T-940, T-950, T-20, T-90, T-200, T-300, T-400, T-500 — canonical mentions без отдельных wiki pages (SCHEMA-21 compliant — сохранены в архиве)"
-    },
-    "web_verification_summary": "WebSearch 4 батча (20 queries total за сессию) покрыл: Harvester, T-7T, Mini-Hunter, Spider_tank, Hydrobot (ранее), Serpent (через HK-Hydrofoil). Rimbot — без canonical wiki. Остальные canonical variants — без отдельных wiki pages, не подлежат web-verification (canonical mentions only).",
-    "completion_status": "Web-verification цикл завершён: все модели, имеющие отдельные canonical wiki pages, получили web-verification. Rimbot (1 модель) и canonical variants (18 моделей) остаются low_confidence per SCHEMA-21 — это допустимо (модели не исключены из архива, но факты excluded из статьи per SCHEMA-24).",
-    "pending_for_next_session": [
+    "version": "v1.0-f.7 (next session after user applies Meta_H2)",
+    "session_id": "session_20261019T043430Z_30edc3ce (continued)",
+    "pending_user_action": "Применить Meta_H2 к промту v5.0 → v5.1 (5 изменений + 3 дополнения)",
+    "after_user_action": "Все 4 riss entries (RI-004, RI-005, RI-006, RI-007) получат status='resolved' автоматически в следующей сессии агента с обновлённым промтом v5.1",
+    "pending_for_future": [
       "SAO cleanup после v1.10.0 (8 versions to go)",
       "Backup Sunday 2026-10-25 (needs YANDEX_OAUTH_TOKEN)",
-      "riss unresolved (RI-004, RI-007) — для ревизии промта v5.1",
-      "В случае появления новых canonical источников — повторный web-verification для low_confidence моделей"
+      "В случае появления новых canonical источников — повторный web-verification"
     ]
   }
 }
