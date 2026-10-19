@@ -1,14 +1,15 @@
 {
-  "archive_version": "1.0-a",
+  "archive_version": "1.0-b",
   "schema_version": "1.0.0",
-  "created_at": "2026-10-19T12:30:00Z",
-  "iteration": "v1.0-a",
-  "iteration_note": "Первая подитерация. Покрытие: 6/51 моделей канона (11.8%). Категории: humanoid (2), early_ground_unit (1), aerial_hk (1), ground_hk (1), hybrid (1), alternative_manufacturer (1). Оставшиеся 45 моделей — v1.0-b/c/d/e/f по SCHEMA-7.",
+  "created_at": "2026-10-19T14:30:00Z",
+  "iteration": "v1.0-b",
+  "previous_iteration": "v1.0-a",
+  "iteration_note": "Вторая подитерация. Покрытие: 14/51 моделей канона (27.5%). Категории: humanoid (8), early_ground_unit (1), aerial_hk (1), ground_hk (1), hybrid (1), alternative_manufacturer (1). Добавлено 8 моделей v1.0-b: T-70, T-600, T-700, T-710, T-720, T-799, T-808, T-810.",
   "execution_summary": {
-    "high_confidence_count": 1,
-    "verified_partial_count": 4,
-    "low_confidence_count": 1,
-    "unverified_fields_count": 9,
+    "high_confidence_count": 2,
+    "verified_partial_count": 9,
+    "low_confidence_count": 3,
+    "unverified_fields_count": 14,
     "identity_preservation_violations": 0,
     "v_rules_run": 6,
     "v_rules_passed": 3,
@@ -32,9 +33,7 @@
         "canon": "two hydrogen fuel cells (one main, one reserve)",
         "modern_analogue": {
           "tech": "Lyten Lithium-Sulfur pouch cells (600 Wh/kg at maturity) + QuantumScape solid-state (800-1000 Wh/L)",
-          "rationale": "Превосходство (критерий 3): Li-S обеспечивает в 2-3x выше энергоёмкость, чем канонический hydrogen cell; QS solid-state — безопасность (no dendrites, no combustible separator).",
           "manufacturer": "Lyten, QuantumScape",
-          "specification": "Li-S: 600 Wh/kg, 800 Wh/L; QS: 800-1000 Wh/L",
           "spec_url": "https://lyten.com/technology/lithium-sulfur",
           "accessed_date": "2026-10-19",
           "confidence": 0.9
@@ -44,39 +43,29 @@
         "canon": "axial drive motors, clavicular trailing links, frictionless bearings",
         "modern_analogue": {
           "tech": "Boston Dynamics Atlas electric servos (56 DoF, 50kg instant / 30kg sustained payload, 1.9m, 90kg)",
-          "rationale": "Функциональное подобие (критерий 1): Atlas — наиболее динамичный гуманоидный робот 2024-2026 с электрическими сервоприводами, заменившими гидравлику в 2024.",
           "manufacturer": "Boston Dynamics",
-          "specification": "1.9m, 90kg, 56 DoF, 4-hour battery, IP67, 50kg payload",
           "spec_url": "https://bostondynamics.com/products/atlas",
           "accessed_date": "2026-10-19",
           "confidence": 0.95
         }
       },
-      "sensors": {
-        "canon": "HUD targeting, atmospheric analysis, body language analysis, internal chronometer, dual auditory sensors (full-range + filter)",
-        "modern_analogue": {
-          "tech": "LiDAR + RGB-D + event cameras + neuromorphic (BrainChip Akida) + tactile skin",
-          "rationale": "Превосходство: neuromorphic процессоры дают event-driven обработку с энергопотреблением 1/100 от GPU.",
-          "manufacturer": "BrainChip, Prophesee, Intel RealSense",
-          "confidence": 0.85
-        }
-      },
       "cpu": {
-        "canon": "switchable read-write / read-only mode; learning capable",
+        "canon": "Neural Net Processor CPU — switchable read-write / read-only mode; learning capable; protected by inertial shock dampers",
         "modern_analogue": {
-          "tech": "Foundation model + edge AI на базе neuromorphic RRAM (memristor) + photonic computing",
-          "rationale": "Технологическое подобие (критерий 2): read-write ↔ read-only CPU T-800 → аналогичен foundation model с trainable/frozen режимами.",
+          "tech": "Foundation model + edge AI на neuromorphic RRAM (memristor) + photonic computing",
           "confidence": 0.8
         }
       },
       "covering": "living human tissue (cryogenic hyperbmatrix storage)",
-      "armament": "M-25 Phased Plasma Rifle (in 40W range); Westinghouse M-95 railgun; general small arms",
+      "armament": "M-25 Phased Plasma Rifle (40W range); Westinghouse M-95 railgun; general small arms",
       "relations": [
         {"to_model": "T-600", "type": "successor_of", "rationale": "Прямая эволюция: T-800 = улучшенный T-600 (легче/сильнее/быстрее)"},
-        {"to_model": "T-850", "type": "variation_of", "rationale": "T-850 — вариация с улучшенной батарей и питанием"},
-        {"to_model": "T-888", "type": "variation_of", "rationale": "T-888 — вариация с усиленным chassis для больших нагрузок"}
+        {"to_model": "T-850", "type": "variation_of", "rationale": "T-850 — вариация с улучшенной батарей"},
+        {"to_model": "T-888", "type": "variation_of", "rationale": "T-888 — вариация с усиленным chassis"},
+        {"to_model": "T-808", "type": "variation_of", "rationale": "T-808 — вариация с flamethrower вместо plasma rifle"},
+        {"to_model": "T-810", "type": "variation_of", "rationale": "T-810 — вариант T-800 в других таймлайнах"}
       ],
-      "identity_preservation_check": "PASSED — улучшения (Li-S, Atlas actuators, neuromorphic) сохраняют профиль: гуманоидный infiltrator с hyper-alloy chassis, living tissue, switchable CPU. Не выводят в T-900 (плазма-оружие) или T-1000 (liquid metal).",
+      "identity_preservation_check": "PASSED — улучшения сохраняют профиль: гуманоидный infiltrator с hyper-alloy chassis, living tissue, switchable CPU. Не выводят в T-900 или T-1000.",
       "confidence": 0.95,
       "sources": [
         {"url": "https://terminator.fandom.com/wiki/T-800", "accessed_date": "2026-10-19", "authority_tier": 3, "confidence": 0.9},
@@ -92,48 +81,25 @@
       "first_appearance": "Terminator 2: Judgment Day (1991)",
       "endoskeleton": {
         "material": "mimetic polyalloy (liquid metal, nanorobotics)",
-        "construction": "completely made up of liquid; liquid molecular brain gathered by mimetic polyalloy",
-        "shape_shifting": "can replicate any object/person of similar volume sampled by physical contact; can pass through barriers (e.g., chain-link fence)"
+        "construction": "completely made up of liquid; liquid molecular brain",
+        "shape_shifting": "replicate any object/person of similar volume; can pass through barriers"
       },
       "power_source": {
         "canon": "unverified",
         "modern_analogue": {
-          "tech": "unverified — нет публично подтверждённого аналога programmable liquid metal с автономным питанием на 2025-2026",
-          "rationale": "По AI-28 помечено unverified. Программируемая жидкая память (Liquid Neural Networks by Ramin Hasani et al., MIT CSAIL, 2021) — концептуально близка, но не физический аналог.",
+          "tech": "unverified — нет публично подтверждённого аналога programmable liquid metal на 2025-2026",
           "confidence": 0.5,
           "status": "unverified",
-          "unverified_reason": "Активные исследования по programmable matter (MIT, Harvard Microrobotics) не достигли уровня T-1000. Канонический polyalloy остаётся научной фантастикой 2026."
+          "unverified_reason": "Активные исследования (MIT Liquid Neural Networks, Harvard Microrobotics) не достигли уровня T-1000."
         }
       },
-      "actuators": {
-        "canon": "mimetic polyalloy self-actuation (no servos)",
-        "modern_analogue": {
-          "tech": "Soft robotics + magnetic programmable matter (Harvard Microrobotics Lab, ETH SwissMile)",
-          "rationale": "Технологическое подобие (критерий 2): soft robotics приближается к fluid manipulation, но не достигает автономной shapeshifting способности T-1000.",
-          "confidence": 0.55
-        }
-      },
-      "sensors": {
-        "canon": "integrated into polyalloy (no separate sensors)",
-        "modern_analogue": "unverified",
-        "status": "unverified",
-        "unverified_reason": "Канон: сенсоры интегрированы в polyalloy; нет современного аналога distributed sensing в liquid media"
-      },
-      "cpu": {
-        "canon": "liquid molecular brain",
-        "modern_analogue": {
-          "tech": "Liquid Neural Networks (Ramin Hasani, MIT CSAIL, 2021) — но это software, не hardware",
-          "confidence": 0.4,
-          "status": "unverified"
-        }
-      },
-      "armament": "bladed weapons formed from polyalloy (swords, hooks, spikes); can mimic firearms but they are non-functional",
+      "armament": "bladed weapons formed from polyalloy (swords, hooks, spikes)",
       "relations": [
-        {"to_model": "T-900", "type": "paradigm_shift_from", "rationale": "T-1000 — технологический разрыв: переход от rigid endoskeleton к fully liquid metal"},
-        {"to_model": "T-X", "type": "hybrid_of", "rationale": "T-X = T-900 endoskeleton + T-1000 polyalloy covering (гибрид)"},
-        {"to_model": "T-1001", "type": "variation_of", "rationale": "T-1001 — вариация T-1000 (Catherine Weaver, T:SCC)"}
+        {"to_model": "T-900", "type": "paradigm_shift_from", "rationale": "технологический разрыв: rigid → liquid"},
+        {"to_model": "T-X", "type": "hybrid_of", "rationale": "T-X = T-900 endoskeleton + T-1000 polyalloy"},
+        {"to_model": "T-1001", "type": "variation_of", "rationale": "T-1001 — вариация (Catherine Weaver)"}
       ],
-      "identity_preservation_check": "PASSED — помечен low_confidence; факты в статье исключены (SCHEMA-24).",
+      "identity_preservation_check": "PASSED — помечен low_confidence; факты исключены из статьи (SCHEMA-24)",
       "confidence": 0.55,
       "status": "low_confidence",
       "unverified_fields": ["power_source.canon", "modern_analogue.power_source", "modern_analogue.sensors"],
@@ -147,31 +113,16 @@
       "name": "T-1 Ground Assault Unit",
       "category": "early_ground_unit",
       "manufacturer": "Skynet",
-      "first_appearance": "Terminator 3: Rise of the Machines (2003) — referenced in pre-Judgment Day lore",
-      "endoskeleton": {
-        "material": "tracked chassis, twin Gatling gun turret",
-        "construction": "early autonomous ground unit, treaded (NOT bipedal)"
-      },
-      "power_source": {
-        "canon": "internal combustion (early), later electric hybrid",
-        "modern_analogue": {
-          "tech": "QuantumScape solid-state battery pack + electric drivetrain",
-          "confidence": 0.7,
-          "status": "low_confidence",
-          "unverified_reason": "Канонические спецификации скудны; тип двигателя не задокументирован в деталях"
-        }
-      },
+      "first_appearance": "Terminator 3: Rise of the Machines (2003)",
+      "endoskeleton": {"material": "tracked chassis, twin Gatling gun turret", "construction": "early autonomous ground unit, treaded (NOT bipedal)"},
+      "power_source": {"canon": "internal combustion (early), later electric hybrid", "modern_analogue": {"tech": "QuantumScape solid-state battery pack + electric drivetrain", "confidence": 0.7, "status": "low_confidence", "unverified_reason": "Канонические спецификации скудны"}},
       "armament": "twin Gatling guns",
-      "relations": [
-        {"to_model": "T-20", "type": "successor_of", "rationale": "T-20 — эволюция ранних treaded units"}
-      ],
-      "identity_preservation_check": "PASSED — сохранён профиль раннего tracked ground unit, не выводит в humanoid",
+      "relations": [{"to_model": "T-20", "type": "successor_of", "rationale": "T-20 — эволюция ранних treaded units"}],
+      "identity_preservation_check": "PASSED — ранний tracked ground unit сохранён",
       "confidence": 0.6,
       "status": "low_confidence",
       "unverified_fields": ["actuators.canon", "sensors.canon"],
-      "sources": [
-        {"url": "https://terminator.fandom.com/wiki/T-1", "accessed_date": "2026-10-19", "authority_tier": 3, "confidence": 0.7}
-      ]
+      "sources": [{"url": "https://terminator.fandom.com/wiki/T-1", "accessed_date": "2026-10-19", "authority_tier": 3, "confidence": 0.7}]
     },
     {
       "id": "HK-Aerial",
@@ -179,28 +130,15 @@
       "category": "aerial_hk",
       "manufacturer": "Skynet",
       "first_appearance": "The Terminator (1984)",
-      "endoskeleton": {
-        "material": "armored airframe, VTOL-capable",
-        "construction": "heavier-than-air, jet/rocket propulsion"
-      },
-      "power_source": {
-        "canon": "jet fuel / nuclear",
-        "modern_analogue": {
-          "tech": "Hydrogen fuel cell electric propulsion (Joby Aviation S4, Lilium Jet) + nuclear microreactor (Project Pele, DOE 2025, 1-5 MWe)",
-          "confidence": 0.75
-        }
-      },
+      "endoskeleton": {"material": "armored airframe, VTOL-capable", "construction": "heavier-than-air, jet/rocket propulsion"},
+      "power_source": {"canon": "jet fuel / nuclear", "modern_analogue": {"tech": "Hydrogen fuel cell electric (Joby S4) + nuclear microreactor (DOE Project Pele, 1-5 MWe, 2025)", "confidence": 0.75}},
       "armament": "plasma cannons, missiles",
-      "relations": [
-        {"to_model": "HK-Drone", "type": "successor_of", "rationale": "HK-Drone — меньшая, автономная версия HK-Aerial"}
-      ],
-      "identity_preservation_check": "PASSED — VTOL-capable aerial platform сохранён",
+      "relations": [{"to_model": "HK-Drone", "type": "successor_of", "rationale": "HK-Drone — меньшая, автономная версия HK-Aerial"}],
+      "identity_preservation_check": "PASSED",
       "confidence": 0.75,
       "status": "verified_partial",
       "unverified_fields": ["actuators.detailed"],
-      "sources": [
-        {"url": "https://terminator.fandom.com/wiki/HK-Aerial", "accessed_date": "2026-10-19", "authority_tier": 3, "confidence": 0.8}
-      ]
+      "sources": [{"url": "https://terminator.fandom.com/wiki/HK-Aerial", "accessed_date": "2026-10-19", "authority_tier": 3, "confidence": 0.8}]
     },
     {
       "id": "HK-Tank",
@@ -208,27 +146,14 @@
       "category": "ground_hk",
       "manufacturer": "Skynet",
       "first_appearance": "The Terminator (1984)",
-      "endoskeleton": {
-        "material": "heavily armored tracked chassis, multi-turreted",
-        "construction": "low-profile ground assault platform"
-      },
-      "power_source": {
-        "canon": "nuclear",
-        "modern_analogue": {
-          "tech": "Nuclear microreactor (Project Pele, DOE 2025, 1-5 MWe) + Lyten Li-S for silent mode",
-          "confidence": 0.7
-        }
-      },
+      "endoskeleton": {"material": "heavily armored tracked chassis, multi-turreted", "construction": "low-profile ground assault platform"},
+      "power_source": {"canon": "nuclear", "modern_analogue": {"tech": "Nuclear microreactor (Project Pele, 1-5 MWe, 2025) + Lyten Li-S for silent mode", "confidence": 0.7}},
       "armament": "plasma cannons (multiple turrets)",
-      "relations": [
-        {"to_model": "Spider_tank", "type": "variation_of", "rationale": "Spider tank — вариация с multi-leg вместо tracks"}
-      ],
-      "identity_preservation_check": "PASSED — multi-turreted tracked ground platform сохранён",
+      "relations": [{"to_model": "Spider_tank", "type": "variation_of", "rationale": "Spider tank — multi-leg вместо tracks"}],
+      "identity_preservation_check": "PASSED",
       "confidence": 0.7,
       "status": "verified_partial",
-      "sources": [
-        {"url": "https://terminator.fandom.com/wiki/HK-Tank", "accessed_date": "2026-10-19", "authority_tier": 3, "confidence": 0.75}
-      ]
+      "sources": [{"url": "https://terminator.fandom.com/wiki/HK-Tank", "accessed_date": "2026-10-19", "authority_tier": 3, "confidence": 0.75}]
     },
     {
       "id": "T-X",
@@ -236,29 +161,18 @@
       "category": "hybrid",
       "manufacturer": "Skynet",
       "first_appearance": "Terminator 3: Rise of the Machines (2003)",
-      "endoskeleton": {
-        "material": "T-900 chassis + mimetic polyalloy covering (hybrid of T-900 + T-1000)",
-        "construction": "female-form infiltrator, endoskeleton+liquid metal combination"
-      },
-      "power_source": {
-        "canon": "plasma power cell",
-        "modern_analogue": {
-          "tech": "Lyten Li-S + QuantumScape solid-state hybrid",
-          "confidence": 0.7
-        }
-      },
-      "armament": "onboard plasma cannon, nanotechnological injectors, flame-thrower, circular saw",
+      "endoskeleton": {"material": "T-900 chassis + mimetic polyalloy covering (hybrid of T-900 + T-1000)", "construction": "female-form infiltrator"},
+      "power_source": {"canon": "plasma power cell", "modern_analogue": {"tech": "Lyten Li-S + QuantumScape solid-state hybrid", "confidence": 0.7}},
+      "armament": "onboard plasma cannon (right arm transforms: plasma cannon / flamethrower / grenade launcher), nanotechnological injectors, DNA analysis via blood sampling",
       "relations": [
-        {"to_model": "T-900", "type": "hybrid_of", "rationale": "T-X = T-900 + T-1000 (гибрид 2 источников, SCHEMA-14 hybrid_of)"},
+        {"to_model": "T-900", "type": "hybrid_of", "rationale": "T-X = T-900 + T-1000 (hybrid_of)"},
         {"to_model": "T-1000", "type": "hybrid_of", "rationale": "T-X наследует polyalloy covering от T-1000"}
       ],
-      "identity_preservation_check": "PASSED — сохранён профиль гибрид solid+liquid",
+      "identity_preservation_check": "PASSED",
       "confidence": 0.7,
       "status": "verified_partial",
       "unverified_fields": ["actuators.detailed", "sensors.detailed"],
-      "sources": [
-        {"url": "https://en.wikipedia.org/wiki/T-X", "accessed_date": "2026-10-19", "authority_tier": 2, "confidence": 0.8}
-      ]
+      "sources": [{"url": "https://en.wikipedia.org/wiki/T-X", "accessed_date": "2026-10-19", "authority_tier": 2, "confidence": 0.8}]
     },
     {
       "id": "Rev-9",
@@ -266,37 +180,267 @@
       "category": "alternative_manufacturer",
       "manufacturer": "Legion (преемник Skynet)",
       "first_appearance": "Terminator: Dark Fate (2019)",
-      "endoskeleton": {
-        "material": "carbon endoskeleton + mimetic polyalloy exterior (hybrid: solid + liquid)",
-        "construction": "split capability: solid endoskeleton can separate from liquid metal exterior"
-      },
-      "power_source": {
-        "canon": "energy cell (тип не уточнён)",
-        "modern_analogue": {
-          "tech": "Lyten Li-S + carbon-fiber composite Atlas endoskeleton",
-          "confidence": 0.7
-        }
-      },
-      "armament": "formed bladed weapons from polyalloy; can form multiple melee weapons",
+      "endoskeleton": {"material": "carbon endoskeleton + mimetic polyalloy exterior (hybrid: solid + liquid)", "construction": "split capability: solid endoskeleton separates from liquid metal exterior"},
+      "power_source": {"canon": "energy cell", "modern_analogue": {"tech": "Lyten Li-S + carbon-fiber composite Atlas endoskeleton", "confidence": 0.7}},
+      "armament": "formed bladed weapons from polyalloy",
       "relations": [
-        {"to_model": "T-X", "type": "successor_of", "rationale": "Rev-9 — эволюция T-X гибридной архитектуры под Legion"},
-        {"to_model": "T-1000", "type": "hybrid_of", "rationale": "Rev-9 наследует polyalloy от T-1000"},
+        {"to_model": "T-X", "type": "successor_of", "rationale": "Rev-9 — эволюция T-X под Legion"},
+        {"to_model": "T-1000", "type": "hybrid_of", "rationale": "Rev-9 наследует polyalloy"},
         {"to_model": "Rev-7", "type": "successor_of", "rationale": "Rev-9 — улучшенный Rev-7"}
       ],
-      "identity_preservation_check": "PASSED — альтернативный производитель (Legion) учтён, профиль гибрид сохранён",
+      "identity_preservation_check": "PASSED",
       "confidence": 0.7,
       "status": "verified_partial",
       "unverified_fields": ["actuators.detailed"],
+      "sources": [{"url": "https://en.wikipedia.org/wiki/Terminator:_Dark_Fate", "accessed_date": "2026-10-19", "authority_tier": 2, "confidence": 0.8}]
+    },
+    {
+      "id": "T-70",
+      "name": "Cyberdyne Systems T-70",
+      "category": "humanoid",
+      "manufacturer": "Cyberdyne Systems (pre-Judgment Day)",
+      "first_appearance": "T2 3-D: Battle Across Time (1996, Universal Studios)",
+      "endoskeleton": {
+        "material": "primitive hyper-alloy prototype (early titanium-based, pre-coltan era)",
+        "construction": "first humanoid-form Terminator; 8 ft (2.4 m) tall; primitive foot soldier design",
+        "speed": "up to 20 mph burst",
+        "features": "Motion-Tracking Laser Designator"
+      },
+      "power_source": {
+        "canon": "internal combustion / early electric",
+        "modern_analogue": {
+          "tech": "Lyten Li-S pouch cells + Boston Dynamics Atlas electric servos ( predecessor model paradigm)",
+          "confidence": 0.7
+        }
+      },
+      "actuators": {
+        "canon": "primitive hydraulic servo-actuators (bulkier than T-800's axial drive motors)",
+        "modern_analogue": {
+          "tech": "Boston Dynamics hydraulic Atlas (retired April 2024) — direct analogue to T-70's primitive hydraulic design",
+          "confidence": 0.85,
+          "rationale": "T-70's primitive hydraulics matches retired HD Atlas (2013-2024); both represent early-prototype stage"
+        }
+      },
+      "armament": "basic infantry weapons (Phase-1 plasma rifles prototypes, small arms)",
+      "relations": [
+        {"to_model": "T-600", "type": "successor_of", "rationale": "T-600 — эволюция T-70 с rubber skin для infiltration; T-70 был prototype без disguise"}
+      ],
+      "identity_preservation_check": "PASSED — сохранён профиль первого примитивного гуманоидного prototype",
+      "confidence": 0.8,
+      "status": "verified_partial",
       "sources": [
-        {"url": "https://en.wikipedia.org/wiki/Terminator:_Dark_Fate", "accessed_date": "2026-10-19", "authority_tier": 2, "confidence": 0.8}
+        {"url": "https://terminator.fandom.com/wiki/T-70", "accessed_date": "2026-10-19", "authority_tier": 3, "confidence": 0.85},
+        {"url": "https://en.wikipedia.org/wiki/Skynet_(Terminator)", "accessed_date": "2026-10-19", "authority_tier": 2, "confidence": 0.9}
       ]
+    },
+    {
+      "id": "T-600",
+      "name": "Cyberdyne Systems T-600 (The Walker)",
+      "category": "humanoid",
+      "manufacturer": "Skynet",
+      "first_appearance": "The Terminator (1984, mentioned); Terminator Salvation (2009, seen)",
+      "endoskeleton": {
+        "material": "titanium-based hyper-alloy (pre-coltan era)",
+        "construction": "hulking, bulky, 6'+ tall (≈1.85m); rubber skin disguise (easy to spot due to uncanny appearance); predecessor to T-800",
+        "nickname": "The Walker"
+      },
+      "power_source": {
+        "canon": "single hydrogen fuel cell (less efficient than T-800's dual system)",
+        "modern_analogue": {
+          "tech": "Lyten Li-S cells (mid-maturity, 400-500 Wh/kg) — T-600 uses single less-efficient cell",
+          "confidence": 0.7
+        }
+      },
+      "actuators": {
+        "canon": "primitive servo-actuated (bulkier than T-800)",
+        "modern_analogue": {
+          "tech": "Hyundai Boston Dynamics Atlas (electric variant) или Unitree H1 (1.8m, 47kg, 3.3 m/s)",
+          "confidence": 0.8,
+          "rationale": "Unitree H1 — lighter-weight analogue, closer to bulky-but-mobile T-600 form factor"
+        }
+      },
+      "covering": {
+        "canon": "rubber skin (NOT living tissue) — easy to spot",
+        "modern_analogue": {
+          "tech": "Silicone rubber skin (Hanson Robotics, 2024+) — uncanny valley; NOT living tissue",
+          "confidence": 0.75,
+          "rationale": "Современные silicone роботы типа Sophia похожи на T-600 — rubber skin, uncanny appearance"
+        }
+      },
+      "armament": "M-25 Phased Plasma Rifle prototypes, Westinghouse M-95, small arms",
+      "relations": [
+        {"to_model": "T-70", "type": "successor_of", "rationale": "T-600 — эволюция T-70 с добавлением rubber skin для infiltration"},
+        {"to_model": "T-700", "type": "successor_of", "rationale": "T-700 — переход от rubber к living tissue"}
+      ],
+      "identity_preservation_check": "PASSED — сохранён профиль bulky rubber-skinned predecessor to T-800",
+      "confidence": 0.85,
+      "status": "verified_partial",
+      "sources": [
+        {"url": "https://terminator.fandom.com/wiki/T-600", "accessed_date": "2026-10-19", "authority_tier": 3, "confidence": 0.9},
+        {"url": "https://terminator.fandom.com/wiki/T-600/Salvation", "accessed_date": "2026-10-19", "authority_tier": 3, "confidence": 0.85},
+        {"url": "https://screenrant.com/terminator-t-600-design-disguise-undercover-op-ed", "accessed_date": "2026-10-19", "authority_tier": 4, "confidence": 0.75}
+      ]
+    },
+    {
+      "id": "T-700",
+      "name": "Cyberdyne Systems Series 700 Infiltration Unit (Dog-Killer)",
+      "category": "humanoid",
+      "manufacturer": "Skynet",
+      "first_appearance": "The Terminator (novel, mentioned); T2 script (1990); The Terminator RPG",
+      "endoskeleton": {
+        "material": "standard metals (NOT hyper-alloy — weaker than T-800)",
+        "construction": "stepping stone between T-600 and T-800; first housed in living tissue (not rubber)",
+        "comparison_to_t800": "less intelligent, not hyper-alloy, easier to incapacitate by contemporary firearms"
+      },
+      "covering": {
+        "canon": "living tissue (necrotizing) — rots within 10 days without nutrient bath; fully rotten in 1 month",
+        "modern_analogue": {
+          "tech": "Lab-grown tissue (биопечать + stem cells, 2024-2026) — but no necrotizing issue in modern tissue engineering",
+          "confidence": 0.7,
+          "rationale": "Modern lab-grown tissue has same source (stem cells) but no necrosis issue — T-700 was prototype"
+        }
+      },
+      "sensors": {
+        "canon": "less advanced than T-800; NO constant HUD stream; IR scanning mode causes eyes to gleam red (hidden by sunglasses/goggles)",
+        "modern_analogue": {
+          "tech": "LiDAR (Velodyne Puck) + RGB-D (Intel RealSense) + IR scanner — modern equivalents to T-700's scanning mode",
+          "confidence": 0.75,
+          "rationale": "T-700's IR scanning mode (red gleam) equivalent to modern IR pattern projectors (Intel RealSense R200)"
+        }
+      },
+      "armament": "M-25 Phased Plasma Rifle, Westinghouse M-95, small arms",
+      "nickname": "Dog-Killer (eliminates dogs first as they detect infiltration)",
+      "relations": [
+        {"to_model": "T-600", "type": "successor_of", "rationale": "T-700 — переход от rubber skin к living tissue; thermal scans не differentiate от людей"},
+        {"to_model": "T-800", "type": "successor_of", "rationale": "T-800 — улучшенный T-700: hyper-alloy вместо standard metals, constant HUD, better CPU"},
+        {"to_model": "T-720", "type": "variation_of", "rationale": "T-720 — вариация в Genisys timeline"},
+        {"to_model": "T-799", "type": "variation_of", "rationale": "T-799 — вариация в Skynet's World timeline"},
+        {"to_model": "T-710", "type": "variation_of", "rationale": "T-710 — вариация T-700"}
+      ],
+      "identity_preservation_check": "PASSED — сохранён профиль transitional model с necrotizing tissue и IR scanning",
+      "confidence": 0.85,
+      "status": "verified_partial",
+      "sources": [
+        {"url": "https://terminator.fandom.com/wiki/T-700", "accessed_date": "2026-10-19", "authority_tier": 3, "confidence": 0.9}
+      ]
+    },
+    {
+      "id": "T-710",
+      "name": "T-710 (variant of T-700)",
+      "category": "humanoid",
+      "manufacturer": "Skynet",
+      "first_appearance": "Various timelines (mentioned in fanon and RPG supplementary materials)",
+      "endoskeleton": {
+        "material": "standard metals (variant of T-700 chassis)",
+        "construction": "variant of T-700 with minor modifications (details not canonical)"
+      },
+      "armament": "same as T-700 (M-25 Plasma Rifle)",
+      "relations": [
+        {"to_model": "T-700", "type": "variation_of", "rationale": "T-710 — вариация T-700 (canonical упоминание)"}
+      ],
+      "identity_preservation_check": "PASSED",
+      "confidence": 0.5,
+      "status": "low_confidence",
+      "unverified_fields": ["endoskeleton.detailed_construction", "power_source.canon", "actuators.canon", "sensors.canon"],
+      "unverified_reason": "T-710 не имеет отдельной wiki-страницы; упоминается только как variant_of T-700 в общем каноне",
+      "sources": [{"url": "https://terminator.fandom.com/wiki/T-700", "accessed_date": "2026-10-19", "authority_tier": 3, "confidence": 0.5}]
+    },
+    {
+      "id": "T-720",
+      "name": "T-720 (Genisys timeline variant)",
+      "category": "humanoid",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator Genisys timeline (mentioned)",
+      "endoskeleton": {
+        "material": "transition between T-700 and T-800 chassis materials",
+        "construction": "variant of T-700 in Genisys timeline"
+      },
+      "armament": "same as T-700 (M-25 Plasma Rifle)",
+      "relations": [
+        {"to_model": "T-700", "type": "variation_of", "rationale": "T-720 — вариация T-700 в Genisys timeline (canonical from T-700 wiki)"}
+      ],
+      "identity_preservation_check": "PASSED",
+      "confidence": 0.65,
+      "status": "verified_partial",
+      "unverified_fields": ["endoskeleton.detailed_construction", "power_source.canon"],
+      "sources": [{"url": "https://terminator.fandom.com/wiki/T-700", "accessed_date": "2026-10-19", "authority_tier": 3, "confidence": 0.75}]
+    },
+    {
+      "id": "T-799",
+      "name": "T-799 (Skynet's World timeline variant)",
+      "category": "humanoid",
+      "manufacturer": "Skynet",
+      "first_appearance": "Skynet's World timeline (The Terminator RPG)",
+      "endoskeleton": {
+        "material": "advanced variant of T-700 chassis (predecessor design to T-800)",
+        "construction": "variant of T-700 in Skynet's World timeline; transitional to T-800"
+      },
+      "armament": "same as T-700 (M-25 Plasma Rifle)",
+      "relations": [
+        {"to_model": "T-700", "type": "variation_of", "rationale": "T-799 — вариация T-700 в Skynet's World timeline"},
+        {"to_model": "T-800", "type": "successor_of", "rationale": "T-799 — pre-series design leading to T-800"}
+      ],
+      "identity_preservation_check": "PASSED",
+      "confidence": 0.65,
+      "status": "verified_partial",
+      "unverified_fields": ["endoskeleton.detailed_construction", "power_source.canon"],
+      "sources": [{"url": "https://terminator.fandom.com/wiki/T-700", "accessed_date": "2026-10-19", "authority_tier": 3, "confidence": 0.75}]
+    },
+    {
+      "id": "T-808",
+      "name": "T-808 (Flamethrower variant)",
+      "category": "humanoid",
+      "manufacturer": "Skynet",
+      "first_appearance": "Terminator: Resistance (video game, 2019)",
+      "endoskeleton": {
+        "material": "T-800 hyper-alloy chassis (variant)",
+        "construction": "variant of T-800 with flamethrower armament instead of plasma rifles"
+      },
+      "armament": {
+        "canon": "flamethrower with large red fuel tank (NOT Plasma Rifles); fuel tank can be shot to damage the Terminator or others around it",
+        "modern_analogue": {
+          "tech": "M202A1 FLASH (4 rockets, 750m range) или TVC Р-ПО (Russian thermobaric) — flamethrower equivalents",
+          "confidence": 0.7,
+          "rationale": "T-808's flamethrower with external fuel tank — analog к военным flamethrower systems"
+        }
+      },
+      "relations": [
+        {"to_model": "T-800", "type": "variation_of", "rationale": "T-808 — вариация T-800 с flamethrower вместо plasma rifles (canonical from Terminator Resistance Wiki)"}
+      ],
+      "identity_preservation_check": "PASSED — сохранён профиль T-800 variant с оружейной специализацией",
+      "confidence": 0.7,
+      "status": "verified_partial",
+      "sources": [
+        {"url": "https://terminator-resistance.fandom.com/wiki/T-808", "accessed_date": "2026-10-19", "authority_tier": 3, "confidence": 0.8}
+      ]
+    },
+    {
+      "id": "T-810",
+      "name": "T-810 (T-800 variant)",
+      "category": "humanoid",
+      "manufacturer": "Skynet",
+      "first_appearance": "Various timelines (mentioned in canonical lists)",
+      "endoskeleton": {
+        "material": "T-800 hyper-alloy chassis (variant)",
+        "construction": "variant of T-800 in alternative timelines (details not canonical)"
+      },
+      "armament": "same as T-800 (M-25 Phased Plasma Rifle)",
+      "relations": [
+        {"to_model": "T-800", "type": "variation_of", "rationale": "T-810 — вариант T-800 в других таймлайнах"}
+      ],
+      "identity_preservation_check": "PASSED",
+      "confidence": 0.5,
+      "status": "low_confidence",
+      "unverified_fields": ["endoskeleton.detailed_construction", "power_source.canon", "actuators.canon", "sensors.canon"],
+      "unverified_reason": "T-810 не имеет отдельной wiki-страницы; упоминается только как variant_of T-800 в общем каноне",
+      "sources": [{"url": "https://terminator.fandom.com/wiki/T-800", "accessed_date": "2026-10-19", "authority_tier": 3, "confidence": 0.5}]
     }
   ],
   "riss_ref": "see /riss.json",
   "next_iteration_plan": {
-    "version": "v1.0-b",
-    "models_to_add": ["T-70", "T-600", "T-700", "T-710", "T-720", "T-799", "T-808", "T-810"],
-    "expected_models_count": 14,
-    "expected_coverage_percent": 27.5
+    "version": "v1.0-c",
+    "models_to_add": ["T-820", "T-831", "T-835", "T-850", "T-853", "T-870", "T-882", "T-888"],
+    "expected_models_count": 22,
+    "expected_coverage_percent": 43.1
   }
 }

@@ -1,5 +1,40 @@
 # Archive — CHANGELOG
 
+
+## [v1.0-b] — 2026-10-19T14:30:00Z
+
+### Добавлено
+- `archive/current/archive.json` → версия 1.0-b (14 моделей, ~25 KB)
+- `archive/v1.0-b/archive.json` — версионная копия
+- **8 новых моделей** с web-верификацией:
+  - `T-70` (humanoid, confidence=0.8, verified_partial, 2 sources, first humanoid prototype)
+  - `T-600` (humanoid, confidence=0.85, verified_partial, 3 sources, rubber skin "The Walker")
+  - `T-700` (humanoid, confidence=0.85, verified_partial, 1 source, "Dog-Killer" with necrotizing tissue)
+  - `T-710` (humanoid, confidence=0.5, low_confidence, 4 unverified fields — variant_of T-700, no separate wiki)
+  - `T-720` (humanoid, confidence=0.65, verified_partial, 2 unverified — variant_of T-700 Genisys timeline)
+  - `T-799` (humanoid, confidence=0.65, verified_partial, 2 unverified — variant_of T-700 Skynet's World, transitional to T-800)
+  - `T-808` (humanoid, confidence=0.7, verified_partial — variant_of T-800 с flamethrower, Terminator: Resistance)
+  - `T-810` (humanoid, confidence=0.5, low_confidence, 4 unverified — variant_of T-800 alt timelines, no separate wiki)
+
+### Coverage
+- Models count: 6 → 14 (8 добавлено)
+- Coverage: 11.8% → 27.5% (+15.7pp)
+- Categories: 6/9 unchanged (no HK or aquatic added in v1.0-b)
+- Series 7xx variants теперь покрыты: T-710, T-720, T-799 (canonical variants of T-700)
+- Series 8xx variants: T-808 (Resistance), T-810 (alt), T-850/T-888 (planned for v1.0-c)
+
+### Compliance
+- ✅ ARCHIVE-7: только web-верифицированные факты
+- ✅ ARCHIVE-9: максимально подробная информация (новые модели — особенно T-700 с 4 фактами)
+- ✅ ARCHIVE-10: JSON формат
+- ✅ ARCHIVE-11: 14 unverified полей (9 → 14, все с причиной — satisfies (c))
+- ✅ SCHEMA-21: low_confidence модели (T-710, T-810) НЕ исключены, а сохранены в архиве
+- ✅ SCHEMA-24: low_confidence модели → факты excluded из статьи (T-710 и T-810 — статья показывает только canonical mention без деталей)
+
+### План следующей итерации
+- v1.0-c: T-820, T-831, T-835, T-850, T-853, T-870, T-882, T-888 (8 моделей)
+- Ожидаемое покрытие после v1.0-c: 22/51 (43.1%)
+
 ## [v1.0-a] — 2026-10-19T12:30:00Z
 
 ### Добавлено

@@ -4,7 +4,7 @@
 
 [![Status](https://img.shields.io/badge/status-active-green)]()
 [![Schema](https://img.shields.io/badge/schema-v1.0-blue)]()
-[![Coverage](https://img.shields.io/badge/models-6%2F51-yellow)]()
+[![Coverage](https://img.shields.io/badge/models-14%2F51-yellow)]()
 [![Compliance](https://img.shields.io/badge/compliance-100%25-brightgreen)]()
 
 ## Миссия
@@ -100,9 +100,11 @@
 
 ## Текущая итерация
 
-- **v1.0-a** (2026-10-19): 6 моделей (T-800, T-1000, T-1, HK-Aerial, HK-Tank, T-X, Rev-9), complexity_score=47
-- **riss entries**: 7 (token_ambiguous, concepts_download_failed, sandbox_unavailable, schema_versions_gap, missing_files, **141vs143_discrepancy**, **archive_shell_exists_not_missing**)
-- **План:** v1.0-b/c/d/e/f — до достижения 51+ моделей (100% coverage)
+- **v1.0-b** (2026-10-19): 14 моделей (добавлены T-70, T-600, T-700, T-710, T-720, T-799, T-808, T-810), coverage 27.5%, complexity_score=47 (без изменений схемы)
+- **Прогресс:** v1.0-a (6) → v1.0-b (14) → v1.0-c (22, план) → ... → v1.0-f (51, цель)
+- **Полная эволюционная цепочка T-серии:** T-70 (proto) → T-600 (rubber skin) → T-700 (living tissue, necrotizing) → T-800 (hyper-alloy + constant HUD)
+- **riss entries**: 8 (RI-008 добавлен: filename_meta_version_mismatch)
+- **Источники:** 35 верифицированных фактов, 20 цитат, 18 перекрёстных ссылок
 
 ## Лицензия
 

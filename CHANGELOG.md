@@ -3,6 +3,41 @@
 Все значимые изменения проекта. Формат: `Keep a Changelog`, даты ISO-8601 UTC+0 (AI-47).
 
 
+
+## [v1.0-b] — 2026-10-19T14:30:00Z
+
+### Добавлено (v1.0-b)
+- **8 новых моделей T-серии** (продолжение гуманоидной ветки):
+  - `T-70` — первый гуманоидный прототип (Cyberdyne Systems, pre-Judgment Day, 8 ft, Motion-Tracking Laser Designator); confidence=0.8
+  - `T-600` — bulky rubber skin, "The Walker", predecessor to T-800; confidence=0.85
+  - `T-700` — первый с living tissue (necrotizing, rots in 10 days), "Dog-Killer" nickname, standard metals, IR scanning mode (red gleam); confidence=0.85
+  - `T-710` — variant of T-700 (low_confidence, 4 unverified fields)
+  - `T-720` — variant of T-700 in Genisys timeline; confidence=0.65
+  - `T-799` — variant of T-700 in Skynet's World timeline, transitional to T-800; confidence=0.65
+  - `T-808` — variant of T-800 с flamethrower (Terminator: Resistance); confidence=0.7
+  - `T-810` — variant of T-800 в других таймлайнах (low_confidence, 4 unverified fields)
+
+### Обновлено
+- `archive/current/archive.json` → v1.0-b (14 моделей, ~25 KB)
+- `archive/v1.0-b/archive.json` — версионная копия
+- `article/current/article.md` → v1.0-b (24822 bytes, 10 model cards + эволюционный граф + метрики)
+- `article/v1.0-b/article.md` — версионная копия
+- `sources/verified_facts.json` — 18 → 35 фактов (F-019..F-035)
+- `sources/citations.json` — 12 → 20 цитат (C-13..C-20)
+- `sources/cross_references.json` — 8 → 18 отношений (10 новых: T-600→T-70, T-700→T-600, T-800→T-700, T-720→T-700, T-799→T-700, T-710→T-700, T-799→T-800, T-808→T-800, T-810→T-800)
+- `execution_trace.json` — 26 → 44 шага (включая v1.0-b записи)
+- `dialog/2026-10-19/` — добавлены 3 файла (14-00-00_user_request.md, 14-30-00_ai_response.md, 14-00-00_summary.json)
+
+### Метрики v1.0-b
+- Coverage: 11.8% → **27.5%** (+15.7pp)
+- Hallucination check: 33% → **36%** (+3pp, низкий темп из-за low_confidence вариантов)
+- Identity preservation: 0 violations (PASSED)
+- V-rules: 3 passed, 3 warning non-blocking, 0 failed blocking (no change)
+
+### План v1.0-c
+- 8 моделей: T-820, T-831, T-835, T-850, T-853, T-870, T-882, T-888
+- Ожидаемое покрытие: 22/51 = 43.1%
+
 ## [v1.0-a.1] — 2026-10-19T14:00:00Z
 
 ### Изменено

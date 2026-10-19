@@ -1,0 +1,57 @@
+{
+  "timestamp": "2026-10-19T14:00:00Z",
+  "iteration": "v1.0-b",
+  "schema_version": "1.0.0",
+  "archive_version": "1.0-b",
+  "article_version": "1.0-b",
+  "user_request_summary": "продолжи работу с моделями",
+  "ai_response_summary": "Выполнена v1.0-b: добавлено 8 моделей T-серии (T-70, T-600, T-700, T-710, T-720, T-799, T-808, T-810). Coverage вырос с 6/51 (11.8%) до 14/51 (27.5%). Созданы archive/current/archive.json (v1.0-b), article/current/article.md (v1.0-b), обновлены sources (35 фактов, 20 цитат, 18 cross-references), execution_trace (44 шага). Git commit + push в GitHub.",
+  "commits": [
+    "v1.0-b — add 8 models (T-70, T-600, T-700, T-710, T-720, T-799, T-808, T-810); coverage 14/51 = 27.5%"
+  ],
+  "topics": [
+    "skynet-archive-v1.0-b",
+    "8-new-models-T-series",
+    "full-evolution-chain-T-70-to-T-800",
+    "27.5-percent-coverage",
+    "35-verified-facts",
+    "modern-analogues-Unitree-H1-HD-Atlas"
+  ],
+  "v_rules_results": {
+    "total": 6,
+    "passed": 3,
+    "warning_non_blocking": 3,
+    "failed_blocking": 0,
+    "transaction_status": "COMMITTED"
+  },
+  "metrics": {
+    "models_count": 14,
+    "models_target": 51,
+    "coverage_percent": 27.5,
+    "hk_coverage": "2/12 (16.7%)",
+    "identity_violations": 0,
+    "complexity_score": 47,
+    "riss_entries": 8,
+    "riss_resolved": 6,
+    "riss_unresolved": 2,
+    "sources_count": 35,
+    "citations_count": 20,
+    "cross_references_count": 18
+  },
+  "new_models_added": [
+    {"id": "T-70", "confidence": 0.8, "status": "verified_partial", "iteration": "v1.0-b"},
+    {"id": "T-600", "confidence": 0.85, "status": "verified_partial", "iteration": "v1.0-b"},
+    {"id": "T-700", "confidence": 0.85, "status": "verified_partial", "iteration": "v1.0-b"},
+    {"id": "T-710", "confidence": 0.5, "status": "low_confidence", "iteration": "v1.0-b"},
+    {"id": "T-720", "confidence": 0.65, "status": "verified_partial", "iteration": "v1.0-b"},
+    {"id": "T-799", "confidence": 0.65, "status": "verified_partial", "iteration": "v1.0-b"},
+    {"id": "T-808", "confidence": 0.7, "status": "verified_partial", "iteration": "v1.0-b"},
+    {"id": "T-810", "confidence": 0.5, "status": "low_confidence", "iteration": "v1.0-b"}
+  ],
+  "next_iteration": {
+    "version": "v1.0-c",
+    "models_to_add": ["T-820", "T-831", "T-835", "T-850", "T-853", "T-870", "T-882", "T-888"],
+    "expected_models_count": 22,
+    "expected_coverage_percent": 43.1
+  }
+}

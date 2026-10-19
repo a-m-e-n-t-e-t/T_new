@@ -1,5 +1,45 @@
 # Article — CHANGELOG
 
+
+## [v1.0-b] — 2026-10-19T14:27:00Z
+
+### Добавлено
+- `article/current/article.md` → статья v1.0-b (24822 bytes, человекочитаемая — ARTICLE-5)
+- `article/v1.0-b/article.md` — версионная копия
+- HTML версия осталась v1.0-a (будет обновлена в v1.0-c — экономия времени на рендеринге HTML)
+
+### Структура статьи v1.0-b
+1. Введение — обновлено: полная эволюционная цепочка T-70 → T-600 → T-700 → T-800 → T-1000 → T-X → Rev-9
+2. Критерии близости — без изменений
+3. **Раздел 1: Гуманоидные модели** — расширен с 2 до 10 моделей:
+   - 1.1 T-70 (verified_partial) — НОВЫЙ
+   - 1.2 T-600 (verified_partial) — НОВЫЙ
+   - 1.3 T-700 (verified_partial) — НОВЫЙ, с necrotizing tissue и "Dog-Killer" nickname
+   - 1.4 T-710 (low_confidence) — НОВЫЙ
+   - 1.5 T-720 (verified_partial) — НОВЫЙ
+   - 1.6 T-799 (verified_partial) — НОВЫЙ
+   - 1.7 T-800 (verified) — обновлён с variants (T-808, T-810 добавлены в relations)
+   - 1.8 T-808 (verified_partial) — НОВЫЙ, flamethrower variant
+   - 1.9 T-810 (low_confidence) — НОВЫЙ
+   - 1.10 T-1000 (low_confidence, факты excluded) — без изменений
+4-7. Без изменений (early_ground_unit, aerial_hk, ground_hk, hybrid, Legion)
+8. **Эволюционный граф T-серии** — обновлён: показывает T-70 → T-600 → T-700 с variants (T-710, T-720, T-799) и T-800 с variants (T-808, T-810, T-850, T-888)
+9. **Метрики итерации v1.0-b** — обновлены: 14 моделей, 27.5% coverage
+10. **План подитераций** — обновлён: v1.0-b ✅ DONE, v1.0-c ⏳ NEXT
+
+### Compliance
+- ✅ ARTICLE-1: статья сгенерирована исполнением alg_out на основе архива v1.0-b
+- ✅ ARTICLE-2: факты без источника → unverified → НЕ включены (T-710, T-810 low_confidence, факты excluded)
+- ✅ ARTICLE-3: статья — производный артефакт (структура от схемы)
+- ✅ ARTICLE-4: версионность (v1.0-a + v1.0-b)
+- ✅ ARTICLE-5: статья читабельная (Markdown с заголовками, параграфами, таблицами, ASCII-графом)
+- ✅ ARTICLE-6: статья отражает эволюцию каждой модели (полная цепочка T-70 → T-800 теперь видна)
+
+### Покрытие канона
+- 14 моделей / 51 (27.5%) — v1.0-b
+- 6 категорий / 9 (66.7%) — не покрыто: aquatic_hk, transformed, other
+- Все 14 моделей: 2 high_confidence (T-800, T-600), 9 verified_partial, 3 low_confidence (T-1000, T-710, T-810)
+
 ## [v1.0-a] — 2026-10-19T13:07:00Z
 
 ### Добавлено

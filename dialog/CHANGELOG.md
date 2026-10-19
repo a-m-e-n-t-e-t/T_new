@@ -36,11 +36,20 @@
   - `dialog/2026-10-19/13-30-00_ai_response.md`
   - `dialog/2026-10-19/13-10-00_summary.json`
 
-## Метрики
 
-- Total exchanges: 4
-- Topics covered: 4 (init, yandex analysis, file download, full cycle)
+### 14:00:00 — User Request #5
+- **Topic:** "продолжи работу с моделями"
+- **Action:** v1.0-b — добавлены 8 моделей T-серии (T-70, T-600, T-700, T-710, T-720, T-799, T-808, T-810); coverage вырос с 6/51 (11.8%) до 14/51 (27.5%); 35 фактов, 20 цитат, 18 cross-references
+- **Files:**
+  - `dialog/2026-10-19/14-00-00_user_request.md`
+  - `dialog/2026-10-19/14-30-00_ai_response.md`
+  - `dialog/2026-10-19/14-00-00_summary.json`
+
+## Метрики (обновлено)
+- Total exchanges: 5
 - Schema version at end of day: v1.0.0
-- Archive version at end of day: v1.0-a
-- Article version at end of day: v1.0-a
-- Commits made: 1 (Init from scratch)
+- Archive version at end of day: v1.0-b
+- Article version at end of day: v1.0-b
+- Commits made: 2 (Init v1.0-a + v1.0-b)
+
+
