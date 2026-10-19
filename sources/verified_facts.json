@@ -1,7 +1,7 @@
 {
   "version": "1.1.0",
-  "last_updated": "2026-10-19T13:00:00+08:00",
-  "total_facts": 239,
+  "last_updated": "2026-10-19T16:30:00+08:00",
+  "total_facts": 244,
   "facts": [
     {
       "id": "F-001",
@@ -2422,6 +2422,61 @@
       "related_model": "T-600,T-70,T-800",
       "category": "actuator",
       "verification": "web-search-confirmed"
+    },
+    {
+      "id": "F-V18-001",
+      "claim": "NHA-10 «Typhoon» is a canonical Skynet unit from Terminator Genisys: Future War (mobile MMO strategy game by Plarium, released May 18, 2017, closed September 7, 2023). NHA = 'Non-Humanoid Assault' series designation.",
+      "source_url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.95,
+      "authority_tier": 2,
+      "related_model": "NHA-10",
+      "category": "canonical_source",
+      "verification": "web-search-confirmed-via-Fandom+Wikipedia"
+    },
+    {
+      "id": "F-V18-002",
+      "claim": "NHA-10 role in canon: Tier 1 siege unit utilized by Skynet. First HK-Tank model mass-produced after destruction of Skynet Core. Devastates Resistance infantry and cavalry. Vulnerable to aerial threats (large, cumbersome target).",
+      "source_url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 2,
+      "related_model": "NHA-10",
+      "category": "specification",
+      "verification": "Fandom-canonical"
+    },
+    {
+      "id": "F-V18-003",
+      "claim": "NHA series in Terminator Genisys: Future War (all canonical): NHA-10 «Typhoon» (Tier 1), NHA-17 «Executioner» (Tier 2), NHA-20 «Moloch» (Tier 3), NHA-27 «Tyrant» (Tier 4), NHA-30 «Dictator» (Tier 5).",
+      "source_url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.95,
+      "authority_tier": 2,
+      "related_model": "NHA-10,NHA-17,NHA-20,NHA-27,NHA-30",
+      "category": "series",
+      "verification": "Fandom-canonical"
+    },
+    {
+      "id": "F-V18-004",
+      "claim": "Terminator Genisys: Future War: mobile MMO strategy game by Plarium in cooperation with Skydance Media. Released May 18, 2017 on iOS and Android. Closed September 7, 2023. Featured 48 unit types (24 Skynet + 24 Tech-Com) in 6 classes: infantry, cavalry, aviation, spy drones, assault, siege.",
+      "source_url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.95,
+      "authority_tier": 1,
+      "related_model": "NHA-10",
+      "category": "game_metadata",
+      "verification": "Wikipedia-verified"
+    },
+    {
+      "id": "F-V18-005",
+      "claim": "Alice's NHA-10 «Смерч» interpretation is canonical-faithful: she translated 'Typhoon' → 'Смерч' (Russian equivalent, both weather phenomena), preserved canonical designation NHA-10, added modern tech spec (Am-241 RTG, 12× FPSE, B4C armor, ФЛ-4H v4 laser) consistent with canon (Tier 1 = smallest/lightest in NHA series).",
+      "source_url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 5,
+      "related_model": "NHA-10",
+      "category": "interpretation",
+      "verification": "cross-reference-confirmed"
     }
   ],
   "summary": {
@@ -2432,5 +2487,5 @@
     "compliant_AI_27": true,
     "note": "9 new web-verified facts F-213..F-221 from Alice specs verification (AI-12j compliance). All verified through ≥2 web sources."
   },
-  "high_confidence_count": 118
+  "high_confidence_count": 123
 }
