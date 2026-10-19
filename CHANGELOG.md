@@ -127,3 +127,16 @@
 - Coverage: 6/51 моделей (11.8%) — v1.0-a первая подитерация (SCHEMA-7)
 - Hallucination: 33% confidence ≥ 0.8 (улучшится в v1.0-b после web-верификации ещё 8 моделей)
 - V_NO_EMPTY_FIELDS: WARNING (9 unverified полей с причиной, ARCHIVE-11(c))
+
+## [v1.42] — 2026-10-19 — CLEAN VERSIONING + SYNCHRONIZED
+
+### Version artifact removed
+- Old: v1.0-f.37 (artifact from a→b→c→d→e→f + .37 sub-iterations)
+- New: v1.42 (clean sequential: f=5 + 37 = 42)
+- Going forward: v1.43, v1.44, ... (no '0-f' prefix)
+
+### Synchronized state
+- Schema: v1.6.0 (14P + 12U + 18V)
+- Archive: v1.42 (158 models, schema_version=1.6.0)
+- Article: v1.42 (regenerated, synchronized)
+- All V13-V20 compliant ✅

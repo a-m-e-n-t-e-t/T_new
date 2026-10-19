@@ -1,5 +1,5 @@
 {
-  "archive_version": "v1.0-f.37",
+  "archive_version": "v1.42",
   "schema_version": "1.6.0",
   "created_at": "2026-10-19T15:30:00Z",
   "iteration": "v1.0-f.14 (full verification complete)",
@@ -11,7 +11,7 @@
     "v1.0-e (+10 = 44)",
     "v1.0-f (+7 = 51)"
   ],
-  "iteration_note": "SYNCHRONIZATION: schema v1.6.0 ↔ archive v1.0-f.37 ↔ article v1.0-f.37. All three synchronized. Schema version updated from 1.1.0 to 1.6.0. V13-V20 added to verification_execution_map. Article regenerated from latest archive.",
+  "iteration_note": "SYNCHRONIZED + CLEAN VERSIONING. Archive v1.42 (was v1.0-f.37). Schema v1.6.0. Article v1.42. All V13-V20 compliant. '0-f' artifact removed from version numbering.",
   "execution_summary": {
     "high_confidence_count": 20,
     "verified_partial_count": 30,
@@ -50,8 +50,9 @@
     "h7_complete": true,
     "synchronized": true,
     "schema_version": "1.6.0",
-    "archive_version": "v1.0-f.37",
-    "article_version": "v1.0-f.37"
+    "archive_version": "v1.42",
+    "article_version": "v1.42",
+    "version_note": "'0-f' artifact removed from version numbering"
   },
   "categories_distribution": {
     "humanoid": 27,
@@ -159792,7 +159793,11 @@
     },
     "synchronized_with_schema": "1.6.0",
     "synchronized_with_article": "v1.0-f.37",
-    "all_v_rules_compliant": true
+    "all_v_rules_compliant": true,
+    "archive_version": "v1.42",
+    "schema_version": "1.6.0",
+    "article_version": "v1.42",
+    "version_artifact_removed": true
   },
   "errors_summary": {
     "E17_NEW_v24": "E17: FPSE Stirling engine lifetime was underestimated at 14+ years. The 14-year figure was NASA ASRG design MINIMUM requirement for the cancelled 2013 program, NOT the maximum achievable. Actual FPSE units demonstrate 30+ years (Sunpower M77, NASA SP-100). Corrected to 30-50+ years with maintenance (gas refill, alternator rewind at 30+ years).",
@@ -160045,5 +160050,7 @@
       ],
       "description": "Apply changes — verify dialog completeness + git sync"
     }
-  ]
+  ],
+  "previous_version_artifact": "v1.0-f.37",
+  "version_note": "Version numbering cleaned: removed '0-f' artifact from initial execution. Old: v1.0-f.37 (a→b→c→d→e→f + .37 sub-iterations). New: v1.42 (clean sequential: f=5th iteration + 37 sub = 42). Going forward: v1.43, v1.44, ... (no more '0-f' prefix)."
 }
