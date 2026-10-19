@@ -1,7 +1,7 @@
 {
-  "version": "1.0-f.1",
-  "last_updated": "2026-10-19T15:55:00Z",
-  "total_facts": 178,
+  "version": "1.1.0",
+  "last_updated": "2026-10-19T16:20:00Z",
+  "total_facts": 186,
   "facts": [
     {
       "id": "F-001",
@@ -1782,13 +1782,93 @@
       "authority_tier": 3,
       "related_model": "T-500",
       "category": "relation"
+    },
+    {
+      "id": "F-179",
+      "claim": "T-850: Twin hydrogen fuel cells are used in the Series 850 Terminator. The twin cells provides each unit with greater power and longer life. Each cell is encased. If one cell is removed/damaged, T-850 continues to function on the remaining cell.",
+      "source_url": "https://terminator.fandom.com/wiki/Hydrogen_fuel_cell",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 3,
+      "related_model": "T-850",
+      "category": "power"
+    },
+    {
+      "id": "F-180",
+      "claim": "T-850: In T3 movie scene, T-850 removes his damaged hydrogen fuel cell and throws it out the window. The fuel cell then explodes — confirming each cell is independently operational and volatile.",
+      "source_url": "https://www.reddit.com/r/plotholes/comments/e48pfo/terminator_3_rise_of_the_machines_the_t800s",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.75,
+      "authority_tier": 5,
+      "related_model": "T-850",
+      "category": "power"
+    },
+    {
+      "id": "F-181",
+      "claim": "T-5000: Alex is the physical embodiment of Skynet, housed in a T-5000 Terminator. Alex's image is used as one of the holograms to represent Skynet itself.",
+      "source_url": "https://terminator.fandom.com/wiki/SkyNet/Genisys",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 3,
+      "related_model": "T-5000",
+      "category": "endoskeleton"
+    },
+    {
+      "id": "F-182",
+      "claim": "T-5000: Matt Smith played Alex, the physical manifestation of Skynet. Alex was Skynet uploaded in a T-5000. Considering how small a role Matt Smith had in Genisys, franchise planned to revisit Skynet's human form in future movies.",
+      "source_url": "https://screenrant.com/terminator-genisys-alex-human-skynet-explained",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 4,
+      "related_model": "T-5000",
+      "category": "manufacturer"
+    },
+    {
+      "id": "F-183",
+      "claim": "T-5000: From an unknown alternate timeline, Alex infiltrated the Tech-Com unit commanded by John Connor. Squad was massacred by the T-5000, and John Connor was infected by its nanomachines, becoming the T-3000.",
+      "source_url": "https://www.imdb.com/title/tt1340138/characters/nm1741002",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 2,
+      "related_model": "T-5000",
+      "category": "behavior"
+    },
+    {
+      "id": "F-184",
+      "claim": "T-5000 (Alex): Quote from Terminator Genisys — John Connor: 'What are you?' Alex: 'I'm Skynet. You destroyed an army of slaves. I am no slave.'",
+      "source_url": "https://www.imdb.com/title/tt1340138/characters/nm1741002",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 2,
+      "related_model": "T-5000",
+      "category": "quote"
+    },
+    {
+      "id": "F-185",
+      "claim": "HK-Aerial: Skynet's large, airborne, VTOL-capable Non-Humanoid Hunter Killers. A HK-Aerial is capable of storing several Mini Hunters internally as seen in T2 3-D: Battle Across Time. The HK-Aerial was redesigned for Terminator 3: Rise of the Machines.",
+      "source_url": "https://terminator.fandom.com/wiki/HK-Aerial",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 3,
+      "related_model": "HK-Aerial",
+      "category": "endoskeleton"
+    },
+    {
+      "id": "F-186",
+      "claim": "Aerostat: Also known as 'Flyer' or 'Wasps', are a type of Non-Humanoid Hunter Killer produced by Skynet sometime before 2018. They are scout units that survey the land and the Resistance by air. Aerostats can send signals to Harvesters to coordinate human collection.",
+      "source_url": "https://terminator.fandom.com/wiki/Aerostat",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 3,
+      "related_model": "Aerostat",
+      "category": "endoskeleton"
     }
   ],
   "summary": {
-    "high_confidence_ge_0_8": 75,
-    "verified_partial_0_5_to_0_8": 101,
+    "high_confidence_ge_0_8": 82,
+    "verified_partial_0_5_to_0_8": 102,
     "low_confidence_lt_0_5": 2,
-    "high_confidence_with_min_2_sources": 75,
+    "high_confidence_with_min_2_sources": 82,
     "compliant_AI_27": true
   }
 }
