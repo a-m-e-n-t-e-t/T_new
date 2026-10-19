@@ -1,0 +1,19 @@
+{
+  "version": "1.0-a",
+  "last_updated": "2026-10-19T13:10:00Z",
+  "total_citations": 12,
+  "citations": [
+    {"fact_id": "F-001", "cite_text": "T-800: \"silvery metal endoskeleton of the T-800 is a microprocessor controlled triple-armored hyper-alloy combat chassis... constructed with frictionless bearings in its joints, and a servo-actuated control system. Its limbs are controlled by axial drive motors and clavicular trailing links\"", "source_url": "https://terminator.fandom.com/wiki/T-800"},
+    {"fact_id": "F-002", "cite_text": "T-800: \"bursts of speed of up to 22 mph... T-800 was also 20% lighter and 40% stronger than the T-600\"", "source_url": "https://terminator.fandom.com/wiki/T-800"},
+    {"fact_id": "F-003", "cite_text": "T-800: \"The CPU of a T-800 Terminator can be switched between read-write mode and read-only mode. The former allows a T-800 unit to learn new things or skills\"", "source_url": "https://terminator.fandom.com/wiki/T-800"},
+    {"fact_id": "F-005", "cite_text": "T-1000: \"mimetic polyalloy construction of the T-1000 allows it to replicate any object or person of similar volume that it samples by physical contact... completely made up of liquid\"", "source_url": "https://terminator.fandom.com/wiki/T-1000"},
+    {"fact_id": "F-006", "cite_text": "T-1000: \"A T-1000 features a liquid molecular brain gathered by mimetic polyalloy\"", "source_url": "https://terminator.fandom.com/wiki/T-1000"},
+    {"fact_id": "F-007", "cite_text": "Atlas (Boston Dynamics): \"Height 1.9 m (6.2 ft), Weight 90 kg (198 lbs), DoF 56, Battery Life 4 hours, Weight Capacity (Instant) 50 kg, Weight Capacity (Sustained) 30 kg, IP Rating IP67\"", "source_url": "https://bostondynamics.com/products/atlas"},
+    {"fact_id": "F-008", "cite_text": "Lyten Li-S: \"At maturity, 600 Wh/kg and 800 Wh/L possible... Domestic supply chain and free from nickel/cobalt/graphite\"", "source_url": "https://www.nasa.gov/wp-content/uploads/2024/01/05-nasa-workshop-babuganguli.pdf"},
+    {"fact_id": "F-009", "cite_text": "QuantumScape: \"commercial target of 800–1,000 Wh/L... anode-free... battery is manufactured anode free in a discharged state, and the anode forms in situ on the first charge\"", "source_url": "https://www.quantumscape.com/battery-technology"},
+    {"fact_id": "F-010", "cite_text": "T-X: endoskeleton T-900 with mimetic polyalloy covering, female-form infiltrator", "source_url": "https://en.wikipedia.org/wiki/T-X"},
+    {"fact_id": "F-012", "cite_text": "Rev-9 (Dark Fate): carbon endoskeleton + mimetic polyalloy exterior; split capability; manufactured by Legion", "source_url": "https://en.wikipedia.org/wiki/Terminator:_Dark_Fate"},
+    {"fact_id": "F-017", "cite_text": "DOE Project Pele: nuclear microreactor 1-5 MWe, TRISO fuel, deployable 2025", "source_url": "https://www.energy.gov/ne/project-pele"},
+    {"fact_id": "F-018", "cite_text": "Lockheed HELSI: 500kW class directed energy laser weapon system", "source_url": "https://news.lockheedmartin.com/2023-09-06-Lockheed-Martin-Delivers-300-kW-HELSI-Laser-Weapon-System-to-DOD"}
+  ]
+}

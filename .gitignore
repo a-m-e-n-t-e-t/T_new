@@ -1,0 +1,37 @@
+# === SENSITIVE FILES ===
+.env
+/tmp/github_token
+*.secret
+*.pem
+*.key
+
+# === CACHE (оригиналы 143 схем с Яндекс.Диска — AI-45 Шаг 2) ===
+.cache/
+
+# === CONCEPTS (опционально gitignored, если пользователь захочет) ===
+# concepts/html_concepts/*.html  # раскомментировать если не хотим хранить в git
+# .cache/schema_concepts/*.txt   # уже выше в .cache/
+
+# === BUILD ARTIFACTS ===
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+
+# === IDE ===
+.vscode/
+.idea/
+*.iml
+
+# === OS ===
+Thumbs.db
+desktop.ini
+
+# === BACKUP FILES (AI-44) ===
+backups/
+*.tar.gz
+backup_*.tar.gz

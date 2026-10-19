@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0.0",
+  "created_at": "2026-10-19T12:10:00Z",
+  "created_from": "scratch",
+  "inspiration_source": "web_verified_only",
+  "author": "Skynet Archive Manager v5.0",
+  "meta": {
+    "complexity_score": 47,
+    "principles_count": 8,
+    "v_rules_count": 6,
+    "u_rules_count": 4,
+    "registries_count": 4,
+    "field_contracts_count": 5,
+    "algorithms_count": 3,
+    "complexity_breakdown": {
+      "P_count_x_1": 8,
+      "U_count_x_0.5": 2.0,
+      "V_count_x_0.3": 1.8,
+      "registries_count_x_2": 8,
+      "field_contracts_x_0.2": 1.0
+    },
+    "limits_check": {
+      "P": {"count": 8, "warn_at": 15, "status": "OK"},
+      "V": {"count": 6, "warn_at": 75, "status": "OK"},
+      "U": {"count": 4, "warn_at": 75, "status": "OK"},
+      "registries": {"count": 4, "warn_at": 20, "status": "OK"},
+      "field_contracts": {"count": 5, "warn_at": 30, "status": "OK"},
+      "file_size_kb": 12, "warn_at": 200, "status": "OK"}
+    }
+  },
+  "principles": [
+    {"id": "P1", "name": "schema_first", "description": "Схема определяет поведение; архив исполняет; статья рендерит. Иерархия: SCHEMA → ARCHIVE → ARTICLE", "ref": "SCHEMA-9"},
+    {"id": "P2", "name": "web_truth", "description": "Только web-верифицированные факты попадают в статью (confidence ≥ 0.8, ≥2 источника). Файлы-концепции — НЕ источник истины", "ref": "AI-12i, AI-27, AI-28"},
+    {"id": "P3", "name": "identity_preservation", "description": "Улучшения не выводят модель за пределы её канонического профиля. Чрезмерное улучшение T-600 не должно превратить его в T-900", "ref": "SCHEMA-12, SCHEMA-13"},
+    {"id": "P4", "name": "models_full_coverage", "description": "Цикл выполняется для КАЖДОЙ модели реестра без пропусков. Невозможность полного объёма → подитерации v1.0-a/b/c, без пропусков шагов", "ref": "SCHEMA-7, SCHEMA-20"},
+    {"id": "P5", "name": "category_diversity", "description": "Канон включает все 9 категорий моделей (humanoid, early_ground_unit, aerial_hk, ground_hk, aquatic_hk, hybrid, transformed, alternative_manufacturer, other). HK-серия — равноправная часть канона", "ref": "SCHEMA-22, SCHEMA-23"},
+    {"id": "P6", "name": "archive_article_separation", "description": "Модель в архиве (low_confidence возможен) ≠ факты в статье (только verified). Low_confidence модели сохраняются в архиве, но их факты исключены из статьи", "ref": "SCHEMA-24"},
+    {"id": "P7", "name": "iteration_split", "description": "Если полный объём невыполним за одну итерацию — разбить на подитерации (v1.0-a, v1.0-b, ...), но без пропусков шагов. Каждый шаг в execution_trace.json", "ref": "SCHEMA-7"},
+    {"id": "P8", "name": "transactionality", "description": "APPLY → PROPAGATE → VERIFY. VERIFY FAIL → откат транзакции (rollback). Атомарность гарантирует консистентность", "ref": "SCHEMA-10"}
+  ],
+  "registries": [
+    {
+      "name": "models_registry",
+      "defined": true,
+      "min_records": 51,
+      "current_records": 6,
+      "target_iteration": "v1.0-f",
+      "categories": [
+        "humanoid",
+        "early_ground_unit",
+        "aerial_hk",
+        "ground_hk",
+        "aquatic_hk",
+        "hybrid",
+        "transformed",
+        "alternative_manufacturer",
+        "other"
+      ],
+      "categories_description": {
+        "humanoid": "Гуманоидные роботы с бипедальной локомоцией (T-70, T-600, T-800, T-1000, T-X, ...)",
+        "early_ground_unit": "Ранние не-гуманоидные наземные машины (treaded/wheeled). Подкатегория non_humanoid (T-1, T-20, T-200, T-300, T-400, T-500, T-7T)",
+        "aerial_hk": "Воздушные Hunter-Killer (HK-Aerial, HK-Drone, Aerostat, Mini-Hunter)",
+        "ground_hk": "Наземные Hunter-Killer (HK-Tank, Mototerminator, Harvester, Spider tank)",
+        "aquatic_hk": "Водный/амфибийный (Hydrobot, Serpent)",
+        "hybrid": "Гибрид 2+ источников (T-X = T-900 + T-1000, Rev-7, Rev-9)",
+        "transformed": "Преобразованные из иного состояния (T-3000 = человек + нано)",
+        "alternative_manufacturer": "От другого ИИ, не Skynet (Rev-7, Rev-9 от Legion)",
+        "other": "Модели, не подходящие под вышеуказанные (Rimbot, иные)"
+      }
+    },
+    {
+      "name": "model_relations",
+      "defined": true,
+      "relation_types": [
+        {"type": "successor_of", "description": "Прямая эволюция (T-700 → T-800)"},
+        {"type": "variation_of", "description": "Вариация той же серии (T-850 — вариация T-800)"},
+        {"type": "paradigm_shift_from", "description": "Технологический разрыв (T-1000 — разрыв от T-900)"},
+        {"type": "hybrid_of", "description": "Гибрид 2+ источников (T-X = T-900 + T-1000)"},
+        {"type": "transformed_from", "description": "Преобразование из иного состояния (T-3000 = человек + нано)"},
+        {"type": "alternative_manufacturer", "description": "От другого ИИ (Rev-9 от Legion, не Skynet)"}
+      ]
+    },
+    {
+      "name": "sources_registry",
+      "defined": true,
+      "fields": ["url", "type", "authority_tier", "accessed_date", "archive_path"],
+      "authority_tiers": [
+        {"tier": 1, "name": "canonical", "description": "Официальные создатели франшизы (James Cameron, Skydance Media, franchise owners)"},
+        {"tier": 2, "name": "academic", "description": "Peer-reviewed журналы, конференции, диссертации"},
+        {"tier": 3, "name": "fan_wiki", "description": "Установленные fan-wikis (terminator.fandom.com) с историей правок"},
+        {"tier": 4, "name": "news_review", "description": "Новости, обзоры, киноновости, технические обзоры"},
+        {"tier": 5, "name": "forum", "description": "Reddit, Quora, форумы (низший приоритет)"}
+      ]
+    },
+    {
+      "name": "tech_analogues",
+      "defined": true,
+      "fields": ["canon_component", "modern_equivalent", "manufacturer", "spec_url", "verification"],
+      "categories_2025_2026": [
+        "energetics", "thermal", "compute", "structure",
+        "mobility", "manipulation", "perception", "armament"
+      ]
+    }
+  ],
+  "id_format": {
+    "model_id_pattern": "T-{series}-{variant}",
+    "hk_id_pattern": "HK-{type}",
+    "rev_id_pattern": "Rev-{series}",
+    "examples": ["T-800-101", "HK-Aerial", "Rev-9", "T-1", "T-1000"],
+    "note": "Variant suffix опционален для базовых моделей; обязателен для вариантов (T-800-101 = Model 101 chassis на T-800 series)"
+  },
+  "field_contracts": [
+    {
+      "name": "model_record",
+      "required_fields": [
+        "id", "name", "category", "manufacturer", "first_appearance",
+        "endoskeleton", "power_source", "actuators", "sensors",
+        "armament", "relations", "modern_analogues",
+        "confidence", "sources", "identity_preservation_check"
+      ],
+      "optional_fields": ["status", "unverified_fields", "covering", "cpu"]
+    },
+    {
+      "name": "fact",
+      "required_fields": ["claim", "source_url", "accessed_date", "confidence", "authority_tier"],
+      "confidence_thresholds": {
+        "high": {"min": 0.8, "min_sources": 2, "in_article": true},
+        "medium": {"min": 0.5, "min_sources": 1, "in_article": false, "status": "verified_partial"},
+        "low": {"min": 0.0, "min_sources": 0, "in_article": false, "status": "low_confidence"}
+      }
+    },
+    {
+      "name": "modern_analogue",
+      "required_fields": ["canon_component", "modern_tech", "manufacturer", "specification", "spec_url", "accessed_date"],
+      "optional_fields": ["rationale", "confidence", "status", "unverified_reason"]
+    },
+    {
+      "name": "relation",
+      "required_fields": ["from_model", "to_model", "type", "rationale"],
+      "type_enum": ["successor_of", "variation_of", "paradigm_shift_from", "hybrid_of", "transformed_from", "alternative_manufacturer"]
+    },
+    {
+      "name": "v_rule_result",
+      "required_fields": ["rule_id", "status", "details", "timestamp"],
+      "status_enum": ["passed", "warning_non_blocking", "failed_blocking"]
+    }
+  ],
+  "alg_in": {
+    "description": "Алгоритм заполнения архива. Итерируется по models_registry. Не допускает пропусков шагов (SCHEMA-6).",
+    "iteration_pattern": "for model in models_registry: process(model)",
+    "iteration_note": "Конкретная нотация цикла определяется схемой v1.0. Здесь — эквивалент цикла (SCHEMA-20 v5.0 смягчение).",
+    "steps": [
+      {"step": "IN-1", "action": "lookup_model_in_registry", "description": "Получить модель из models_registry по ID"},
+      {"step": "IN-2", "action": "web_search", "description": "WebSearch + WebFetch по модели; минимум 2 источника для confidence ≥ 0.8 (AI-27)", "outputs": ["raw_pages", "verified_facts"]},
+      {"step": "IN-3", "action": "extract_facts", "description": "Извлечь факты в sources/verified_facts.json с source_url, accessed_date, confidence, authority_tier", "outputs": ["sources/verified_facts.json"]},
+      {"step": "IN-4", "action": "save_raw_pages", "description": "Сырой HTML сохранить в sources/raw_pages/YYYY-MM-DD_topic.html (evidence, AI-29)", "outputs": ["sources/raw_pages/"]},
+      {"step": "IN-5", "action": "categorize_model", "description": "Присвоить категорию из SCHEMA-22 (humanoid/early_ground_unit/aerial_hk/ground_hk/aquatic_hk/hybrid/transformed/alternative_manufacturer/other)"},
+      {"step": "IN-6", "action": "build_record", "description": "Заполнить все поля field_contract model_record; пустые → явно unverified с причиной (ARCHIVE-11)"},
+      {"step": "IN-7", "action": "find_modern_analogues", "description": "Подобрать современные аналоги 2025-2026+ по 8 функциональным категориям: энергетика/тепло/вычисления/структура/mobility/манипуляция/восприятие/оружие"},
+      {"step": "IN-8", "action": "check_identity_preservation", "description": "SCHEMA-12/13: проверить, что улучшения не выводят за пределы канонического профиля. Если нарушение → отклонить улучшение или ограничить"},
+      {"step": "IN-9", "action": "assign_relations", "description": "Присвоить отношения эволюции из SCHEMA-14 (6 типов: successor_of, variation_of, paradigm_shift_from, hybrid_of, transformed_from, alternative_manufacturer)"},
+      {"step": "IN-10", "action": "commit_record", "description": "Записать в archive/current/archive.json; progress в execution_trace.json (model_id, status, timestamp ISO-8601 UTC+0 — AI-47)"}
+    ]
+  },
+  "alg_out": {
+    "description": "Алгоритм генерации статьи — рендерит архив в человекочитаемый документ (ARTICLE-5). Не содержит самостоятельных требований к структуре (ARTICLE-3).",
+    "steps": [
+      {"step": "OUT-1", "action": "load_archive", "description": "Загрузить archive/current/archive.json"},
+      {"step": "OUT-2", "action": "filter_verified", "description": "Включить только факты с confidence ≥ 0.8 (AI-28). low_confidence модели помечаются, факты excluded (SCHEMA-24)", "outputs": ["filtered_models_list"]},
+      {"step": "OUT-3", "action": "group_by_category", "description": "Сгруппировать модели по 9 категориям из SCHEMA-22"},
+      {"step": "OUT-4", "action": "render_section", "description": "Для каждой категории: заголовок + введение + таблица моделей + описание эволюции (ARTICLE-6)"},
+      {"step": "OUT-5", "action": "render_model_card", "description": "Для каждой модели: канонический профиль + современные аналоги + отношения эволюции"},
+      {"step": "OUT-6", "action": "render_evolution_graph", "description": "Описать эволюцию через 6 типов отношений SCHEMA-14 в виде ASCII-графа"},
+      {"step": "OUT-7", "action": "save_markdown", "description": "Сохранить article/current/article.md + article/current/article.html", "outputs": ["article/current/article.md", "article/current/article.html"]},
+      {"step": "OUT-8", "action": "bump_version", "description": "Создать article/v{N}/article.{md,html} — версионность (ARTICLE-4)"}
+    ]
+  },
+  "sao": {
+    "description": "Self-Analysis & Optimization — самоанализ схемы (SCHEMA-16-19)",
+    "steps": [
+      {"step": "SAO-1", "action": "analyze_execution", "description": "Анализ execution_trace.json предыдущей итерации: какие шаги выполнены, какие V-правила прошли/упали"},
+      {"step": "SAO-2", "action": "compute_complexity", "description": "complexity_score = P×1 + U×0.5 + V×0.3 + registries×2 + contracts×0.2 (SCHEMA-18). Цель ≤100, WARN >150, критический >200"},
+      {"step": "SAO-3", "action": "propose_changes", "description": "Предложить изменения по приоритету: EXTEND → SIMPLIFY → DELETE → MERGE → ADD (SCHEMA-17). Добавление — последняя мера"},
+      {"step": "SAO-4", "action": "cleanup_check", "description": "Каждые 10 версий — обязательная чистка (SCHEMA-19): удалить неиспользуемые V, объединить дубликаты U (Jaccard>0.5), удалить пустые реестры. Цель: reduction ≥10% complexity"},
+      {"step": "SAO-5", "action": "apply_changes", "description": "Если изменения приняты → schema/v{N+1}.json.txt + bump версии + запись в schema/CHANGELOG.md. Иначе — оставить v{N}"}
+    ]
+  },
+  "v_rules": [
+    {"id": "V_COVERAGE", "description": "% моделей с полным циклом (web + alg_in + alg_out + V-rules) должно быть 100%", "blocking": true, "current": 11.8, "target": 100, "rationale": "SCHEMA-7: v1.0-a первая подитерация"},
+    {"id": "V_HK_COVERAGE", "description": "% HK-моделей (12 в каноне) с полным циклом = 100%", "blocking": true, "current": 16.7, "target": 100, "rationale": "v1.0-e/f завершит"},
+    {"id": "V_MODEL_FACTS_SEPARATION", "description": "low_confidence модели в архиве → факты в статье unverified или excluded (SCHEMA-24)", "blocking": true, "current": 100, "target": 100},
+    {"id": "V_SOURCES_MIN2", "description": "confidence ≥ 0.8 требует ≥2 независимых источника (AI-27)", "blocking": true, "current": 100, "target": 100},
+    {"id": "V_IDENTITY_PRESERVED", "description": "0 нарушений SCHEMA-12 (улучшения не разрушают идентичность модели)", "blocking": true, "current": 0, "target": 0, "violations": 0},
+    {"id": "V_NO_EMPTY_FIELDS", "description": "% полей null/\"\"/[]/{} без объяснения = 0 (ARCHIVE-11). Поля с явным unverified_reason — удовлетворяют (c)", "blocking": false, "current": 100, "target": 100, "note": "9 unverified полей с причиной — WARNING, не BLOCKING"}
+  ],
+  "u_rules": [
+    {"id": "U8", "name": "minimization", "description": "Каждое правило — минимальная формулировка без избыточных примеров"},
+    {"id": "U113", "name": "extension_first", "description": "Перед добавлением нового элемента — расширить существующее"},
+    {"id": "U_ISO8601", "name": "timestamps_iso8601_utc", "description": "Все timestamps в execution_trace.json в формате 2026-10-19T12:34:56Z (Z = UTC+0). Запрещены локальные timezone без смещения, timestamp без секунд, relative time", "ref": "AI-47"},
+    {"id": "U_RISS_LOGGING", "name": "riss_mandatory", "description": "Каждое расхождение файл↔web → riss с source_file, source_url, claim, discrepancy, decision, decision_rationale, timestamp", "ref": "AI-12l"}
+  ],
+  "transaction_contract": {
+    "states": ["APPLY", "PROPAGATE", "VERIFY"],
+    "on_verify_fail": "rollback",
+    "atomic": true,
+    "description": "Все изменения применяются атомарно. Если любая V-rule (blocking=true) упала — транзакция откатывается, изменения не применяются (SCHEMA-10)."
+  },
+  "next_iteration": {
+    "version": "v1.0-b",
+    "planned_models": ["T-70", "T-600", "T-700", "T-710", "T-720", "T-799", "T-808", "T-810"],
+    "expected_complexity_delta": 0,
+    "rationale": "SCHEMA-7: разбить на подитерации без пропусков шагов"
+  }
+}

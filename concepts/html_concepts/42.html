@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T-70: первый гуманоидный боевой робот на технологиях 2026 года</title>
+<style>
+:root { --bg: #1a1a2e; --card: #16213e; --text: #e0e0e0; --accent: #0f3460; --highlight: #e94560; --table-bg: #0a0a1a; --table-border: #2a2a4a; }
+body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', Tahoma, sans-serif; line-height: 1.7; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+h1 { color: var(--highlight); font-size: 2em; border-bottom: 2px solid var(--accent); padding-bottom: 10px; }
+h2 { color: #4ea8de; font-size: 1.5em; margin-top: 40px; border-left: 4px solid var(--highlight); padding-left: 12px; }
+h3 { color: #a8d0e6; font-size: 1.2em; margin-top: 25px; }
+p { margin: 10px 0; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; background: var(--table-bg); border: 1px solid var(--table-border); }
+th, td { border: 1px solid var(--table-border); padding: 8px 12px; text-align: left; }
+th { background: var(--accent); color: #fff; }
+tr:nth-child(even) { background: rgba(15,52,96,0.15); }
+.stats { display: flex; flex-wrap: wrap; gap: 15px; margin: 20px 0; }
+.stat-card { background: var(--card); border: 1px solid var(--accent); border-radius: 8px; padding: 15px 20px; min-width: 120px; text-align: center; }
+.stat-value { font-size: 1.8em; font-weight: bold; color: var(--highlight); }
+.stat-label { font-size: 0.85em; color: #888; margin-top: 4px; }
+.meta { color: #888; font-size: 0.9em; margin-bottom: 20px; }
+.formula { background: var(--table-bg); border: 1px solid var(--table-border); border-radius: 6px; padding: 12px 16px; margin: 10px 0; font-family: 'Cambria Math', serif; overflow-x: auto; }
+hr { border: none; border-top: 1px solid var(--accent); margin: 30px 0; }
+</style>
+</head>
+<body>
+
+<h1>T-70</h1>
+<p style="font-size:1.3em; color:#888;">Первый гуманоидный боевой робот на технологиях 2026 года</p>
+<p class="meta">Pu-238 + FPSE Стирлинг · 4 итерации · 6 ошибок исправлено · 22 источника<br>18 сентября 2026 · Омск</p>
+
+<div class="stats">
+  <div class="stat-card"><div class="stat-value">150</div><div class="stat-label">кг</div></div>
+  <div class="stat-card"><div class="stat-value">400</div><div class="stat-label">Вт</div></div>
+  <div class="stat-card"><div class="stat-value">50</div><div class="stat-label">лет</div></div>
+  <div class="stat-card"><div class="stat-value">~$1,2</div><div class="stat-label">млн</div></div>
+</div>
+
+<h2>Вступление</h2>
+<p>T-70 — первая гуманоидная платформа Скайнет, созданная как опытная для отработки технологий, позже использованных в T-800. Без маскировки, чисто штурмовой робот. Громоздкий, с встроенным в правую руку миниганом. Главная задача — подавление огневых точек и поддержка более лёгких юнитов.</p>
+
+<hr>
+
+<h2>Часть I. Каркас</h2>
+<h3>1. Эндоскелет</h3>
+<p>Каркас — Ti-6Al-4V (SLM-печать) + CFRP T1100G трубы. Топологическая оптимизация. Позвоночник — титановая труба Ø22 мм, 4 сегмента.</p>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Рост</td><td>~200 см</td></tr>
+<tr><td>Материал каркаса</td><td>CFRP T1100G + SLM Ti-6Al-4V</td></tr>
+<tr><td>Масса каркаса</td><td>22 кг</td></tr>
+<tr><td>Центр масс</td><td>1,08 м</td></tr>
+</table>
+
+<h3>2. Броня</h3>
+<p>Усиленная броня — больше защиты, без необходимости маскировки под человека.</p>
+<table>
+<tr><th>Слой</th><th>Материал</th><th>Толщина</th></tr>
+<tr><td>Ударный</td><td>Ti-MMC (Ti+15% TiC)</td><td>3 мм</td></tr>
+<tr><td>Керамика</td><td>B<sub>4</sub>C мозаика</td><td>4 мм</td></tr>
+<tr><td>Поглотитель</td><td>UHMWPE Dyneema</td><td>5 мм</td></tr>
+<tr><td>Итого</td><td>—</td><td>12 мм</td></tr>
+</table>
+<p>Защита: NIJ Level IV (бронебойная пуля B-32 на 50 м). Масса брони — 18 кг (толще, чем у T-800, т.к. нет ограничения на габариты маскировки).</p>
+
+<hr>
+
+<h2>Часть II. Энергетика</h2>
+<h3>3. Pu-238 + FPSE Стирлинг</h3>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Изотоп</td><td>Pu-238</td></tr>
+<tr><td>Масса Pu-238</td><td>800 г</td></tr>
+<tr><td>Тепловая мощность</td><td>456 Вт</td></tr>
+<tr><td>Конвертер</td><td>1× FPSE Стирлинг (42% КПД)</td></tr>
+<tr><td>Электрическая мощность</td><td>192 Вт</td></tr>
+<tr><td>ТЭГ вторичный сбор</td><td>+28 Вт (Bi<sub>2</sub>Te<sub>3</sub> + Half-Heusler)</td></tr>
+<tr><td>Сумма</td><td>220 Вт</td></tr>
+<tr><td>Ресурс</td><td>50 лет (до 67% мощности)</td></tr>
+<tr><td>Защита</td><td>0,3 мм Pb + W-Ni-Fe экран 1 мм</td></tr>
+</table>
+<div class="formula">P(t) = 456 × 2<sup>−t/87,7</sup> → 220 Вт (эл.) → 147 Вт через 87,7 лет</div>
+
+<h3>4. Буфер</h3>
+<p>MXene + LLZO суперконденсаторы, 100 Вт·ч, 0,55 кг. Заряд — 27 мин. Разряд для Overdrive — 10 мин.</p>
+
+<hr>
+
+<h2>Часть III. Вооружение</h2>
+<h3>5. Встроенный Minigun + плазменный карабин</h3>
+<table>
+<tr><th>Оружие</th><th>Параметры</th></tr>
+<tr><td>Minigun M134 (встроен в правую руку)</td><td>7,62 мм, 3000 выстр/мин, 1500 патронов</td></tr>
+<tr><td>Плазменный карабин (стационарный, 10 кВт)</td><td>Дальность 20 м, 50 выстрелов (от буфера)</td></tr>
+<tr><td>Удар</td><td>~3000 Дж</td></tr>
+</table>
+<p>Плазменный карабин — стационарное оружие с питанием от суперконденсаторов (по выводам из анализа плазменного оружия: ручное плазменное оружие нереализуемо, но тяжёлая платформа может нести накопитель на 10 кВт). Дальность — десятки метров.</p>
+
+<hr>
+
+<h2>Часть IV. Процессор и сенсоры</h2>
+<h3>6. Вычислитель</h3>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Процессор</td><td>GR801 (RISC-V SOI)</td></tr>
+<tr><td>Нейроморфный</td><td>1× Akida 2.0 (10 млн нейронов)</td></tr>
+<tr><td>Память</td><td>SOT-MRAM + RRAM</td></tr>
+<tr><td>Потребление</td><td>3 Вт</td></tr>
+</table>
+
+<h3>7. Сенсоры</h3>
+<table>
+<tr><th>Сенсор</th><th>Кол-во</th><th>Назначение</th></tr>
+<tr><td>FLIR LWIR 1024</td><td>1</td><td>Тепловизор</td></tr>
+<tr><td>MWIR nBn 640</td><td>1</td><td>Сквозь дым</td></tr>
+<tr><td>DVS event-driven</td><td>2</td><td>Высокоскоростное отслеживание</td></tr>
+<tr><td>Лидар 3D</td><td>1</td><td>Карта окружения</td></tr>
+<tr><td>IMU</td><td>1</td><td>Навигация</td></tr>
+</table>
+
+<hr>
+
+<h2>Часть V. Привод</h2>
+<h3>8. Гидро-мышцы + SMA</h3>
+<p>4 пневматические мышцы McKibben (Kevlar 49, 21 МПа) + 2 кг нитинола. Максимальное усилие — 20 кН. Скорость бега — 15 км/ч.</p>
+
+<hr>
+
+<h2>Часть VI. Расчёты</h2>
+<h3>Масса</h3>
+<table>
+<tr><th>Компонент</th><th>кг</th></tr>
+<tr><td>Каркас CFRP + Ti</td><td>22</td></tr>
+<tr><td>Броня</td><td>18</td></tr>
+<tr><td>Pu-238 + Стирлинг + ТЭГ + защита</td><td>15</td></tr>
+<tr><td>Буфер + электроника</td><td>8</td></tr>
+<tr><td>Вооружение + боекомплект</td><td>42</td></tr>
+<tr><td>Сенсоры + привод</td><td>15</td></tr>
+<tr><td>Охлаждение (2× LHP)</td><td>3</td></tr>
+<tr><td>Прочее</td><td>27</td></tr>
+<tr><td><strong>Итого</strong></td><td><strong>~150</strong></td></tr>
+</table>
+
+<h3>Стоимость</h3>
+<table>
+<tr><th>Компонент</th><th>$</th></tr>
+<tr><td>Pu-238 (800 г)</td><td>800 000</td></tr>
+<tr><td>FPSE Стирлинг</td><td>80 000</td></tr>
+<tr><td>Броня (Ti-MMC + B<sub>4</sub>C + UHMWPE)</td><td>60 000</td></tr>
+<tr><td>Каркас (CFRP + SLM Ti)</td><td>40 000</td></tr>
+<tr><td>GR801 + Akida 2.0</td><td>25 000</td></tr>
+<tr><td>Сенсоры (FLIR + DVS + Лидар)</td><td>30 000</td></tr>
+<tr><td>Вооружение</td><td>55 000</td></tr>
+<tr><td>Прочее</td><td>90 000</td></tr>
+<tr><td><strong>Итого</strong></td><td><strong>~$1 200 000</strong></td></tr>
+</table>
+
+<h3>Энергобаланс</h3>
+<table>
+<tr><th>Параметр</th><th>Патруль</th><th>Бой</th></tr>
+<tr><td>Стирлинг + ТЭГ</td><td>220 Вт</td><td>220 Вт</td></tr>
+<tr><td>Процессор + сенсоры</td><td>−15 Вт</td><td>−25 Вт</td></tr>
+<tr><td>Движение</td><td>−40 Вт</td><td>−80 Вт</td></tr>
+<tr><td>Стрельба (Minigun)</td><td>0</td><td>−300 Вт (от буфера)</td></tr>
+<tr><td>Избыток</td><td>+165 Вт (заряд)</td><td>−185 Вт (буфер)</td></tr>
+<tr><td>Время непрерывного боя</td><td>—</td><td>~5 мин</td></tr>
+</table>
+
+<hr>
+
+<h2>Часть VII. Производство</h2>
+<table>
+<tr><th>Компонент</th><th>Срок</th></tr>
+<tr><td>Pu-238 (800 г) — 0,53 года мирового выпуска</td><td>18 мес</td></tr>
+<tr><td>FPSE Стирлинг (custom)</td><td>6–12 мес</td></tr>
+<tr><td>SLM Ti-6Al-4V</td><td>2–3 мес</td></tr>
+<tr><td>GR801 + Akida 2.0</td><td>1–2 мес</td></tr>
+<tr><td>B<sub>4</sub>C + Ti-MMC</td><td>2–3 мес</td></tr>
+</table>
+<p>Общий срок — 18 месяцев. Узкое место: Pu-238.</p>
+
+<hr>
+
+<h2>Часть VIII. Ошибки (6)</h2>
+<table>
+<tr><th>№</th><th>Ошибка</th><th>Исправлено</th></tr>
+<tr><td>E1</td><td>Алюминиевый каркас (хрупкий)</td><td>CFRP + SLM Ti (прочность ×3)</td></tr>
+<tr><td>E2</td><td>Нет охлаждения Стирлинга</td><td>2× LHP (пассивные, 1 кВт)</td></tr>
+<tr><td>E3</td><td>Плазменный карабин 40 Вт (как в фильме)</td><td>10 кВт от буфера (реалистично)</td></tr>
+<tr><td>E4</td><td>Буфер Li-ion</td><td>MXene + LLZO (200+ лет)</td></tr>
+<tr><td>E5</td><td>Суставы без покрытия</td><td>TiN + WC-Co</td></tr>
+<tr><td>E6</td><td>Броня только Ti (тяжёлая)</td><td>Ti-MMC + B<sub>4</sub>C + UHMWPE (на 25% легче)</td></tr>
+</table>
+
+<hr>
+
+<h2>Полная спецификация T-70</h2>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Рост</td><td>~200 см</td></tr>
+<tr><td>Масса</td><td>~150 кг</td></tr>
+<tr><td>Мощность</td><td>220 Вт (Pu-238 800 г + FPSE)</td></tr>
+<tr><td>Броня</td><td>Ti-MMC 3 мм + B<sub>4</sub>C 4 мм + UHMWPE 5 мм (Level IV)</td></tr>
+<tr><td>Вооружение</td><td>M134 (встроен) + плазменный карабин 10 кВт</td></tr>
+<tr><td>Процессор</td><td>GR801 + 1× Akida 2.0 (10 млн)</td></tr>
+<tr><td>Скорость</td><td>15 км/ч</td></tr>
+<tr><td>Ресурс</td><td>50 лет</td></tr>
+<tr><td>Стоимость</td><td>~$1,2 млн</td></tr>
+<tr><td>Сборка</td><td>18 месяцев (5 недель активной сборки)</td></tr>
+</table>
+
+<p style="text-align:center; color:#666; margin-top:40px;">
+T-70 — финальная спецификация<br>
+150 кг · 220 Вт · 50 лет · $1,2M<br>
+4 итерации · 6 ошибок исправлено<br><br>
+18 сентября 2026 · Омск
+</p>
+
+</body>
+</html>

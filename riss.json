@@ -1,0 +1,102 @@
+{
+  "riss_version": "1.0",
+  "schema_version": "1.0.0",
+  "archive_version": "1.0-a",
+  "last_updated": "2026-10-19T13:10:00Z",
+  "total_entries": 7,
+  "riss": [
+    {
+      "id": "RI-001",
+      "category": "token",
+      "issue": "token_initially_ambiguous_resolved_via_curl",
+      "source_url": "https://disk.yandex.ru/i/3RiKQucdvHI2Sg",
+      "claim": "Token.docx (10498 bytes, .docx) доступен для скачивания с публичной ссылки",
+      "discrepancy": "WebFetch возвращал страницу предпросмотра Яндекс.Диска без содержимого файла; потребовался curl через Yandex Public REST API для получения прямого download URL. После скачивания и парсинга .docx оказалось, что содержит РЕАЛЬНЫЙ fine-grained GitHub PAT (github_pat_, 93 символа).",
+      "decision": "pat_extracted_and_verified",
+      "decision_rationale": "По AI-45 Шаг 1 — после получения PAT продолжить полный цикл с GitHub API. PAT сохранён в /tmp/github_token (mode 600), оригинал Token.docx удалён (AI-5). PAT верифицирован через GitHub API: login=a-m-e-n-t-e-t, repo a-m-e-n-t-e-t/T PRIVATE, has_pages=False (соответствует AI-1, AI-2).",
+      "timestamp": "2026-10-19T12:48:00Z",
+      "resolved": true
+    },
+    {
+      "id": "RI-002",
+      "category": "concepts",
+      "issue": "concepts_initially_failed_resolved_via_curl",
+      "source_url_1": "https://disk.yandex.ru/d/th0ZyhVrMWYGvA",
+      "source_url_2": "https://disk.yandex.ru/d/h0Too2jkenZ0bw",
+      "claim": "43 HTML файла (9.30 MB) и 141 файл схем (107.79 MB) доступны для скачивания",
+      "discrepancy": "WebFetch на disk.yandex.ru/d/* возвращал страницу логина Yandex ID (требует JS для рендера SPA). Решение: Yandex Public REST API (cloud-api.yandex.net/v1/disk/public/resources) предоставляет метаданные и прямые download URLs через поле 'file' без авторизации.",
+      "decision": "concepts_downloaded_via_public_api",
+      "decision_rationale": "Все 43 HTML скачаны (9.4 MB в /concepts/html_concepts/). Все 143 файла схем скачаны (109 MB оригиналов в .cache/schema_concepts/, summaries.json 65 KB в /concepts/schema_concepts/). Согласно AI-45 Шаг 2 — оригиналы после анализа перемещены в .cache/ (gitignored).",
+      "timestamp": "2026-10-19T13:00:00Z",
+      "resolved": true
+    },
+    {
+      "id": "RI-003",
+      "category": "environment",
+      "issue": "sandbox_unavailable_initially",
+      "claim": "Файловая система и shell доступны для создания артефактов",
+      "discrepancy": "В первой итерации sandbox превысил лимит активных слотов. Инструменты Write/Bash/LS недоступны. После перезапуска сессии sandbox снова доступен.",
+      "decision": "restarted_session_sandbox_available",
+      "decision_rationale": "Согласно AI-45 принципу «лучше начать с чем-то, чем ждать всё» — после перезапуска сессии все артефакты созданы физически на диске.",
+      "timestamp": "2026-10-19T13:00:00Z",
+      "resolved": true
+    },
+    {
+      "id": "RI-004",
+      "category": "schema_versions_gap",
+      "issue": "schema_versions_missing_ranges",
+      "source_url": "https://disk.yandex.ru/d/h0Too2jkenZ0bw",
+      "claim": "Схемы v1.126 → v1.374 присутствуют на Яндекс.Диске",
+      "discrepancy": "Подтверждено отсутствующими диапазонами: v1.128-137, v1.150-218, v1.234-254, v1.256-282, v1.291. НО: фактически существуют v1.82, v1.90-v1.98 — это РАНЬШЕ чем v1.126, что противоречит промт-утверждению «Самая ранняя — v1.126 (не v1.56)».",
+      "decision": "log_and_continue",
+      "decision_rationale": "По AI-12q — зафиксировано. Схема v1.0 создаётся с нуля (SCHEMA-5), поэтому разрывы не влияют на текущую работу. Summaries.json доступен для всех 142 файлов .txt схем.",
+      "timestamp": "2026-10-19T13:00:00Z",
+      "resolved": false,
+      "additional_note": "Обновление AI-12p: минимальная схема — v1.82 (не v1.126); всего файлов — 143 (не 141)."
+    },
+    {
+      "id": "RI-005",
+      "category": "missing_files",
+      "issue": "zip_and_templates_claim_resolved",
+      "source_url": "https://disk.yandex.ru/d/h0Too2jkenZ0bw",
+      "claim": "1.zip, 2.zip не найдены (по промту); archive_empty_v1.295.json.txt, archive_shell_v1.295.html — НЕ найдены (по промту)",
+      "discrepancy": "1.zip и 2.zip — подтверждено отсутствуют в папке 'SAO v2'. НО: archive_empty_v1.295.json.txt (9947 байт) и archive_shell_v1.295.html (86189 байт) ФАКТИЧЕСКИ СУЩЕСТВУЮТ в папке. Промт v5.0 содержал ошибку в утверждении об их отсутствии.",
+      "decision": "include_files_in_concepts",
+      "decision_rationale": "По AI-12r — работа продолжается без 1.zip/2.zip (действительно отсутствуют). НО archive_empty_v1.295.json.txt и archive_shell_v1.295.html скачаны и доступны в /concepts/schema_concepts/ как референс. Это РАСХОЖДЕНИЕ С ПРОМТОМ v5.0 — промт ошибочно считал их отсутствующими.",
+      "timestamp": "2026-10-19T13:00:00Z",
+      "resolved": true,
+      "additional_note": "Промт v5.0 AI-12r требует обновления: убрать archive_empty_v1.295.json.txt и archive_shell_v1.295.html из списка несуществующих файлов."
+    },
+    {
+      "id": "RI-006",
+      "category": "file_count_discrepancy",
+      "issue": "schema_files_count_141_vs_143",
+      "source_url": "https://disk.yandex.ru/d/h0Too2jkenZ0bw",
+      "claim": "Промт v5.0: «141 файл схем (107.79 MB)»",
+      "discrepancy": "Фактически: 143 файла (142 .txt + 1 .html). Общий размер: 107.88 MB (близко к промту 107.79 MB, разница объясняется обновлением с момента последней проверки промта).",
+      "decision": "use_actual_143_count",
+      "decision_rationale": "По AI-12p — учитывать фактические данные. В archive/CHANGELOG зафиксировано фактическое количество (143). Промт требует обновления до 143 в следующей ревизии.",
+      "timestamp": "2026-10-19T13:00:00Z",
+      "resolved": true
+    },
+    {
+      "id": "RI-007",
+      "category": "earliest_schema_version",
+      "issue": "earliest_schema_v1_82_not_v1_126",
+      "source_url": "https://disk.yandex.ru/d/h0Too2jkenZ0bw",
+      "claim": "Промт v5.0: «Самая ранняя — v1.126 (не v1.56)»",
+      "discrepancy": "Фактически самая ранняя схема в папке — v1.82 (schema_v1.82.json.txt, 410921 байт). Также существуют v1.82, v1.90, v1.91, v1.92, v1.93, v1.94, v1.95, v1.96, v1.97, v1.97_final, v1.98 — все раньше v1.126.",
+      "decision": "log_discrepancy_update_prompt",
+      "decision_rationale": "Промт v5.0 содержал неточность. Это типичный пример AI-12i (файлы потенциально содержат ошибки) — но в данном случае ошибка в САМОМ ПРОМТЕ, не в файлах. Зафиксировано для будущей ревизии промта.",
+      "timestamp": "2026-10-19T13:00:00Z",
+      "resolved": false
+    }
+  ],
+  "summary": {
+    "total": 7,
+    "resolved": 5,
+    "unresolved": 2,
+    "unresolved_ids": ["RI-004", "RI-007"],
+    "unresolved_rationale": "Эти расхождения требуют обновления промта v5.0 в следующей ревизии; не блокируют работу"
+  }
+}

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NHA-10 «Смерч» — мобильная огневая точка</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 900px; margin: 0 auto; padding: 20px; line-height: 1.7; color: #1a1a1a; }
+h1 { font-size: 2em; border-bottom: 2px solid #333; padding-bottom: 10px; }
+h2 { font-size: 1.5em; margin-top: 30px; border-bottom: 1px solid #ccc; padding-bottom: 5px; }
+h3 { font-size: 1.2em; margin-top: 20px; color: #333; }
+table { border-collapse: collapse; width: 100%; margin: 15px 0; font-size: 0.95em; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background-color: #f5f5f5; font-weight: 600; }
+tr:nth-child(even) { background-color: #fafafa; }
+.spec-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0; }
+.spec-card { background: #f8f9fa; border-radius: 8px; padding: 15px; text-align: center; }
+.spec-card .value { font-size: 1.8em; font-weight: 700; color: #ff6f00; }
+.spec-card .label { font-size: 0.9em; color: #666; margin-top: 4px; }
+.tag { display: inline-block; background: #fff3e0; color: #e65100; border-radius: 12px; padding: 2px 12px; font-size: 0.85em; margin: 2px; }
+.warning { background: #fff3e0; border-left: 4px solid #ff9800; padding: 10px 15px; margin: 15px 0; border-radius: 4px; }
+.info { background: #e8f5e9; border-left: 4px solid #4caf50; padding: 10px 15px; margin: 15px 0; border-radius: 4px; }
+code { background: #f0f0f0; padding: 2px 6px; border-radius: 3px; font-size: 0.9em; }
+</style>
+</head>
+<body>
+
+<h1>NHA-10 «Смерч» — мобильная огневая точка</h1>
+<p><em>Линейка NHA (Non-Humanoid Assault) — гусеничные мобильные огневые точки с поворотной рубкой и плазменным вооружением.</em></p>
+
+<div class="spec-grid">
+<div class="spec-card"><div class="value">2000 кг</div><div class="label">Масса</div></div>
+<div class="spec-card"><div class="value">3000 Вт</div><div class="label">Энергия (РИТЭГ)</div></div>
+<div class="spec-card"><div class="value">50 кВт</div><div class="label">Плазменная пушка (пик)</div></div>
+<div class="spec-card"><div class="value">$15 млн</div><div class="label">Стоимость</div></div>
+<div class="spec-card"><div class="value">20 недель</div><div class="label">Сборка</div></div>
+<div class="spec-card"><div class="value">120+ лет</div><div class="label">Ресурс</div></div>
+</div>
+
+<div>
+<span class="tag">NHA</span>
+<span class="tag">Гусеничный</span>
+<span class="tag">Поворотная рубка</span>
+<span class="tag">Плазменное оружие</span>
+<span class="tag">Am-241</span>
+</div>
+
+<h2>Обзор</h2>
+<p>NHA-10 «Смерч» — средняя по массе огневая платформа, занимающая нишу между тяжёлым HK-Tank (5000 кг) и лёгкими наземными единицами. Рубка вращается на 360°, что даёт быстрый перенос огня без маневрирования корпусом. Основное вооружение — плазменная пушка 50 кВт (упрощённая версия от HK-Tank), дополненная лазером ФЛ-4H v4 для точной работы на дистанции.</p>
+
+<h2>Энергосистема</h2>
+
+<h3>Am-241 + 12× FPSE Стирлинг</h3>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Изотоп</td><td>Am-241, 50 кг (в виде AmO₂ — 56,5 кг)</td></tr>
+<tr><td>Тепловая мощность (старт)</td><td>5500 Вт</td></tr>
+<tr><td>Тепловая мощность (120 лет)</td><td>4538 Вт</td></tr>
+<tr><td>Конвертер</td><td>12× FPSE Стирлинг</td></tr>
+<tr><td>КПД</td><td>46%</td></tr>
+<tr><td>Электрическая мощность (старт)</td><td>2530 Вт</td></tr>
+<tr><td>Вторичный сбор (ТЭГ + TPV)</td><td>200 Вт</td></tr>
+<tr><td><strong>Итого (старт)</strong></td><td><strong>~2730 Вт</strong></td></tr>
+<tr><td><strong>Итого (120 лет)</strong></td><td><strong>~2290 Вт</strong></td></tr>
+</table>
+
+<h3>Накопитель для плазменной пушки</h3>
+<table>
+<tr><th>Тип</th><th>Спецификация</th><th>Масса</th></tr>
+<tr><td>Суперконденсаторы (M-rGO)</td><td>250 кДж</td><td>250 кг</td></tr>
+<tr><td>Индуктивный накопитель (ЭМИ)</td><td>100 кДж</td><td>75 кг</td></tr>
+<tr><td>M-rGO буфер (системы)</td><td>500 Вт·ч</td><td>2,5 кг</td></tr>
+<tr><td>Зарядка плазмы (250 кДж)</td><td>2730 Вт → 92 с</td><td>—</td></tr>
+</table>
+
+<h2>Плазменная пушка (50 кВт)</h2>
+<p>Упрощённая версия пушки HK-Tank: короче ствол (1,2 м), меньше накопитель, пропорционально меньше мощность.</p>
+
+<table>
+<tr><th>Параметр</th><th>NHA-10 «Смерч»</th><th>HK-Tank (для сравнения)</th></tr>
+<tr><td>Мощность (пик)</td><td>50 кВт</td><td>100 кВт</td></tr>
+<tr><td>Энергия в выстреле</td><td>250 кДж</td><td>500 кДж</td></tr>
+<tr><td>Длина ствола-ускорителя</td><td>1,2 м</td><td>2,0 м</td></tr>
+<tr><td>Скорость плазмоида</td><td>~2 км/с</td><td>~3 км/с</td></tr>
+<tr><td>Эффективная дальность</td><td>30–60 м</td><td>50–100 м</td></tr>
+<tr><td>Перезаряд (от РИТЭГ)</td><td>~92 с</td><td>~92 с</td></tr>
+<tr><td>Перезаряд (от буфера)</td><td>~5 с</td><td>~10 с</td></tr>
+<tr><td>Масса пушки</td><td>200 кг</td><td>350 кг</td></tr>
+</table>
+
+<h2>Вооружение (полный комплект)</h2>
+<table>
+<tr><th>Оружие</th><th>Спецификация</th><th>Назначение</th><th>Масса</th></tr>
+<tr><td>Плазменная пушка (основная)</td><td>50 кВт, сферомак, 30–60 м</td><td>Штурм, подавление огневых точек</td><td>200 кг</td></tr>
+<tr><td>ФЛ-4H v4 (CW-лазер)</td><td>360 Вт оптич., 1000 м</td><td>Точный огонь на дистанции</td><td>15,6 кг</td></tr>
+<tr><td>ЭМИ-излучатель</td><td>100 кДж импульс</td><td>Отключение электроники</td><td>25 кг</td></tr>
+<tr><td>Спаренный пулемёт</td><td>7,62 мм, 3000 выстр/мин</td><td>Боезапас 3000 патр., подавление пехоты</td><td>15 кг + 30 кг боезапас</td></tr>
+<tr><td>Кассета микродронов</td><td>20× разведчиков</td><td>Разведка вокруг позиции</td><td>0,5 кг</td></tr>
+<tr><td><strong>Итого</strong></td><td>—</td><td>—</td><td>286 кг</td></tr>
+</table>
+
+<h2>Броня</h2>
+<p>Средний уровень защиты — между HK-Tank и T-800.</p>
+
+<table>
+<tr><th>Слой</th><th>Материал</th><th>Толщина</th></tr>
+<tr><td>Внешний</td><td>Ti-MMC</td><td>6 мм</td></tr>
+<tr><td>Основной</td><td>B₄C</td><td>10 мм</td></tr>
+<tr><td>Внутренний</td><td>UHMWPE</td><td>8 мм</td></tr>
+<tr><td>Экран (рубка)</td><td>W-Ni-Fe</td><td>2 мм</td></tr>
+</table>
+
+<table>
+<tr><th>Зона</th><th>Масса</th></tr>
+<tr><td>Лоб + рубка</td><td>85 кг</td></tr>
+<tr><td>Борта (×2)</td><td>120 кг</td></tr>
+<tr><td>Корма</td><td>35 кг</td></tr>
+<tr><td>Крыша + днище</td><td>40 кг</td></tr>
+<tr><td><strong>Итого броня</strong></td><td>280 кг</td></tr>
+</table>
+
+<div class="info">
+<strong>Уровень защиты:</strong> Лоб — .50 BMG бронебойный. Борта — 7,62 мм бронебойный. Крыша — 7,62 мм. Эквивалент 40 мм стали (лоб).
+</div>
+
+<h2>Ходовая часть</h2>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Тип</td><td>Гусеничный, 5 катков (борт)</td></tr>
+<tr><td>Двигатели</td><td>2× BLDC электромотор, 30 кВт каждый</td></tr>
+<tr><td>Суммарная мощность</td><td>60 кВт (82 л.с.)</td></tr>
+<tr><td>Максимальная скорость</td><td>50 км/ч (шоссе)</td></tr>
+<tr><td>Запас хода</td><td>∞ (РИТЭГ)</td></tr>
+<tr><td>Преодолеваемый подъём</td><td>30°</td></tr>
+<tr><td>Поворот рубки</td><td>360°, 60°/с</td></tr>
+</table>
+
+<h2>Процессор и сенсоры</h2>
+
+<h3>Процессор</h3>
+<table>
+<tr><th>Компонент</th><th>Спецификация</th></tr>
+<tr><td>GR801</td><td>RAD-tolerant, TMR, 1 ГГц</td></tr>
+<tr><td>10× Akida 2.0</td><td>100 млн нейронов</td></tr>
+<tr><td>Потребление</td><td>~5,5 Вт</td></tr>
+</table>
+
+<h3>Сенсоры</h3>
+<table>
+<tr><th>Сенсор</th><th>Спецификация</th><th>Масса</th></tr>
+<tr><td>AESA радар (средний)</td><td>X-диапазон, 512 элементов, 40 км (воздух), 15 км (наземные)</td><td>8 кг</td></tr>
+<tr><td>FLIR LWIR ×3</td><td>640×512, 8–12 мкм, обзор 270°</td><td>1,5 кг</td></tr>
+<tr><td>LIDAR 3D</td><td>905 нм, 200 м</td><td>2 кг</td></tr>
+<tr><td>mmWave радар</td><td>77 ГГц, сквозь дым</td><td>1 кг</td></tr>
+<tr><td>Акустическая система</td><td>6× MEMS микрофонов, локализация выстрелов</td><td>0,3 кг</td></tr>
+<tr><td>Итого</td><td>—</td><td>12,8 кг</td></tr>
+</table>
+
+<h2>Охлаждение</h2>
+<table>
+<tr><th>Система</th><th>Спецификация</th><th>Охлаждение</th></tr>
+<tr><td>Жидкостный контур</td><td>1× насос, 25 л/мин</td><td>4 кВт</td></tr>
+<tr><td>Радиатор (боковые)</td><td>6 м² оребрённый</td><td>2,5 кВт</td></tr>
+<tr><td>Радиационная панель (крыша)</td><td>2 м² PDMS/SiO₂/Ag</td><td>0,3 кВт</td></tr>
+<tr><td>PCM буфер</td><td>MgSO₄·7H₂O, 10 кг</td><td>12 МДж запас</td></tr>
+</table>
+
+<h2>Массовый баланс</h2>
+<table>
+<tr><th>Компонент</th><th>Масса (кг)</th></tr>
+<tr><td>Каркас (Ti-6Al-4V SLM + CFRP)</td><td>250</td></tr>
+<tr><td>Броня</td><td>280</td></tr>
+<tr><td>РИТЭГ (50 кг Am-241 + 12× FPSE)</td><td>450</td></tr>
+<tr><td>Накопитель</td><td>328</td></tr>
+<tr><td>Ходовая (гусеницы, катки, двигатели)</td><td>500</td></tr>
+<tr><td>Охлаждение</td><td>100</td></tr>
+<tr><td>Вооружение</td><td>286</td></tr>
+<tr><td>Сенсоры</td><td>12,8</td></tr>
+<tr><td>Процессор + электроника</td><td>5</td></tr>
+<tr><td>Прочее</td><td>788,2</td></tr>
+<tr><td><strong>Итого</strong></td><td><strong>2000 кг</strong></td></tr>
+</table>
+
+<h2>Стоимость</h2>
+<table>
+<tr><th>Компонент</th><th>Стоимость</th></tr>
+<tr><td>РИТЭГ (50 кг Am-241 + 12× FPSE)</td><td>$5,5 млн</td></tr>
+<tr><td>Плазменная пушка (50 кВт)</td><td>$2,5 млн</td></tr>
+<tr><td>ФЛ-4H v4</td><td>$3,5 млн</td></tr>
+<tr><td>Броня</td><td>$0,4 млн</td></tr>
+<tr><td>Ходовая + двигатели</td><td>$0,3 млн</td></tr>
+<tr><td>Сенсоры</td><td>$0,3 млн</td></tr>
+<tr><td>Процессор</td><td>$0,13 млн</td></tr>
+<tr><td>Прочее + ЭМИ + пулемёт + микродроны</td><td>$0,37 млн</td></tr>
+<tr><td><strong>Итого (с ФЛ-4H)</strong></td><td><strong>$15 млн</strong></td></tr>
+<tr><td>Без ФЛ-4H (только плазма)</td><td>$11,5 млн</td></tr>
+</table>
+
+<h2>Производство</h2>
+<table>
+<tr><th>Сценарий</th><th>NHA-10, шт/год</th><th>Узкое место</th></tr>
+<tr><td>2026 (текущий)</td><td>0,04</td><td>Am-241 (50 кг на шт.)</td></tr>
+<tr><td>2030 (расширение)</td><td>0,4</td><td>Am-241 → 20 кг/год</td></tr>
+<tr><td>Военная экономика</td><td>2,0</td><td>Am-241 → 100 кг/год</td></tr>
+</table>
+
+</body>
+</html>

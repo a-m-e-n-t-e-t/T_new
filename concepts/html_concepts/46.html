@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T-900: продвинутый боец 2030-х на технологиях 2026 года</title>
+<style>
+:root { --bg: #1a1a2e; --card: #16213e; --text: #e0e0e0; --accent: #0f3460; --highlight: #e94560; --table-bg: #0a0a1a; --table-border: #2a2a4a; }
+body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', Tahoma, sans-serif; line-height: 1.7; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+h1 { color: var(--highlight); font-size: 2em; border-bottom: 2px solid var(--accent); padding-bottom: 10px; }
+h2 { color: #4ea8de; font-size: 1.5em; margin-top: 40px; border-left: 4px solid var(--highlight); padding-left: 12px; }
+h3 { color: #a8d0e6; font-size: 1.2em; margin-top: 25px; }
+p { margin: 10px 0; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; background: var(--table-bg); border: 1px solid var(--table-border); }
+th, td { border: 1px solid var(--table-border); padding: 8px 12px; text-align: left; }
+th { background: var(--accent); color: #fff; }
+tr:nth-child(even) { background: rgba(15,52,96,0.15); }
+.stats { display: flex; flex-wrap: wrap; gap: 15px; margin: 20px 0; }
+.stat-card { background: var(--card); border: 1px solid var(--accent); border-radius: 8px; padding: 15px 20px; min-width: 120px; text-align: center; }
+.stat-value { font-size: 1.8em; font-weight: bold; color: var(--highlight); }
+.stat-label { font-size: 0.85em; color: #888; margin-top: 4px; }
+.meta { color: #888; font-size: 0.9em; margin-bottom: 20px; }
+.formula { background: var(--table-bg); border: 1px solid var(--table-border); border-radius: 6px; padding: 12px 16px; margin: 10px 0; font-family: 'Cambria Math', serif; overflow-x: auto; }
+hr { border: none; border-top: 1px solid var(--accent); margin: 30px 0; }
+</style>
+</head>
+<body>
+
+<h1>T-900</h1>
+<p style="font-size:1.3em; color:#888;">Продвинутый боец 2030-х на технологиях 2026 года</p>
+<p class="meta">Am-241 + 6× FPSE · 8 итераций · 12 ошибок исправлено · 54 источника<br>18 сентября 2026 · Омск</p>
+
+<div class="stats">
+  <div class="stat-card"><div class="stat-value">105</div><div class="stat-label">кг</div></div>
+  <div class="stat-card"><div class="stat-value">950</div><div class="stat-label">Вт</div></div>
+  <div class="stat-card"><div class="stat-value">120+</div><div class="stat-label">лет</div></div>
+  <div class="stat-card"><div class="stat-value">~$5,8</div><div class="stat-label">млн</div></div>
+</div>
+
+<h2>Вступление</h2>
+<p>T-900 — развитие платформы T-800/T-850 в сторону большей огневой мощи и сенсорной насыщенности. Появляется в 2030-х годах (во временной линии Salvation), заменяя T-850 в роли основной пехоты. Ключевые отличия: два лазерных комплекса ФЛ-4H v4, 3D LIDAR, акустическая линза, Si-фотоника для межчиповой связи, 8× Akida 2.0 (80 млн нейронов).</p>
+
+<hr>
+
+<h2>Часть I. Отличия от T-800/T-850</h2>
+<table>
+<tr><th>Параметр</th><th>T-800</th><th>T-850</th><th>T-900</th></tr>
+<tr><td>Масса</td><td>93,3 кг</td><td>98 кг</td><td>105 кг</td></tr>
+<tr><td>Мощность (старт)</td><td>771 Вт</td><td>850 Вт</td><td>950 Вт</td></tr>
+<tr><td>Am-241</td><td>14,5 кг</td><td>16,5 кг</td><td>18 кг</td></tr>
+<tr><td>FPSE</td><td>4 шт</td><td>5 шт</td><td>6 шт</td></tr>
+<tr><td>Akida 2.0</td><td>5 (50 млн)</td><td>6 (60 млн)</td><td>8 (80 млн)</td></tr>
+<tr><td>ФЛ-4H v4</td><td>1 (совмест.)</td><td>1 (совмест.)</td><td>2 (встроен.)</td></tr>
+<tr><td>Броня</td><td>13,5 кг</td><td>14,5 кг</td><td>16 кг</td></tr>
+<tr><td>Si-фотоника</td><td>да (базовая)</td><td>да</td><td>да (расширенная)</td></tr>
+<tr><td>Стоимость</td><td>$4,07M</td><td>$4,5M</td><td>$5,8M</td></tr>
+</table>
+
+<h3>Энергетика: 6× FPSE + форсаж 950°C</h3>
+<p>18 кг Am-241 → 1980 Вт тепла → 6× FPSE (46% КПД) → 911 Вт + 39 Вт (ТЭГ) = 950 Вт. Форсаж 950°C: 1150 Вт × 12 мин.</p>
+<div class="formula">P<sub>эл</sub> = 1980 × 0,46 = 911 Вт + 39 Вт (ТЭГ) = 950 Вт (старт)</div>
+<p>Через 120 лет: 950 × 0,825 = 784 Вт.</p>
+
+<hr>
+
+<h2>Часть II. Броня (тяжёлая)</h2>
+<table>
+<tr><th>Слой</th><th>Материал</th><th>Толщина</th><th>Масса</th></tr>
+<tr><td>Внешний</td><td>Ti-MMC</td><td>3 мм</td><td>4,2 кг</td></tr>
+<tr><td>Керамика</td><td>B<sub>4</sub>C мозаика</td><td>6 мм</td><td>4,5 кг</td></tr>
+<tr><td>Поглотитель</td><td>UHMWPE Dyneema</td><td>8 мм</td><td>3,8 кг</td></tr>
+<tr><td>γ-экран</td><td>W-Ni-Fe (60°)</td><td>2 мм</td><td>3,5 кг</td></tr>
+<tr><td>Итого</td><td>—</td><td>19 мм</td><td>16 кг</td></tr>
+</table>
+<p>Защита: Level IV+ (бронебойная пуля .50 BMG на 100 м). Самая тяжёлая броня среди гуманоидов.</p>
+
+<hr>
+
+<h2>Часть III. Вооружение</h2>
+<table>
+<tr><th>Оружие</th><th>Параметры</th></tr>
+<tr><td>2× ФЛ-4H v4 (встроенные)</td><td>2× 360 Вт CW, 2× 1000 м (сталь 2 мм), 2× 2500 м (ослепл.)</td></tr>
+<tr><td>Coilgun</td><td>500/60 Дж, 65 выстр.</td></tr>
+<tr><td>ЭМИ Marx</td><td>100 Дж, 10 м, 20 импульсов</td></tr>
+<tr><td>Гранатомёт (встроен.)</td><td>40 мм, 10 выстрелов</td></tr>
+<tr><td>WC-Co+Ti клинок</td><td>20 см</td></tr>
+<tr><td>Удар</td><td>~4200 Дж (Overdrive)</td></tr>
+</table>
+<p>Два лазерных комплекса ФЛ-4H v4 — встроенные, не отдельные предметы. Каждый имеет собственный буфер M-rGO (80 Вт·ч) и радиационную панель 2 м². При стрельбе из двух стволов одновременно — расход 1074 Вт (требует форсажа или буфера).</p>
+
+<hr>
+
+<h2>Часть IV. Процессор и сенсоры</h2>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Процессор</td><td>GR801 + 8× Akida 2.0 (80 млн нейронов)</td></tr>
+<tr><td>Связь</td><td>Si-фотоника (расширенная, 12 каналов)</td></tr>
+<tr><td>Сенсоры базовые</td><td>T-850 набор (FLIR×2 + MWIR×2 + DVS×4 + mmWave + IMU)</td></tr>
+<tr><td>3D LIDAR</td><td>Solid-state, 200 м, 0,1° разрешение</td></tr>
+<tr><td>Акустическая линза</td><td>Метаматериал, направленный слух ±1°</td></tr>
+<tr><td>Потребление</td><td>8 Вт (процессор) + 4 Вт (сенсоры) = 12 Вт</td></tr>
+</table>
+
+<h3>Акустическая линза</h3>
+<p>Метаматериальная акустическая линза — фокусирует звук в узконаправленный луч. T-900 слышит шёпот на 50 м и определяет направление с точностью ±1°. Аналог SAR для звука.</p>
+
+<hr>
+
+<h2>Часть V. Расчёты</h2>
+<h3>Масса</h3>
+<table>
+<tr><th>Компонент</th><th>кг</th></tr>
+<tr><td>Каркас + суставы</td><td>14</td></tr>
+<tr><td>Броня (16 кг)</td><td>16</td></tr>
+<tr><td>Am-241 (18 кг) + капсулы</td><td>22</td></tr>
+<tr><td>6× FPSE + ТЭГ</td><td>6</td></tr>
+<tr><td>Буфер (MXene 240 Вт·ч)</td><td>1,4</td></tr>
+<tr><td>2× ФЛ-4H v4 (встроен.)</td><td>10</td></tr>
+<tr><td>Coilgun + ЭМИ + гранатомёт</td><td>3,5</td></tr>
+<tr><td>GR801 + 8× Akida + Si-фотоника</td><td>2,5</td></tr>
+<tr><td>Сенсоры (базовые + LIDAR + ак.линза)</td><td>2</td></tr>
+<tr><td>Охлаждение (4× LHP + PCM)</td><td>3,5</td></tr>
+<tr><td>Маскировка</td><td>19,2</td></tr>
+<tr><td>Привод (усиленный)</td><td>4</td></tr>
+<tr><td>Прочее</td><td>1,4</td></tr>
+<tr><td><strong>Итого</strong></td><td><strong>~105</strong></td></tr>
+</table>
+
+<h3>Стоимость</h3>
+<table>
+<tr><th>Компонент</th><th>$</th></tr>
+<tr><td>База T-850</td><td>4 500 000</td></tr>
+<tr><td>Am-241 (доп. 1,5 кг)</td><td>150 000</td></tr>
+<tr><td>FPSE (доп. 1 шт)</td><td>150 000</td></tr>
+<tr><td>ФЛ-4H v4 (доп. 1 шт, встроен.)</td><td>700 000</td></tr>
+<tr><td>Броня (доп. B<sub>4</sub>C + UHMWPE)</td><td>50 000</td></tr>
+<tr><td>Akida 2.0 (доп. 2 шт)</td><td>50 000</td></tr>
+<tr><td>3D LIDAR</td><td>80 000</td></tr>
+<tr><td>Акустическая линза</td><td>40 000</td></tr>
+<tr><td>Si-фотоника (расширенная)</td><td>30 000</td></tr>
+<tr><td>Прочее</td><td>50 000</td></tr>
+<tr><td><strong>Итого</strong></td><td><strong>~$5 800 000</strong></td></tr>
+</table>
+
+<hr>
+
+<h2>Часть VI. Производство</h2>
+<table>
+<tr><th>Компонент</th><th>Срок</th></tr>
+<tr><td>Am-241 (18 кг) — 9 лет мирового выпуска</td><td>48–60 мес</td></tr>
+<tr><td>6× FPSE Стирлинг</td><td>12–18 мес</td></tr>
+<tr><td>2× ФЛ-4H v4 (включая Pu-238 4,2 кг)</td><td>24 мес</td></tr>
+<tr><td>Остальное</td><td>3–6 мес</td></tr>
+</table>
+<p>Общий срок — 48–60 месяцев. Двойное узкое место: Am-241 (9 лет мирового выпуска) + Pu-238 для ФЛ-4H (2,8 года мирового выпуска).</p>
+
+<hr>
+
+<h2>Часть VII. Ошибки (12)</h2>
+<table>
+<tr><th>№</th><th>Ошибка</th><th>Исправлено</th></tr>
+<tr><td>E1</td><td>2× ФЛ-4H без разделения буфера</td><td>Раздельные M-rGO буферы</td></tr>
+<tr><td>E2</td><td>Двойная стрельба — перегрев</td><td>Доп. LHP + PCM MgSO<sub>4</sub> 5 кг</td></tr>
+<tr><td>E3</td><td>6-й FPSE без радиатора</td><td>Доп. радиопанель 1 м²</td></tr>
+<tr><td>E4</td><td>LIDAR без калибровки при движении</td><td>MEMS-зеркало с виброкомпенсацией</td></tr>
+<tr><td>E5</td><td>Акустическая линза без защиты</td><td>Сапфировое окно 2 мм</td></tr>
+<tr><td>E6</td><td>8× Akida — перегрузка Si-фотоники</td><td>12 каналов (было 6)</td></tr>
+<tr><td>E7</td><td>Буфер 199 Вт·ч (мало для 2× ФЛ-4H)</td><td>240 Вт·ч (+41 Вт·ч)</td></tr>
+<tr><td>E8</td><td>105 кг — давление на стопу 28 кПа</td><td>Расширение площади стопы</td></tr>
+<tr><td>E9</td><td>Гранатомёт без защиты от взрыва</td><td>Бронированный канал выброса</td></tr>
+<tr><td>E10</td><td>Маскировка 19,2 кг — не вмещает доп. сенсоры</td><td>Перераспределение толщины</td></tr>
+<tr><td>E11</td><td>6-й FPSE — вибрация</td><td>Противофазное размещение</td></tr>
+<tr><td>E12</td><td>Стоимость занижена ($5,2M)</td><td>$5,8M (учтён 2-й ФЛ-4H)</td></tr>
+</table>
+
+<hr>
+
+<h2>Полная спецификация T-900</h2>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Рост</td><td>~190 см</td></tr>
+<tr><td>Масса</td><td>~105 кг</td></tr>
+<tr><td>Мощность (старт / 120 лет)</td><td>950 / 784 Вт</td></tr>
+<tr><td>Overdrive</td><td>1150 Вт × 12 мин</td></tr>
+<tr><td>Am-241</td><td>18 кг</td></tr>
+<tr><td>FPSE</td><td>6 шт (46% КПД)</td></tr>
+<tr><td>Вооружение</td><td>2× ФЛ-4H v4 + Coilgun + ЭМИ + гранатомёт</td></tr>
+<tr><td>Броня</td><td>Ti-MMC 3 + B<sub>4</sub>C 6 + UHMWPE 8 + W-Ni-Fe 2 мм (16 кг)</td></tr>
+<tr><td>Процессор</td><td>GR801 + 8× Akida 2.0 (80 млн) + Si-фотоника</td></tr>
+<tr><td>Сенсоры</td><td>T-850 набор + 3D LIDAR + акустическая линза</td></tr>
+<tr><td>Ресурс</td><td>120+ лет</td></tr>
+<tr><td>Стоимость</td><td>~$5,8 млн</td></tr>
+<tr><td>Сборка</td><td>48–60 месяцев (12 недель активной сборки)</td></tr>
+</table>
+
+<p style="text-align:center; color:#666; margin-top:40px;">
+T-900 — финальная спецификация<br>
+105 кг · 950 Вт · 120+ лет · $5,8M<br>
+8 итераций · 12 ошибок исправлено<br><br>
+18 сентября 2026 · Омск
+</p>
+
+</body>
+</html>

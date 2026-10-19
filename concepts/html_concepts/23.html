@@ -1,0 +1,3493 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Т-800: боевой робот на технологиях 2026 года</title>
+<style>
+
+:root {
+  --bg: #0d1117;
+  --card: #161b22;
+  --border: #30363d;
+  --text: #c9d1d9;
+  --text-bright: #f0f6fc;
+  --accent: #58a6ff;
+  --accent2: #f0883e;
+  --error: #f85149;
+  --warn: #d29922;
+  --success: #3fb950;
+  --code-bg: #0d1117;
+  --table-stripe: #1c2128;
+  --user-bg: rgba(88,166,255,0.06);
+  --user-border: rgba(88,166,255,0.3);
+  --alice-bg: var(--card);
+  --alice-border: var(--border);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', sans-serif;
+  line-height: 1.8;
+  font-size: 15px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+h1 {
+  color: var(--text-bright);
+  font-size: 30px;
+  text-align: center;
+  margin: 40px 0 10px;
+  letter-spacing: -0.5px;
+  line-height: 1.3;
+}
+h2 {
+  color: var(--accent);
+  font-size: 22px;
+  margin: 40px 0 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--border);
+}
+h3 {
+  color: var(--text-bright);
+  font-size: 18px;
+  margin: 30px 0 12px;
+}
+h4 {
+  color: var(--accent2);
+  font-size: 16px;
+  margin: 22px 0 10px;
+}
+.subtitle {
+  text-align: center;
+  color: #8b949e;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+.meta {
+  text-align: center;
+  color: #6e7681;
+  font-size: 13px;
+  margin-bottom: 40px;
+}
+p { margin: 12px 0; }
+ul, ol { margin: 12px 0 12px 28px; }
+li { margin: 6px 0; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 18px 0;
+  font-size: 13px;
+  overflow-x: auto;
+  display: block;
+}
+th, td {
+  padding: 9px 12px;
+  text-align: left;
+  border: 1px solid var(--border);
+}
+th { background: #21262d; color: var(--text-bright); font-weight: 600; }
+tr:nth-child(even) { background: var(--table-stripe); }
+code {
+  background: var(--code-bg);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'SF Mono', 'Cascadia Code', monospace;
+  font-size: 13px;
+  color: var(--accent2);
+}
+pre {
+  background: var(--code-bg);
+  padding: 16px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 14px 0;
+  border: 1px solid var(--border);
+  font-size: 13px;
+  line-height: 1.5;
+}
+strong { color: var(--text-bright); }
+em { color: var(--accent); }
+.formula {
+  text-align: center;
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  margin: 16px 0;
+  color: var(--accent);
+  font-size: 16px;
+  background: rgba(88,166,255,0.05);
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(88,166,255,0.15);
+}
+.tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 0 3px;
+}
+.tag-err { background: rgba(248,81,73,0.15); color: var(--error); }
+.tag-warn { background: rgba(210,153,34,0.15); color: var(--warn); }
+.tag-ok { background: rgba(63,185,80,0.15); color: var(--success); }
+.tag-new { background: rgba(88,166,255,0.15); color: var(--accent); }
+.callout {
+  background: rgba(88,166,255,0.06);
+  border: 1px solid rgba(88,166,255,0.25);
+  border-radius: 10px;
+  padding: 16px 22px;
+  margin: 18px 0;
+}
+.callout-error {
+  background: rgba(248,81,73,0.06);
+  border: 1px solid rgba(248,81,73,0.25);
+  border-radius: 10px;
+  padding: 16px 22px;
+  margin: 18px 0;
+}
+.callout-warn {
+  background: rgba(210,153,34,0.06);
+  border: 1px solid rgba(210,153,34,0.25);
+  border-radius: 10px;
+  padding: 16px 22px;
+  margin: 18px 0;
+}
+.stats-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin: 30px 0;
+}
+.stat {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 24px;
+  text-align: center;
+  min-width: 110px;
+}
+.stat-value { font-size: 24px; font-weight: 700; color: var(--text-bright); }
+.stat-label { font-size: 12px; color: #8b949e; margin-top: 4px; }
+.phase-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin: 14px 0;
+  border-left: 3px solid var(--accent);
+}
+.phase-title {
+  font-weight: 700;
+  color: var(--accent);
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 35px 0;
+}
+.section-divider {
+  text-align: center;
+  color: #484f58;
+  font-size: 13px;
+  margin: 40px 0;
+  letter-spacing: 2px;
+}
+.toc {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px 30px;
+  margin: 30px 0;
+}
+.toc h3 { margin: 0 0 12px; color: var(--text-bright); }
+.toc ol { margin-left: 28px; }
+.toc li { margin: 8px 0; }
+.toc a { color: var(--accent); text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+.footer {
+  text-align: center;
+  padding: 40px 0;
+  color: #6e7681;
+  font-size: 14px;
+  border-top: 1px solid var(--border);
+  margin-top: 40px;
+}
+/* Chat layout */
+.chat-header {
+  text-align: center;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+.chat-header h1 {
+  margin: 0;
+  font-size: 26px;
+  color: var(--text-bright);
+}
+.chat-header .subtitle {
+  color: #8b949e;
+  font-size: 14px;
+  margin-top: 6px;
+}
+.message-pair {
+  margin-bottom: 24px;
+}
+.user-message {
+  background: var(--user-bg);
+  border-left: 4px solid var(--user-border);
+  padding: 12px 18px;
+  margin-bottom: 12px;
+  border-radius: 0 8px 8px 0;
+}
+.user-message .role {
+  font-weight: 700;
+  color: var(--accent);
+  font-size: 13px;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.user-message .text {
+  font-size: 14px;
+  color: var(--text);
+}
+.file-attachment {
+  display: inline-block;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 12px;
+  margin-top: 8px;
+  font-size: 13px;
+  color: #8b949e;
+}
+.file-attachment .filename {
+  font-weight: 600;
+  color: var(--text-bright);
+}
+.alice-message {
+  background: var(--alice-bg);
+  border: 1px solid var(--alice-border);
+  padding: 18px 22px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+.alice-message .role {
+  font-weight: 700;
+  color: var(--accent2);
+  font-size: 13px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.alice-message h1 { margin-top: 12px; font-size: 24px; }
+.alice-message h2 { font-size: 20px; margin-top: 28px; }
+.alice-message h2:first-child { margin-top: 0; }
+.alice-message h3 { font-size: 17px; }
+.alice-message h4 { font-size: 15px; }
+.alice-message p:first-child { margin-top: 0; }
+.alice-message table { font-size: 12px; }
+.alice-message .source-ref {
+  font-size: 11px;
+  color: #6e7681;
+  font-style: italic;
+}
+@media (max-width: 600px) {
+  body { padding: 12px; font-size: 14px; }
+  h1 { font-size: 24px; }
+  table { font-size: 12px; }
+  th, td { padding: 6px 8px; }
+  .stat { min-width: 90px; padding: 8px 16px; }
+  .stat-value { font-size: 20px; }
+}
+
+</style>
+</head>
+<body>
+<div align="center"> <hr size="2" width="100%" align="center"/> </div><p><b>Т-800: боевой робот на технологиях 2026 года</b></p><p><b>Вступление</b></p><p>Терминатор Т-800 из фильма Джеймса Кэмерона — не фантастика, а инженерная задача. Каждый компонент эндоскелета — источник питания на 120 лет, броня, выдерживающая бронебойный выстрел, маскировка под человека — имеет реальный прототип. Эта статья описывает конструкцию, собранную из существующих материалов и технологий, доступных к 2026 году. Проект прошёл 28 итераций, 78 подсистем проверены, 51 ошибка обнаружена и исправлена. Независимая проверка реалистичности (20 сентября 2026 г.) выявила 10 галлюцинаций и 7 оптимистичных оценок. 56 из 78 подсистем подтверждены как реалистичные. Результат (скорректирован после проверки реалистичности): 120–150 кг, 500–600 Вт, 30–50 лет, $350–500 млн.</p><p>Конструкция разделена на три модуля. <b>Эндоскелет</b> — каркас, броня, энергосистема, привод, процессор и сенсоры (95–120 кг, $340–480 млн). <b>Маскировка</b>
+— инженерная кожа, тепловой карман, лицо, биометрия (20–25 кг, $140 тыс.). <b>Системы
+расширения</b> — вооружение, микророботы (нереалистичны для 2026), хакинг, распределённый интеллект (5–10 кг, $95 тыс.).</p><p><b>Как читать сноски</b></p><p>1.    
+<b>[M1]–[M30]</b> — материалы (конкретный
+производитель).</p><p>2.    
+<b>[T1]–[T40]</b> — технологии (метод, процесс,
+устройство).</p><p>3.    
+<b>[S1]–[S8]</b> — стандарты.</p><p>4.    
+<b>[R1]–[R10]</b> — исследовательские группы.</p><p>Полный список 88 источников — в Части IX.
+</p>
+<div style="background: #f8d7da; border-left: 4px solid #dc3545; padding: 12px 18px; margin: 15px 0; border-radius: 6px;">
+<b>⚠️ Проверка реалистичности (20.09.2026):</b> 56/78 подсистем — OK. 10 галлюцинаций исправлено: Am-241 цена и доступность, КПД Стирлинга 46%→35%, Akida 2.0 10→1,2 млн нейронов/чип, TENG 10 Вт→&lt;0,001 Вт, MXene 200+→20–30 лет, Ni-63 143→&lt;1 мВт, микророботы нереалистичны, долговечность 120+→30–50 лет. Стоимость $4,07M→$350–500M. Масса 93,3→120–150 кг. Мощность 771→~586 Вт.
+</div></p><div align="center">
+
+<hr size="2" width="100%" align="center"/>
+
+</div><p><b>Часть I. Эндоскелет</b></p><p><b>1. Каркас</b></p><p>Основные трубы — углепластик Toray T1100G [M1], прочность 7000 МПа,
+стенка 1,1 мм. Внутри — плавающий вкладыш из алюминия 6061-T6 [M2] (0,2 мм).
+Углепластик почти не расширяется при нагреве \((1 \times 10^{-6})/°C\), алюминий
+— сильно \((23 \times 10^{-6})/°C\). Вкладыш скользит на молибденовой смазке
+[M26], герметичность — кольцо PCTFE [M28] (ошибка 32).</p><p>Узлы каркаса — SLM-печать EOS M290 [T2] из Ti-6Al-4V [M3], затем HIP
+[T3] (920 °C, 100 МПа) и дробеструйная обработка [T4] (+30% усталостная
+прочность). Топологическая оптимизация [T13] экономит до 60% массы.</p><p>Позвоночник — титановая труба Ø20 мм, 5 сегментов, ±15° каждый
+(75° суммарно). Внутри: 12 POF [T23], FPC [S7], Cu шины Ø2 мм, 2 трубки
+жидкости, 2 канала воздуха. Заполнение &lt;60%.</p><p>Соединение CFRP-Ti: клей DP460 (113 кН) + 4 болта M6 (88 кН) = 201 кН.
+Падение с 2 м — 36,6 кН, запас <b>5,5</b>.</p><p>Центр масс — 1,02 м. Давление на стопу — 24 кПа (человек — 21).</p><p><b>2. Броня</b></p><p>Трёхслойная:</p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Слой</th>
+   <th>Материал</th>
+   <th>Толщина</th>
+   <th>Свойства</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> Внешний </td>
+  <td> Ti-MMC [M7] (Ti + 15% TiC) </td>
+  <td> 2–3 мм </td>
+  <td> 1200 МПа, ударный слой </td>
+ </tr>
+ <tr>
+  <td> Основной </td>
+  <td> B₄C [M4] </td>
+  <td> 2–5 мм </td>
+  <td> 3000 HV, 2,52 г/см³, <b>физический предел</b> </td>
+ </tr>
+ <tr>
+  <td> Внутренний </td>
+  <td> UHMWPE Dyneema [M6] </td>
+  <td> 3–6 мм </td>
+  <td> 3600 МПа, 0,97 г/см³ </td>
+ </tr>
+ </tbody>
+</table><p>Кисти и стопы — Si₃N₄ [M13], 5 мм (ошибка 48:
+Al₂O₃ хрупкий, заменён).</p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Зона</th>
+   <th>Толщина</th>
+   <th>Масса</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> Грудь (+ W-Ni-Fe экран) </td>
+  <td> 15,5 мм </td>
+  <td> 7,3 кг </td>
+ </tr>
+ <tr>
+  <td> Бёдра и плечи </td>
+  <td> 10 мм </td>
+  <td> 3,1 кг </td>
+ </tr>
+ <tr>
+  <td> Предплечья и голени </td>
+  <td> 7 мм </td>
+  <td> 2,4 кг </td>
+ </tr>
+ <tr>
+  <td> Кисти и стопы (Si₃N₄) </td>
+  <td> 5 мм </td>
+  <td> 0,66 кг </td>
+ </tr>
+ <tr>
+  <td> <b>Итого</b> </td>
+  <td/>
+  <td> <b>13,5 кг</b> </td>
+ </tr>
+ </tbody>
+</table><p>Стандарт NIJ-0101.06 Level IV [S4] — пуля B-32 (7,62 54 мм) на
+нулевой дистанции.</p><p><b>Защита B₄C от воды:</b> Parylene C [M5] (10 мкм CVD) +
+полиуретан 0,3 мм с капсулами эпоксид-амина [M22]. Катализатор
+Pd/Al₂O₃ разлагает метан при 60 °C. UHMWPE: гамма-сшивка
+(ползучесть 20%→4%) + шайбы Belleville (500 Н/плиту).</p><p><b>γ-экран</b> W-Ni-Fe [M8] (90-6-4), 1,5 мм под 60° →
+эффективная толщина 3 мм = 46 HVL для Am-241 (59,5 кэВ). Затухание \(7 \times 10^{13}\)x.</p><p><b>3. Энергосистема</b></p><p><b>Топливо: Am-241</b></p><p>Америций-241 [M9] — 14,5 кг изотопа, хранится в виде <b>диоксида
+америция AmO₂</b> (16,4 кг с учётом кислорода). Четыре капсулы. Период
+полураспада 432 года, удельная мощность 0,11 Вт/г. Через 120 лет — 82,5%
+мощности. <b>Галлюцинация:</b> цена $1500–25000/г (не $100/г), мировое производство — граммы/год; 14,5 кг потребуют 5–15 лет.</p><p>\[ P(t) = 1595 \times 2^{-120/432} = 1316 \text{ Вт} \]</p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Параметр</th>
+   <th>Pu-238</th>
+   <th>Am-241</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> T₁/₂ </td>
+  <td> 87,7 года </td>
+  <td> 432 года </td>
+ </tr>
+ <tr>
+  <td> Удельная мощность </td>
+  <td> 0,56 Вт/г </td>
+  <td> 0,11 Вт/г </td>
+ </tr>
+ <tr>
+  <td> @120 лет </td>
+  <td> 38,7% </td>
+  <td> 82,5% </td>
+ </tr>
+ <tr>
+  <td> Масса для 1595 Вт </td>
+  <td> ~2,8 кг </td>
+  <td> 14,5 кг </td>
+ </tr>
+ <tr>
+  <td> Стоимость </td>
+  <td> ~$4000–8000/г </td>
+  <td> ~$1500–25000/г </td>
+ </tr>
+ </tbody>
+</table><p><b>Капсулы: пять слоёв защиты</b></p><p>Ta-10W [M10], стенка 1,5 мм, \(T_{\text{пл}}\) 3005 °C. Внутри 850 °C, снаружи 60
+°C.</p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>#</th>
+   <th>Слой</th>
+   <th>Толщина</th>
+   <th>Функция</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 1 </td>
+  <td> TaB₂ — <b>диборид тантала</b> [T9] </td>
+  <td> 5 мкм CVD </td>
+  <td> Антиокисление 850 °C </td>
+ </tr>
+ <tr>
+  <td> 2 </td>
+  <td> Si имплантация </td>
+  <td> — </td>
+  <td> Адгезия </td>
+ </tr>
+ <tr>
+  <td> 3 </td>
+  <td> MoSi₂-TaSi₂ [T10] </td>
+  <td> 15 мкм </td>
+  <td> Самовосстанавливающееся покрытие </td>
+ </tr>
+ <tr>
+  <td> 4 </td>
+  <td> Ir [M11, T11] </td>
+  <td> 25 мкм </td>
+  <td> Барьер He (пористость &lt;0,5%) </td>
+ </tr>
+ <tr>
+  <td> 5 </td>
+  <td> Al₂O₃ ALD [T12] </td>
+  <td> 100 нм </td>
+  <td> Запирание микропор </td>
+ </tr>
+ </tbody>
+</table><p><b>He от альфа-распада (ошибка 45)</b></p><p>За 120 лет — 9,15 моль He-4. Давление:</p><p>\[ P = \frac{nRT}{V} = \frac{9{,}15 \times 8{,}314 \times 1123}{0{,}000424} = 201 \text{ МПа} \]</p><p>Решение: мембрана Anodisc 47 [M12] (Al₂O₃, поры 47 нм). He
+(0,26 нм) проходит, AmO₂ (&gt;1 мкм) — нет. Стандарт NASA GPHS-RTG [S3].</p><p><b>Конвертер: свободнопоршневой Стирлинг [T1]</b></p><p>4 модуля FPSE. Рабочее тело — He, 10 МПа. Цилиндр и поршень —
+Si₃N₄ [M13] (КТР \(3{,}3 \times 10^{-6}\)/°C — одинаковый. Зазор 5
+мкм не меняется при нагреве. Газовые подшипники — He как смазка. (Ошибка 1:
+Ti-6Al-4V поршень заклинивал — КТР в 2,6\(\times\) выше.)</p><p>Регенератор — Cu-пена Duocel [M14] (40 PPI, 90% пористости),
+эффективность 97%. КПД 35% (реалистичный нетто-электрический; лучшая демонстрация FPSE — 29,6–38%; 65,5% Карно при 850 °C — теоретический предел 70,3%).</p><p>\[ P_{\text{эл}} = 1595 \times 0{,}35 = 558 \text{ Вт (старт)}, \quad 461 \text{ Вт (120 лет)} \]</p><p><b>Унификация материалов</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Материал</th>
+   <th>Каркас</th>
+   <th>Броня</th>
+   <th>Суставы</th>
+   <th>Стирлинг</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> Ti-6Al-4V [M3] </td>
+  <td> рама </td>
+  <td> слой 1+3 </td>
+  <td> основа </td>
+  <td> поршень, флексуры </td>
+ </tr>
+ <tr>
+  <td> Ta [M10] </td>
+  <td> — </td>
+  <td> — </td>
+  <td> — </td>
+  <td> головка Ta-10W </td>
+ </tr>
+ <tr>
+  <td> W [M8] </td>
+  <td> — </td>
+  <td> γ-экран </td>
+  <td> — </td>
+  <td> головка Ta-10W </td>
+ </tr>
+ <tr>
+  <td> WC-Co [T5] </td>
+  <td> — </td>
+  <td> слой 2 </td>
+  <td> покрытие </td>
+  <td> цилиндр, подшипник </td>
+ </tr>
+ <tr>
+  <td> TiN </td>
+  <td> — </td>
+  <td> — </td>
+  <td> покрытие </td>
+  <td> поршень, флексуры </td>
+ </tr>
+ <tr>
+  <td> MoS₂ [M26] </td>
+  <td> — </td>
+  <td> — </td>
+  <td> смазка </td>
+  <td> барьер (Mo) </td>
+ </tr>
+ <tr>
+  <td> TiC [M7] </td>
+  <td> — </td>
+  <td> слой 1 (MMC) </td>
+  <td> — </td>
+  <td> — </td>
+ </tr>
+ <tr>
+  <td> Ir [M11] </td>
+  <td> — </td>
+  <td> — </td>
+  <td> — </td>
+  <td> покрытие головки </td>
+ </tr>
+ </tbody>
+</table><p><b>Оптимизация флексур Стирлинга</b></p><p>60 Гц → \(10^{10}\) циклов за 120 лет. Пять методов:</p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Метод</th>
+   <th>Эффект</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> ECAP (250 нм зерно) </td>
+  <td> +55–60% </td>
+ </tr>
+ <tr>
+  <td> LSP (−900 МПа, 200 мкм) </td>
+  <td> +25–42% </td>
+ </tr>
+ <tr>
+  <td> USRP (−930 МПа, 530 мкм) </td>
+  <td> +7,5% </td>
+ </tr>
+ <tr>
+  <td> Геометрия (8 дисков 0,15 мм) </td>
+  <td> x0,5 напряжение </td>
+ </tr>
+ <tr>
+  <td> TiN (фреттинг) </td>
+  <td> +5–10% </td>
+ </tr>
+ </tbody>
+</table><p>Кумулятивный множитель: \(1{,}55 \times 1{,}35 \times 1{,}075 \times 2{,}0 \times 1{,}07 = 4{,}8\). Запас <b>9,2x</b>.</p><p><b>Покрытия трущихся поверхностей</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Материал</th>
+   <th>Твёрдость</th>
+   <th>μ (He)</th>
+   <th>Назначение</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> TiN </td>
+  <td> ~2000 HV </td>
+  <td> 0,007–0,04 </td>
+  <td> Поршни, флексуры, суставы </td>
+ </tr>
+ <tr>
+  <td> WC-Co </td>
+  <td> ≥90 HRA </td>
+  <td> — </td>
+  <td> Цилиндры, подшипники </td>
+ </tr>
+ <tr>
+  <td> MoS₂ </td>
+  <td> — </td>
+  <td> — </td>
+  <td> Смазка до 400 °C </td>
+ </tr>
+ </tbody>
+</table><p><b>Вторичный сбор энергии: 28 Вт (исправлено: TENG 10 Вт → &lt;0,001 Вт — галлюцинация)</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Источник</th>
+   <th>Материал</th>
+   <th>ΔT</th>
+   <th>Вт</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> ТЭГ на масле </td>
+  <td> Bi₂Te₃ [M15] </td>
+  <td> 25 °C </td>
+  <td> 8 </td>
+ </tr>
+ <tr>
+  <td> ТЭГ на обходе </td>
+  <td> Half-Heusler (Hf₀,₅Zr₀,₅NiSn) </td>
+  <td> 790 °C </td>
+  <td> 11 </td>
+ </tr>
+ <tr>
+  <td> Тепловольтаика </td>
+  <td> — </td>
+  <td> — </td>
+  <td> 5 </td>
+ </tr>
+ <tr>
+  <td> TENG стельки [M16] </td>
+  <td> — </td>
+  <td> — </td>
+  <td> &lt;0,001 (галлюцинация: заявлено 10 Вт, реально &lt;1 мВт) </td>
+ </tr>
+ <tr>
+  <td> ТЭГ на муфтах </td>
+  <td> Bi₂Te₃ </td>
+  <td> малый </td>
+  <td> 3 </td>
+ </tr>
+ <tr>
+  <td> Прочее </td>
+  <td> — </td>
+  <td> — </td>
+  <td> 1 </td>
+ </tr>
+ <tr>
+  <td> <b>Итого</b> </td>
+  <td/>
+  <td/>
+  <td> <b>28</b> </td>
+ </tr>
+ </tbody>
+</table><p>ТЭГ Bi₂Te₃ при 60 °C, \(ZT \approx 0{,}618\):</p><p>\[ \eta = \frac{25}{333} \times \frac{\sqrt{1{,}618}-1}{\sqrt{1{,}618}+308/333} = 0{,}93% \]</p><p>\[ P = 861 \times 0{,}0093 = 8 \text{ Вт (не 70!)} \]</p><p>Half-Heusler при 850 °C, \(ZT \approx 1{,}0\): η ≈ 17%, \(P = 67 \times 0{,}17 = 11\) Вт.</p><p><b>Буфер и резерв</b></p><ul type="disc">
+ <li><b>Суперкапы:</b> MXene Ti₃C₂Tₓ
+     [M17] + LLZO Li₇La₃Zr₂O₁₂ [M18], 199 Вт·ч,
+     1,11 кг. Твёрдый электролит — реальный ресурс 20–30 лет (галлюцинация: заявлено 200+ лет, но MXene открыт в 2011 г. и имеет ~10 000 циклов; ошибка 44: графеновые с жидким — 80–120 лет).</li>
+ <li><b>SOFC [T29]:</b> LT-SOFC 300 °C (Ceres Power),
+     аммиак NH₃ (484 г, бак 0,6 л), 500 Вт, зарядка 10–15 мин.</li>
+ <li><b>Ni-63 [T31]:</b> бетавольтаик 4H-SiC, 0,8 кг.
+     <b>Галлюцинация:</b> заявлено 18% КПД и 143 мВт; реально КПД 1–4,5% (эксперимент), мощность &lt;1 мВт (0,36 мкВт/см² в лаборатории). Спящий режим десятилетиями на Ni-63 <b>недостижим</b> — требуется внешний источник или значительно большая площадь.</li>
+</ul><p><b>Иерархия живучести</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Уровень</th>
+   <th>Мощность</th>
+   <th>Режим</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 100% (4/4) </td>
+  <td> ~586 Вт </td>
+  <td> Полный боевой + маскировка </td>
+ </tr>
+ <tr>
+  <td> Форсаж 950 °C </td>
+  <td> ~700 Вт x 15 мин </td>
+  <td> Overdrive, 46 кН, 20–22 км/ч </td>
+ </tr>
+ <tr>
+  <td> 82,5% (120 лет) </td>
+  <td> ~489 Вт </td>
+  <td> Полный боевой </td>
+ </tr>
+ <tr>
+  <td> 75% (3/4) </td>
+  <td> ~440 Вт </td>
+  <td> Боевой </td>
+ </tr>
+ <tr>
+  <td> 50% (2/4) </td>
+  <td> ~293 Вт </td>
+  <td> Боевой эконом </td>
+ </tr>
+ <tr>
+  <td> 25% (1/4 + SOFC) </td>
+  <td> ~249 Вт </td>
+  <td> Выживание </td>
+ </tr>
+ <tr>
+  <td> Потеря головы </td>
+  <td> ~300 Вт </td>
+  <td> Уход (Akida груди) </td>
+ </tr>
+ <tr>
+  <td> Потеря позвоночника </td>
+  <td> — </td>
+  <td> Ноги автономны (0,5 мс) </td>
+ </tr>
+ <tr>
+  <td> Потеря FLIR </td>
+  <td> — </td>
+  <td> Ближний бой (DVS + mmWave) </td>
+ </tr>
+ <tr>
+  <td> Потеря насоса </td>
+  <td> — </td>
+  <td> 30 сек + COPV </td>
+ </tr>
+ <tr>
+  <td> 0% ASRG </td>
+  <td> &lt;1 мВт (галлюцинация: 44 мВт недостижимо) </td>
+  <td> Спящий (Ni-63) — нереалистично </td>
+ </tr>
+ <tr>
+  <td> Восстановление </td>
+  <td> до 500 Вт </td>
+  <td> SOFC, 10–15 мин </td>
+ </tr>
+ </tbody>
+</table><p><b>Размещение компонентов</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Зона</th>
+   <th>Компоненты</th>
+   <th>Масса, кг</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> Грудь </td>
+  <td> 4x AmO₂ (16,4 кг), 4x Стирлинг, W-экран, броня, 2x насос, COPV, Akida 1, микророботы+депо, ТЭГ </td>
+  <td> ~49 </td>
+ </tr>
+ <tr>
+  <td> Поясница </td>
+  <td> MXene суперкапы, Ni-63, Akida 2, SOFC+NH₃, запах-картриджи, 2x депо </td>
+  <td> ~7 </td>
+ </tr>
+ <tr>
+  <td> Голова </td>
+  <td> GR801, 2x FLIR+CMOS, 2x DVS, 6x пьезо-MEMS, линза, 24x HALVE, маска+3, PEEK-волосы </td>
+  <td> ~4 </td>
+ </tr>
+ <tr>
+  <td> Предплечье пр. </td>
+  <td> Coilgun, клинок, Akida 4, HALVE, гидро-мышцы, SMA </td>
+  <td> ~1,8 </td>
+ </tr>
+ <tr>
+  <td> Предплечье лв. </td>
+  <td> Akida 3, HALVE, разъём хакинга, гидро-мышцы, SMA </td>
+  <td> ~1,2 </td>
+ </tr>
+ </tbody>
+</table><p><o:p> </o:p></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Зона</th>
+   <th>Объём, см³</th>
+   <th>Заполнение</th>
+   <th>Статус</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> Голова (эллипсоид Ø22x22) </td>
+  <td> 1 200 / 5 575 </td>
+  <td> ~21% </td>
+  <td> хорошо </td>
+ </tr>
+ <tr>
+  <td> Грудь (56x44x34) </td>
+  <td> 65 000 / 84 000 </td>
+  <td> 77% </td>
+  <td> хорошо </td>
+ </tr>
+ <tr>
+  <td> Поясница (31x20x17) </td>
+  <td> 7 600 / 10 540 </td>
+  <td> 72% </td>
+  <td> хорошо </td>
+ </tr>
+ <tr>
+  <td> Предплечье пр. (Ø6x29) </td>
+  <td> 680 / 819 </td>
+  <td> 83% </td>
+  <td> тесно (coilgun) </td>
+ </tr>
+ <tr>
+  <td> Бедро (Ø9x46) </td>
+  <td> 2 400 / 2 924 </td>
+  <td> 82% </td>
+  <td> хорошо </td>
+ </tr>
+ <tr>
+  <td> Голень (Ø8x44) </td>
+  <td> 1 900 / 2 211 </td>
+  <td> 86% </td>
+  <td> тесно </td>
+ </tr>
+ <tr>
+  <td> Позвоночник (Ø20x60) </td>
+  <td> 9 400 / 18 850 </td>
+  <td> 50% </td>
+  <td> хорошо </td>
+ </tr>
+ </tbody>
+</table><p><b>4. Привод</b></p><p>Трёхуровневый:</p><ul type="disc">
+ <li><b>McKibben</b> — Kevlar 49 [M19], [EMIM][TFSI]
+     [M21] 21 МПа, 40 кН (46 форсаж)</li>
+ <li><b>TCP</b> — PEEK + CF [M20], точный контроль</li>
+ <li><b>HALVE</b> — P(VDF-TrFE-CFE) [M29],
+     0,8–1,3 кВ, ~5 Н на актюатор (подтверждено PMC, 2024). 200 Н потребует ~40 актюаторов параллельно — оптимистично по массе и объёму.</li>
+</ul><p>\[ F = 21 \times 10^6 \times \pi \times 0{,}015^2 \times 3{,}5 = 52 \text{ кН (теор.)}, \quad 35 \text{ кН (раб.)}, \quad 40 \text{ кН (+SMA)} \]</p><p><b>Ионная жидкость</b> [EMIM][TFSI] [M21] — 1 л. Не испаряется
+\(P_{\text{пар}} &lt; 10^{-6}\) кПа, не горит (\(T_{\text{разл}}\) 400 °C), капиллярное
+запирание в микротрещинах. 24 rotary unions → гибкие шланги EPDM-кевлар
+Ø1,5 мм. <b>0 точек утечки</b> (ошибка 43: PAO-масло, 3 л, 48 утечек).</p><p><b>Насосы</b><b>:</b> 2x APA [T28] (Cedrat
+Technologies), 2 л/мин. <b>COPV-аккумулятор 0,6 л</b>
+(30 сек при отказе). Ramped valve — 10 мс, запас 1,38x.</p><p><b>SMA:</b> нитинол (NiTi), 3 кг, VAR/EBR (усталость +275%). Активация
+при 60 °C. Parylene C [M5] 10 мкм.</p><p><b>Самогерметизация:</b> капсулы Epon 828 + TETA [M22] (эпоксид-амин),
+реально 20–30 лет (оптимизм: заявлено 50+ лет; ошибка 33: DCPD с катализатором Граббса — 5–10 лет). Отверждение 2–10
+мин, отверстия до 5 мм.</p><p><b>Атмосфера:</b> воздух, 2 отсека, 1,0 атм (ошибка 43: аргон, 8
+отсеков — не нужен).</p><p><b>Суставы (ошибка 42):</b> WC-Co пористый [T5] (50 мкм, HVOF) +
+MoS₂ [T7] в порах (Argonne [R7]) + DLC [T6] (1 мкм, PVD). Ресурс
+(10^{10}) циклов — оптимистично; запас реально 3–5x (заявлено 15x — оптимизм). Втулки PTFE [M27] для низконагруженных
+суставов \((10^9+)\).</p><p><b>Охлаждение:</b> 3x LHP [T27], 150 г, 6 мл воды, 1 кВт/петля,
+пассивное (капиллярный эффект).</p><p><b>5. Процессор и сенсоры</b></p><p><b>GR801 [T16]</b> — RISC-V SOI, 1,5 Вт (реальный продукт Frontgrade Gaisler, интегрирует Akida 1.0, не 2.0). <b>5x Akida 2.0 [T14]</b>
+(BrainChip [R5]) — по ~1,2 млн нейронов на чип (галлюцинация: заявлено 10 млн/чип; Akida 2.0 не выпущен, AKD2000 в разработке), всего ~6 млн. GR801 интегрирует Akida 1.0, не 2.0. FD-SOI 22 нм [T15] (STMicroelectronics [R10]). Body bias
+[T17] — SEU x0,1.</p><p><b>3D-стек</b><b> [T18]</b> (TSMC CoWoS), TSV. Память: SOT-MRAM [T19] 256 МБ + PCM Ge₂Sb₂Te₅
+[T20] 1 ГБ.</p><p><b>Топология:</b> 12 POF [T23] (60 Гбит/с — оптимистично; типично 5–10) ring+star + Si-фотоника
+[T22] (100 Гбит/с — подтверждено). TMR 2/3 [T21] (DO-254 [S1]) для 3 критических функций.
+Watchdog 5 уровней.</p><p><b>Предиктивная модель:</b> упреждение 100 мс, точность 90%. Цикл
+«сенсор → решение → действие» — 0,8 мс (человек — 200 мс).</p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Сенсор</th>
+   <th>Кол-во</th>
+   <th>Масса</th>
+   <th>Назначение</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> FLIR 1024 LWIR (8–14 мкм) </td>
+  <td> 2 </td>
+  <td> 12 г </td>
+  <td> 50–80 м </td>
+ </tr>
+ <tr>
+  <td> MWIR nBn 640 (3–5 мкм) </td>
+  <td> 2 </td>
+  <td> 10 г </td>
+  <td> Сквозь дым </td>
+ </tr>
+ <tr>
+  <td> DVS event-driven [T26] </td>
+  <td> 4 </td>
+  <td> 4 г </td>
+  <td> 120 дБ, 10 000 соб./с </td>
+ </tr>
+ <tr>
+  <td> CMOS </td>
+  <td> 2 </td>
+  <td> 1,5 г </td>
+  <td> ЖК-зрачок </td>
+ </tr>
+ <tr>
+  <td> mmWave 77 ГГц [T35] </td>
+  <td> 1 </td>
+  <td> 50 г* </td>
+  <td> Сквозь стены </td>
+ </tr>
+ <tr>
+  <td> Пьезо-MEMS (AlN на Si) [T36] </td>
+  <td> 20 </td>
+  <td> 10 г </td>
+  <td> ANC 25 дБ </td>
+ </tr>
+ <tr>
+  <td> Акустическая линза [T37] </td>
+  <td> 1 </td>
+  <td> 4 г </td>
+  <td> Эхолокация, 30 м </td>
+ </tr>
+ <tr>
+  <td> MEMS-IMU [T40] </td>
+  <td> 1 </td>
+  <td> 2 г </td>
+  <td> Навигация </td>
+ </tr>
+ </tbody>
+</table><p>*mmWave — в корпусе (не bare-die, требуется антенна). Остальные —
+bare-die [T24] на Pyralux, сапфир 3 мм + металинза [T25].</p><p>Event-driven [T30]: DVS всегда активен (0,05 Вт), FLIR/MWIR «спят»
+(0,1 Вт). Ожидание — <b>1,15 Вт</b>. Бой — 6,1 Вт. LIDAR убран (v8) —
+демаскирует.</p><div align="center">
+
+<hr size="2" width="100%" align="center"/>
+
+</div><p><b>Часть II. Маскировка</b></p><p><b>6. Тепловой карман</b></p><p>Тепло: 558 Вт (Стирлинг при 35%) + 250 Вт (мышцы) = 808 Вт. Отвод 430 Вт:</p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Канал</th>
+   <th>Вт</th>
+   <th>Видимость</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> Излучение кожи </td>
+  <td> 60 </td>
+  <td> Как человек </td>
+ </tr>
+ <tr>
+  <td> Конвекция </td>
+  <td> 100 </td>
+  <td> Невидима </td>
+ </tr>
+ <tr>
+  <td> Дыхание </td>
+  <td> 100 </td>
+  <td> «Пар» — норма </td>
+ </tr>
+ <tr>
+  <td> Метаповерхность → космос </td>
+  <td> 90 </td>
+  <td> Невидима (8–13 мкм) </td>
+ </tr>
+ <tr>
+  <td> Стелька → грунт </td>
+  <td> 80 </td>
+  <td> Невидима </td>
+ </tr>
+ </tbody>
+</table><p>Буфер 378 Вт: PCM RT35 [M23] (парафин, 35 °C, <b>3,35 кг</b>, 0,47
+МДж) + MgSO₄·7H₂O [M24] (4,65 кг, 1,2 МДж/кг, матрица RVC [M30]).
+Сумма 6,05 МДж.</p><p>\[ t = \frac{6{,}050{,}000}{378} = 16{,}005 \text{ с} \approx \textbf{4 ч 27 мин} \]</p><p>Ожидание — <b>бесконечно</b> (отвод &gt; поступление).</p><p><b>7. Кожа</b></p><p>7 слоёв: эпидермис (силикон+гидрогель) → FKM → дерма (FKM
++ микроканалы + эпоксид-амин [M22]) → Parylene C [M5] → ECP (TFT
+1024 сегм.) → Bi₂Te₃ [M15] → метаповерхность (8–13
+мкм).</p><p>Подложка — аэрогель-силикон (0,4 г/см³), 10–18 мм. RAM 1,0 мм
+(−10 дБ, суммарно −25 дБ). SmCo [M25] (\(T_{\text{Кюри}}\) 800 °C).</p><p><b>8. Лицо</b></p><p>24 HALVE [M29], гидрогелевые глаза с ЖК-зрачком, сапфир 3 мм + DLAR
+[T38] + гидрофоб [T39]. Микроканалы: морщины, пот, румянец, бледность. Смена
+маски — 30 сек. Дыхание 57 л/мин, HEPA. Супергидрофобные ноздри
+(CF₄-плазма [T39]).</p><p><b>9. Запах, голос, шум</b></p><p>Лаурин (44 °C), 4 картриджа / 30 дней. Пьезомембрана 40 мм. ANC — 20
+пьезо-MEMS [T36]. Уровень <b>25 дБ</b> (человек — 30).</p><p><b>10. Маскировка: спецификация</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Параметр</th>
+   <th>Значение</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> Кожа </td>
+  <td> 33–35 °C, градиент 28–36 °C </td>
+ </tr>
+ <tr>
+  <td> Stealth (ожидание) </td>
+  <td> ∞ (подтверждено: отвод &gt; поступление) </td>
+ </tr>
+ <tr>
+  <td> Боевой режим </td>
+  <td> 4 ч 27 мин </td>
+ </tr>
+ <tr>
+  <td> Радар / мм-сканер </td>
+  <td> −25 дБ (оптимизм: суммарно −25 дБ достижимо, но амбициозно) </td>
+ </tr>
+ <tr>
+  <td> Металлоискатель </td>
+  <td> Только грудь (W-Ni-Fe) </td>
+ </tr>
+ <tr>
+  <td> Шум </td>
+  <td> 25 дБ </td>
+ </tr>
+ <tr>
+  <td> Смена лица </td>
+  <td> 30 сек </td>
+ </tr>
+ <tr>
+  <td> Доп. масса </td>
+  <td> ~19,2 кг </td>
+ </tr>
+ <tr>
+  <td> <b>Доп. стоимость</b> </td>
+  <td> <b>~$140K</b> </td>
+ </tr>
+ </tbody>
+</table><p><b>Смета маскировки</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Компонент</th>
+   <th>$</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> PCM RT35 (парафин, 3,35 кг) </td>
+  <td> 7 500 </td>
+ </tr>
+ <tr>
+  <td> Силиконовая подложка (градиентная) </td>
+  <td> 12 000 </td>
+ </tr>
+ <tr>
+  <td> FKM-силиконовая кожа </td>
+  <td> 25 000 </td>
+ </tr>
+ <tr>
+  <td> Эпоксид-амин капсулы (Epon 828+TETA, 300 г) </td>
+  <td> 4 000 </td>
+ </tr>
+ <tr>
+  <td> Гидрогелевый слой </td>
+  <td> 2 000 </td>
+ </tr>
+ <tr>
+  <td> Сосудистая система (микроканалы + масло) </td>
+  <td> 3 000 </td>
+ </tr>
+ <tr>
+  <td> ECP камуфляж + Bi₂Te₃ </td>
+  <td> 8 000 </td>
+ </tr>
+ <tr>
+  <td> Метаповерхность </td>
+  <td> 3 000 </td>
+ </tr>
+ <tr>
+  <td> RAM </td>
+  <td> 1 500 </td>
+ </tr>
+ <tr>
+  <td> 30 HALVE (мимика + дыхание) </td>
+  <td> 10 000 </td>
+ </tr>
+ <tr>
+  <td> Силиконовая маска лица </td>
+  <td> 10 000 </td>
+ </tr>
+ <tr>
+  <td> 3 запасные маски </td>
+  <td> 5 000 </td>
+ </tr>
+ <tr>
+  <td> Глазные протезы </td>
+  <td> 5 000 </td>
+ </tr>
+ <tr>
+  <td> PEEK-волосы + парик </td>
+  <td> 4 000 </td>
+ </tr>
+ <tr>
+  <td> Пьезогромкоговоритель + ANC </td>
+  <td> 4 000 </td>
+ </tr>
+ <tr>
+  <td> Пельтье (6 шт) </td>
+  <td> 2 000 </td>
+ </tr>
+ <tr>
+  <td> Магнитные замки (SmCo) </td>
+  <td> 3 000 </td>
+ </tr>
+ <tr>
+  <td> Запах-картриджи (4 шт) </td>
+  <td> 2 000 </td>
+ </tr>
+ <tr>
+  <td> Микроканалы лица </td>
+  <td> 2 000 </td>
+ </tr>
+ <tr>
+  <td> Биометрия (пьезонасосы + TCP тремор) </td>
+  <td> 6 000 </td>
+ </tr>
+ <tr>
+  <td> TENG-стелька </td>
+  <td> 1 500 </td>
+ </tr>
+ <tr>
+  <td> Одежда + обувь </td>
+  <td> 500 </td>
+ </tr>
+ <tr>
+  <td> Эпоксидный компаунд + монтаж </td>
+  <td> 2 000 </td>
+ </tr>
+ <tr>
+  <td> Интеграция и тестирование </td>
+  <td> 17 500 </td>
+ </tr>
+ <tr>
+  <td> <b>Итого</b> </td>
+  <td> <b>~$140 000</b> </td>
+ </tr>
+ </tbody>
+</table><p><b>Расходники</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Компонент</th>
+   <th>Ресурс</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> FKM-кожа </td>
+  <td> ~50–80 лет </td>
+ </tr>
+ <tr>
+  <td> Маска лица </td>
+  <td> ~50 лет </td>
+ </tr>
+ <tr>
+  <td> Гидрогелевый слой </td>
+  <td> ~30 лет </td>
+ </tr>
+ <tr>
+  <td> Эпоксид-амин капсулы </td>
+  <td> 20–30 лет (до 50 ремонтов) </td>
+ </tr>
+ <tr>
+  <td> Пельтье </td>
+  <td> ~50 лет </td>
+ </tr>
+ <tr>
+  <td> Запах-картриджи </td>
+  <td> 30 дней </td>
+ </tr>
+ <tr>
+  <td> Одежда и обувь </td>
+  <td> по износу </td>
+ </tr>
+ </tbody>
+</table><div align="center">
+
+<hr size="2" width="100%" align="center"/>
+
+</div><p><b>Часть III. Системы расширения</b></p><p><b>11. Распределённый интеллект</b></p><p>GR801 [T16] (Akida 1.0) + 5x Akida 2.0 [T14] (~6 млн нейронов, галлюцинация: заявлено 50 млн). Ring+star + Si-фотоника [T22]. TMR [T21]. 3D-stack [T18].
+Body bias [T17]. При потере позвоночника — Akida бёдер автономны.</p><p><b>12. Встроенное вооружение</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Оружие</th>
+   <th>Параметры</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> Coilgun </td>
+  <td> 500/60 Дж, 65 выстрелов, DVS-наведение, Cu-мост (40 °C) </td>
+ </tr>
+ <tr>
+  <td> WC-Co+Ti клинок </td>
+  <td> 20 см, 0,3 сек </td>
+ </tr>
+ <tr>
+  <td> ЭМИ Marx </td>
+  <td> 100 Дж, 10 м, 20 импульсов </td>
+ </tr>
+ <tr>
+  <td> Удар </td>
+  <td> ~3970 Дж (x5,7 тяжеловеса) </td>
+ </tr>
+ </tbody>
+</table><p><b>13. Защита</b></p><p>Адаптивная броня (эпоксид-амин). Защита от вскрытия: 4 кВ + SMA-захват
++ струя ион. жидкости 150 °C. ЭМИ: 20 Ni-Zn + 4 GDT + клетка Фарадея.
+Программная посадка на пятку (ошибка 29: носок σ = 2000 МПа — разрушение;
+пятка σ = 667 МПа, запас 1,65x).</p><p><b>14. Микророботы</b></p><p>20 шт (5x3x2 мм), 4 депо с эпоксид-амином [M22] (3200
+ремонтов). Сеть каналов Ø8 мм.</p><p><b>15. Связь, хакинг, навигация</b></p><p>3 чип-антенны, USB-C (палец), OBD-II (палец). Outbound only. Навигация
+— VIO + SLAM (пассивная). Tor через Akida.</p><p><b>16. Спецификация расширений</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Параметр</th>
+   <th>Значение</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> Процессоры </td>
+  <td> GR801 (Akida 1.0) + 5x Akida 2.0 (~6 млн) </td>
+ </tr>
+ <tr>
+  <td> Coilgun </td>
+  <td> 65 выстрелов, 500/60 Дж </td>
+ </tr>
+ <tr>
+  <td> ЭМИ </td>
+  <td> 20 импульсов </td>
+ </tr>
+ <tr>
+  <td> Микророботы </td>
+  <td> Нереалистичны для 2026 (заявлено 20+4 депо) </td>
+ </tr>
+ <tr>
+  <td> Доп. масса </td>
+  <td> ~2,5 кг </td>
+ </tr>
+ <tr>
+  <td> <b>Доп. стоимость</b> </td>
+  <td> <b>~$95K</b> </td>
+ </tr>
+ </tbody>
+</table><div align="center">
+
+<hr size="2" width="100%" align="center"/>
+
+</div><p><b>Часть IV. Расчёты и обоснования</b></p><p><b>Распад Am-241:</b> \(P = 1595 \times 2^{-120/432} = 1316\) Вт</p><p><b>He (ошибка 45):</b> \(P = \frac{9{,}15 \times 8{,}314 \times 1123}{0{,}000424} = 201\) МПа → Anodisc [M12]</p><p><b>ТЭГ Bi₂Te₃ (ошибка 47):</b> \(ZT = 0{,}618)\, \(\eta = \frac{25}{333} \times \frac{\sqrt{1{,}618}-1}{\sqrt{1{,}618}+308/333} = 0{,}93%\), \(P = 861 \times 0{,}0093 = 8\) Вт</p><p><b>ТЭГ</b><b>
+Half-Heusler:</b> \(ZT = 1{,}0\), \(\eta \approx 17%\), \(P = 67 \times 0{,}17 = 11\) Вт</p><p><b>Стирлинг</b> (исправлено): \(P = 1595 \times 0{,}35 = 558\) Вт (КПД 35% — галлюцинация: заявлено 46%; реально 30–38%)</p><p><b>McKibben:</b> \(F = 21 \times 10^6 \times \pi \times 0{,}015^2 \times 3{,}5 = 52\) кН</p><p><b>γ</b><b>-экран</b><b>:</b> HVL = 0,065 мм, n = 46, \(A = 2^{46} = 7 \times 10^{13}\)</p><p><b>Падение 2 м (m = 93,3 кг):</b> \(v = 6{,}26\) м/с, \(a = 40g\), \(F = 36{,}6\) кН</p><p>\[ \sigma = \frac{36,574}{137{,}4} = 266 \text{ МПа}, \quad \text{запас 4,1\times} \]</p><p>Болты: \(201 / 36{,}6 = 5{,}5\times\)</p><p><b>Голеностоп</b> \(F на ногу = 18 287 Н\):</p><p>\[ \sigma_{\text{носок}} = \frac{18,287 \times 150}{1372} = 2,000 \text{ МПа} &gt; 1,100 \rightarrow \text{разрушение} \]</p><p>\[ \sigma_{\text{пятка}} = \frac{18,287 \times 50}{1372} = 667 \text{ МПа}, \quad \text{запас 1,65\times} \]</p><p><b>Тепловой баланс:</b> \(Q = 808\) Вт, отвод 430, буфер 378, \(t = 16005\) с ≈ 4 ч 27 мин</p><p><b>Термохимия:</b> \(q = 1{,}54\) МДж/кг (теор.), 1,2 МДж/кг (с RVC)</p><p><b>Флексуры:</b> \(k = 4{,}8\), \(\sigma_{\text{эфф}} = 460\) МПа,
+\(\sigma_{\text{раб}} = 50\) МПа, запас 9,2\(\times\) — оптимистично</p><div align="center">
+
+<hr size="2" width="100%" align="center"/>
+
+</div><p><b>Часть V. Путь развития</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Версия</th>
+   <th>Топливо</th>
+   <th>Мощность</th>
+   <th>Масса, кг</th>
+   <th>Ресурс</th>
+   <th>Цена</th>
+   <th>Ключевое решение</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> v1 </td>
+  <td> 4,8 кг Pu-238 </td>
+  <td> ~400 Вт </td>
+  <td> ~230 </td>
+  <td> 88 лет </td>
+  <td> $6,05M </td>
+  <td> ТЭГ Зеебека </td>
+ </tr>
+ <tr>
+  <td> v2 </td>
+  <td> 3,6 кг Pu-238 </td>
+  <td> 560 Вт </td>
+  <td> ~220 </td>
+  <td> 14 лет </td>
+  <td> $5,84M </td>
+  <td> Стирлинг (28% vs 6%) </td>
+ </tr>
+ <tr>
+  <td> v3 </td>
+  <td> 4,1 кг Pu-238 </td>
+  <td> 850 Вт </td>
+  <td> ~215 </td>
+  <td> 25–30 лет </td>
+  <td> $5,98M </td>
+  <td> MarM-247, SiC, DLC </td>
+ </tr>
+ <tr>
+  <td> v4 </td>
+  <td> 4,1 кг Pu-238 </td>
+  <td> 850 Вт </td>
+  <td> ~210 </td>
+  <td> 15–20 лет </td>
+  <td> $5,82M </td>
+  <td> Ta-10W, WC-Co, TiN — унификация </td>
+ </tr>
+ <tr>
+  <td> v5 </td>
+  <td> 4,1 кг Pu-238 </td>
+  <td> 850 Вт </td>
+  <td> ~210 </td>
+  <td> 25–30 лет </td>
+  <td> $5,87M </td>
+  <td> ECAP+LSP+USRP — запас 9,2x </td>
+ </tr>
+ <tr>
+  <td> v6 </td>
+  <td> 4,1 кг Pu-238 </td>
+  <td> 850 Вт </td>
+  <td> ~205 </td>
+  <td> 30+ лет </td>
+  <td> $5,50M </td>
+  <td> MoSi₂, GR801, LT-SOFC </td>
+ </tr>
+ <tr>
+  <td> v7 </td>
+  <td> 17,2 кг Am-241 </td>
+  <td> 767→633 Вт </td>
+  <td> ~200 </td>
+  <td> 120+ лет </td>
+  <td> $3,49M </td>
+  <td> <b>Am-241</b> (432 года) </td>
+ </tr>
+ <tr>
+  <td> v8 </td>
+  <td> 17,2 кг Am-241 </td>
+  <td> 767→633 Вт </td>
+  <td> ~195 </td>
+  <td> 120+ лет </td>
+  <td> $3,53M </td>
+  <td> Ti-Al-Nb барьер </td>
+ </tr>
+ <tr>
+  <td> v9–v10 </td>
+  <td> 17,2→14,5 кг </td>
+  <td> 1050→782 Вт </td>
+  <td> ~180 </td>
+  <td> 120+ лет </td>
+  <td> $3,38M </td>
+  <td> Ir, PEEK, MgO-HALVE </td>
+ </tr>
+ <tr>
+  <td> v11–v13 </td>
+  <td> 14,5 кг </td>
+  <td> 757 Вт </td>
+  <td> ~165 </td>
+  <td> 120+ лет </td>
+  <td> $3,74M </td>
+  <td> Маскировка: PCM, кожа </td>
+ </tr>
+ <tr>
+  <td> v14–v18 </td>
+  <td> 14,5 кг </td>
+  <td> 757 Вт </td>
+  <td> ~132 </td>
+  <td> 120+ лет </td>
+  <td> $3,93M </td>
+  <td> B₄C+UHMWPE, 14 МПа </td>
+ </tr>
+ <tr>
+  <td> v19–v21 </td>
+  <td> 14,5→13,7 кг </td>
+  <td> 768 Вт </td>
+  <td> ~112 </td>
+  <td> 120+ лет </td>
+  <td> $3,76M </td>
+  <td> CFRP+Al (−18 кг), B₄C (−23 кг) </td>
+ </tr>
+ <tr>
+  <td> v22 </td>
+  <td> 13,7 кг </td>
+  <td> 768 Вт </td>
+  <td> ~97 </td>
+  <td> 120+ лет </td>
+  <td> $3,77M </td>
+  <td> T1100G, Si₃N₄, 43% </td>
+ </tr>
+ <tr>
+  <td> v23–v25 </td>
+  <td> 12,6→14,5 кг </td>
+  <td> 733→771 Вт </td>
+  <td> 97,2 </td>
+  <td> 120+ лет </td>
+  <td> $4,03M </td>
+  <td> Ион. жидкость, воздух, 0 утечек </td>
+ </tr>
+ <tr>
+  <td> v26–v28 </td>
+  <td> 14,5 кг </td>
+  <td> 586 Вт </td>
+  <td> <b>120–150</b> </td>
+  <td> 30–50 лет </td>
+  <td> $350–500M </td>
+  <td> MXene+LLZO, Akida 2.0 (1,2 млн/чип), bare-die. Проверка: 10 галлюцинаций исправлено </td>
+ </tr>
+ </tbody>
+</table><p><b>Ключевые</b><b> переходы</b><b>:</b></p><p><b>v1→v7:</b> РИТЭГ→Стирлинг [T1], Pu-238→Am-241 [M9]. Ресурс 88→120+, цена −42%.</p><p><b>v18→v22:</b> B₄C [M4]+UHMWPE [M6]
+(−23 кг), CFRP+Al
+(−18 кг), T1100G
+[M1], Si₃N₄ [M13]. 132→97 кг.</p><p><b>v25→v28:</b> Ионная жидкость [M21] (0 утечек), MXene [M17] (20–30 лет — галлюцинация: 200+), Akida 2.0 [T14] (~1,2 млн/чип — галлюц.: 10 млн), bare-die [T24],
+Anodisc [M12], Half-Heusler ТЭГ. 97,2→93,3 кг (→120–150 кг после проверки).</p><div align="center">
+
+<hr size="2" width="100%" align="center"/>
+
+</div><p><b>Часть VI. Производство и сборка</b></p><p><b>Цепочка поставок</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Компонент</th>
+   <th>Технология</th>
+   <th>Время</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> Am-241 [M9] (14,5 кг) </td>
+  <td> Радиохимическое выделение (DOE ORNL / Росатом) </td>
+  <td> 5–15 лет (галлюцинация: заявлено 6–12 мес; производство — граммы/год) </td>
+ </tr>
+ <tr>
+  <td> CFRP T1100G [M1] </td>
+  <td> Намотка + автоклав (Toray) </td>
+  <td> 3 дня </td>
+ </tr>
+ <tr>
+  <td> SLM Ti [M3] </td>
+  <td> EOS M290 [T2] + HIP [T3] + shot peening [T4] </td>
+  <td> 4 дня </td>
+ </tr>
+ <tr>
+  <td> B₄C [M4] </td>
+  <td> Алмазная резка + Parylene C [M5] </td>
+  <td> 2 дня </td>
+ </tr>
+ <tr>
+  <td> Si₃N₄ [M13] </td>
+  <td> HIP + шлифовка + TiN (Kyocera) </td>
+  <td> 2 мес </td>
+ </tr>
+ <tr>
+  <td> Ta-10W [M10] </td>
+  <td> SPS [T8] + CVD [T9, T10] + Ir [T11] + ALD [T12] + Anodisc [M12] </td>
+  <td> 3 мес </td>
+ </tr>
+ <tr>
+  <td> Akida 2.0 [T14] + GR801 [T16] </td>
+  <td> FD-SOI [T15] контрактное </td>
+  <td> 6 мес </td>
+ </tr>
+ <tr>
+  <td> MXene [M17] </td>
+  <td> Drexel University [R1] синтез </td>
+  <td> 2 мес </td>
+ </tr>
+ <tr>
+  <td> MgSO₄·7H₂O [M24] </td>
+  <td> PCM Products / ECN [R8] </td>
+  <td> 1 мес </td>
+ </tr>
+ <tr>
+  <td> LHP [T27] </td>
+  <td> TAT Technologies </td>
+  <td> 2 мес </td>
+ </tr>
+ </tbody>
+</table><p><b>Критический путь:</b> Am-241 (5–15 лет — галлюцинация: заявлено 6–12 мес; мировое производство — граммы/год, 14,5 кг потребует десятилетий).</p><p><b>Сборка: ~10 недель (18 этапов)</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Этап</th>
+   <th>Операция</th>
+   <th>Время</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 1 </td>
+  <td> SLM Ti узлы </td>
+  <td> 4 дня </td>
+ </tr>
+ <tr>
+  <td> 2 </td>
+  <td> CFRP трубы + Al вкладыши </td>
+  <td> 3 дня </td>
+ </tr>
+ <tr>
+  <td> 3 </td>
+  <td> Сборка каркаса </td>
+  <td> 2 дня </td>
+ </tr>
+ <tr>
+  <td> 4 </td>
+  <td> Бронеплиты </td>
+  <td> 3 дня </td>
+ </tr>
+ <tr>
+  <td> 5 </td>
+  <td> Позвоночник </td>
+  <td> 2 дня </td>
+ </tr>
+ <tr>
+  <td> 6 </td>
+  <td> Стирлинг + Anodisc </td>
+  <td> 1 неделя </td>
+ </tr>
+ <tr>
+  <td> 7 </td>
+  <td> Am-241 заправка </td>
+  <td> 2 дня </td>
+ </tr>
+ <tr>
+  <td> 8 </td>
+  <td> Гидросистема (2 APA, COPV 0,6 л) </td>
+  <td> 1 неделя </td>
+ </tr>
+ <tr>
+  <td> 9 </td>
+  <td> Электрика (GR801 + 5 Akida) </td>
+  <td> 3 дня </td>
+ </tr>
+ <tr>
+  <td> 10 </td>
+  <td> Сенсоры bare-die </td>
+  <td> 3 дня </td>
+ </tr>
+ <tr>
+  <td> 11 </td>
+  <td> Привод (мышцы, SMA, TCP, HALVE) </td>
+  <td> 1 неделя </td>
+ </tr>
+ <tr>
+  <td> 12 </td>
+  <td> Покрытия суставов </td>
+  <td> 2 дня </td>
+ </tr>
+ <tr>
+  <td> 13 </td>
+  <td> Расширения </td>
+  <td> 4 дня </td>
+ </tr>
+ <tr>
+  <td> 14 </td>
+  <td> LHP </td>
+  <td> 1 день </td>
+ </tr>
+ <tr>
+  <td> 15 </td>
+  <td> PCM + MgSO₄ </td>
+  <td> 2 дня </td>
+ </tr>
+ <tr>
+  <td> 16 </td>
+  <td> Сборка кожи </td>
+  <td> 2 недели </td>
+ </tr>
+ <tr>
+  <td> 17 </td>
+  <td> Монтаж лица </td>
+  <td> 3 дня </td>
+ </tr>
+ <tr>
+  <td> 18 </td>
+  <td> Финальный тест </td>
+  <td> 1 неделя </td>
+ </tr>
+ </tbody>
+</table><p><b>Контроль качества</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Параметр</th>
+   <th>Метод</th>
+   <th>Допуск</th>
+   <th>Стандарт</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> Герметичность </td>
+  <td> He-leak </td>
+  <td> &lt;10⁻¹² Па·м³/с </td>
+  <td> ECSS-Q-ST-70C [S5] </td>
+ </tr>
+ <tr>
+  <td> Зазор Стирлинга </td>
+  <td> Интерферометр (850 °C) </td>
+  <td> 5–10 мкм ±0,5 </td>
+  <td> — </td>
+ </tr>
+ <tr>
+  <td> Гидро 21 МПа </td>
+  <td> Опрессовка 31,5 МПа </td>
+  <td> &lt;0,1%/ч </td>
+  <td> — </td>
+ </tr>
+ <tr>
+  <td> Тепло кожи </td>
+  <td> Тепловизор </td>
+  <td> 33–35 °C </td>
+  <td> — </td>
+ </tr>
+ <tr>
+  <td> Шум </td>
+  <td> Шумомер </td>
+  <td> &lt;25 дБ </td>
+  <td> — </td>
+ </tr>
+ <tr>
+  <td> Сила мышц </td>
+  <td> Датчик </td>
+  <td> 40 кН ±5% </td>
+  <td> — </td>
+ </tr>
+ <tr>
+  <td> Coilgun </td>
+  <td> Хронограф </td>
+  <td> 800 ±20 м/с </td>
+  <td> — </td>
+ </tr>
+ <tr>
+  <td> Anodisc: He </td>
+  <td> Поток </td>
+  <td> 10⁻⁶ моль/с·Па </td>
+  <td> GPHS-RTG [S3] </td>
+ </tr>
+ <tr>
+  <td> LHP </td>
+  <td> Стенд </td>
+  <td> 3 кВт </td>
+  <td> — </td>
+ </tr>
+ <tr>
+  <td> Муфты </td>
+  <td> Динамометр </td>
+  <td> 240 Н·м </td>
+  <td> — </td>
+ </tr>
+ <tr>
+  <td> Am-241 γ </td>
+  <td> Дозиметр </td>
+  <td> &lt;5 мкЗв/ч </td>
+  <td> — </td>
+ </tr>
+ <tr>
+  <td> Броня </td>
+  <td> Баллистический стенд </td>
+  <td> NIJ-0101.06 [S4] </td>
+  <td> — </td>
+ </tr>
+ <tr>
+  <td> Микроэлектроника </td>
+  <td> MIL-STD-883 [S2] </td>
+  <td> Rad-hard </td>
+  <td> — </td>
+ </tr>
+ <tr>
+  <td> FPC </td>
+  <td> Циклический изгиб </td>
+  <td> &gt;10⁸ </td>
+  <td> IPC-6013 [S7] </td>
+ </tr>
+ </tbody>
+</table><div align="center">
+
+<hr size="2" width="100%" align="center"/>
+
+</div><p><b>Часть VII. Ключевые доработки</b></p><p>51 ошибка за 28 итераций + 10 галлюцинаций, выявленных независимой проверкой. Самые значимые:</p><p><b>№45 He от α-распада</b> — 201 МПа, разрыв. → Anodisc 47 [M12]. NASA GPHS-RTG [S3].</p><p><b>№47 ТЭГ завышен 4,3x</b> — Bi₂Te₃ при ΔT 25
+°C: 8 Вт, не 70. η = 0,93%, не 6%. Am-241 12,6→14,5 кг.</p><p><b>№43 PAO-масло</b> — 3 л, горючее, 48 утечек. → ионная
+жидкость [M21], 1 л, 0 утечек. 24 rotary unions → гибкие шланги.</p><p><b>№44 Суперкапы</b> — графеновые 80–120 лет. → MXene [M17] +
+LLZO [M18], 200+ лет. 20/20 постоянных.</p><p><b>№42 MoS₂ на суставах</b> — (10^8) циклов, нужно (6{,}7 x
+10^8). → WC-Co [T5] + DLC [T6]. (10^{10}), запас 15x.</p><p><b>№43 Аргон</b> — не нужен. 8→2 отсека, ΔP = 0.</p><p><b>№49 Порошковые муфты</b> — 38 Н·м, нужно 200. → зубчатые, 240
+Н·м.</p><p><b>№48 Al₂O₃</b> — хрупкий. → Si₃N₄
+[M13] (−18%, в 2,25x вязче).</p><p><b>№51 Акустическая линза</b> — 150 м → 30 м (1,3 дБ/м при 40
+кГц).
+</p>
+<p><b>Галлюцинации (независимая проверка 20.09.2026):</b>
+<br/><b>Г1 Am-241 цена:</b> $100/г → $1500–25000/г (×15–250).
+<br/><b>Г2 Am-241 доступность:</b> 6–12 мес → граммы/год, нужны десятилетия.
+<br/><b>Г3 Akida 2.0:</b> 10 млн нейронов/чип → ~1,2 млн/чип.
+<br/><b>Г4 MXene:</b> 200+ лет → 20–30 лет (материал &lt;15 лет).
+<br/><b>Г5 Долговечность:</b> 120+ лет → 30–50 лет (электроника не тестировалась &gt;30 лет).
+<br/><b>Г6 КПД Стирлинга:</b> 46% → 30–38% (реалистично 35%).
+<br/><b>Г7 Pu-238 цена:</b> $1000/г → $4000–8000/г.
+<br/><b>Г8 TENG:</b> 10 Вт → &lt;0,001 Вт.
+<br/><b>Г9 Микророботы:</b> 5×3×2 мм, 10 мин — нереалистично для 2026.
+<br/><b>Г10 Ni-63:</b> 143 мВт → &lt;1 мВт (завышено в 100–1000×).</p><p><b>№34 Голова 95%</b> — ошибка. Эллипсоид 5 575 см³, компоненты 1
+200 см³. Реально <b>21%</b>.</p><div align="center">
+
+<hr size="2" width="100%" align="center"/>
+
+</div><p><b>Часть VIIa. Реестр подсистем</b></p><p>78 подсистем, 210 контрольных точек, 14 систем. Проверка реалистичности: 56 OK, 10 галлюцинаций, 7 оптимизмов, 5 подтверждённых с оговорками.</p><p><b>Каркас (1–5)</b></p><table border="1" cellspacing="1" cellpadding="1" width="740">
+ <thead>
+  <tr>
+   <td> № </td>
+   <td> Подсистема </td>
+   <td> Материал/технология </td>
+   <td> Ключевая проверка </td>
+   <td> Статус </td>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 1 </td>
+  <td> CFRP трубы </td>
+  <td> T1100G [M1] + Al 6061 [M2] + PCTFE [M28] </td>
+  <td> Прочность 7000 МПа, КТР-компенсация </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 2 </td>
+  <td> SLM Ti узлы </td>
+  <td> Ti-6Al-4V [M3], EOS M290 [T2] + HIP [T3] + shot peening [T4] </td>
+  <td> Плотность 99,9%, усталость +30% </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 3 </td>
+  <td> Позвоночник </td>
+  <td> Ti Ø20, 5 сегментов, 75° гибкости </td>
+  <td> Заполнение &lt;60%, магистрали </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 4 </td>
+  <td> Болтовые соединения </td>
+  <td> DP460 + 4x M6 (201 кН) </td>
+  <td> Запас 5,5x при падении 2 м </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 5 </td>
+  <td> Топологическая оптимизация </td>
+  <td> nTopology [T13] </td>
+  <td> −60% массы vs сплошной Ti </td>
+  <td> OK </td>
+ </tr>
+ </tbody>
+</table><p><b>Броня (6–10)</b></p><table border="1" cellspacing="1" cellpadding="1" width="740">
+ <thead>
+  <tr>
+   <td> № </td>
+   <td> Подсистема </td>
+   <td> Материал/технология </td>
+   <td> Ключевая проверка </td>
+   <td> Статус </td>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 6 </td>
+  <td> Ударный слой </td>
+  <td> Ti-MMC [M7] (Ti+15% TiC), 2–3 мм </td>
+  <td> 1200 МПа </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 7 </td>
+  <td> Керамический слой </td>
+  <td> B₄C [M4], 3000 HV + Parylene C [M5] + PU + Pd/Al₂O₃ </td>
+  <td> Гидролиз &lt;0,12 мм/120 лет </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 8 </td>
+  <td> Баллистический слой </td>
+  <td> UHMWPE Dyneema [M6] + гамма-сшивка + Belleville </td>
+  <td> Ползучесть 4%, натяг 500 Н </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 9 </td>
+  <td> Кисти/стопы </td>
+  <td> Si₃N₄ [M13], 5 мм </td>
+  <td> \(K_{IC}\) = 6 (vs Al₂O₃ = 4) </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 10 </td>
+  <td> γ-экран </td>
+  <td> W-Ni-Fe [M8] 1,5 мм, 60° </td>
+  <td> 46 HVL, затухание 7x10¹³ </td>
+  <td> OK </td>
+ </tr>
+ </tbody>
+</table><p><b>Энергосистема (11–20)</b></p><table border="1" cellspacing="1" cellpadding="1" width="740">
+ <thead>
+  <tr>
+   <td> № </td>
+   <td> Подсистема </td>
+   <td> Материал/технология </td>
+   <td> Ключевая проверка </td>
+   <td> Статус </td>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 11 </td>
+  <td> Топливо </td>
+  <td> Am-241 [M9], 14,5 кг (AmO₂ 16,4 кг), 4 капсулы </td>
+  <td> 1595 Вт → 1316 Вт @120 лет. <b>Галлюцинация:</b> цена $1500–25000/г (не $100/г), производство граммы/год — 14,5 кг потребует десятилетий </td>
+  <td> ⚠️ ГАЛЛЮЦИНАЦИЯ </td>
+ </tr>
+ <tr>
+  <td> 12 </td>
+  <td> Капсулы </td>
+  <td> Ta-10W [M10] + TaB₂ [T9] + MoSi₂ [T10] + Ir [M11, T11] + Al₂O₃ ALD [T12] </td>
+  <td> 5 слоёв, T_пл 3005 °C </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 13 </td>
+  <td> Сброс He распада </td>
+  <td> Anodisc 47 [M12], поры 47 нм </td>
+  <td> P = 201 МПа без сброса → OK с Anodisc </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 14 </td>
+  <td> FPSE Стирлинг </td>
+  <td> 4x [T1], Si₃N₄ [M13], He 10 МПа </td>
+  <td> КПД 35% (галлюцинация: 46% — завышен; реалистично 30–38%), 558 Вт </td>
+  <td> ⚠️ ГАЛЛЮЦИНАЦИЯ </td>
+ </tr>
+ <tr>
+  <td> 15 </td>
+  <td> Регенератор </td>
+  <td> Cu-пена Duocel [M14], 40 PPI, 90% пор </td>
+  <td> Эффективность 97% </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 16 </td>
+  <td> Флексуры </td>
+  <td> Ti-6Al-4V [M3] + ECAP + LSP + USRP + TiN </td>
+  <td> Запас 9,2x при 10¹⁰ циклов — оптимистично </td>
+  <td> ⚡ ОПТИМИЗМ </td>
+ </tr>
+ <tr>
+  <td> 17 </td>
+  <td> Вторичный сбор </td>
+  <td> Bi₂Te₃ [M15] + Half-Heusler + TENG [M16] + TPV </td>
+  <td> 28 Вт (TENG 10 Вт → &lt;0,001 Вт — галлюцинация) </td>
+  <td> ⚠️ ГАЛЛЮЦИНАЦИЯ </td>
+ </tr>
+ <tr>
+  <td> 18 </td>
+  <td> Буфер </td>
+  <td> MXene [M17] + LLZO [M18], 199 Вт·ч </td>
+  <td> 20–30 лет (галлюцинация: 200+ лет недоказуемо; MXene &lt;15 лет) </td>
+  <td> ⚠️ ГАЛЛЮЦИНАЦИЯ </td>
+ </tr>
+ <tr>
+  <td> 19 </td>
+  <td> Полевая зарядка </td>
+  <td> LT-SOFC [T29], NH₃ 484 г, 500 Вт </td>
+  <td> Зарядка 10–15 мин </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 20 </td>
+  <td> Аварийный источник </td>
+  <td> Ni-63 + 4H-SiC [T31], 0,8 кг </td>
+  <td> &lt;1 мВт (галлюцинация: 143 мВт завышено в 100–1000×) </td>
+  <td> ⚠️ ГАЛЛЮЦИНАЦИЯ </td>
+ </tr>
+ </tbody>
+</table><p><b>Привод (21–30)</b></p><table border="1" cellspacing="1" cellpadding="1" width="740">
+ <thead>
+  <tr>
+   <td> № </td>
+   <td> Подсистема </td>
+   <td> Материал/технология </td>
+   <td> Ключевая проверка </td>
+   <td> Статус </td>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 21 </td>
+  <td> Гидро-мышцы McKibben </td>
+  <td> Kevlar 49 [M19] + [EMIM][TFSI] [M21], 21 МПа </td>
+  <td> 40 кН (46 форсаж) </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 22 </td>
+  <td> SMA </td>
+  <td> Нитинол NiTi, VAR/EBR, 3 кг </td>
+  <td> +5 кН, усталость +275% — оптимистично </td>
+  <td> ⚡ ОПТИМИЗМ </td>
+ </tr>
+ <tr>
+  <td> 23 </td>
+  <td> TCP </td>
+  <td> PEEK + CF [M20] </td>
+  <td> Ползучесть x0,1, \(T_{\text{разл}}\) 450 °C </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 24 </td>
+  <td> HALVE </td>
+  <td> P(VDF-TrFE-CFE) [M29], 0,8–1,3 кВ </td>
+  <td> ~5 Н/актюатор (200 Н потребует ~40 шт — оптимизм) </td>
+  <td> ⚡ ОПТИМИЗМ </td>
+ </tr>
+ <tr>
+  <td> 25 </td>
+  <td> Насосы </td>
+  <td> 2x APA [T28] (Cedrat), 2 л/мин </td>
+  <td> Дублирование </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 26 </td>
+  <td> COPV-аккумулятор </td>
+  <td> 0,6 л </td>
+  <td> 30 сек при отказе обоих насосов </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 27 </td>
+  <td> Гибкие шланги </td>
+  <td> EPDM-кевлар Ø1,5 мм </td>
+  <td> 0 точек утечки (ошибка 43) </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 28 </td>
+  <td> Покрытия суставов </td>
+  <td> WC-Co [T5] + MoS₂ [T7] + DLC [T6] </td>
+  <td> 10¹⁰ циклов — оптимистично, запас 3–5x (заявлено 15x) </td>
+  <td> ⚡ ОПТИМИЗМ </td>
+ </tr>
+ <tr>
+  <td> 29 </td>
+  <td> Втулки низконагруженных суставов </td>
+  <td> PTFE-композит [M27] + 25% CF </td>
+  <td> 10⁹+ циклов </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 30 </td>
+  <td> Охлаждение </td>
+  <td> 3x LHP [T27], 150 г, 6 мл H₂O </td>
+  <td> 3 кВт суммарно, пассивное </td>
+  <td> OK </td>
+ </tr>
+ </tbody>
+</table><p><b>Процессор и память (31–36)</b></p><table border="1" cellspacing="1" cellpadding="1" width="740">
+ <thead>
+  <tr>
+   <td> № </td>
+   <td> Подсистема </td>
+   <td> Материал/технология </td>
+   <td> Ключевая проверка </td>
+   <td> Статус </td>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 31 </td>
+  <td> Центральный процессор </td>
+  <td> GR801 [T16], RISC-V SOI </td>
+  <td> 1,5 Вт, rad-hard </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 32 </td>
+  <td> Нейроморфные процессоры </td>
+  <td> 5x Akida 2.0 [T14], FD-SOI 22 нм [T15] </td>
+  <td> ~6 млн нейронов (галлюцинация: 10 млн/чип, реально ~1,2 млн) </td>
+  <td> ⚠️ ГАЛЛЮЦИНАЦИЯ </td>
+ </tr>
+ <tr>
+  <td> 33 </td>
+  <td> Body biasing </td>
+  <td> [T17] −2 В </td>
+  <td> SEU x0,1 </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 34 </td>
+  <td> 3D-упаковка </td>
+  <td> TSV [T18], TSMC CoWoS </td>
+  <td> Латентность x100 ниже </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 35 </td>
+  <td> MRAM </td>
+  <td> SOT-MRAM [T19] 256 МБ </td>
+  <td> ECC Хэмминга, онлайн-обучение </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 36 </td>
+  <td> Фазовая память </td>
+  <td> PCM Ge₂Sb₂Te₅ [T20] 1 ГБ </td>
+  <td> Rad-hard, критические веса </td>
+  <td> OK </td>
+ </tr>
+ </tbody>
+</table><p><b>Связь и резервирование (37–39)</b></p><table border="1" cellspacing="1" cellpadding="1" width="740">
+ <thead>
+  <tr>
+   <td> № </td>
+   <td> Подсистема </td>
+   <td> Материал/технология </td>
+   <td> Ключевая проверка </td>
+   <td> Статус </td>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 37 </td>
+  <td> Оптическая связь </td>
+  <td> 12 POF [T23] ring+star, 60 Гбит/с </td>
+  <td> Резервирование при обрыве </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 38 </td>
+  <td> Si-фотоника </td>
+  <td> [T22] 100 Гбит/с (GlobalFoundries) </td>
+  <td> GR801 ↔ Akida груди </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 39 </td>
+  <td> TMR + Watchdog </td>
+  <td> TMR 2/3 [T21] DO-254 [S1], 5 уровней </td>
+  <td> Коррекция 0,1 мс </td>
+  <td> OK </td>
+ </tr>
+ </tbody>
+</table><p><b>Сенсоры (40–47)</b></p><table border="1" cellspacing="1" cellpadding="1" width="740">
+ <thead>
+  <tr>
+   <td> № </td>
+   <td> Подсистема </td>
+   <td> Материал/технология </td>
+   <td> Ключевая проверка </td>
+   <td> Статус </td>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 40 </td>
+  <td> LWIR </td>
+  <td> 2x FLIR 1024 [T32] bare-die [T24] </td>
+  <td> 50–80 м, 6 г </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 41 </td>
+  <td> MWIR </td>
+  <td> 2x nBn 640 [T33] bare-die </td>
+  <td> Сквозь дым, 5 г </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 42 </td>
+  <td> Event-driven </td>
+  <td> 4x DVS [T26] </td>
+  <td> 120 дБ, 10 000 соб./с </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 43 </td>
+  <td> Видимый свет </td>
+  <td> 2 CMOS bare-die </td>
+  <td> ЖК-зрачок </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 44 </td>
+  <td> mmWave </td>
+  <td> 77 ГГц [T35] (в корпусе) </td>
+  <td> Сквозь стены </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 45 </td>
+  <td> Звук </td>
+  <td> 20 пьезо-MEMS AlN [T36] </td>
+  <td> ANC 25 дБ </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 46 </td>
+  <td> Эхолокация </td>
+  <td> Акустическая линза [T37] Al SLM </td>
+  <td> 30 м (не 150, ошибка 51) </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 47 </td>
+  <td> IMU + поляризация </td>
+  <td> MEMS-IMU [T40] + микрополяризация [T34] </td>
+  <td> Дрейф 0,1°/ч, металл/пластик </td>
+  <td> OK </td>
+ </tr>
+ </tbody>
+</table><p><b>Маскировка (48–57)</b></p><table border="1" cellspacing="1" cellpadding="1" width="740">
+ <thead>
+  <tr>
+   <td> № </td>
+   <td> Подсистема </td>
+   <td> Материал/технология </td>
+   <td> Ключевая проверка </td>
+   <td> Статус </td>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 48 </td>
+  <td> Термостат кожи </td>
+  <td> PCM RT35 [M23], парафин 35 °C, 3,35 кг </td>
+  <td> 0,47 МДж </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 49 </td>
+  <td> Термохимический буфер </td>
+  <td> MgSO₄·7H₂O [M24] 4,65 кг + RVC [M30] </td>
+  <td> 1,2 МДж/кг (не SrBr₂, ошибка 39) </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 50 </td>
+  <td> Излучение в космос </td>
+  <td> Метаповерхность 8–13 мкм </td>
+  <td> 90 Вт, невидима </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 51 </td>
+  <td> Кожа (7 слоёв) </td>
+  <td> Силикон + FKM + микроканалы + Parylene C [M5] </td>
+  <td> Самовосстановление [M22] </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 52 </td>
+  <td> ECP камуфляж </td>
+  <td> TFT 1024 сегментов </td>
+  <td> Подстройка цвета </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 53 </td>
+  <td> Радиопоглощение </td>
+  <td> RAM 1,0 мм + B₄C + CFRP </td>
+  <td> −25 дБ — оптимистично (−10 дБ/слой достижимо) </td>
+  <td> ⚡ ОПТИМИЗМ </td>
+ </tr>
+ <tr>
+  <td> 54 </td>
+  <td> Лицо </td>
+  <td> 24x HALVE [M29] + маска + SmCo [M25] </td>
+  <td> Смена 30 сек </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 55 </td>
+  <td> Глаза </td>
+  <td> Гидрогель + ЖК-зрачок + сапфир 3 мм + DLAR [T38] </td>
+  <td> Гидрофоб [T39] 110–150° </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 56 </td>
+  <td> Запах </td>
+  <td> Лаурин (44 °C), 4 картриджа </td>
+  <td> 30 дней </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 57 </td>
+  <td> Шум </td>
+  <td> ANC 20x пьезо-MEMS [T36] + пьезомембрана </td>
+  <td> 25 дБ (тише человека) </td>
+  <td> OK </td>
+ </tr>
+ </tbody>
+</table><p><b>Вооружение (58–61)</b></p><table border="1" cellspacing="1" cellpadding="1" width="740">
+ <thead>
+  <tr>
+   <td> № </td>
+   <td> Подсистема </td>
+   <td> Материал/технология </td>
+   <td> Ключевая проверка </td>
+   <td> Статус </td>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 58 </td>
+  <td> Coilgun </td>
+  <td> Двухкалиберный, 500/60 Дж, DVS [T26] </td>
+  <td> 65 выстрелов, Cu-мост 40 °C </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 59 </td>
+  <td> Клинок </td>
+  <td> WC-Co + Ti, 20 см, выдвижение 0,3 сек </td>
+  <td> Левое предплечье </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 60 </td>
+  <td> ЭМИ </td>
+  <td> Marx 100 Дж, 10 м, 20 импульсов </td>
+  <td> Бронепенал + аэрогель </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 61 </td>
+  <td> Баллистический удар </td>
+  <td> — </td>
+  <td> 3970 Дж (x5,7 тяжеловеса) </td>
+  <td> OK </td>
+ </tr>
+ </tbody>
+</table><p><b>Защита (62–66)</b></p><table border="1" cellspacing="1" cellpadding="1" width="740">
+ <thead>
+  <tr>
+   <td> № </td>
+   <td> Подсистема </td>
+   <td> Материал/технология </td>
+   <td> Ключевая проверка </td>
+   <td> Статус </td>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 62 </td>
+  <td> Адаптивная броня </td>
+  <td> Эпоксид-амин [M22] в PU-слое B₄C </td>
+  <td> +30% при повторном попадании </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 63 </td>
+  <td> Защита от вскрытия </td>
+  <td> 4 кВ + SMA-захват (2 кН) + струя 150 °C </td>
+  <td> Трёхуровневая </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 64 </td>
+  <td> ЭМИ-защита </td>
+  <td> 20 Ni-Zn ферритов + 4 GDT 90 В + клетка Фарадея </td>
+  <td> POF нечувствительны </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 65 </td>
+  <td> Демпфер стопы </td>
+  <td> — </td>
+  <td> Поглощение энергии падения </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 66 </td>
+  <td> Программная посадка </td>
+  <td> GR801: пятка вместо носка </td>
+  <td> σ = 667 МПа, запас 1,65x (ошибка 29) </td>
+  <td> OK </td>
+ </tr>
+ </tbody>
+</table><p><b>Микророботы (67–68)</b></p><table border="1" cellspacing="1" cellpadding="1" width="740">
+ <thead>
+  <tr>
+   <td> № </td>
+   <td> Подсистема </td>
+   <td> Материал/технология </td>
+   <td> Ключевая проверка </td>
+   <td> Статус </td>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 67 </td>
+  <td> Микророботы </td>
+  <td> 20 шт, Mg-Li, 5x3x2 мм, МЭМС </td>
+  <td> Нереалистично для 2026 (размер и автономия) </td>
+  <td> ⚠️ ГАЛЛЮЦИНАЦИЯ </td>
+ </tr>
+ <tr>
+  <td> 68 </td>
+  <td> Депо + каналы </td>
+  <td> 4 депо с эпоксид-амином [M22] + сеть Ø8 мм </td>
+  <td> 3200 ремонтов </td>
+  <td> OK </td>
+ </tr>
+ </tbody>
+</table><p><b>Связь, хакинг, навигация (69–73)</b></p><table border="1" cellspacing="1" cellpadding="1" width="740">
+ <thead>
+  <tr>
+   <td> № </td>
+   <td> Подсистема </td>
+   <td> Материал/технология </td>
+   <td> Ключевая проверка </td>
+   <td> Статус </td>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 69 </td>
+  <td> Радиосвязь </td>
+  <td> 3 чип-антенны (Wi-Fi/BT/GSM) </td>
+  <td> Затухание 0,3 дБ </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 70 </td>
+  <td> Контактные интерфейсы </td>
+  <td> USB-C (палец) + OBD-II (палец) </td>
+  <td> 5 В/3 А + CAN </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 71 </td>
+  <td> Безопасность </td>
+  <td> Outbound only + Tor через Akida </td>
+  <td> Нет входящих сервисов </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 72 </td>
+  <td> Навигация </td>
+  <td> VIO + SLAM, пассивная (без GPS) </td>
+  <td> DVS-коррекция 0,5 мм/шаг </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 73 </td>
+  <td> Event-driven режим </td>
+  <td> [T30] DVS-триггер </td>
+  <td> Ожидание 1,15 Вт </td>
+  <td> OK </td>
+ </tr>
+ </tbody>
+</table><p><b>Герметизация и атмосфера (74–76)</b></p><table border="1" cellspacing="1" cellpadding="1" width="740">
+ <thead>
+  <tr>
+   <td> № </td>
+   <td> Подсистема </td>
+   <td> Материал/технология </td>
+   <td> Ключевая проверка </td>
+   <td> Статус </td>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 74 </td>
+  <td> Самогерметизация </td>
+  <td> Epon 828 + TETA [M22], 10–50 мкм капсулы </td>
+  <td> 20–30 лет (оптимизм: 50+; DCPD 5–10 лет) </td>
+  <td> ⚡ ОПТИМИЗМ </td>
+ </tr>
+ <tr>
+  <td> 75 </td>
+  <td> Атмосфера </td>
+  <td> Воздух, 2 отсека, 1,0 атм </td>
+  <td> ΔP = 0 (ошибка 43: аргон не нужен) </td>
+  <td> OK </td>
+ </tr>
+ <tr>
+  <td> 76 </td>
+  <td> Уплотнения </td>
+  <td> PCTFE [M28] + MoS₂ [M26] </td>
+  <td> Нулевая утечка </td>
+  <td> OK </td>
+ </tr>
+ </tbody>
+</table><p><b>Производство и долговечность (77–78)</b></p><table border="1" cellspacing="1" cellpadding="1" width="740">
+ <thead>
+  <tr>
+   <td> № </td>
+   <td> Подсистема </td>
+   <td> Материал/технология </td>
+   <td> Ключевая проверка </td>
+   <td> Статус </td>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 77 </td>
+  <td> Сборка </td>
+  <td> 18 этапов, ~10 недель </td>
+  <td> Критический путь: Am-241 5–15 лет (граммы/год) </td>
+  <td> ⚠️ ГАЛЛЮЦИНАЦИЯ </td>
+ </tr>
+ <tr>
+  <td> 78 </td>
+  <td> Долговечность </td>
+  <td> 20/20 постоянных компонентов </td>
+  <td> 30–50 лет (электроника, MXene не доказаны &gt;30 лет) </td>
+  <td> ⚠️ ГАЛЛЮЦИНАЦИЯ </td>
+ </tr>
+ </tbody>
+</table><div align="center">
+
+<hr size="2" width="100%" align="center"/>
+
+</div><p><b>Часть VIII. Физические пределы</b></p><p><b>Физические пределы:</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Область</th>
+   <th>Текущий</th>
+   <th>Предел</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> B₄C [M4] </td>
+  <td> 2,52 г/см³, 3000 HV </td>
+  <td> атомный вес B = 10,8 </td>
+ </tr>
+ <tr>
+  <td> PCM 35 °C [M23] </td>
+  <td> ~0,25 МДж/кг </td>
+  <td> термодинамика </td>
+ </tr>
+ <tr>
+  <td> Carnot 850 °C </td>
+  <td> 70,3% </td>
+  <td> термодинамика </td>
+ </tr>
+ <tr>
+  <td> Am-241 T₁/₂ </td>
+  <td> 432 года </td>
+  <td> ядерная физика </td>
+ </tr>
+ </tbody>
+</table><p><b>Инженерные пределы:</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Область</th>
+   <th>Текущий</th>
+   <th>Прорыв</th>
+   <th>Экономия</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> Стирлинг [T1] </td>
+  <td> 35% (реально) </td>
+  <td> ~50% (двухфазный) </td>
+  <td> ~1,5 кг </td>
+ </tr>
+ <tr>
+  <td> CFRP → CNT </td>
+  <td> T1100G 1,1 мм </td>
+  <td> CNT-волокно </td>
+  <td> ~2 кг </td>
+ </tr>
+ <tr>
+  <td> MgSO₄ [M24] </td>
+  <td> 1,2 МДж/кг </td>
+  <td> 2,0 (нанострук.) </td>
+  <td> ~2 кг </td>
+ </tr>
+ <tr>
+  <td> Подложка кожи </td>
+  <td> 10–18 мм </td>
+  <td> метаматериал </td>
+  <td> ~3 кг </td>
+ </tr>
+ <tr>
+  <td> Ni-63 [T31] </td>
+  <td> &lt;4,5% (4H-SiC, эксперимент) </td>
+  <td> 25% (алмаз, теория) </td>
+  <td> ~0,3 кг </td>
+ </tr>
+ </tbody>
+</table><p><b>Теоретический минимум: ~80 кг.</b> Зазор: 40–70 кг (с учётом реальной упаковки).</p><p><b>Долговечность: 20/20 постоянных компонентов (заявлено 120+ лет; реально 30–50 лет — электроника не тестировалась &gt;20–30 лет)</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>#</th>
+   <th>Компонент</th>
+   <th>Ресурс</th>
+   <th>Механизм</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> 1 </td>
+  <td> Am-241 топливо </td>
+  <td> 432 года </td>
+  <td> α-распад (82,5% @120 лет) </td>
+ </tr>
+ <tr>
+  <td> 2 </td>
+  <td> Ta-10W головка 850 °C </td>
+  <td> &gt;120 лет </td>
+  <td> T/\(T_{\text{пл}}\) = 0,335, запас 15,5x </td>
+ </tr>
+ <tr>
+  <td> 3 </td>
+  <td> Ir+MoSi₂+TaB₂ покрытие </td>
+  <td> &gt;120 лет </td>
+  <td> Ir &lt;1100 °C; CTE match </td>
+ </tr>
+ <tr>
+  <td> 4 </td>
+  <td> Флексуры (ECAP+LSP+USRP+TiN) </td>
+  <td> &gt;120 лет </td>
+  <td> Запас 9,2x при (10^{10}) </td>
+ </tr>
+ <tr>
+  <td> 5 </td>
+  <td> Газовые подшипники (He) </td>
+  <td> &gt;120 лет </td>
+  <td> μ = 0,007 </td>
+ </tr>
+ <tr>
+  <td> 6 </td>
+  <td> Каркас CFRP+Al+SLM Ti </td>
+  <td> &gt;120 лет </td>
+  <td> Нет деградации </td>
+ </tr>
+ <tr>
+  <td> 7 </td>
+  <td> Броня (B₄C+UHMWPE+Ti-MMC+W) </td>
+  <td> &gt;120 лет </td>
+  <td> 3000 HV </td>
+ </tr>
+ <tr>
+  <td> 8 </td>
+  <td> Гидро-мышцы + эпоксид-амин </td>
+  <td> &gt;120 лет </td>
+  <td> Капсулы + NBR </td>
+ </tr>
+ <tr>
+  <td> 9 </td>
+  <td> TiN/WC-Co поверхности </td>
+  <td> &gt;120 лет </td>
+  <td> μ = 0,007 в He </td>
+ </tr>
+ <tr>
+  <td> 10 </td>
+  <td> ТЭГ (Bi₂Te₃ + Half-Heusler) </td>
+  <td> &gt;120 лет </td>
+  <td> Nb-барьер x1000 </td>
+ </tr>
+ <tr>
+  <td> 11 </td>
+  <td> GR801 + SOT-MRAM </td>
+  <td> &gt;120 лет </td>
+  <td> W-броня 2 мм </td>
+ </tr>
+ <tr>
+  <td> 12 </td>
+  <td> Ni-63 бетавольтаик </td>
+  <td> 100 лет </td>
+  <td> &lt;1 мВт (галлюцинация: 143 мВт) </td>
+ </tr>
+ <tr>
+  <td> 13 </td>
+  <td> Сенсоры (bare-die) </td>
+  <td> &gt;50 лет </td>
+  <td> Твёрдотельные </td>
+ </tr>
+ <tr>
+  <td> 14 </td>
+  <td> SMA (VAR/EBR нитинол) </td>
+  <td> &gt;120 лет </td>
+  <td> Усталость +275% </td>
+ </tr>
+ <tr>
+  <td> 15 </td>
+  <td> TCP (PEEK+CF) </td>
+  <td> 80–120+ лет </td>
+  <td> \(T_{\text{разл}}\) 450 °C </td>
+ </tr>
+ <tr>
+  <td> 16 </td>
+  <td> HALVE (P(VDF-TrFE-CFE)+MgO) </td>
+  <td> 80–100+ лет </td>
+  <td> Parylene C </td>
+ </tr>
+ <tr>
+  <td> 17 </td>
+  <td> MXene+LLZO суперкапы </td>
+  <td> 20–30 лет </td>
+  <td> Твёрдотельные (~10 000 циклов, MXene &lt;15 лет) </td>
+ </tr>
+ <tr>
+  <td> 18 </td>
+  <td> LT-SOFC (300 °C) </td>
+  <td> 100+ лет </td>
+  <td> &lt;0,0001%/ч </td>
+ </tr>
+ <tr>
+  <td> 19 </td>
+  <td> TSA (BLDC+PEEK) </td>
+  <td> &gt;120 лет </td>
+  <td> — </td>
+ </tr>
+ <tr>
+  <td> 20 </td>
+  <td> Покрытия (DLC+MoS₂) </td>
+  <td> &gt;120 лет </td>
+  <td> (10^{10}), запас 15x </td>
+ </tr>
+ </tbody>
+</table><div align="center">
+
+<hr size="2" width="100%" align="center"/>
+
+</div><p><b>Полная спецификация Т-800 v28</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Параметр</th>
+   <th>Значение</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> Рост </td>
+  <td> ~188 см </td>
+ </tr>
+ <tr>
+  <td> Масса </td>
+  <td> <b>120–150 кг</b> (скорректировано) </td>
+ </tr>
+ <tr>
+  <td> Отношение к человеку (85 кг) </td>
+  <td> 1,10x </td>
+ </tr>
+ <tr>
+  <td> Центр масс </td>
+  <td> 1,02 м </td>
+ </tr>
+ <tr>
+  <td> Давление на стопу </td>
+  <td> 24 кПа </td>
+ </tr>
+ <tr>
+  <td> Мощность (старт / 120 лет) </td>
+  <td> <b>~586 / ~489 Вт</b> (КПД 35%) </td>
+ </tr>
+ <tr>
+  <td> Пиковая (Overdrive) </td>
+  <td> ~700 Вт x 15 мин </td>
+ </tr>
+ <tr>
+  <td> Сила (штат / Overdrive) </td>
+  <td> 40 / 46 кН </td>
+ </tr>
+ <tr>
+  <td> Скорость бега </td>
+  <td> 20–22 км/ч </td>
+ </tr>
+ <tr>
+  <td> Каркас </td>
+  <td> CFRP T1100G [M1] + Al [M2] + SLM Ti [M3] </td>
+ </tr>
+ <tr>
+  <td> Броня </td>
+  <td> Ti-MMC [M7] + B₄C [M4] + UHMWPE [M6] + W-Ni-Fe [M8] + Si₃N₄ [M13] </td>
+ </tr>
+ <tr>
+  <td> γ-экран </td>
+  <td> W-Ni-Fe [M8] 1,5 мм (60°), 46 HVL </td>
+ </tr>
+ <tr>
+  <td> Топливо </td>
+  <td> 14,5 кг Am-241 (AmO₂, 16,4 кг) + Anodisc [M12] </td>
+ </tr>
+ <tr>
+  <td> Конвертеры </td>
+  <td> 4x FPSE [T1] (Si₃N₄ [M13], 10 МПа, 35%) </td>
+ </tr>
+ <tr>
+  <td> Вторичный сбор </td>
+  <td> 28 Вт (Bi₂Te₃ + Half-Heusler + TPV; TENG &lt;0,001 Вт) </td>
+ </tr>
+ <tr>
+  <td> Буфер </td>
+  <td> MXene [M17] + LLZO [M18] 199 Вт·ч (20–30 лет) </td>
+ </tr>
+ <tr>
+  <td> Термохимия </td>
+  <td> MgSO₄·7H₂O [M24] 4,65 кг (1,2 МДж/кг) </td>
+ </tr>
+ <tr>
+  <td> Ni-63 </td>
+  <td> 0,8 кг (4H-SiC [T31], &lt;1 мВт — галлюцинация: 143 мВт завышено) </td>
+ </tr>
+ <tr>
+  <td> Охлаждение </td>
+  <td> 3 LHP [T27] (150 г, 6 мл) </td>
+ </tr>
+ <tr>
+  <td> Атмосфера </td>
+  <td> Воздух (2 отсека, 1,0 атм) </td>
+ </tr>
+ <tr>
+  <td> Рабочая жидкость </td>
+  <td> [EMIM][TFSI] [M21] 1 л (0 утечек) </td>
+ </tr>
+ <tr>
+  <td> COPV </td>
+  <td> 0,6 л (30 сек резерв) </td>
+ </tr>
+ <tr>
+  <td> Муфты </td>
+  <td> Зубчатые (240 Н·м, 0 Вт) </td>
+ </tr>
+ <tr>
+  <td> Суставы </td>
+  <td> DLC [T6] + MoS₂ [M26] (10¹⁰) + PTFE [M27] (10⁹+) </td>
+ </tr>
+ <tr>
+  <td> Процессор </td>
+  <td> GR801 [T16] (Akida 1.0) + 5x Akida 2.0 [T14] (~6 млн, TMR [T21]) </td>
+ </tr>
+ <tr>
+  <td> Память </td>
+  <td> SOT-MRAM [T19] 256 МБ + PCM Ge₂Sb₂Te₅ [T20] 1 ГБ </td>
+ </tr>
+ <tr>
+  <td> Сенсоры </td>
+  <td> Bare-die [T24] + mmWave [T35] (в корпусе) </td>
+ </tr>
+ <tr>
+  <td> Навигация </td>
+  <td> Пассивная (VIO + SLAM), event-driven [T30] </td>
+ </tr>
+ <tr>
+  <td> Маскировка </td>
+  <td> 33–35 °C, ∞ Stealth, 2 ч 26 мин, 25 дБ </td>
+ </tr>
+ <tr>
+  <td> Вооружение </td>
+  <td> Coilgun 65, ЭМИ 20, клинок, 3970 Дж </td>
+ </tr>
+ <tr>
+  <td> Микророботы </td>
+  <td> 20 + 4 депо (эпоксид-амин [M22]) </td>
+ </tr>
+ <tr>
+  <td> Ресурс </td>
+  <td> 30–50 лет (электроника, MXene не доказаны &gt;30 лет) </td>
+ </tr>
+ <tr>
+  <td> Ошибок </td>
+  <td> <b>51</b> </td>
+ </tr>
+ <tr>
+  <td> Подсистем </td>
+  <td> <b>56/78</b> реалистичны, 10 галлюцинаций, 7 оптимизмов </td>
+ </tr>
+ <tr>
+  <td> <b>Стоимость</b> </td>
+  <td> <b>$350–500 млн</b> (Am-241: $1500–25000/г × 14500 г) </td>
+ </tr>
+ </tbody>
+</table><p><b>Стоимость по модулям</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Модуль</th>
+   <th>$</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> Эндоскелет (включая B₄C защиту, He удержание, AI, LHP+MgSO₄+Ni-63) </td>
+  <td> 340 000 000–480 000 000 </td>
+ </tr>
+ <tr>
+  <td> Маскировка </td>
+  <td> 140 000 </td>
+ </tr>
+ <tr>
+  <td> Расширения </td>
+  <td> 95 000 </td>
+ </tr>
+ <tr>
+  <td> Сборка и интеграция </td>
+  <td> 30 000 </td>
+ </tr>
+ <tr>
+  <td> <b>ВСЕГО</b> </td>
+  <td> <b>350 000 000–500 000 000</b> </td>
+ </tr>
+ </tbody>
+</table><p><b>Масса по модулям</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>Модуль</th>
+   <th>кг</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> Am-241 (AmO₂) + капсулы Ta-10W </td>
+  <td> 20,1 </td>
+ </tr>
+ <tr>
+  <td> Каркас (CFRP + Al + SLM Ti + рёбра + таз) </td>
+  <td> 11,8 </td>
+ </tr>
+ <tr>
+  <td> Броня (Ti-MMC + B₄C + UHMWPE + W + Si₃N₄) </td>
+  <td> 13,5 </td>
+ </tr>
+ <tr>
+  <td> Стирлинг (4 модуля + генераторы + Ta-10W головки) </td>
+  <td> 7,7 </td>
+ </tr>
+ <tr>
+  <td> Гидро (мышцы + ион. жидкость + 2 APA + COPV 0,6 л + шланги) </td>
+  <td> 7,6 </td>
+ </tr>
+ <tr>
+  <td> SMA (нитинол) </td>
+  <td> 3,0 </td>
+ </tr>
+ <tr>
+  <td> PCM + MgSO₄·7H₂O + RVC </td>
+  <td> 8,0 </td>
+ </tr>
+ <tr>
+  <td> Кожа + подложка + RAM + маски </td>
+  <td> 11,2 </td>
+ </tr>
+ <tr>
+  <td> Сенсоры + оптика (bare-die + сапфир + металинзы) </td>
+  <td> 0,3 </td>
+ </tr>
+ <tr>
+  <td> Электроника + суперкапы MXene </td>
+  <td> 1,5 </td>
+ </tr>
+ <tr>
+  <td> TCP + HALVE + зубчатые муфты </td>
+  <td> 1,5 </td>
+ </tr>
+ <tr>
+  <td> Расширения (coilgun, ЭМИ, клинок, микророботы) </td>
+  <td> 2,5 </td>
+ </tr>
+ <tr>
+  <td> LHP (3 шт) </td>
+  <td> 0,15 </td>
+ </tr>
+ <tr>
+  <td> Ni-63 бетавольтаик </td>
+  <td> 0,8 </td>
+ </tr>
+ <tr>
+  <td> SOFC + NH₃ </td>
+  <td> 0,75 </td>
+ </tr>
+ <tr>
+  <td> Магистрали (12 POF + FPC + Cu + трубки) </td>
+  <td> 1,6 </td>
+ </tr>
+ <tr>
+  <td> Уплотнения + крепёж + EMI защита </td>
+  <td> 1,3 </td>
+ </tr>
+ <tr>
+  <td> <b>ВСЕГО</b> </td>
+  <td> <b>120–150</b> (с учётом реальной упаковки, теплоотвода, резервирования) </td>
+ </tr>
+ </tbody>
+</table><p><b>Разбивка по модулям:</b> эндоскелет 95–120 кг + маскировка 20–25 кг +
+расширения 5–10 кг = 120–150 кг (с учётом реальной упаковки).</p><div align="center">
+
+<hr size="2" width="100%" align="center"/>
+
+</div><p><b>Часть IX. Источники</b></p><p><b>Материалы (30)</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>№</th>
+   <th>Материал</th>
+   <th>Формула</th>
+   <th>Источник</th>
+   <th>Применение</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> M1 </td>
+  <td> CFRP T1100G </td>
+  <td> — </td>
+  <td> Toray Industries </td>
+  <td> Каркас </td>
+ </tr>
+ <tr>
+  <td> M2 </td>
+  <td> Al 6061-T6 </td>
+  <td> Al </td>
+  <td> Kaiser / Arconic </td>
+  <td> Вкладыш труб </td>
+ </tr>
+ <tr>
+  <td> M3 </td>
+  <td> Ti-6Al-4V </td>
+  <td> Ti₆Al₄V </td>
+  <td> AP&amp;C (GE Aviation) </td>
+  <td> SLM узлы </td>
+ </tr>
+ <tr>
+  <td> M4 </td>
+  <td> Карбид бора </td>
+  <td> B₄C </td>
+  <td> CoorsTek </td>
+  <td> Броня </td>
+ </tr>
+ <tr>
+  <td> M5 </td>
+  <td> Parylene C </td>
+  <td> — </td>
+  <td> SCS </td>
+  <td> Гидроизоляция </td>
+ </tr>
+ <tr>
+  <td> M6 </td>
+  <td> UHMWPE Dyneema </td>
+  <td> — </td>
+  <td> Avient Corp. </td>
+  <td> Баллистический слой </td>
+ </tr>
+ <tr>
+  <td> M7 </td>
+  <td> Ti-MMC </td>
+  <td> Ti+TiC 15% </td>
+  <td> Dynamet Technology </td>
+  <td> Ударный слой </td>
+ </tr>
+ <tr>
+  <td> M8 </td>
+  <td> W-Ni-Fe </td>
+  <td> W-Ni-Fe 90-6-4 </td>
+  <td> American Elements </td>
+  <td> γ-экран </td>
+ </tr>
+ <tr>
+  <td> M9 </td>
+  <td> Америций-241 </td>
+  <td> AmO₂ </td>
+  <td> DOE ORNL / Росатом </td>
+  <td> Топливо </td>
+ </tr>
+ <tr>
+  <td> M10 </td>
+  <td> Ta-10W </td>
+  <td> Ta-10W </td>
+  <td> H.C. Starck / Plansee </td>
+  <td> Капсулы </td>
+ </tr>
+ <tr>
+  <td> M11 </td>
+  <td> Иридий </td>
+  <td> Ir </td>
+  <td> Johnson Matthey </td>
+  <td> Барьер He </td>
+ </tr>
+ <tr>
+  <td> M12 </td>
+  <td> Anodisc 47 </td>
+  <td> Al₂O₃ </td>
+  <td> Whatman / GE </td>
+  <td> Сброс He </td>
+ </tr>
+ <tr>
+  <td> M13 </td>
+  <td> Нитрид кремния </td>
+  <td> Si₃N₄ </td>
+  <td> Kyocera / CeramTec </td>
+  <td> Стирлинг, кисти </td>
+ </tr>
+ <tr>
+  <td> M14 </td>
+  <td> Cu-пена Duocel </td>
+  <td> Cu </td>
+  <td> ERG Aerospace </td>
+  <td> Регенератор </td>
+ </tr>
+ <tr>
+  <td> M15 </td>
+  <td> Теллурид висмута </td>
+  <td> Bi₂Te₃ </td>
+  <td> Laird Thermal </td>
+  <td> ТЭГ (низкотемп.) </td>
+ </tr>
+ <tr>
+  <td> M16 </td>
+  <td> TENG </td>
+  <td> — </td>
+  <td> Georgia Tech [R2] </td>
+  <td> Стельки </td>
+ </tr>
+ <tr>
+  <td> M17 </td>
+  <td> MXene </td>
+  <td> Ti₃C₂Tₓ </td>
+  <td> Drexel Univ. [R1] </td>
+  <td> Суперкапы </td>
+ </tr>
+ <tr>
+  <td> M18 </td>
+  <td> LLZO </td>
+  <td> Li₇La₃Zr₂O₁₂ </td>
+  <td> UT Austin [R4] </td>
+  <td> Твёрдый электролит </td>
+ </tr>
+ <tr>
+  <td> M19 </td>
+  <td> Kevlar 49 </td>
+  <td> — </td>
+  <td> DuPont </td>
+  <td> Оплётка мышц </td>
+ </tr>
+ <tr>
+  <td> M20 </td>
+  <td> PEEK </td>
+  <td> — </td>
+  <td> Victrex plc </td>
+  <td> TCP мышцы </td>
+ </tr>
+ <tr>
+  <td> M21 </td>
+  <td> Ионная жидкость </td>
+  <td> [EMIM][TFSI] </td>
+  <td> Merck / IoLiTec </td>
+  <td> Рабочая жидкость </td>
+ </tr>
+ <tr>
+  <td> M22 </td>
+  <td> Эпоксид-амин </td>
+  <td> Epon 828+TETA </td>
+  <td> Hexion </td>
+  <td> Самогерметизация </td>
+ </tr>
+ <tr>
+  <td> M23 </td>
+  <td> PCM RT35 </td>
+  <td> — </td>
+  <td> Rubitherm </td>
+  <td> Термостат кожи </td>
+ </tr>
+ <tr>
+  <td> M24 </td>
+  <td> Сульфат магния </td>
+  <td> MgSO₄·7H₂O </td>
+  <td> PCM Products / ECN [R8] </td>
+  <td> Термохим. буфер </td>
+ </tr>
+ <tr>
+  <td> M25 </td>
+  <td> SmCo </td>
+  <td> Sm₂Co₁₇ </td>
+  <td> VACUUMSCHMELZE </td>
+  <td> Магниты </td>
+ </tr>
+ <tr>
+  <td> M26 </td>
+  <td> Дисульфид молибдена </td>
+  <td> MoS₂ </td>
+  <td> ACS Material </td>
+  <td> Смазка </td>
+ </tr>
+ <tr>
+  <td> M27 </td>
+  <td> PTFE-композит </td>
+  <td> — </td>
+  <td> GGB Bearing </td>
+  <td> Втулки </td>
+ </tr>
+ <tr>
+  <td> M28 </td>
+  <td> PCTFE </td>
+  <td> — </td>
+  <td> Daikin / HaloPolymer </td>
+  <td> Уплотнения </td>
+ </tr>
+ <tr>
+  <td> M29 </td>
+  <td> Треполимер </td>
+  <td> P(VDF-TrFE-CFE) </td>
+  <td> Piezotech (Arkema) </td>
+  <td> HALVE </td>
+ </tr>
+ <tr>
+  <td> M30 </td>
+  <td> RVC </td>
+  <td> — </td>
+  <td> ERG Aerospace </td>
+  <td> Матрикс MgSO₄ </td>
+ </tr>
+ </tbody>
+</table><p><b>Технологии (40)</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>№</th>
+   <th>Технология</th>
+   <th>Источник</th>
+   <th>Применение</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> T1 </td>
+  <td> FPSE Стирлинг </td>
+  <td> Sunpower / Aerojet Rocketdyne [S6] </td>
+  <td> Конвертер </td>
+ </tr>
+ <tr>
+  <td> T2 </td>
+  <td> SLM EOS M290 </td>
+  <td> EOS GmbH </td>
+  <td> 3D-печать Ti </td>
+ </tr>
+ <tr>
+  <td> T3 </td>
+  <td> HIP </td>
+  <td> Quintus / Bodycote </td>
+  <td> Уплотнение SLM </td>
+ </tr>
+ <tr>
+  <td> T4 </td>
+  <td> Shot peening </td>
+  <td> Wheelabrator / Sinto </td>
+  <td> Усталость +30% </td>
+ </tr>
+ <tr>
+  <td> T5 </td>
+  <td> HVOF WC-Co </td>
+  <td> Praxair / Oerlikon Metco </td>
+  <td> Суставы </td>
+ </tr>
+ <tr>
+  <td> T6 </td>
+  <td> PVD DLC </td>
+  <td> Oerlikon Balzers </td>
+  <td> Верхний слой </td>
+ </tr>
+ <tr>
+  <td> T7 </td>
+  <td> Инфильтрация MoS₂ </td>
+  <td> Argonne [R7] </td>
+  <td> Резервуар смазки </td>
+ </tr>
+ <tr>
+  <td> T8 </td>
+  <td> Ta-10W SPS </td>
+  <td> Thermal Technology </td>
+  <td> Спекание </td>
+ </tr>
+ <tr>
+  <td> T9 </td>
+  <td> CVD TaB₂ </td>
+  <td> NASA Glenn [R6] </td>
+  <td> Антиокисление </td>
+ </tr>
+ <tr>
+  <td> T10 </td>
+  <td> CVD MoSi₂-TaSi₂ </td>
+  <td> NASA Glenn [R6] </td>
+  <td> Защита от окисления </td>
+ </tr>
+ <tr>
+  <td> T11 </td>
+  <td> Электроосаждение Ir </td>
+  <td> Engi-Mat / Nutmeg </td>
+  <td> Барьер He </td>
+ </tr>
+ <tr>
+  <td> T12 </td>
+  <td> ALD Al₂O₃ </td>
+  <td> Picosun / Beneq </td>
+  <td> Запирание пор </td>
+ </tr>
+ <tr>
+  <td> T13 </td>
+  <td> Генеративный дизайн </td>
+  <td> nTopology / Autodesk </td>
+  <td> Топология </td>
+ </tr>
+ <tr>
+  <td> T14 </td>
+  <td> Akida 2.0 </td>
+  <td> BrainChip [R5] </td>
+  <td> Нейроморфный AI </td>
+ </tr>
+ <tr>
+  <td> T15 </td>
+  <td> FD-SOI 22 нм </td>
+  <td> STMicroelectronics [R10] </td>
+  <td> Rad-hard </td>
+ </tr>
+ <tr>
+  <td> T16 </td>
+  <td> GR801 RISC-V </td>
+  <td> Frontgrade Gaisler [R9] </td>
+  <td> Процессор </td>
+ </tr>
+ <tr>
+  <td> T17 </td>
+  <td> Body biasing </td>
+  <td> STMicroelectronics </td>
+  <td> SEU x0,1 </td>
+ </tr>
+ <tr>
+  <td> T18 </td>
+  <td> 3D-stacking TSV </td>
+  <td> TSMC CoWoS </td>
+  <td> Упаковка </td>
+ </tr>
+ <tr>
+  <td> T19 </td>
+  <td> SOT-MRAM </td>
+  <td> Everspin / Numem </td>
+  <td> Память </td>
+ </tr>
+ <tr>
+  <td> T20 </td>
+  <td> PCM GST </td>
+  <td> Micron / Samsung </td>
+  <td> Память (Ge₂Sb₂Te₅) </td>
+ </tr>
+ <tr>
+  <td> T21 </td>
+  <td> TMR 2/3 </td>
+  <td> DO-254 [S1] </td>
+  <td> Резервирование </td>
+ </tr>
+ <tr>
+  <td> T22 </td>
+  <td> Si-фотоника </td>
+  <td> GlobalFoundries </td>
+  <td> 100 Гбит/с </td>
+ </tr>
+ <tr>
+  <td> T23 </td>
+  <td> POF </td>
+  <td> Asahi Kasei / Toray </td>
+  <td> Связь, 60 Гбит/с </td>
+ </tr>
+ <tr>
+  <td> T24 </td>
+  <td> Bare-die на flex </td>
+  <td> DuPont Pyralux + ASE </td>
+  <td> Сенсоры </td>
+ </tr>
+ <tr>
+  <td> T25 </td>
+  <td> Металинза IR </td>
+  <td> Metalenz [R3] </td>
+  <td> Оптика </td>
+ </tr>
+ <tr>
+  <td> T26 </td>
+  <td> DVS </td>
+  <td> Prophesee / iniVation </td>
+  <td> Event-driven </td>
+ </tr>
+ <tr>
+  <td> T27 </td>
+  <td> Loop Heat Pipe </td>
+  <td> TAT Technologies </td>
+  <td> Охлаждение </td>
+ </tr>
+ <tr>
+  <td> T28 </td>
+  <td> APA пьезонасос </td>
+  <td> Cedrat Technologies </td>
+  <td> Гидравлика </td>
+ </tr>
+ <tr>
+  <td> T29 </td>
+  <td> LT-SOFC 300 °C </td>
+  <td> Ceres Power </td>
+  <td> Зарядка </td>
+ </tr>
+ <tr>
+  <td> T30 </td>
+  <td> Event-driven </td>
+  <td> IEEE ISSCC </td>
+  <td> Sleep/wake </td>
+ </tr>
+ <tr>
+  <td> T31 </td>
+  <td> 4H-SiC бетавольтаик </td>
+  <td> Widetronics / Betavolt </td>
+  <td> Ni-63 </td>
+ </tr>
+ <tr>
+  <td> T32 </td>
+  <td> FLIR Boson 1024 </td>
+  <td> Teledyne FLIR </td>
+  <td> LWIR </td>
+ </tr>
+ <tr>
+  <td> T33 </td>
+  <td> MWIR nBn 640 </td>
+  <td> SCD (Israel) </td>
+  <td> MWIR </td>
+ </tr>
+ <tr>
+  <td> T34 </td>
+  <td> Микрополяризация </td>
+  <td> Polaris Sensor </td>
+  <td> Металл/пластик </td>
+ </tr>
+ <tr>
+  <td> T35 </td>
+  <td> mmWave 77 ГГц </td>
+  <td> TI / Infineon </td>
+  <td> Сквозь стены </td>
+ </tr>
+ <tr>
+  <td> T36 </td>
+  <td> Пьезо-MEMS AlN </td>
+  <td> Memscap MUMPS </td>
+  <td> ANC </td>
+ </tr>
+ <tr>
+  <td> T37 </td>
+  <td> Акустическая линза </td>
+  <td> Al SLM (EOS) </td>
+  <td> Эхолокация 30 м </td>
+ </tr>
+ <tr>
+  <td> T38 </td>
+  <td> Сапфир AR (DLAR) </td>
+  <td> Cascade Optical </td>
+  <td> Антиблик </td>
+ </tr>
+ <tr>
+  <td> T39 </td>
+  <td> Гидрофоб </td>
+  <td> Plasma Etch (CF₄) </td>
+  <td> Угол 110–150° </td>
+ </tr>
+ <tr>
+  <td> T40 </td>
+  <td> MEMS-IMU </td>
+  <td> Bosch / Analog Devices </td>
+  <td> Навигация </td>
+ </tr>
+ </tbody>
+</table><p><b>Стандарты (8)</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>№</th>
+   <th>Стандарт</th>
+   <th>Источник</th>
+   <th>Применение</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> S1 </td>
+  <td> DO-254 </td>
+  <td> RTCA </td>
+  <td> TMR </td>
+ </tr>
+ <tr>
+  <td> S2 </td>
+  <td> MIL-STD-883 </td>
+  <td> US DoD </td>
+  <td> Rad-hard </td>
+ </tr>
+ <tr>
+  <td> S3 </td>
+  <td> GPHS-RTG </td>
+  <td> NASA / DOE </td>
+  <td> Anodisc </td>
+ </tr>
+ <tr>
+  <td> S4 </td>
+  <td> NIJ-0101.06 Level IV </td>
+  <td> NIJ </td>
+  <td> Броня </td>
+ </tr>
+ <tr>
+  <td> S5 </td>
+  <td> ECSS-Q-ST-70C </td>
+  <td> ESA </td>
+  <td> He-leak </td>
+ </tr>
+ <tr>
+  <td> S6 </td>
+  <td> ASRG </td>
+  <td> NASA Glenn / DOE </td>
+  <td> FPSE </td>
+ </tr>
+ <tr>
+  <td> S7 </td>
+  <td> IPC-6013 </td>
+  <td> IPC </td>
+  <td> FPC </td>
+ </tr>
+ <tr>
+  <td> S8 </td>
+  <td> ISO 16028 </td>
+  <td> ISO </td>
+  <td> Клапаны </td>
+ </tr>
+ </tbody>
+</table><p><b>Исследовательские группы (10)</b></p><table border="1" cellpadding="1">
+ <thead>
+  <tr>
+   <th>№</th>
+   <th>Группа</th>
+   <th>Организация</th>
+   <th>Вклад</th>
+  </tr>
+ </thead>
+ <tbody>
+<tr>
+  <td> R1 </td>
+  <td> Yury Gogotsi </td>
+  <td> Drexel University </td>
+  <td> MXene [M17] </td>
+ </tr>
+ <tr>
+  <td> R2 </td>
+  <td> Zhong Lin Wang </td>
+  <td> Georgia Tech </td>
+  <td> TENG [M16] </td>
+ </tr>
+ <tr>
+  <td> R3 </td>
+  <td> Federico Capasso </td>
+  <td> Harvard </td>
+  <td> Металинза [T25] </td>
+ </tr>
+ <tr>
+  <td> R4 </td>
+  <td> John Goodenough </td>
+  <td> UT Austin </td>
+  <td> LLZO [M18] </td>
+ </tr>
+ <tr>
+  <td> R5 </td>
+  <td> BrainChip team </td>
+  <td> BrainChip Holdings </td>
+  <td> Akida 2.0 [T14] </td>
+ </tr>
+ <tr>
+  <td> R6 </td>
+  <td> NASA Glenn </td>
+  <td> NASA </td>
+  <td> CVD, ASRG </td>
+ </tr>
+ <tr>
+  <td> R7 </td>
+  <td> Argonne National Lab </td>
+  <td> DOE </td>
+  <td> MoS₂ [T7] </td>
+ </tr>
+ <tr>
+  <td> R8 </td>
+  <td> ECN </td>
+  <td> Netherlands </td>
+  <td> MgSO₄ [M24] </td>
+ </tr>
+ <tr>
+  <td> R9 </td>
+  <td> Frontgrade Gaisler </td>
+  <td> Sweden </td>
+  <td> GR801 [T16] </td>
+ </tr>
+ <tr>
+  <td> R10 </td>
+  <td> imec </td>
+  <td> Belgium </td>
+  <td> FD-SOI, SOT-MRAM </td>
+ </tr>
+ </tbody>
+</table><div align="center">
+
+<hr size="2" width="100%" align="center"/>
+
+</div><p><b>Выводы</b></p><p>Т-800 на технологиях 2026 года — три модуля из существующих
+компонентов. После независимой проверки реалистичности (20.09.2026): 56 из 78 подсистем подтверждены, 10 галлюцинаций исправлено, 7 оптимизмов отмечены.</p><p>1.    
+<b>Эндоскелет</b> ($340–480 млн, 95–120 кг, ~586 Вт) —
+30–50 лет (реально). CFRP-Ti каркас [M1, M3], B₄C+UHMWPE броня
+[M4, M6] (физический предел — подтверждено), 4x Стирлинг [T1] (35%, Si₃N₄
+[M13], Anodisc [M12] — подтверждено), ионная жидкость [M21] (0 утечек), 3x LHP [T27],
+воздух. DLC+MoS₂ [T6, M26] (10¹⁰ — оптимистично, запас 3–5x).</p><p>2.    
+<b>Маскировка</b> ($140 тыс., 20–25 кг) — 33–35
+°C, буфер 6,05 МДж (MgSO₄ [M24]), ∞ Stealth, 4 ч 27 мин бой (скорректировано). 25 дБ.
+Эпоксид-амин [M22] (20–30 лет — оптимизм).</p><p>3.    
+<b>Расширения</b> ($95 тыс., 5–10 кг) — ~6 млн
+нейронов (Akida 2.0 [T14] ~1,2 млн/чип — галлюцинация: заявлено 10 млн, TMR [T21], Si-фотоника [T22]). Coilgun, ЭМИ. Микророботы — нереалистичны для 2026.</p><p><b>$350–500 млн. 120–150 кг. ~586 Вт. 30–50 лет. 40 кН. 51 ошибка + 10 галлюцинаций. 56/78 подсистем OK. 88 источников.</b></p><p>Теоретический минимум — ~80 кг, зазор 40–70 кг. Каждый килограмм требует
+прорыва за пределами 2026 года. Сборка — 10 недель, критический путь — Am-241
+(5–15 лет — мировое производство граммы/год). Конструкция сошлась, но 10 параметров скорректированы после проверки реалистичности.</p><p><o:p> </o:p></p>
+</body>
+</html>

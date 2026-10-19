@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aerostat — аэростат-разведчик</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 900px; margin: 0 auto; padding: 20px; line-height: 1.7; color: #1a1a1a; }
+h1 { font-size: 2em; border-bottom: 2px solid #333; padding-bottom: 10px; }
+h2 { font-size: 1.5em; margin-top: 30px; border-bottom: 1px solid #ccc; padding-bottom: 5px; }
+h3 { font-size: 1.2em; margin-top: 20px; color: #333; }
+table { border-collapse: collapse; width: 100%; margin: 15px 0; font-size: 0.95em; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background-color: #f5f5f5; font-weight: 600; }
+tr:nth-child(even) { background-color: #fafafa; }
+.spec-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0; }
+.spec-card { background: #f8f9fa; border-radius: 8px; padding: 15px; text-align: center; }
+.spec-card .value { font-size: 1.8em; font-weight: 700; color: #1565c0; }
+.spec-card .label { font-size: 0.9em; color: #666; margin-top: 4px; }
+.tag { display: inline-block; background: #e3f2fd; color: #1565c0; border-radius: 12px; padding: 2px 12px; font-size: 0.85em; margin: 2px; }
+.warning { background: #fff3e0; border-left: 4px solid #ff9800; padding: 10px 15px; margin: 15px 0; border-radius: 4px; }
+.info { background: #e8f5e9; border-left: 4px solid #4caf50; padding: 10px 15px; margin: 15px 0; border-radius: 4px; }
+code { background: #f0f0f0; padding: 2px 6px; border-radius: 3px; font-size: 0.9em; }
+</style>
+</head>
+<body>
+
+<h1>Aerostat — аэростат-разведчик</h1>
+<p><em>Самый дешёвый юнит линейки. Беспилотный привязной аэростат с солнечными панелями, без оружия, для длительного наблюдения.</em></p>
+
+<div class="spec-grid">
+<div class="spec-card"><div class="value">50 кг</div><div class="label">Масса (полезная нагрузка)</div></div>
+<div class="spec-card"><div class="value">50 Вт</div><div class="label">Энергия (солнце + Li-ion)</div></div>
+<div class="spec-card"><div class="value">$0,2 млн</div><div class="label">Стоимость</div></div>
+<div class="spec-card"><div class="value">2 недели</div><div class="label">Сборка</div></div>
+<div class="spec-card"><div class="value">5 лет</div><div class="label">Ресурс (расходник)</div></div>
+<div class="spec-card"><div class="value">10 млн</div><div class="label">Нейронов</div></div>
+</div>
+
+<div>
+<span class="tag">Аэростат</span>
+<span class="tag">Наблюдение</span>
+<span class="tag">Солнечные панели</span>
+<span class="tag">Расходник</span>
+<span class="tag">Без оружия</span>
+<span class="tag">Дешёвый</span>
+</div>
+
+<h2>Обзор</h2>
+<p>Aerostat — беспилотный привязной аэростат для длительного наблюдения за территорией. В отличие от всех других юнитов линейки, не имеет радиоизотопного источника, оружия или тяжёлой брони. Его задача — висеть на высоте 500–2000 м и обеспечивать непрерывный мониторинг: распознавание лиц, обнаружение тепловых сигнатур, ретрансляция связи. Дешёвый расходник — массовый, легко заменимый.</p>
+
+<h2>Энергосистема</h2>
+
+<h3>Солнечные панели + Li-ion буфер</h3>
+<p>Никаких изотопов — только возобновляемая энергия. Это делает Aerostat самым дешёвым и массовым юнитом, не зависящим от дефицитных материалов.</p>
+
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Солнечные панели</td><td>Tandem Perovskite-Si (34% КПД, Oxford PV), 0,5 м²</td></tr>
+<tr><td>Пиковая мощность (Солнце, полдень)</td><td>170 Вт</td></tr>
+<tr><td>Средняя мощность (день, облачность)</td><td>80 Вт</td></tr>
+<tr><td>Средняя мощность (ночь)</td><td>0 Вт (разряд буфера)</td></tr>
+<tr><td>Буфер</td><td>Li-ion LiFePO₄, 200 Вт·ч, 1,5 кг</td></tr>
+<tr><td>Ресурс буфера</td><td>~5 лет (2000 циклов @ 80% DoD)</td></tr>
+<tr><td>Зарядка (днём)</td><td>4–6 часов до полного</td></tr>
+<tr><td>Автономность (ночь, мин. нагрузка)</td><td>10 часов (20 Вт → 200 Вт·ч / 20 = 10 ч)</td></tr>
+</table>
+
+<h3>Расход мощности</h3>
+<table>
+<tr><th>Режим</th><th>Потребление</th><th>Автономность</th></tr>
+<tr><td>Активное наблюдение (день)</td><td>50 Вт (сенсоры + процессор + связь)</td><td>Солнце покрывает, буфер заряжается</td></tr>
+<tr><td>Активное наблюдение (ночь)</td><td>50 Вт (все системы)</td><td>4 ч (200 Вт·ч / 50 Вт)</td></tr>
+<tr><td>Эконом (ночь)</td><td>20 Вт (только IR + процессор)</td><td>10 ч</td></tr>
+<tr><td>Спящий (авария)</td><td>5 Вт (только связь маяк)</td><td>40 ч</td></tr>
+</table>
+
+<div class="info">
+<strong>Операционный цикл:</strong> День — активное наблюдение, солнечные панели питают системы + заряжают буфер. Ночь — эконом-режим (только IR-камера), буфер обеспечивает 10 часов работы. На рассвете — возобновление. Непрерывное наблюдение 24/7 возможно в умеренных широтах; в полярной ночи — только 40 ч спящего режима.
+</div>
+
+<h2>Конструкция</h2>
+
+<h3>Оболочка</h3>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Тип</td><td>Сферический аэростат (минимальная площадь поверхности для объёма)</td></tr>
+<tr><td>Газ</td><td>Гелий He (безопасный, не горючий)</td></tr>
+<tr><td>Объём</td><td>120 м³ (радиус 3,07 м)</td></tr>
+<tr><td>Подъёмная сила He</td><td>~1,1 кг/м³ × 120 = 132 кг (при 20 °C, 1 атм)</td></tr>
+<tr><td>Полезная нагрузка</td><td>50 кг (с учётом массы оболочки 80 кг)</td></tr>
+<tr><td>Материал оболочки</td><td>Многослойная плёнка: ETFE (внутр.) + Mylar (барьер He) + Tedlar (внешн.)</td></tr>
+<tr><td>Проницаемость He</td><td><0,5 л/м²/сутки (Mylar-слой)</td></tr>
+<tr><td>Допустимая высота</td><td>500–2000 м (привязной, трос 2500 м)</td></tr>
+</table>
+
+<h3>Трос</h3>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Материал</td><td>Dyneema UHMWPE, Ø4 мм</td></tr>
+<tr><td>Прочность на разрыв</td><td>12 кН (запас 5× при нагрузке 2,4 кН)</td></tr>
+<tr><td>Масса троса (2500 м)</td><td>10 кг</td></tr>
+<tr><td>В тросе</td><td>Оптоволокно (связь) + Cu провод (питание от земли, опц.)</td></tr>
+</table>
+
+<h2>Сенсоры (полезная нагрузка)</h2>
+<table>
+<tr><th>Сенсор</th><th>Спецификация</th><th>Масса</th></tr>
+<tr><td>EO камера (высокого разрешения)</td><td>4K, 1" матрица, ×20 оптический зум, gimbal-стабилизация</td><td>1,5 кг</td></tr>
+<tr><td>FLIR LWIR</td><td>1024×768, 8–12 мкм, NETD <30 мК, ×15 зум</td><td>0,8 кг</td></tr>
+<tr><td>ADS-B приёмник</td><td>Обнаружение авиации, 400 км</td><td>0,1 кг</td></tr>
+<tr><td>Связь (Mesh-сеть)</td><td>2,4 ГГц + 5,8 ГГц, 30 км, ретрансляция для других юнитов</td><td>0,5 кг</td></tr>
+<tr><td>Аккустический массив</td><td>8× MEMS, локализация артиллерии/выстрелов, 10 км</td><td>0,2 кг</td></tr>
+<tr><td>Метеостанция</td><td>T, влажность, давление, ветер (баллистическая поправка для ФЛ-4H)</td><tr>
+<tr><td>Итого</td><td>—</td><td>3,3 кг</td></tr>
+</table>
+
+<h3>Специализированная оптика: распознавание лиц на 5 км</h3>
+<p>EO-камера с ×20 оптическим зумом и 4K-матрицей: на 5 км размер пикселя на цели ~15 см. Распознавание лиц возможно при хорошей освещённости и атмосферной прозрачности. Akida 2.0 обрабатывает поток в реальном времени, выделяет лица, сравнивает с базой данных Скайнет.</p>
+
+<table>
+<tr><th>Задача</th><th>Дальность (день, ясно)</th><th>Дальность (ночь, IR)</th></tr>
+<tr><td>Обнаружение человека</td><td>8 км</td><td>5 км</td></tr>
+<tr><td>Распознавание человека</td><td>5 км</td><td>3 км</td></tr>
+<tr><td>Распознавание лица</td><td>5 км (EO), 3 км (EO + зум)</td><td>Недоступно (IR не даёт лица)</td></tr>
+<tr><td>Обнаружение техники</td><td>12 км</td><td>8 км</td></tr>
+<tr><td>Идентификация техники</td><td>8 км</td><td>5 км</td></tr>
+</table>
+
+<h2>Процессор</h2>
+<table>
+<tr><th>Компонент</th><th>Спецификация</th></tr>
+<tr><td>GR801</td><td>RAD-tolerant, TMR, 1 ГГц</td></tr>
+<tr><td>1× Akida 2.0</td><td>10 млн нейронов, обучение на кристалле</td></tr>
+<tr><td>Потребление</td><td>~0,5 Вт</td></tr>
+<tr><td>Обработка</td><td>Распознавание лиц, классификация целей, фильтрация ложных срабатываний</td></tr>
+<tr><td>Связь со Скайнет</td><td>Через Mesh-сеть → HK-Scout → HK-Aerial → наземные юниты</td></tr>
+</table>
+
+<h2>Вооружение</h2>
+<p><strong>Нет.</strong> Aerostat — невооружённая платформа. При обнаружении цели он передаёт координаты по Mesh-сети вооружённым юнитам (T-800, HK-Aerial, HK-Tank). Самозащита — только высота и малозаметность (оболочка из радипрозрачных материалов, RCS <0,01 м²).</p>
+
+<div class="warning">
+<strong>Уязвимости:</strong> Aerostat — расходник. Оболочка уязвима к стрелковому оружию (пробоина → потеря He → спуск). Трос уязвим к перерезанию. При атаке Aerostat не может уклониться — скорость 0. Но его дешевизна ($0,2 млн) делает потерю некритичной: замена за 2 недели.
+</div>
+
+<h2>Массовый баланс</h2>
+<table>
+<tr><th>Компонент</th><th>Масса (кг)</th></tr>
+<tr><td>Оболочка (ETFE/Mylar/Tedlar, 120 м³)</td><td>15</td></tr>
+<tr><td>Гелий He</td><td>22 (внутри оболочки, не полезная нагрузка)</td></tr>
+<tr><td>Трос (2500 м Dyneema)</td><td>10</td></tr>
+<tr><td>Солнечные панели (0,5 м²)</td><td>1</td></tr>
+<tr><td>Буфер (Li-ion, 200 Вт·ч)</td><td>1,5</td></tr>
+<tr><td>Сенсоры</td><td>3,3</td></tr>
+<tr><td>Процессор + электроника</td><td>0,5</td></tr>
+<tr><td>Карданов подвес (gimbal)</td><td>3</td></tr>
+<tr><td>Прочее (крепления, кабели)</td><td>15,7</td></tr>
+<tr><td><strong>Итого (полезная нагрузка + трос)</strong></td><td><strong>50 кг</strong></tr>
+</table>
+
+<h2>Стоимость</h2>
+<table>
+<tr><th>Компонент</th><th>Стоимость</th></tr>
+<tr><td>Оболочка + гелий</td><td>$0,03 млн</td></tr>
+<tr><td>Трос + оптоволокно</td><td>$0,01 млн</td></tr>
+<tr><td>Солнечные панели + Li-ion</td><td>$0,01 млн</td></tr>
+<tr><td>Сенсоры (EO + IR + ADS-B + Mesh + акустика)</td><td>$0,10 млн</td></tr>
+<tr><td>Процессор (GR801 + 1× Akida)</td><td>$0,02 млн</td></tr>
+<tr><td>Прочее</td><td>$0,03 млн</td></tr>
+<tr><td><strong>Итого</strong></td><td><strong>$0,2 млн</strong></td></tr>
+</table>
+
+<h2>Производство</h2>
+<table>
+<tr><th>Сценарий</th><th>Aerostat, шт/год</th><th>Узкое место</th></tr>
+<tr><td>2026 (текущий)</td><td>100+</td><td>Нет — не требует изотопов</td></tr>
+<tr><td>2030 (расширение)</td><td>1000+</td><td>Нет</td></tr>
+<tr><td>Военная экономика</td><td>5000+</td><td>Гелий (мировые запасы ограничены)</td></tr>
+</table>
+
+<div class="info">
+<strong>Главный вывод:</strong> Aerostat — единственный юнит линейки, не зависящий от изотопов вообще. Ограничение — только гелий (He — невозобновляемый ресурс, мировые запасы ~40 млрд м³). При расходе 120 м³ на единицу и 5000 шт/год — 600 000 м³/год, запас на 66 000 лет. Не лимитирующий фактор. Этот юнит можно клепать тысячами уже сейчас.
+</div>
+
+<h2>Сравнение по стоимости и массовости</h2>
+<table>
+<tr><th>Юнит</th><th>Стоимость</th><th>Изотоп</th><th>2026, шт/год</th><th>Военная экономика, шт/год</th></tr>
+<tr><td><strong>Aerostat</strong></td><td>$0,2 млн</td><td>—</td><td>100+</td><td>5000+</td></tr>
+<tr><td>HK-Scout</td><td>$0,3 млн</td><td>Pu-238 (150 г)</td><td>26</td><td>2600</td></tr>
+<tr><td>T-1</td><td>$0,15 млн</td><td>Sr-90 (ТЭГ)</td><td>50+</td><td>5000+</td></tr>
+<tr><td>T-600</td><td>$0,8 млн</td><td>Pu-238 (500 г)</td><td>3</td><td>300</td></tr>
+<tr><td>T-800</td><td>$4,07 млн</td><td>Am-241 (14,5 кг)</td><td>0,14</td><td>6,9</td></tr>
+</table>
+
+</body>
+</html>

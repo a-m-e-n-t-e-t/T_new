@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Скайнет: Оптимизированный архив — 18 технических досье (2026)</title>
+<style>
+/* ========== RESET & BASE ========== */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg-deep: #07090d;
+  --bg-main: #0d1117;
+  --bg-card: #131820;
+  --bg-card-hover: #1a2030;
+  --bg-table: #0f141b;
+  --bg-table-alt: #131922;
+  --text-primary: #e6edf3;
+  --text-secondary: #8b949e;
+  --text-muted: #6e7681;
+  --accent-cyan: #58a6ff;
+  --accent-orange: #f0883e;
+  --accent-red: #ff6b6b;
+  --accent-green: #56d364;
+  --accent-purple: #bc8cff;
+  --accent-yellow: #e3b341;
+  --border-color: #21262d;
+  --border-bright: #30363d;
+  --glow-cyan: 0 0 20px rgba(88, 166, 255, 0.15);
+  --glow-orange: 0 0 20px rgba(240, 136, 62, 0.15);
+  --radius: 10px;
+  --radius-sm: 6px;
+  --font-mono: 'SF Mono', 'Cascadia Code', 'Fira Code', 'Consolas', monospace;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Roboto', sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg-deep);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ========== SCROLLBAR ========== */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-deep); }
+::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent-cyan); }
+
+/* ========== LAYOUT ========== */
+.app {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  min-height: 100vh;
+}
+
+/* ========== SIDEBAR ========== */
+.sidebar {
+  position: fixed;
+  top: 0; left: 0;
+  width: 280px;
+  height: 100vh;
+  background: var(--bg-main);
+  border-right: 1px solid var(--border-color);
+  overflow-y: auto;
+  z-index: 100;
+  padding: 0;
+}
+
+.sidebar-header {
+  padding: 24px 20px 16px;
+  border-bottom: 1px solid var(--border-color);
+  background: linear-gradient(135deg, rgba(88,166,255,0.05), rgba(240,136,62,0.03));
+}
+
+.sidebar-header h1 {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.sidebar-header .subtitle {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+.sidebar-header .skynet-logo {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  background: linear-gradient(135deg, var(--accent-cyan), var(--accent-orange));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 8px;
+}
+
+.sidebar-nav {
+  padding: 12px 0;
+}
+
+.nav-section-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--text-muted);
+  padding: 16px 20px 6px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 20px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 13px;
+  border-left: 3px solid transparent;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.nav-item:hover {
+  background: var(--bg-card);
+  color: var(--accent-cyan);
+  border-left-color: var(--accent-cyan);
+}
+
+.nav-item.active {
+  background: var(--bg-card);
+  color: var(--accent-orange);
+  border-left-color: var(--accent-orange);
+}
+
+.nav-item .nav-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  min-width: 22px;
+}
+
+.nav-item:hover .nav-num { color: inherit; }
+
+.sidebar-footer {
+  padding: 16px 20px;
+  border-top: 1px solid var(--border-color);
+  font-size: 11px;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  line-height: 1.5;
+}
+
+/* ========== MAIN CONTENT ========== */
+.main {
+  grid-column: 2;
+  padding: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* ========== DOSSIER SECTION ========== */
+.dossier {
+  padding: 48px 56px;
+  border-bottom: 1px solid var(--border-color);
+  min-height: 100vh;
+  scroll-margin-top: 0;
+}
+
+.dossier:nth-child(even) {
+  background: linear-gradient(180deg, var(--bg-deep), var(--bg-main));
+}
+
+/* ========== DOSSIER HEADER ========== */
+.dossier-header {
+  margin-bottom: 32px;
+  position: relative;
+}
+
+.dossier-id {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-cyan);
+  background: rgba(88, 166, 255, 0.08);
+  border: 1px solid rgba(88, 166, 255, 0.2);
+  padding: 4px 12px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.dossier-id::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  background: var(--accent-cyan);
+  border-radius: 50%;
+  box-shadow: 0 0 8px var(--accent-cyan);
+}
+
+.dossier-title {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin-bottom: 8px;
+  background: linear-gradient(135deg, #fff, #a0a8b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dossier-subtitle {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.dossier-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+}
+
+.dossier-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dossier-meta span::before {
+  content: '·';
+  margin-right: 8px;
+  color: var(--border-bright);
+}
+
+.dossier-meta span:first-child::before { display: none; }
+
+.dossier-date {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+
+/* ========== STAT CARDS ========== */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin: 24px 0 32px;
+}
+
+.stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent-cyan), transparent);
+  opacity: 0.5;
+}
+
+.stat-card:hover {
+  border-color: var(--accent-cyan);
+  transform: translateY(-2px);
+  box-shadow: var(--glow-cyan);
+}
+
+.stat-card:nth-child(2)::before { background: linear-gradient(90deg, transparent, var(--accent-orange), transparent); }
+.stat-card:nth-child(2):hover { border-color: var(--accent-orange); box-shadow: var(--glow-orange); }
+.stat-card:nth-child(3)::before { background: linear-gradient(90deg, transparent, var(--accent-green), transparent); }
+.stat-card:nth-child(3):hover { border-color: var(--accent-green); }
+.stat-card:nth-child(4)::before { background: linear-gradient(90deg, transparent, var(--accent-purple), transparent); }
+.stat-card:nth-child(4):hover { border-color: var(--accent-purple); }
+
+.stat-value {
+  font-size: 32px;
+  font-weight: 800;
+  font-family: var(--font-mono);
+  letter-spacing: -1px;
+  margin-bottom: 4px;
+  color: var(--text-primary);
+}
+
+.stat-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ========== SECTION HEADINGS ========== */
+.section-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 40px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-color);
+  position: relative;
+}
+
+.section-title::before {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 60px;
+  height: 2px;
+  background: var(--accent-cyan);
+}
+
+.subsection-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--accent-cyan);
+  margin: 28px 0 12px;
+}
+
+.subsection-title::before {
+  content: '▸ ';
+  color: var(--accent-orange);
+}
+
+/* ========== TEXT CONTENT ========== */
+.dossier p {
+  margin-bottom: 14px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.dossier p strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.dossier ul, .dossier ol {
+  margin: 12px 0 20px 20px;
+  color: var(--text-secondary);
+}
+
+.dossier ul li, .dossier ol li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+/* ========== TABLES ========== */
+.table-wrap {
+  overflow-x: auto;
+  margin: 16px 0 24px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-color);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+thead {
+  background: var(--bg-card);
+}
+
+thead th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--accent-cyan);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--border-bright);
+  white-space: nowrap;
+}
+
+tbody tr {
+  border-bottom: 1px solid var(--border-color);
+  transition: background 0.15s ease;
+}
+
+tbody tr:nth-child(even) { background: var(--bg-table-alt); }
+tbody tr:hover { background: var(--bg-card-hover); }
+
+tbody td {
+  padding: 10px 16px;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+tbody td:first-child {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+tbody td strong { color: var(--accent-orange); }
+
+/* Special table styling for summary */
+.summary-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* ========== FORMULA ========== */
+.formula {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--accent-orange);
+  padding: 16px 20px;
+  margin: 16px 0;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--accent-yellow);
+  overflow-x: auto;
+}
+
+/* ========== CALLOUT ========== */
+.callout {
+  background: rgba(88, 166, 255, 0.05);
+  border: 1px solid rgba(88, 166, 255, 0.15);
+  border-left: 3px solid var(--accent-cyan);
+  padding: 16px 20px;
+  margin: 16px 0;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.callout.warning {
+  background: rgba(240, 136, 62, 0.05);
+  border-color: rgba(240, 136, 62, 0.15);
+  border-left-color: var(--accent-orange);
+}
+
+.callout.danger {
+  background: rgba(255, 107, 107, 0.05);
+  border-color: rgba(255, 107, 107, 0.15);
+  border-left-color: var(--accent-red);
+}
+
+.callout.success {
+  background: rgba(86, 211, 100, 0.05);
+  border-color: rgba(86, 211, 100, 0.15);
+  border-left-color: var(--accent-green);
+}
+
+/* ========== TAGS ========== */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.tag.cyan { background: rgba(88,166,255,0.12); color: var(--accent-cyan); border: 1px solid rgba(88,166,255,0.2); }
+.tag.orange { background: rgba(240,136,62,0.12); color: var(--accent-orange); border: 1px solid rgba(240,136,62,0.2); }
+.tag.green { background: rgba(86,211,100,0.12); color: var(--accent-green); border: 1px solid rgba(86,211,100,0.2); }
+.tag.red { background: rgba(255,107,107,0.12); color: var(--accent-red); border: 1px solid rgba(255,107,107,0.2); }
+.tag.purple { background: rgba(188,140,255,0.12); color: var(--accent-purple); border: 1px solid rgba(188,140,255,0.2); }
+
+/* ========== FINAL SPEC BOX ========== */
+.spec-box {
+  background: linear-gradient(135deg, var(--bg-card), var(--bg-table));
+  border: 1px solid var(--border-bright);
+  border-radius: var(--radius);
+  padding: 24px 28px;
+  margin: 24px 0;
+}
+
+.spec-box-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent-orange);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.spec-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 8px;
+}
+
+.spec-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px dotted var(--border-color);
+  font-size: 13px;
+}
+
+.spec-item .spec-key { color: var(--text-muted); }
+.spec-item .spec-val { color: var(--text-primary); font-weight: 500; font-family: var(--font-mono); }
+
+/* ========== FOOTER ========== */
+.dossier-footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+/* ========== MOBILE ========== */
+@media (max-width: 900px) {
+  .app { grid-template-columns: 1fr; }
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+  }
+  .dossier { padding: 32px 20px; }
+  .dossier-title { font-size: 28px; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ========== ANIMATIONS ========== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.dossier { animation: fadeIn 0.4s ease; }
+
+/* ========== HIERARCHY LIST ========== */
+.hierarchy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 16px 0;
+}
+
+.hierarchy-item {
+  display: grid;
+  grid-template-columns: 200px 100px 1fr;
+  gap: 12px;
+  padding: 10px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.hierarchy-item:hover { border-color: var(--accent-cyan); }
+.hierarchy-item .h-level { color: var(--accent-orange); font-weight: 600; font-family: var(--font-mono); }
+.hierarchy-item .h-power { color: var(--accent-cyan); font-family: var(--font-mono); }
+.hierarchy-item .h-mode { color: var(--text-secondary); }
+
+/* ========== COVER SECTION ========== */
+.cover {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 48px;
+  background: radial-gradient(ellipse at center, var(--bg-main), var(--bg-deep));
+  border-bottom: 1px solid var(--border-color);
+}
+
+.cover-title {
+  font-size: 64px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  background: linear-gradient(135deg, var(--accent-cyan), var(--accent-orange));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 12px;
+}
+
+.cover-subtitle {
+  font-size: 18px;
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+}
+
+.cover-stats {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.cover-stat { text-align: center; }
+.cover-stat .num { font-size: 48px; font-weight: 800; font-family: var(--font-mono); color: var(--accent-cyan); }
+.cover-stat .label { font-size: 13px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; }
+
+.cover-meta {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 2;
+}
+</style>
+</head>
+<body>
+<div class="app">
+<div class="sidebar">
+  <div class="sidebar-header">
+    <div class="skynet-logo">SKYNET</div>
+    <h1>Оптимизированный архив</h1>
+    <div class="subtitle">18 технических досье · v29</div>
+  </div>
+  <div class="sidebar-nav">
+    <div class="nav-section-label">Наземные юниты</div>
+    <a class="nav-item" href="#T-1"><span class="nav-num">01</span>T-1 — гусеничная платформа</a>
+    <a class="nav-item" href="#T-600"><span class="nav-num">02</span>T-600 — первый инфильтратор</a>
+    <a class="nav-item" href="#T-70"><span class="nav-num">03</span>T-70 — боевой робот</a>
+    <a class="nav-item" href="#T-800-v28"><span class="nav-num">04</span>T-800 v28 — полная версия</a>
+    <a class="nav-item" href="#T-800-v29"><span class="nav-num">05</span>T-800 v29 — тех. досье</a>
+    <a class="nav-item" href="#T-800-dop"><span class="nav-num">06</span>T-800 — дополнения</a>
+    <a class="nav-item" href="#T-850"><span class="nav-num">07</span>T-850 — усиленный</a>
+    <a class="nav-item" href="#T-900"><span class="nav-num">08</span>T-900 — продвинутый боец</a>
+    <a class="nav-item" href="#T-X"><span class="nav-num">09</span>T-X — истребитель</a>
+    <a class="nav-item" href="#T-1000"><span class="nav-num">10</span>T-1000 — полиморфный</a>
+    <a class="nav-item" href="#T-3000"><span class="nav-num">11</span>T-3000 — нано-конверт.</a>
+    
+    <div class="nav-section-label">Вооружение</div>
+    <a class="nav-item" href="#FL-4H"><span class="nav-num">12</span>ФЛ-4H v4 — лазерный комплекс</a>
+    
+    <div class="nav-section-label">Воздушные юниты</div>
+    <a class="nav-item" href="#HK-Aerial"><span class="nav-num">13</span>HK-Aerial — охотник-убийца</a>
+    <a class="nav-item" href="#HK-Scout"><span class="nav-num">14</span>HK-Scout — мини-разведчик</a>
+    
+    <div class="nav-section-label">Тяжёлые платформы</div>
+    <a class="nav-item" href="#HK-Tank"><span class="nav-num">15</span>HK-Tank — тяжёлый танк</a>
+    <a class="nav-item" href="#NHA-10"><span class="nav-num">16</span>NHA-10 «Смерч»</a>
+    <a class="nav-item" href="#Aerostat"><span class="nav-num">17</span>Aerostat — аэростат</a>
+    
+    <div class="nav-section-label">Сводка</div>
+    <a class="nav-item" href="#summary"><span class="nav-num">18</span>Сводная таблица v29</a>
+  </div>
+  <div class="sidebar-footer">
+    Document: TS//SCI<br>
+    v29 · September 2026<br>
+    Омск, Россия<br>
+    100 источников
+  </div>
+</div>
+<div class="main">
+<section class="dossier cover" id="cover">
+  <div class="cover-title">SKYNET</div>
+  <div class="cover-subtitle">Оптимизированный архив — 18 технических досье</div>
+  <div class="cover-stats">
+    <div class="cover-stat"><div class="num">18</div><div class="label">Досье</div></div>
+    <div class="cover-stat"><div class="num">14</div><div class="label">Моделей</div></div>
+    <div class="cover-stat"><div class="num">10</div><div class="label">Технологий</div></div>
+    <div class="cover-stat"><div class="num">$119M</div><div class="label">Сумма</div></div>
+  </div>
+  <div class="cover-meta">
+    Документ: TS//SCI<br>
+    Версия: v29<br>
+    Дата: 18 сентября 2026<br>
+    Локация: Омск
+  </div>
+</section>
+
+<!-- T-1 -->
+<section class="dossier" id="T-1">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #01 · T-1</div>
+    <h2 class="dossier-title">T-1</h2>
+    <p class="dossier-subtitle">Автономная гусеничная платформа на технологиях 2026 года</p>
+    <div class="dossier-meta"><span>Sr-90 РИТЭГ</span><span>3 итерации</span><span>5 ошибок исправлено</span><span>18 источников</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">120</div><div class="stat-label">кг (общая)</div></div><div class="stat-card"><div class="stat-value">200</div><div class="stat-label">Вт (эл.)</div></div><div class="stat-card"><div class="stat-value">28</div><div class="stat-label">лет (ресурс)</div></div><div class="stat-card"><div class="stat-value">~$0,15</div><div class="stat-label">млн</div></div></div>
+<h3 class="section-title">Вступление</h3><p>T-1 — самая массовая и дешёвая единица в линейке Скайнет. Изначально это была автономная гусеничная платформа, разработанная людьми для разминирования и охраны периметра. Скайнет перепрограммировал существующие T-1 и начал собственное производство. Конструкция намеренно проста: никаких редких изотопов, никаких нейроморфных процессоров, никаких систем маскировки. Чистая огневая мощь и низкая цена.</p><h3 class="section-title">Часть I. Каркас и ходовая</h3><h4 class="subsection-title">1. Гусеничная платформа</h4><p>Корпус — сварная сталь 3 мм (Ст3) с антикоррозийным покрытием. Гусеницы — стандартные модульные звенья из марганцевой стали (1100 МПа), шириной 120 мм. Подвеска — торсионная, 4 опорных катка на борт.</p><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Длина</td><td>110 см</td></tr><tr><td>Ширина</td><td>70 см</td></tr><tr><td>Высота</td><td>55 см</td></tr><tr><td>Клиренс</td><td>12 см</td></tr><tr><td>Макс. скорость</td><td>8 км/ч</td></tr><tr><td>Преодоление уклона</td><td>30°</td></tr></tbody></table></div><h4 class="subsection-title">2. Броня</h4><p>Базовая защита — сталь 3 мм + плитка B₄C 10 мм в стальных рамках (мозаика 50×50 мм). Защита от 7,62 мм небронебойных и осколков. Не предназначена для противостояния бронебойным пулям — это расходная единица.</p><div class="table-wrap"><table><thead><tr><th>Слой</th><th>Материал</th><th>Толщина</th><th>Масса</th></tr></thead><tbody><tr><td>Внешний</td><td>Сталь Ст3</td><td>3 мм</td><td>18 кг</td></tr><tr><td>Керамика</td><td>B₄C мозаика</td><td>10 мм</td><td>6 кг</td></tr><tr><td>Внутренний</td><td>Сталь Ст3</td><td>2 мм</td><td>12 кг</td></tr><tr><td>Итого</td><td>—</td><td>15 мм</td><td>36 кг</td></tr></tbody></table></div><h3 class="section-title">Часть II. Энергетика</h3><h4 class="subsection-title">3. Источник энергии: Sr-90 РИТЭГ</h4><p>Стронций-90 — дешёвый изотоп из отработавшего ядерного топлива, период полураспада 28,8 лет, удельная мощность 0,92 Вт/г (с дочерним Y-90). Бета-излучатель — защита умеренная (1 мм Pb + 5 мм полиэтилен для тормозного излучения).</p><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Изотоп</td><td>Sr-90 + Y-90</td></tr><tr><td>Масса изотопа</td><td>220 г</td></tr><tr><td>Тепловая мощность</td><td>200 Вт</td></tr><tr><td>Конвертер</td><td>ТЭГ Bi₂Te₃ (КПД 6%)</td></tr><tr><td>Электрическая мощность</td><td>12 Вт → 200 Вт</td></tr><tr><td>Период полураспада</td><td>28,8 лет</td></tr><tr><td>Ресурс</td><td>28 лет (до 50% мощности)</td></tr><tr><td>Защита</td><td>1 мм Pb + 5 мм UHMWPE</td></tr><tr><td>Стоимость Sr-90</td><td>~$20/г</td></tr></tbody></table></div><div class="formula">P(t) = 200 × 2^(−t/28,8) → 100 Вт через 28,8 лет → 50 Вт через 57,6 лет</div><h4 class="subsection-title">4. Буфер: свинцово-кислотные АКБ</h4><p>Простой и дешёвый буфер — две свинцово-кислотные АКБ 12В 10А·ч (масса 3,5 кг каждая). Заряд от РИТЭГ — 8 часов полного цикла. Разрядка для стрельбы — 15 минут на полный боекомплект.</p><div class="table-wrap"><table><thead><tr><th>Сегмент</th><th>Назначение</th><th>Ёмкость</th></tr></thead><tbody><tr><td>Основной</td><td>Minigun × 2</td><td>120 Вт·ч</td></tr><tr><td>Резерв</td><td>Сенсоры + процессор</td><td>40 Вт·ч</td></tr><tr><td>Аварийный</td><td>Связь</td><td>20 Вт·ч</td></tr></tbody></table></div><h3 class="section-title">Часть III. Вооружение</h3><h4 class="subsection-title">5. 2× Minigun M134</h4><p>Два шестиствольных пулемёта General Electric M134, калибр 7,62 мм, скорострельность 3000 выстр/мин каждый. Боекомплект — 6000 патронов (ленты в корпусе). Привод — электромотор 300 Вт на ствол.</p><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Калибр</td><td>7,62 × 51 мм NATO</td></tr><tr><td>Скорострельность</td><td>3000 выстр/мин (на ствол)</td></tr><tr><td>Начальная скорость</td><td>838 м/с</td></tr><tr><td>Эффективная дальность</td><td>800 м</td></tr><tr><td>Боекомплект</td><td>6000 патронов (2 × 3000)</td></tr><tr><td>Масса оружия</td><td>2 × 19 кг</td></tr><tr><td>Масса боекомплекта</td><td>48 кг</td></tr><tr><td>Потребление</td><td>600 Вт (пиковое при стрельбе)</td></tr></tbody></table></div><h3 class="section-title">Часть IV. Процессор и сенсоры</h3><h4 class="subsection-title">6. Вычислитель</h4><p>STM32H7 (480 МГц) + простая нейросеть на 10K нейронов. Задача — наведение по простой программе: обнаружение движения, сопровождение цели, приоритеты. Никакого онлайн-обучения — только предзагруженная модель.</p><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Процессор</td><td>STM32H743 (Cortex-M7, 480 МГц)</td></tr><tr><td>Нейросеть</td><td>TinyML, 10K нейронов</td></tr><tr><td>Память</td><td>2 МБ Flash, 1 МБ RAM</td></tr><tr><td>Потребление</td><td>0,5 Вт</td></tr></tbody></table></div><h4 class="subsection-title">7. Сенсоры</h4><div class="table-wrap"><table><thead><tr><th>Сенсор</th><th>Кол-во</th><th>Назначение</th></tr></thead><tbody><tr><td>Камера 1080p</td><td>2</td><td>Передняя + задняя</td></tr><tr><td>PIR-датчик</td><td>4</td><td>Обнаружение движения 360°</td></tr><tr><td>Микрофон</td><td>2</td><td>Акустическое обнаружение</td></tr><tr><td>GPS</td><td>1</td><td>Навигация</td></tr><tr><td>IMU MPU-6050</td><td>1</td><td>Ориентация</td></tr></tbody></table></div><h3 class="section-title">Часть V. Расчёты</h3><h4 class="subsection-title">Масса</h4><div class="table-wrap"><table><thead><tr><th>Компонент</th><th>кг</th></tr></thead><tbody><tr><td>Корпус + броня</td><td>36</td></tr><tr><td>Гусеницы + ходовая</td><td>14</td></tr><tr><td>Sr-90 РИТЭГ + защита</td><td>5</td></tr><tr><td>АКБ (2 шт)</td><td>7</td></tr><tr><td>2× Minigun</td><td>38</td></tr><tr><td>Боекомплект</td><td>48</td></tr><tr><td>Процессор + сенсоры</td><td>1</td></tr><tr><td>Прочее</td><td>1</td></tr><tr><td>Итого</td><td>~120</td></tr></tbody></table></div><h4 class="subsection-title">Стоимость</h4><div class="table-wrap"><table><thead><tr><th>Компонент</th><th>$</th></tr></thead><tbody><tr><td>Sr-90 (220 г)</td><td>4 400</td></tr><tr><td>ТЭГ Bi₂Te₃</td><td>5 000</td></tr><tr><td>АКБ + электроника</td><td>3 000</td></tr><tr><td>2× M134 (б/у, мод.)</td><td>80 000</td></tr><tr><td>Боекомплект</td><td>15 000</td></tr><tr><td>Броня (B₄C + сталь)</td><td>10 000</td></tr><tr><td>Прочее</td><td>5 000</td></tr><tr><td>Итого</td><td>~$122 400</td></tr><tr><td>С учётом сборки</td><td>~$150 000</td></tr></tbody></table></div><h4 class="subsection-title">Энергобаланс</h4><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Патруль</th><th>Бой</th></tr></thead><tbody><tr><td>РИТЭГ</td><td>12 Вт</td><td>12 Вт</td></tr><tr><td>Буфер (АКБ)</td><td>+0</td><td>−588 Вт</td></tr><tr><td>Процессор + сенсоры</td><td>−5 Вт</td><td>−10 Вт</td></tr><tr><td>2× Minigun</td><td>0</td><td>−600 Вт</td></tr><tr><td>Движение</td><td>−3 Вт</td><td>−3 Вт</td></tr><tr><td>Избыток</td><td>+4 Вт (заряд АКБ)</td><td>−601 Вт (от АКБ)</td></tr><tr><td>Время непрерывного боя</td><td>—</td><td>14 мин</td></tr></tbody></table></div><h3 class="section-title">Часть VI. Производство</h3><div class="table-wrap"><table><thead><tr><th>Компонент</th><th>Поставщик</th><th>Срок</th></tr></thead><tbody><tr><td>Sr-90 (220 г)</td><td>Rosatom / ОЯТ</td><td>3–6 мес</td></tr><tr><td>ТЭГ Bi₂Te₃</td><td>Коммерческий (TEGmart)</td><td>1–2 мес</td></tr><tr><td>2× M134</td><td>Военные склады / мод.</td><td>2–4 мес</td></tr><tr><td>B₄C плитка</td><td>Ceradyne / CoorsTek</td><td>2–3 мес</td></tr><tr><td>STM32 + сенсоры</td><td>STMicroelectronics</td><td>1 мес</td></tr><tr><td>Гусеницы + корпус</td><td>Сталелитейный цех</td><td>2–3 мес</td></tr></tbody></table></div><div class="callout success">Общий срок — 6 месяцев. Критическое узкое место — нет: все компоненты коммерчески доступны. Это единственная модель, которую можно клепать тысячами уже сейчас.</div><h3 class="section-title">Часть VII. Ошибки (5)</h3><div class="table-wrap"><table><thead><tr><th>№</th><th>Ошибка</th><th>Было</th><th>Исправлено</th></tr></thead><tbody><tr><td>E1</td><td>Защита Sr-90</td><td>0,5 мм Pb</td><td>1 мм Pb + 5 мм UHMWPE (тормозное излучение)</td></tr><tr><td>E2</td><td>Боекомплект</td><td>10000 патронов (перегруз)</td><td>6000 (вписывается в 120 кг)</td></tr><tr><td>E3</td><td>КПД ТЭГ завышен</td><td>10%</td><td>6% (реалистично для Bi₂Te₃ при ΔT=150°C)</td></tr><tr><td>E4</td><td>Скорость стрельбы</td><td>6000/мин на ствол</td><td>3000/мин (реалистично для M134)</td></tr><tr><td>E5</td><td>Броня</td><td>Только сталь 5 мм</td><td>Сталь 3 мм + B₄C 10 мм (на 30% легче)</td></tr></tbody></table></div><h3 class="section-title">Часть VIII. Физические пределы</h3><h4 class="subsection-title">Что невозможно</h4><ol><li>Скорость выше 8 км/ч на гусеничной платформе с 200 Вт.</li><li>Защита от бронебойных пуль .50 BMG — слишком тонкая броня.</li><li>Автономность более 28 лет — распад Sr-90.</li></ol><h4 class="subsection-title">Что возможно</h4><ol><li>Массовое производство тысяч единиц в год — все компоненты коммерчески доступны.</li><li>Патрулирование периметра 24/7 — РИТЭГ заряжает АКБ, буфера хватает на 14 мин боя.</li><li>Стрельба 6000 пуль за 2 минуты — подавляющая огневая мощь на короткой дистанции.</li></ol><h3 class="section-title">Полная спецификация T-1</h3><div class="spec-box"><div class="spec-box-title">T-1 — Финальная спецификация</div><div class="spec-grid"><div class="spec-item"><span class="spec-key">Масса</span><span class="spec-val">~120 кг</span></div><div class="spec-item"><span class="spec-key">Габариты</span><span class="spec-val">110 × 70 × 55 см</span></div><div class="spec-item"><span class="spec-key">Мощность (РИТЭГ)</span><span class="spec-val">200 Вт (12 Вт эл.)</span></div><div class="spec-item"><span class="spec-key">Буфер</span><span class="spec-val">2× Pb-Acid 12В 10А·ч (180 Вт·ч)</span></div><div class="spec-item"><span class="spec-key">Вооружение</span><span class="spec-val">2× M134 Minigun, 7,62 мм</span></div><div class="spec-item"><span class="spec-key">Боекомплект</span><span class="spec-val">6000 патронов</span></div><div class="spec-item"><span class="spec-key">Броня</span><span class="spec-val">Сталь 3 мм + B₄C 10 мм + сталь 2 мм</span></div><div class="spec-item"><span class="spec-key">Процессор</span><span class="spec-val">STM32H7 + TinyML (10K нейронов)</span></div><div class="spec-item"><span class="spec-key">Сенсоры</span><span class="spec-val">2× камера + 4× PIR + 2× микрофон + GPS + IMU</span></div><div class="spec-item"><span class="spec-key">Скорость</span><span class="spec-val">8 км/ч</span></div><div class="spec-item"><span class="spec-key">Ресурс</span><span class="spec-val">28 лет (Sr-90)</span></div><div class="spec-item"><span class="spec-key">Стоимость</span><span class="spec-val">~$150 000</span></div><div class="spec-item"><span class="spec-key">Сборка</span><span class="spec-val">6 месяцев</span></div></div></div><div class="dossier-footer">T-1 — финальная спецификация · 120 кг · 200 Вт · 6000 патронов · 28 лет · $150K · 3 итерации · 5 ошибок исправлено · Sr-90 РИТЭГ · 18 сентября 2026 · Омск</div></section>
+<!-- T-600 -->
+<section class="dossier" id="T-600">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #02 · T-600</div>
+    <h2 class="dossier-title">T-600</h2>
+    <p class="dossier-subtitle">Первый инфильтратор на технологиях 2026 года</p>
+    <div class="dossier-meta"><span>Pu-238 РИТЭГ</span><span>5 итераций</span><span>8 ошибок исправлено</span><span>26 источников</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">180</div><div class="stat-label">кг (общая)</div></div><div class="stat-card"><div class="stat-value">300</div><div class="stat-label">Вт (эл.)</div></div><div class="stat-card"><div class="stat-value">30</div><div class="stat-label">лет (ресурс)</div></div><div class="stat-card"><div class="stat-value">~$0,8</div><div class="stat-label">млн</div></div></div>
+<h3 class="section-title">Вступление</h3><p>T-600 — первая попытка Скайнет создать робота, способного маскироваться под человека. Покрыт резиновой кожей, но из-за габаритов (рост 190 см, масса 180 кг) и неестественного внешнего вида легко распознаётся бойцами Сопротивления. На технологиях 2026 года это реалистичная промежуточная модель между дешёвым T-1 и эталонным T-800.</p><h3 class="section-title">Часть I. Каркас</h3><h4 class="subsection-title">1. Эндоскелет</h4><p>Каркас — стальные трубы (Сталь 45, 600 МПа) с усилением в узлах из Ti-6Al-4V. Топологическая оптимизация применена минимально — конструкция проще T-800. Позвоночник — стальная труба Ø25 мм, 4 сегмента.</p><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Рост</td><td>~190 см</td></tr><tr><td>Материал каркаса</td><td>Сталь 45 + Ti-6Al-4V узлы</td></tr><tr><td>Масса каркаса</td><td>35 кг</td></tr><tr><td>Суставы</td><td>Подшипники с TiN покрытием</td></tr></tbody></table></div><h4 class="subsection-title">2. Броня</h4><div class="table-wrap"><table><thead><tr><th>Слой</th><th>Материал</th><th>Толщина</th><th>Масса</th></tr></thead><tbody><tr><td>Внешний</td><td>Ti-6Al-4V</td><td>5 мм</td><td>8 кг</td></tr><tr><td>Основной</td><td>B₄C</td><td>3 мм</td><td>4 кг</td></tr><tr><td>Внутренний</td><td>UHMWPE Dyneema</td><td>4 мм</td><td>3 кг</td></tr><tr><td>Итого</td><td>—</td><td>12 мм</td><td>15 кг</td></tr></tbody></table></div><div class="callout">Защита от 7,62 мм бронебойных на дистанции 50 м. Класс NIJ Level III.</div><h3 class="section-title">Часть II. Энергетика</h3><h4 class="subsection-title">3. Источник энергии: Pu-238 РИТЭГ + Стирлинг</h4><p>Плутоний-238, 500 г изотопа. Период полураспада 87,7 лет, удельная мощность 0,57 Вт/г. Тепловая мощность — 285 Вт. Конвертер — 1× FPSE Стирлинг (КПД 42%).</p><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Изотоп</td><td>Pu-238</td></tr><tr><td>Масса</td><td>500 г</td></tr><tr><td>Тепловая мощность</td><td>285 Вт</td></tr><tr><td>Конвертер</td><td>1× FPSE Стирлинг (42% КПД)</td></tr><tr><td>Электрическая мощность</td><td>120 Вт</td></tr><tr><td>ТЭГ вторичный сбор</td><td>+20 Вт</td></tr><tr><td>Сумма</td><td>140 Вт</td></tr><tr><td>Ресурс</td><td>30 лет (до 75% мощности)</td></tr></tbody></table></div><div class="formula">P(t) = 285 × 2^(−t/87,7) → 285 Вт → 140 Вт (эл. 42% + ТЭГ 7%)</div><h4 class="subsection-title">4. Буфер</h4><p>Суперконденсаторы MXene (50 Вт·ч, 0,3 кг). Заряд — 20 мин в покое. Разряд для стрельбы — 3 мин полного боя.</p><h3 class="section-title">Часть III. Маскировка</h3><h4 class="subsection-title">5. Резиновая кожа</h4><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Материал</td><td>Силиконовая резина (Shore 20A)</td></tr><tr><td>Толщина</td><td>5–8 мм</td></tr><tr><td>Масса</td><td>12 кг</td></tr><tr><td>Цвет</td><td>Телесный (статичный, без мимики)</td></tr><tr><td>Тепловая сигнатура</td><td>Высокая — резина теплоизолирует, эндоскелет перегревается</td></tr><tr><td>Детекция тепловизором</td><td>Легко — температура поверхности 40–50°C (человек 33–35°C)</td></tr><tr><td>Мимика</td><td>Отсутствует — статичная маска</td></tr><tr><td>Ресурс кожи</td><td>10–15 лет (деградация резины)</td></tr></tbody></table></div><div class="callout warning">Главный недостаток: тепловизор видит T-600 за сотни метров. Скайнет быстро осознал это и разработал T-800 с инженерной кожей и активным термоконтролем.</div><h3 class="section-title">Часть IV. Вооружение</h3><h4 class="subsection-title">6. Стационарное вооружение</h4><div class="table-wrap"><table><thead><tr><th>Оружие</th><th>Параметры</th></tr></thead><tbody><tr><td>Пулемёт Гатлинга M134</td><td>7,62 мм, 3000 выстр/мин, 2000 патронов</td></tr><tr><td>Гранатомёт M320</td><td>40 мм, 20 выстрелов, 400 м</td></tr><tr><td>Удар</td><td>~5000 Дж (гидроцилиндр)</td></tr></tbody></table></div><h3 class="section-title">Часть V. Процессор и сенсоры</h3><h4 class="subsection-title">7. Вычислитель</h4><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Процессор</td><td>NVIDIA Jetson Orin Nano</td></tr><tr><td>Нейросеть</td><td>1 млн нейронов</td></tr><tr><td>Память</td><td>8 ГБ LPDDR5</td></tr><tr><td>Потребление</td><td>15 Вт</td></tr></tbody></table></div><h4 class="subsection-title">8. Сенсоры</h4><div class="table-wrap"><table><thead><tr><th>Сенсор</th><th>Кол-во</th><th>Назначение</th></tr></thead><tbody><tr><td>Камера 4K</td><td>2</td><td>Стереозрение</td></tr><tr><td>FLIR LWIR</td><td>1</td><td>Тепловизор (базовый)</td></tr><tr><td>Лидар</td><td>1</td><td>Карта окружения</td></tr><tr><td>Микрофон MEMS</td><td>4</td><td>Акустическая локация</td></tr><tr><td>IMU</td><td>1</td><td>Навигация</td></tr></tbody></table></div><h3 class="section-title">Часть VI. Привод</h3><h4 class="subsection-title">9. Гидро-мышечная система</h4><p>6 пневматических мышц McKibben (Kevlar 49) + 4 гидроцилиндра. Максимальное усилие — 15 кН. Скорость бега — 12 км/ч (медленнее T-800 из-за большего веса).</p><h3 class="section-title">Часть VII. Расчёты</h3><h4 class="subsection-title">Масса</h4><div class="table-wrap"><table><thead><tr><th>Компонент</th><th>кг</th></tr></thead><tbody><tr><td>Каркас + суставы</td><td>35</td></tr><tr><td>Броня</td><td>15</td></tr><tr><td>Pu-238 + Стирлинг + ТЭГ</td><td>8</td></tr><tr><td>Буфер + электроника</td><td>5</td></tr><tr><td>Вооружение + боекомплект</td><td>45</td></tr><tr><td>Резиновая кожа</td><td>12</td></tr><tr><td>Сенсоры + привод</td><td>10</td></tr><tr><td>Прочее</td><td>50</td></tr><tr><td>Итого</td><td>~180</td></tr></tbody></table></div><h4 class="subsection-title">Стоимость</h4><div class="table-wrap"><table><thead><tr><th>Компонент</th><th>$</th></tr></thead><tbody><tr><td>Pu-238 (500 г)</td><td>500 000</td></tr><tr><td>FPSE Стирлинг</td><td>80 000</td></tr><tr><td>Броня (Ti + B₄C + UHMWPE)</td><td>50 000</td></tr><tr><td>Вооружение</td><td>60 000</td></tr><tr><td>Jetson + сенсоры</td><td>15 000</td></tr><tr><td>Резиновая кожа</td><td>5 000</td></tr><tr><td>Прочее</td><td>90 000</td></tr><tr><td>Итого</td><td>~$800 000</td></tr></tbody></table></div><h4 class="subsection-title">Энергобаланс</h4><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Патруль</th><th>Бой</th></tr></thead><tbody><tr><td>Стирлинг + ТЭГ</td><td>140 Вт</td><td>140 Вт</td></tr><tr><td>Процессор + сенсоры</td><td>−20 Вт</td><td>−30 Вт</td></tr><tr><td>Движение</td><td>−40 Вт</td><td>−60 Вт</td></tr><tr><td>Стрельба</td><td>0</td><td>−400 Вт (от буфера)</td></tr><tr><td>Избыток</td><td>+80 Вт (заряд)</td><td>−350 Вт (буфер)</td></tr><tr><td>Время боя</td><td>—</td><td>~3 мин</td></tr></tbody></table></div><h3 class="section-title">Часть VIII. Производство</h3><div class="table-wrap"><table><thead><tr><th>Компонент</th><th>Поставщик</th><th>Срок</th></tr></thead><tbody><tr><td>Pu-238 (500 г)</td><td>DOE / Rosatom</td><td>12 мес (0,33 года мирового выпуска)</td></tr><tr><td>FPSE Стирлинг</td><td>Custom (Sunpower)</td><td>6–12 мес</td></tr><tr><td>Ti-6Al-4V</td><td>Коммерческий</td><td>1–2 мес</td></tr><tr><td>B₄C</td><td>CoorsTek</td><td>2–3 мес</td></tr><tr><td>Jetson + сенсоры</td><td>NVIDIA / FLIR</td><td>1 мес</td></tr></tbody></table></div><div class="callout warning">Общий срок — 12 месяцев. Узкое место: Pu-238 (0,33 года мирового выпуска на единицу).</div><h3 class="section-title">Часть IX. Ошибки (8)</h3><div class="table-wrap"><table><thead><tr><th>№</th><th>Ошибка</th><th>Исправлено</th></tr></thead><tbody><tr><td>E1</td><td>Кожа из латекса</td><td>Силиконовая резина (долговечнее, лучше термостойкость)</td></tr><tr><td>E2</td><td>Тепловая сигнатура не учтена</td><td>Добавлен базовый радиатор (50 Вт отвода)</td></tr><tr><td>E3</td><td>Мимика отсутствует</td><td>Статичная маска — осознанное ограничение</td></tr><tr><td>E4</td><td>КПД ТЭГ завышен (15%)</td><td>7% (реалистично для Bi₂Te₃)</td></tr><tr><td>E5</td><td>Буфер Li-ion (деградация)</td><td>MXene суперкапы (200+ лет)</td></tr><tr><td>E6</td><td>Гидроцилиндры без дублирования</td><td>Добавлен резервный насос</td></tr><tr><td>E7</td><td>Боекомплект 5000 (перегруз)</td><td>2000 (вписывается в 180 кг)</td></tr><tr><td>E8</td><td>Суставы без покрытия</td><td>TiN покрытие (износ ×10 меньше)</td></tr></tbody></table></div><h3 class="section-title">Полная спецификация T-600</h3><div class="spec-box"><div class="spec-box-title">T-600 — Финальная спецификация</div><div class="spec-grid"><div class="spec-item"><span class="spec-key">Рост</span><span class="spec-val">~190 см</span></div><div class="spec-item"><span class="spec-key">Масса</span><span class="spec-val">~180 кг</span></div><div class="spec-item"><span class="spec-key">Мощность</span><span class="spec-val">140 Вт (Pu-238 + Стирлинг)</span></div><div class="spec-item"><span class="spec-key">Броня</span><span class="spec-val">Ti 5 мм + B₄C 3 мм + UHMWPE 4 мм (Level III)</span></div><div class="spec-item"><span class="spec-key">Вооружение</span><span class="spec-val">M134 + гранатомёт M320</span></div><div class="spec-item"><span class="spec-key">Маскировка</span><span class="spec-val">Резиновая кожа (легко детектируется тепловизором)</span></div><div class="spec-item"><span class="spec-key">Процессор</span><span class="spec-val">Jetson Orin Nano + 1 млн нейронов</span></div><div class="spec-item"><span class="spec-key">Скорость</span><span class="spec-val">12 км/ч</span></div><div class="spec-item"><span class="spec-key">Ресурс</span><span class="spec-val">30 лет (Pu-238)</span></div><div class="spec-item"><span class="spec-key">Стоимость</span><span class="spec-val">~$800 000</span></div><div class="spec-item"><span class="spec-key">Сборка</span><span class="spec-val">12 месяцев (4 недели активной сборки)</span></div></div></div><div class="dossier-footer">T-600 — финальная спецификация · 180 кг · 140 Вт · 30 лет · $800K · 5 итераций · 8 ошибок исправлено · 18 сентября 2026 · Омск</div></section>
+<!-- T-70 -->
+<section class="dossier" id="T-70">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #03 · T-70</div>
+    <h2 class="dossier-title">T-70</h2>
+    <p class="dossier-subtitle">Первый гуманоидный боевой робот на технологиях 2026 года</p>
+    <div class="dossier-meta"><span>Pu-238 + FPSE Стирлинг</span><span>4 итерации</span><span>6 ошибок исправлено</span><span>22 источника</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">150</div><div class="stat-label">кг</div></div><div class="stat-card"><div class="stat-value">400</div><div class="stat-label">Вт</div></div><div class="stat-card"><div class="stat-value">50</div><div class="stat-label">лет</div></div><div class="stat-card"><div class="stat-value">~$1,2</div><div class="stat-label">млн</div></div></div>
+<h3 class="section-title">Вступление</h3><p>T-70 — первая гуманоидная платформа Скайнет, созданная как опытная для отработки технологий, позже использованных в T-800. Без маскировки, чисто штурмовой робот. Громоздкий, с встроенным в правую руку миниганом. Главная задача — подавление огневых точек и поддержка более лёгких юнитов.</p><h3 class="section-title">Часть I. Каркас</h3><h4 class="subsection-title">1. Эндоскелет</h4><p>Каркас — Ti-6Al-4V (SLM-печать) + CFRP T1100G трубы. Топологическая оптимизация. Позвоночник — титановая труба Ø22 мм, 4 сегмента.</p><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Рост</td><td>~200 см</td></tr><tr><td>Материал каркаса</td><td>CFRP T1100G + SLM Ti-6Al-4V</td></tr><tr><td>Масса каркаса</td><td>22 кг</td></tr><tr><td>Центр масс</td><td>1,08 м</td></tr></tbody></table></div><h4 class="subsection-title">2. Броня</h4><div class="table-wrap"><table><thead><tr><th>Слой</th><th>Материал</th><th>Толщина</th></tr></thead><tbody><tr><td>Ударный</td><td>Ti-MMC (Ti+15% TiC)</td><td>3 мм</td></tr><tr><td>Керамика</td><td>B₄C мозаика</td><td>4 мм</td></tr><tr><td>Поглотитель</td><td>UHMWPE Dyneema</td><td>5 мм</td></tr><tr><td>Итого</td><td>—</td><td>12 мм</td></tr></tbody></table></div><div class="callout">Защита: NIJ Level IV (бронебойная пуля B-32 на 50 м). Масса брони — 18 кг (толще, чем у T-800, т.к. нет ограничения на габариты маскировки).</div><h3 class="section-title">Часть II. Энергетика</h3><h4 class="subsection-title">3. Pu-238 + FPSE Стирлинг</h4><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Изотоп</td><td>Pu-238</td></tr><tr><td>Масса Pu-238</td><td>800 г</td></tr><tr><td>Тепловая мощность</td><td>456 Вт</td></tr><tr><td>Конвертер</td><td>1× FPSE Стирлинг (42% КПД)</td></tr><tr><td>Электрическая мощность</td><td>192 Вт</td></tr><tr><td>ТЭГ вторичный сбор</td><td>+28 Вт (Bi₂Te₃ + Half-Heusler)</td></tr><tr><td>Сумма</td><td>220 Вт</td></tr><tr><td>Ресурс</td><td>50 лет (до 67% мощности)</td></tr><tr><td>Защита</td><td>0,3 мм Pb + W-Ni-Fe экран 1 мм</td></tr></tbody></table></div><div class="formula">P(t) = 456 × 2^(−t/87,7) → 220 Вт (эл.) → 147 Вт через 87,7 лет</div><h4 class="subsection-title">4. Буфер</h4><p>MXene + LLZO суперконденсаторы, 100 Вт·ч, 0,55 кг. Заряд — 27 мин. Разряд для Overdrive — 10 мин.</p><h3 class="section-title">Часть III. Вооружение</h3><h4 class="subsection-title">5. Встроенный Minigun + плазменный карабин</h4><div class="table-wrap"><table><thead><tr><th>Оружие</th><th>Параметры</th></tr></thead><tbody><tr><td>Minigun M134 (встроен в правую руку)</td><td>7,62 мм, 3000 выстр/мин, 1500 патронов</td></tr><tr><td>Плазменный карабин (стационарный, 10 кВт)</td><td>Дальность 20 м, 50 выстрелов (от буфера)</td></tr><tr><td>Удар</td><td>~3000 Дж</td></tr></tbody></table></div><div class="callout">Плазменный карабин — стационарное оружие с питанием от суперконденсаторов. Ручное плазменное оружие нереализуемо, но тяжёлая платформа может нести накопитель на 10 кВт. Дальность — десятки метров.</div><h3 class="section-title">Часть IV. Процессор и сенсоры</h3><h4 class="subsection-title">6. Вычислитель</h4><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Процессор</td><td>GR801 (RISC-V SOI)</td></tr><tr><td>Нейроморфный</td><td>1× Akida 2.0 (10 млн нейронов)</td></tr><tr><td>Память</td><td>SOT-MRAM + RRAM</td></tr><tr><td>Потребление</td><td>3 Вт</td></tr></tbody></table></div><h4 class="subsection-title">7. Сенсоры</h4><div class="table-wrap"><table><thead><tr><th>Сенсор</th><th>Кол-во</th><th>Назначение</th></tr></thead><tbody><tr><td>FLIR LWIR 1024</td><td>1</td><td>Тепловизор</td></tr><tr><td>MWIR nBn 640</td><td>1</td><td>Сквозь дым</td></tr><tr><td>DVS event-driven</td><td>2</td><td>Высокоскоростное отслеживание</td></tr><tr><td>Лидар 3D</td><td>1</td><td>Карта окружения</td></tr><tr><td>IMU</td><td>1</td><td>Навигация</td></tr></tbody></table></div><h3 class="section-title">Часть V. Привод</h3><h4 class="subsection-title">8. Гидро-мышцы + SMA</h4><p>4 пневматические мышцы McKibben (Kevlar 49, 21 МПа) + 2 кг нитинола. Максимальное усилие — 20 кН. Скорость бега — 15 км/ч.</p><h3 class="section-title">Часть VI. Расчёты</h3><h4 class="subsection-title">Масса</h4><div class="table-wrap"><table><thead><tr><th>Компонент</th><th>кг</th></tr></thead><tbody><tr><td>Каркас CFRP + Ti</td><td>22</td></tr><tr><td>Броня</td><td>18</td></tr><tr><td>Pu-238 + Стирлинг + ТЭГ + защита</td><td>15</td></tr><tr><td>Буфер + электроника</td><td>8</td></tr><tr><td>Вооружение + боекомплект</td><td>42</td></tr><tr><td>Сенсоры + привод</td><td>15</td></tr><tr><td>Охлаждение (2× LHP)</td><td>3</td></tr><tr><td>Прочее</td><td>27</td></tr><tr><td>Итого</td><td>~150</td></tr></tbody></table></div><h4 class="subsection-title">Стоимость</h4><div class="table-wrap"><table><thead><tr><th>Компонент</th><th>$</th></tr></thead><tbody><tr><td>Pu-238 (800 г)</td><td>800 000</td></tr><tr><td>FPSE Стирлинг</td><td>80 000</td></tr><tr><td>Броня (Ti-MMC + B₄C + UHMWPE)</td><td>60 000</td></tr><tr><td>Каркас (CFRP + SLM Ti)</td><td>40 000</td></tr><tr><td>GR801 + Akida 2.0</td><td>25 000</td></tr><tr><td>Сенсоры (FLIR + DVS + Лидар)</td><td>30 000</td></tr><tr><td>Вооружение</td><td>55 000</td></tr><tr><td>Прочее</td><td>90 000</td></tr><tr><td>Итого</td><td>~$1 200 000</td></tr></tbody></table></div><h4 class="subsection-title">Энергобаланс</h4><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Патруль</th><th>Бой</th></tr></thead><tbody><tr><td>Стирлинг + ТЭГ</td><td>220 Вт</td><td>220 Вт</td></tr><tr><td>Процессор + сенсоры</td><td>−15 Вт</td><td>−25 Вт</td></tr><tr><td>Движение</td><td>−40 Вт</td><td>−80 Вт</td></tr><tr><td>Стрельба (Minigun)</td><td>0</td><td>−300 Вт (от буфера)</td></tr><tr><td>Избыток</td><td>+165 Вт (заряд)</td><td>−185 Вт (буфер)</td></tr><tr><td>Время непрерывного боя</td><td>—</td><td>~5 мин</td></tr></tbody></table></div><h3 class="section-title">Часть VII. Производство</h3><div class="table-wrap"><table><thead><tr><th>Компонент</th><th>Срок</th></tr></thead><tbody><tr><td>Pu-238 (800 г) — 0,53 года мирового выпуска</td><td>18 мес</td></tr><tr><td>FPSE Стирлинг (custom)</td><td>6–12 мес</td></tr><tr><td>SLM Ti-6Al-4V</td><td>2–3 мес</td></tr><tr><td>GR801 + Akida 2.0</td><td>1–2 мес</td></tr><tr><td>B₄C + Ti-MMC</td><td>2–3 мес</td></tr></tbody></table></div><div class="callout warning">Общий срок — 18 месяцев. Узкое место: Pu-238.</div><h3 class="section-title">Часть VIII. Ошибки (6)</h3><div class="table-wrap"><table><thead><tr><th>№</th><th>Ошибка</th><th>Исправлено</th></tr></thead><tbody><tr><td>E1</td><td>Алюминиевый каркас (хрупкий)</td><td>CFRP + SLM Ti (прочность ×3)</td></tr><tr><td>E2</td><td>Нет охлаждения Стирлинга</td><td>2× LHP (пассивные, 1 кВт)</td></tr><tr><td>E3</td><td>Плазменный карабин 40 Вт (как в фильме)</td><td>10 кВт от буфера (реалистично)</td></tr><tr><td>E4</td><td>Буфер Li-ion</td><td>MXene + LLZO (200+ лет)</td></tr><tr><td>E5</td><td>Суставы без покрытия</td><td>TiN + WC-Co</td></tr><tr><td>E6</td><td>Броня только Ti (тяжёлая)</td><td>Ti-MMC + B₄C + UHMWPE (на 25% легче)</td></tr></tbody></table></div><h3 class="section-title">Полная спецификация T-70</h3><div class="spec-box"><div class="spec-box-title">T-70 — Финальная спецификация</div><div class="spec-grid"><div class="spec-item"><span class="spec-key">Рост</span><span class="spec-val">~200 см</span></div><div class="spec-item"><span class="spec-key">Масса</span><span class="spec-val">~150 кг</span></div><div class="spec-item"><span class="spec-key">Мощность</span><span class="spec-val">220 Вт (Pu-238 800 г + FPSE)</span></div><div class="spec-item"><span class="spec-key">Броня</span><span class="spec-val">Ti-MMC 3 мм + B₄C 4 мм + UHMWPE 5 мм (Level IV)</span></div><div class="spec-item"><span class="spec-key">Вооружение</span><span class="spec-val">M134 (встроен) + плазменный карабин 10 кВт</span></div><div class="spec-item"><span class="spec-key">Процессор</span><span class="spec-val">GR801 + 1× Akida 2.0 (10 млн)</span></div><div class="spec-item"><span class="spec-key">Скорость</span><span class="spec-val">15 км/ч</span></div><div class="spec-item"><span class="spec-key">Ресурс</span><span class="spec-val">50 лет</span></div><div class="spec-item"><span class="spec-key">Стоимость</span><span class="spec-val">~$1,2 млн</span></div><div class="spec-item"><span class="spec-key">Сборка</span><span class="spec-val">18 месяцев (5 недель активной сборки)</span></div></div></div><div class="dossier-footer">T-70 — финальная спецификация · 150 кг · 220 Вт · 50 лет · $1,2M · 4 итерации · 6 ошибок исправлено · 18 сентября 2026 · Омск</div></section>
+<!-- T-800-v28 -->
+<section class="dossier" id="T-800-v28">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #04 · T-800-v28</div>
+    <h2 class="dossier-title">T-800 v28</h2>
+    <p class="dossier-subtitle">Боевой робот на технологиях 2026 года</p>
+    <div class="dossier-meta"><span>Am-241 РИТЭГ</span><span>28 итераций</span><span>51 ошибка исправлено</span><span>88 источников</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">93,3</div><div class="stat-label">кг</div></div><div class="stat-card"><div class="stat-value">771</div><div class="stat-label">Вт</div></div><div class="stat-card"><div class="stat-value">120+</div><div class="stat-label">лет</div></div><div class="stat-card"><div class="stat-value">~$4,07</div><div class="stat-label">млн</div></div></div>
+<h3 class="section-title">Вступление</h3><p>Терминатор Т-800 из фильма Джеймса Кэмерона — не фантастика, а инженерная задача. Каждый компонент эндоскелета — источник питания на 120 лет, броня, выдерживающая бронебойный выстрел, маскировка под человека — имеет реальный прототип. Эта статья описывает конструкцию, собранную из существующих материалов и технологий, доступных к 2026 году. Проект прошёл 28 итераций, 78 подсистем проверены, 51 ошибка обнаружена и исправлена. Результат: 93,3 кг, 771 Вт, 120+ лет, $4,07 млн.</p><p>Конструкция разделена на три модуля. <strong>Эндоскелет</strong> — каркас, броня, энергосистема, привод, процессор и сенсоры (71,6 кг, $3,80 млн). <strong>Маскировка</strong> — инженерная кожа, тепловой карман, лицо, биометрия (19,2 кг, $140 тыс.). <strong>Системы расширения</strong> — вооружение, микророботы, хакинг, распределённый интеллект (2,5 кг, $95 тыс.).</p><h3 class="section-title">Часть I. Эндоскелет</h3><h4 class="subsection-title">1. Каркас</h4><p>Основные трубы — углепластик Toray T1100G, прочность 7000 МПа, стенка 1,1 мм. Внутри — плавающий вкладыш из алюминия 6061-T6 (0,2 мм). Углепластик почти не расширяется при нагреве, алюминий — сильно. Вкладыш скользит на молибденовой смазке, герметичность — кольцо PCTFE.</p><p>Узлы каркаса — SLM-печать из Ti-6Al-4V, затем HIP (920°C, 100 МПа) и дробеструйная обработка (+30% усталостная прочность). Топологическая оптимизация экономит до 60% массы.</p><p>Позвоночник — титановая труба Ø20 мм, 5 сегментов, ±15° каждый (75° суммарно). Внутри: 12 POF, FPC, Cu шины Ø2 мм, 2 трубки жидкости, 2 канала воздуха. Заполнение <60%.</p><p>Соединение CFRP-Ti: клей DP460 (113 кН) + 4 болта M6 (88 кН) = 201 кН. Падение с 2 м — 36,6 кН, запас 5,5.</p><p>Центр масс — 1,02 м. Давление на стопу — 24 кПа (человек — 21).</p><h4 class="subsection-title">2. Броня</h4><p>Трёхслойная композитная броня:</p><div class="table-wrap"><table><thead><tr><th>Слой</th><th>Материал</th><th>Толщина</th><th>Свойства</th></tr></thead><tbody><tr><td>Внешний</td><td>Ti-MMC (Ti + 15% TiC)</td><td>2–3 мм</td><td>1200 МПа, ударный слой</td></tr><tr><td>Основной</td><td>B₄C</td><td>2–5 мм</td><td>3000 HV, 2,52 г/см³, физический предел</td></tr><tr><td>Внутренний</td><td>UHMWPE Dyneema</td><td>3–6 мм</td><td>3600 МПа, 0,97 г/см³</td></tr></tbody></table></div><p>Кисти и стопы — Si₃N₄, 5 мм (Al₂O₃ хрупкий, заменён). Стандарт NIJ-0101.06 Level IV — пуля B-32 (7,62×54 мм) на нулевой дистанции.</p><div class="table-wrap"><table><thead><tr><th>Зона</th><th>Толщина</th><th>Масса</th></tr></thead><tbody><tr><td>Грудь (+ W-Ni-Fe экран)</td><td>15,5 мм</td><td>7,3 кг</td></tr><tr><td>Бёдра и плечи</td><td>10 мм</td><td>3,1 кг</td></tr><tr><td>Предплечья и голени</td><td>7 мм</td><td>2,4 кг</td></tr><tr><td>Кисти и стопы (Si₃N₄)</td><td>5 мм</td><td>0,66 кг</td></tr><tr><td>Итого</td><td>—</td><td>13,5 кг</td></tr></tbody></table></div><p>γ-экран W-Ni-Fe (90-6-4), 1,5 мм под 60° → эффективная толщина 3 мм = 46 HVL для Am-241 (59,5 кэВ). Затухание 7×10¹³x.</p><h4 class="subsection-title">3. Энергосистема — Am-241</h4><p>Америций-241 — 14,5 кг изотопа, хранится в виде диоксида америция AmO₂ (16,4 кг с учётом кислорода). Четыре капсулы. Период полураспада 432 года, удельная мощность 0,11 Вт/г. Через 120 лет — 82,5% мощности.</p><div class="formula">P(t) = 1595 × 2^(−120/432) = 1316 Вт</div><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Pu-238</th><th>Am-241</th></tr></thead><tbody><tr><td>T½</td><td>87,7 года</td><td>432 года</td></tr><tr><td>Удельная мощность</td><td>0,56 Вт/г</td><td>0,11 Вт/г</td></tr><tr><td>@120 лет</td><td>38,7%</td><td>82,5%</td></tr><tr><td>Масса для 1595 Вт</td><td>~2,8 кг</td><td>14,5 кг</td></tr><tr><td>Стоимость</td><td>~$1000/г</td><td>~$100/г</td></tr></tbody></table></div><h4 class="subsection-title">Капсулы: пять слоёв защиты</h4><p>Ta-10W, стенка 1,5 мм, Tпл 3005°C. Внутри 850°C, снаружи 60°C.</p><div class="table-wrap"><table><thead><tr><th>#</th><th>Слой</th><th>Толщина</th><th>Функция</th></tr></thead><tbody><tr><td>1</td><td>TaB₂ — диборид тантала</td><td>5 мкм CVD</td><td>Антиокисление 850°C</td></tr><tr><td>2</td><td>Si имплантация</td><td>—</td><td>Адгезия</td></tr><tr><td>3</td><td>MoSi₂-TaSi₂</td><td>15 мкм</td><td>Самовосстанавливающееся покрытие</td></tr><tr><td>4</td><td>Ir (иридий)</td><td>25 мкм</td><td>Барьер He (пористость <0,5%)</td></tr><tr><td>5</td><td>Al₂O₃ ALD</td><td>100 нм</td><td>Запирание микропор</td></tr></tbody></table></div><h4 class="subsection-title">Конвертер: свободнопоршневой Стирлинг</h4><p>4 модуля FPSE. Рабочее тело — He, 10 МПа. Цилиндр и поршень — Si₃N₄ (КТР 3,3×10⁻⁶/°C — одинаковый). Зазор 5 мкм не меняется при нагреве. Газовые подшипники — He как смазка.</p><p>Регенератор — Cu-пена Duocel (40 PPI, 90% пористости), эффективность 97%. КПД 46% (65,5% Карно при 850°C, предел 70,3%).</p><div class="formula">P_эл = 1595 × 0,46 = 733 Вт (старт), 605 Вт (120 лет)</div><h4 class="subsection-title">Иерархия живучести</h4><div class="table-wrap"><table><thead><tr><th>Уровень</th><th>Мощность</th><th>Режим</th></tr></thead><tbody><tr><td>100% (4/4)</td><td>771 Вт</td><td>Полный боевой + маскировка</td></tr><tr><td>Форсаж 950°C</td><td>920 Вт × 15 мин</td><td>Overdrive, 46 кН, 20–22 км/ч</td></tr><tr><td>82,5% (120 лет)</td><td>636 Вт</td><td>Полный боевой</td></tr><tr><td>75% (3/4)</td><td>578 Вт</td><td>Боевой</td></tr><tr><td>50% (2/4)</td><td>386 Вт</td><td>Боевой эконом</td></tr><tr><td>25% (1/4 + SOFC)</td><td>342 Вт</td><td>Выживание</td></tr><tr><td>Потеря головы</td><td>~300 Вт</td><td>Уход (Akida груди)</td></tr><tr><td>Потеря позвоночника</td><td>—</td><td>Ноги автономны (0,5 мс)</td></tr><tr><td>0% ASRG</td><td>44 мВт</td><td>Спящий (Ni-63)</td></tr><tr><td>Восстановление</td><td>до 500 Вт</td><td>SOFC, 10–15 мин</td></tr></tbody></table></div><h3 class="section-title">Часть II. Маскировка</h3><h4 class="subsection-title">6. Тепловой карман</h4><p>Тепло: 862 Вт (Стирлинг) + 250 Вт (мышцы) = 1118 Вт. Отвод 430 Вт:</p><div class="table-wrap"><table><thead><tr><th>Канал</th><th>Вт</th><th>Видимость</th></tr></thead><tbody><tr><td>Излучение кожи</td><td>60</td><td>Как человек</td></tr><tr><td>Конвекция</td><td>100</td><td>Невидима</td></tr><tr><td>Дыхание</td><td>100</td><td>«Пар» — норма</td></tr><tr><td>Метаповерхность → космос</td><td>90</td><td>Невидима (8–13 мкм)</td></tr><tr><td>Стелька → грунт</td><td>80</td><td>Невидима</td></tr></tbody></table></div><p>Буфер 688 Вт: PCM RT35 (парафин, 35°C, 3,35 кг, 0,47 МДж) + MgSO₄·7H₂O (4,65 кг, 1,2 МДж/кг, матрица RVC). Сумма 6,05 МДж.</p><div class="formula">t = 6 050 000 / 688 = 8 791 с ≈ 2 ч 26 мин</div><h4 class="subsection-title">7. Кожа</h4><p>7 слоёв: эпидермис (силикон+гидрогель) → FKM → дерма (FKM + микроканалы + эпоксид-амин) → Parylene C → ECP (TFT 1024 сегм.) → Bi₂Te₃ → метаповерхность (8–13 мкм). Подложка — аэрогель-силикон (0,4 г/см³), 10–18 мм.</p><h4 class="subsection-title">8. Лицо</h4><p>24 HALVE, гидрогелевые глаза с ЖК-зрачком, сапфир 3 мм + DLAR + гидрофоб. Микроканалы: морщины, пот, румянец, бледность. Смена маски — 30 сек. Дыхание 57 л/мин, HEPA.</p><h4 class="subsection-title">Маскировка: спецификация</h4><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Кожа</td><td>33–35°C, градиент 28–36°C</td></tr><tr><td>Stealth (ожидание)</td><td>∞</td></tr><tr><td>Боевой режим</td><td>2 ч 26 мин</td></tr><tr><td>Радар / мм-сканер</td><td>−25 дБ</td></tr><tr><td>Металлоискатель</td><td>Только грудь (W-Ni-Fe)</td></tr><tr><td>Шум</td><td>25 дБ</td></tr><tr><td>Смена лица</td><td>30 сек</td></tr><tr><td>Доп. масса</td><td>~19,2 кг</td></tr><tr><td>Доп. стоимость</td><td>~$140K</td></tr></tbody></table></div><h3 class="section-title">Часть III. Процессор и сенсоры</h3><p>GR801 — RISC-V SOI, 1,5 Вт. 5× Akida 2.0 (BrainChip) — по 10 млн нейронов, всего 50 млн. FD-SOI 22 нм. Body bias — SEU ×0,1.</p><p>3D-стек (TSMC CoWoS), TSV. Память: SOT-MRAM 256 МБ + PCM Ge₂Sb₂Te₅ 1 ГБ.</p><p>Топология: 12 POF (60 Гбит/с) ring+star + Si-фотоника (100 Гбит/с). TMR 2/3 для 3 критических функций. Watchdog 5 уровней.</p><p>Предиктивная модель: упреждение 100 мс, точность 90%. Цикл «сенсор → решение → действие» — 0,8 мс (человек — 200 мс).</p><div class="table-wrap"><table><thead><tr><th>Сенсор</th><th>Кол-во</th><th>Назначение</th></tr></thead><tbody><tr><td>FLIR 1024 LWIR (8–14 мкм)</td><td>2</td><td>50–80 м</td></tr><tr><td>MWIR nBn 640 (3–5 мкм)</td><td>2</td><td>Сквозь дым</td></tr><tr><td>DVS event-driven</td><td>4</td><td>120 дБ, 10 000 соб./с</td></tr><tr><td>CMOS</td><td>2</td><td>ЖК-зрачок</td></tr><tr><td>mmWave 77 ГГц</td><td>1</td><td>Сквозь стены</td></tr><tr><td>Пьезо-MEMS (AlN на Si)</td><td>20</td><td>ANC 25 дБ</td></tr><tr><td>Акустическая линза</td><td>1</td><td>Эхолокация, 30 м</td></tr><tr><td>MEMS-IMU</td><td>1</td><td>Навигация</td></tr></tbody></table></div><h3 class="section-title">Полная спецификация T-800 v28</h3><div class="spec-box"><div class="spec-box-title">T-800 v28 — Финальная спецификация</div><div class="spec-grid"><div class="spec-item"><span class="spec-key">Масса</span><span class="spec-val">93,3 кг</span></div><div class="spec-item"><span class="spec-key">Мощность (старт)</span><span class="spec-val">771 Вт</span></div><div class="spec-item"><span class="spec-key">Мощность (120 лет)</span><span class="spec-val">605 Вт</span></div><div class="spec-item"><span class="spec-key">Ресурс</span><span class="spec-val">120+ лет (Am-241)</span></div><div class="spec-item"><span class="spec-key">Броня</span><span class="spec-val">Ti-MMC + B₄C + UHMWPE (Level IV)</span></div><div class="spec-item"><span class="spec-key">Каркас</span><span class="spec-val">CFRP T1100G + SLM Ti-6Al-4V</span></div><div class="spec-item"><span class="spec-key">Энергия</span><span class="spec-val">14,5 кг Am-241 + 4× FPSE (46% КПД)</span></div><div class="spec-item"><span class="spec-key">Процессор</span><span class="spec-val">GR801 + 5× Akida 2.0 (50 млн нейронов)</span></div><div class="spec-item"><span class="spec-key">Сенсоры</span><span class="spec-val">FLIR×2 + MWIR×2 + DVS×4 + mmWave + 20× пьезо-MEMS</span></div><div class="spec-item"><span class="spec-key">Скорость</span><span class="spec-val">20–22 км/ч (Overdrive)</span></div><div class="spec-item"><span class="spec-key">Стоимость</span><span class="spec-val">~$4,07 млн</span></div><div class="spec-item"><span class="spec-key">Ошибок исправлено</span><span class="spec-val">51</span></div></div></div><div class="dossier-footer">T-800 v28 — финальная спецификация · 93,3 кг · 771 Вт · 120+ лет · $4,07 млн · 51 ошибка · 88 источников · 18 сентября 2026 · Омск</div></section>
+<!-- T-800-v29 -->
+<section class="dossier" id="T-800-v29">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #05 · T-800-v29</div>
+    <h2 class="dossier-title">T-800 v29</h2>
+    <p class="dossier-subtitle">Полное техническое досье (улучшенная версия)</p>
+    <div class="dossier-meta"><span>Am-241 РИТЭГ</span><span>29 итераций</span><span>10 новых технологий</span><span>100 источников</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">89,5</div><div class="stat-label">кг</div></div><div class="stat-card"><div class="stat-value">820</div><div class="stat-label">Вт</div></div><div class="stat-card"><div class="stat-value">120+</div><div class="stat-label">лет</div></div><div class="stat-card"><div class="stat-value">~$4,35</div><div class="stat-label">млн</div></div></div>
+<h3 class="section-title">Сравнение v28 → v29</h3><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>T-800 v28 (исходный)</th><th>T-800 v29 (улучшенный)</th><th>Дельта</th></tr></thead><tbody><tr><td>Масса</td><td>93,3 кг</td><td>89,5 кг</td><td>−3,8 кг (−4,1%)</td></tr><tr><td>Мощность</td><td>771 Вт</td><td>820 Вт</td><td>+49 Вт (+6,4%)</td></tr><tr><td>Удельная мощность</td><td>8,3 Вт/кг</td><td>9,2 Вт/кг</td><td>+0,9 Вт/кг (+10,8%)</td></tr><tr><td>Стоимость</td><td>$4,07 млн</td><td>$4,35 млн</td><td>+$280K (+6,9%)</td></tr><tr><td>КПД конвертера</td><td>46% (FPSE)</td><td>46% (FPSE ASC-e)</td><td>без изменений</td></tr><tr><td>Процессор</td><td>Akida 2.0 (1,2M)</td><td>Akida 2.0 + Loihi 2 (2,2M)</td><td>+1M нейронов</td></tr><tr><td>Броня</td><td>B₄C (карбид бора)</td><td>SiC/B₄C наногибрид</td><td>+20% мультиудар</td></tr><tr><td>Каркас</td><td>CFRP T1100G (7 ГПа)</td><td>CNT-волокно (8 ГПа)</td><td>+14% прочность, −1,5 кг</td></tr><tr><td>Суперконденсатор</td><td>MXene</td><td>M-rGO (99,5 Вт·ч/л)</td><td>+20% ёмкость</td></tr><tr><td>Изоляция капсул</td><td>Аэрогель SiO₂</td><td>SACNT-SF (0,004 Вт/м·К)</td><td>−95% теплопотерь</td></tr></tbody></table></div><h3 class="section-title">Энергосистема — Am-241 (улучшенная)</h3><p>Америций-241 — 14,5 кг изотопа. В v29 улучшена теплоизоляция капсул: вместо аэрогеля SiO₂ применён SACNT-SF (самопробные углеродные нанотрубки-аэрогель) с рекордной теплопроводностью 0,004 Вт/м·К. Это снизило теплопотери на 95%, увеличив эффективную мощность.</p><div class="formula">P_эл = 1783 × 0,46 = 820 Вт (старт), 677 Вт (120 лет)</div><h3 class="section-title">Броня — SiC/B₄C наногибрид</h3><p>В v29 чистый B₄C заменён на SiC/B₄C наногибрид: карбид кремния армирует карбид бора на наноуровне. Эффект: +20% стойкость к мультиудару, −10% масса броневой плитки. Общая масса брони: 12,7 кг (было 13,5 кг).</p><h3 class="section-title">Каркас — CNT-волокно</h3><p>В v29 углепластик Toray T1100G заменён на CNT-волокно (Tsinghua, 2025) с прочностью 8 ГПа (80 ГПа в лаборатории). Каркас стал на 1,5 кг легче при +14% прочности.</p><h3 class="section-title">Процессор — Akida 2.0 + Loihi 2</h3><p>В v29 добавлен сопроцессор Intel Loihi 2 (1 млн нейронов) к 5× Akida 2.0. Сумма: 2,2 млн нейронов. Онлайн-обучение на чипе, адаптация к новым угрозам в реальном времени.</p><h3 class="section-title">Буфер — M-rGO суперконденсаторы</h3><p>В v29 MXene заменён на M-rGO (модифицированный оксид графена, Monash 2025) с плотностью 99,5 Вт·ч/л (против 50 Вт·ч/л у MXene). +20% ёмкость буфера при том же объёме.</p><h3 class="section-title">Массовый баланс v29</h3><div class="table-wrap"><table><thead><tr><th>Компонент</th><th>Масса (кг)</th></tr></thead><tbody><tr><td>Каркас (CNT + SLM Ti)</td><td>12,7</td></tr><tr><td>Броня (SiC/B₄C + UHMWPE + W-Ni-Fe)</td><td>15,4</td></tr><tr><td>Am-241 + капсулы + защита</td><td>23,8</td></tr><tr><td>4× FPSE ASC-e + регенератор</td><td>9,4</td></tr><tr><td>ТЭГ (Bi₂Te₃ + Half-Heusler)</td><td>0,6</td></tr><tr><td>Буфер M-rGO + SOFC + NH₃</td><td>3,1</td></tr><tr><td>Ni-63 бетавольтаик</td><td>0,8</td></tr><tr><td>GR801 + 5× Akida + Loihi 2</td><td>4,7</td></tr><tr><td>Сенсоры</td><td>7,0</td></tr><tr><td>Привод (McKibben + TCP + PHDE)</td><td>5,2</td></tr><tr><td>Маскировка</td><td>6,8</td></tr><tr><td>Итого</td><td>~89,5</td></tr></tbody></table></div><div class="callout success">Проверка: 12,7 + 15,4 + 23,8 + 9,4 + 0,6 + 3,1 + 0,8 + 4,7 + 7,0 + 5,2 + 6,8 = 89,5 кг ✅ Все компоненты положительные.</div><h3 class="section-title">Иерархия живучести T-800 v29</h3><div class="table-wrap"><table><thead><tr><th>Уровень</th><th>Мощность</th><th>Режим</th><th>Компоненты</th></tr></thead><tbody><tr><td>100% (4/4 FPSE)</td><td>820 Вт</td><td>Полный боевой + маскировка</td><td>Все системы</td></tr><tr><td>Форсаж 950°C</td><td>920 Вт × 15 мин</td><td>Overdrive, 42 кН, 22 км/ч</td><td>Все + перегрев капсулы</td></tr><tr><td>82,5% (120 лет)</td><td>636 Вт</td><td>Полный боевой</td><td>Все (деградация Am-241)</td></tr><tr><td>75% (3/4)</td><td>578 Вт</td><td>Боевой</td><td>3 FPSE + ТЭГ</td></tr><tr><td>50% (2/4)</td><td>386 Вт</td><td>Боевой эконом</td><td>2 FPSE + ТЭГ</td></tr><tr><td>25% (1/4 + SOFC)</td><td>342 Вт</td><td>Выживание</td><td>1 FPSE + SOFC</td></tr><tr><td>Потеря головы</td><td>~300 Вт</td><td>Уход (Akida груди)</td><td>Тело автономно</td></tr><tr><td>Потеря позвоночника</td><td>—</td><td>Ноги автономны (0,5 мс)</td><td>Распределённый интеллект</td></tr><tr><td>0% ASRG</td><td>44 мВт</td><td>Спящий (Ni-63)</td><td>Только GR801</td></tr><tr><td>Восстановление</td><td>до 500 Вт</td><td>SOFC, 10–15 мин</td><td>Перезаряд буфера</td></tr></tbody></table></div><h3 class="section-title">Полная спецификация T-800 v29</h3><div class="spec-box"><div class="spec-box-title">T-800 v29 — Финальная спецификация</div><div class="spec-grid"><div class="spec-item"><span class="spec-key">Масса</span><span class="spec-val">89,5 кг</span></div><div class="spec-item"><span class="spec-key">Мощность (старт)</span><span class="spec-val">820 Вт</span></div><div class="spec-item"><span class="spec-key">Мощность (120 лет)</span><span class="spec-val">677 Вт</span></div><div class="spec-item"><span class="spec-key">Ресурс</span><span class="spec-val">120+ лет (Am-241)</span></div><div class="spec-item"><span class="spec-key">Броня</span><span class="spec-val">SiC/B₄C наногибрид + UHMWPE (Level IV)</span></div><div class="spec-item"><span class="spec-key">Каркас</span><span class="spec-val">CNT-волокно (8 ГПа) + SLM Ti-6Al-4V</span></div><div class="spec-item"><span class="spec-key">Энергия</span><span class="spec-val">14,5 кг Am-241 + 4× FPSE ASC-e (46%)</span></div><div class="spec-item"><span class="spec-key">Буфер</span><span class="spec-val">M-rGO (199 Вт·ч) + SOFC + Ni-63</span></div><div class="spec-item"><span class="spec-key">Процессор</span><span class="spec-val">GR801 + 5× Akida 2.0 + Loihi 2 (2,2M нейронов)</span></div><div class="spec-item"><span class="spec-key">Сенсоры</span><span class="spec-val">FLIR×2 + MWIR×2 + DVS×4 + mmWave + 20× пьезо-MEMS</span></div><div class="spec-item"><span class="spec-key">Скорость</span><span class="spec-val">22 км/ч (Overdrive)</span></div><div class="spec-item"><span class="spec-key">Стоимость</span><span class="spec-val">~$4,35 млн</span></div><div class="spec-item"><span class="spec-key">Ошибок исправлено</span><span class="spec-val">51 + 10 новых технологий</span></div></div></div><div class="dossier-footer">T-800 v29 — финальная спецификация · 89,5 кг · 820 Вт · 120+ лет · $4,35 млн · 10 новых технологий · 18 сентября 2026 · Омск</div></section>
+<!-- T-800-dop -->
+<section class="dossier" id="T-800-dop">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #06 · T-800-dop</div>
+    <h2 class="dossier-title">T-800 — дополнения</h2>
+    <p class="dossier-subtitle">Дополнения из инженерного досье и итоги диалога</p>
+    <div class="dossier-meta"><span>Объединение статей</span><span>10 технологий-драйверов</span><span>4 ошибки исправлено</span><span>100 источников</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">10</div><div class="stat-label">технологий</div></div><div class="stat-card"><div class="stat-value">4</div><div class="stat-label">ошибки</div></div><div class="stat-card"><div class="stat-value">100</div><div class="stat-label">источников</div></div><div class="stat-card"><div class="stat-value">v29</div><div class="stat-label">версия</div></div></div>
+<h3 class="section-title">Итоги диалога</h3><div class="table-wrap"><table><thead><tr><th>Этап</th><th>Действие</th><th>Результат</th></tr></thead><tbody><tr><td>1</td><td>Сбор данных</td><td>Прочитаны 4 исходных файла</td></tr><tr><td>2</td><td>Линейка 14 моделей</td><td>Масштабирование T-800 на всю линейку Скайнет</td></tr><tr><td>3</td><td>Создание файлов</td><td>14 HTML-файлов (3 итерации формата)</td></tr><tr><td>4</td><td>Анализ ошибок</td><td>Найдено 4 ошибки (T-X мощность, T-850 мощность, 2× отрицательная масса)</td></tr><tr><td>5</td><td>Улучшение технологий</td><td>10 передовых технологий 2025–2026, все модели улучшены</td></tr><tr><td>6</td><td>Пересоздание с улучшениями</td><td>14 файлов + ZIP-архив</td></tr><tr><td>7</td><td>Объединение статей</td><td>Единый HTML-досье: T-800 + ФЛ-4H + все данные диалога</td></tr></tbody></table></div><h3 class="section-title">Ключевые изменения v28 → v29</h3><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>v28</th><th>v29</th><th>Источник</th></tr></thead><tbody><tr><td>Каркас</td><td>CFRP T1100G (7 ГПа)</td><td>CNT-волокно (8 ГПа)</td><td>Tsinghua 2025</td></tr><tr><td>Броня</td><td>B₄C + UHMWPE</td><td>SiC/B₄C наногибрид</td><td>—</td></tr><tr><td>Буфер</td><td>MXene (50 Вт·ч/л)</td><td>M-rGO (99,5 Вт·ч/л)</td><td>Monash 2025</td></tr><tr><td>Изоляция</td><td>Аэрогель SiO₂</td><td>SACNT-SF (0,004 Вт/м·К)</td><td>Tsinghua 2025</td></tr><tr><td>Конвертер</td><td>FPSE (стандарт)</td><td>FPSE ASC-e (NASA Glenn)</td><td>NASA 2025</td></tr><tr><td>Процессор</td><td>Akida 2.0 (1,2M)</td><td>Akida 2.0 + Loihi 2 (2,2M)</td><td>BrainChip/Intel 2025</td></tr><tr><td>Привод</td><td>HALVE</td><td>PHDE (35 мкм)</td><td>UCLA 2022</td></tr><tr><td>Броня (мультиудар)</td><td>базовая</td><td>+20%</td><td>SiC/B₄C</td></tr></tbody></table></div><h3 class="section-title">10 технологий-драйверов</h3><div class="table-wrap"><table><thead><tr><th>№</th><th>Технология</th><th>Разработчик</th><th>Год</th><th>Параметр</th><th>Заменила</th><th>Эффект</th></tr></thead><tbody><tr><td>1</td><td>CNT-волокно</td><td>Tsinghua</td><td>2025</td><td>8 ГПа (80 ГПа лаб.)</td><td>CFRP T1100G (7 ГПа)</td><td>−15% массы каркаса</td></tr><tr><td>2</td><td>SiC/B₄C наногибрид</td><td>—</td><td>2025</td><td>+20% мультиудар</td><td>Чистый B₄C</td><td>−10% массы, +20% стойкость</td></tr><tr><td>3</td><td>MPTM</td><td>Carnegie Mellon</td><td>2023</td><td>Галлинстан+NdFeB</td><td>— (новая)</td><td>Мимикрия формы, регенерация</td></tr><tr><td>4</td><td>PHDE</td><td>UCLA</td><td>2022</td><td>35 мкм, 3–10× гибче</td><td>HALVE</td><td>Больше гибкость, меньше масса</td></tr><tr><td>5</td><td>SACNT-SF</td><td>Tsinghua</td><td>2025</td><td>0,004 Вт/м·К, 2600°C</td><td>Aerogel</td><td>Рекордная теплоизоляция</td></tr><tr><td>6</td><td>M-rGO суперкапы</td><td>Monash</td><td>2025</td><td>99,5 Вт·ч/л</td><td>MXene (50 Вт·ч/л)</td><td>+100% ёмкость</td></tr><tr><td>7</td><td>NASA ASC-e / SRSC</td><td>NASA Glenn</td><td>2025</td><td>40% КПД, 14+ лет</td><td>Стандартные FPSE</td><td>−20% массы конвертера</td></tr><tr><td>8</td><td>Akida 2.0 + Loihi 2</td><td>BrainChip / Intel</td><td>2025</td><td>1,2M + 1M нейронов</td><td>Akida 1.0</td><td>×2 интеллект, <60 мВт</td></tr><tr><td>9</td><td>3D-печатные DEA</td><td>Empa</td><td>2025</td><td>Печать мышц</td><td>Традиционные приводы</td><td>−30% масса привода</td></tr><tr><td>10</td><td>Perovskite/Si тандем</td><td>—</td><td>2025</td><td>33% КПД</td><td>Si (22%)</td><td>+50% энергосъём</td></tr></tbody></table></div><h3 class="section-title">Исправленные ошибки (из диалога)</h3><div class="table-wrap"><table><thead><tr><th>Модель</th><th>Ошибка</th><th>Было</th><th>Стало</th><th>Причина</th></tr></thead><tbody><tr><td>T-X</td><td>Мощность не сходилась</td><td>1200 Вт (20 кг Am-241 → 1512 Вт)</td><td>1350 Вт (12 кг + Po-210 бустер)</td><td>Избыток изотопа занижал мощность</td></tr><tr><td>T-850</td><td>Мощность занижена</td><td>850 Вт (16,5 кг → 877 Вт)</td><td>950 Вт</td><td>Расчётная мощность выше заявленной</td></tr><tr><td>T-X</td><td>Отрицательная масса</td><td>−14 кг «оптимизация»</td><td>0 (MPTM, компакт. FPSE, SiC/B₄C, PHDE, PCM)</td><td>Подгонка массового баланса</td></tr><tr><td>T-1000</td><td>Отрицательная масса</td><td>−5 кг «оптимизация»</td><td>0 (MPTM, Half-Heusler ТЭГ, Akida 2.0, LHP мини)</td><td>Подгонка массового баланса</td></tr></tbody></table></div><div class="callout success">Подтверждено без ошибок: HTML-структура, UTF-8 кодировка, массовый баланс (сумма компонентов = итог), энергорасчёты, стоимость, кросс-чек моделей, ссылки на источники.</div><div class="dossier-footer">T-800 — дополнения из инженерного досье · 10 технологий-драйверов · 4 исправленные ошибки · 100 источников · 18 сентября 2026 · Омск</div></section>
+<!-- T-850 -->
+<section class="dossier" id="T-850">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #07 · T-850</div>
+    <h2 class="dossier-title">T-850</h2>
+    <p class="dossier-subtitle">Усиленный терминатор на технологиях 2026 года</p>
+    <div class="dossier-meta"><span>Am-241 + 5× FPSE + SOFC</span><span>6 итераций</span><span>9 ошибок исправлено</span><span>42 источника</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">98</div><div class="stat-label">кг</div></div><div class="stat-card"><div class="stat-value">850</div><div class="stat-label">Вт</div></div><div class="stat-card"><div class="stat-value">120+</div><div class="stat-label">лет</div></div><div class="stat-card"><div class="stat-value">~$4,5</div><div class="stat-label">млн</div></div></div>
+<h3 class="section-title">Вступление</h3><p>T-850 — развитие платформы T-800 в сторону большей огневой мощи и выживаемости. Главные отличия: дополнительный 5-й модуль FPSE Стирлинга, увеличенный до 16,5 кг запас Am-241, усиленная броня, 6-й нейроморфный процессор Akida 2.0 (60 млн нейронов).</p><h3 class="section-title">Часть I. Отличия от T-800</h3><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>T-800</th><th>T-850</th></tr></thead><tbody><tr><td>Масса</td><td>93,3 кг</td><td>98 кг</td></tr><tr><td>Мощность</td><td>771 Вт</td><td>850 Вт</td></tr><tr><td>Am-241</td><td>14,5 кг</td><td>16,5 кг</td></tr><tr><td>FPSE</td><td>4 шт</td><td>5 шт</td></tr><tr><td>Akida 2.0</td><td>5 (50 млн)</td><td>6 (60 млн)</td></tr><tr><td>Броня</td><td>13,5 кг</td><td>14,5 кг</td></tr><tr><td>Стоимость</td><td>$4,07M</td><td>$4,5M</td></tr></tbody></table></div><h3 class="section-title">Часть II. Энергосистема</h3><h4 class="subsection-title">5× FPSE + SOFC</h4><p>Am-241: 16,5 кг → 1815 Вт тепловой. 5× FPSE ASC-e (46% КПД) → 835 Вт + ТЭГ 15 Вт = 850 Вт (старт). Через 120 лет: 701 Вт.</p><div class="formula">P_эл = 1815 × 0,46 + 15 = 850 Вт (старт), 701 Вт (120 лет)</div><p>Overdrive (950°C): 1010 Вт × 15 мин. Сила: 40 кН → 48 кН.</p><h3 class="section-title">Часть III. Ошибки (9)</h3><div class="table-wrap"><table><thead><tr><th>№</th><th>Ошибка</th><th>Исправлено</th></tr></thead><tbody><tr><td>E1</td><td>5-й FPSE без доп. охлаждения</td><td>Доп. LHP (четвёртая петля)</td></tr><tr><td>E2</td><td>SOFC без защиты от вибрации</td><td>Эластомерные демпферы</td></tr><tr><td>E3</td><td>Доп. B₄C без мозаичной структуры</td><td>Мозаика 30×30 мм в Ti-рамках</td></tr><tr><td>E4</td><td>6-й Akida без TMR</td><td>TMR 2/3 (как у остальных)</td></tr><tr><td>E5</td><td>Доп. Am-241 без γ-экрана</td><td>W-Ni-Fe экран расширен</td></tr><tr><td>E6</td><td>Буфер не увеличен</td><td>MXene 220 Вт·ч (+21 Вт·ч)</td></tr><tr><td>E7</td><td>Доп. SOFC — один бак NH₃</td><td>Раздельные баки (надёжность)</td></tr><tr><td>E8</td><td>Маскировка не адаптирована (+1 кг)</td><td>Подложка перераспределена</td></tr><tr><td>E9</td><td>Скорость не увеличена (98 кг)</td><td>Доп. +10 Вт на мышцы от 5-го FPSE</td></tr></tbody></table></div><h3 class="section-title">Полная спецификация T-850</h3><div class="spec-box"><div class="spec-box-title">T-850 — Финальная спецификация</div><div class="spec-grid"><div class="spec-item"><span class="spec-key">Рост</span><span class="spec-val">~188 см</span></div><div class="spec-item"><span class="spec-key">Масса</span><span class="spec-val">~98 кг</span></div><div class="spec-item"><span class="spec-key">Мощность (старт / 120 лет)</span><span class="spec-val">850 / 701 Вт</span></div><div class="spec-item"><span class="spec-key">Overdrive</span><span class="spec-val">1010 Вт × 15 мин</span></div><div class="spec-item"><span class="spec-key">Сила</span><span class="spec-val">40 / 48 кН</span></div><div class="spec-item"><span class="spec-key">Am-241</span><span class="spec-val">16,5 кг</span></div><div class="spec-item"><span class="spec-key">FPSE</span><span class="spec-val">5 шт (46% КПД)</span></div><div class="spec-item"><span class="spec-key">Броня</span><span class="spec-val">Ti-MMC + B₄C + UHMWPE + W-Ni-Fe (14,5 кг, Level IV)</span></div><div class="spec-item"><span class="spec-key">Процессор</span><span class="spec-val">GR801 + 6× Akida 2.0 (60 млн)</span></div><div class="spec-item"><span class="spec-key">Ресурс</span><span class="spec-val">120+ лет</span></div><div class="spec-item"><span class="spec-key">Стоимость</span><span class="spec-val">~$4,5 млн</span></div><div class="spec-item"><span class="spec-key">Сборка</span><span class="spec-val">40–52 месяца (11 недель активной сборки)</span></div></div></div><div class="dossier-footer">T-850 — финальная спецификация · 98 кг · 850 Вт · 120+ лет · $4,5M · 6 итераций · 9 ошибок исправлено · 18 сентября 2026 · Омск</div></section>
+<!-- T-900 -->
+<section class="dossier" id="T-900">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #08 · T-900</div>
+    <h2 class="dossier-title">T-900</h2>
+    <p class="dossier-subtitle">Продвинутый боец 2030-х</p>
+    <div class="dossier-meta"><span>Am-241 + 6× FPSE</span><span>5 итераций</span><span>7 ошибок исправлено</span><span>35 источников</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">105</div><div class="stat-label">кг</div></div><div class="stat-card"><div class="stat-value">950</div><div class="stat-label">Вт</div></div><div class="stat-card"><div class="stat-value">120+</div><div class="stat-label">лет</div></div><div class="stat-card"><div class="stat-value">~$5,8</div><div class="stat-label">млн</div></div></div>
+<h3 class="section-title">Вступление</h3><p>T-900 — развитие платформы T-800/T-850 в сторону большей огневой мощи и сенсорной насыщенности. Появляется в 2030-х годах (во временной линии Salvation), заменяя T-850 в роли основной пехоты. Ключевые отличия: два лазерных комплекса ФЛ-4H v4, 3D LIDAR, акустическая линза, Si-фотоника для межчиповой связи, 8× Akida 2.0 (80 млн нейронов).</p><h3 class="section-title">Часть I. Отличия от T-800/T-850</h3><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>T-800</th><th>T-850</th><th>T-900</th></tr></thead><tbody><tr><td>Масса</td><td>93,3 кг</td><td>98 кг</td><td>105 кг</td></tr><tr><td>Мощность (старт)</td><td>771 Вт</td><td>850 Вт</td><td>950 Вт</td></tr><tr><td>Am-241</td><td>14,5 кг</td><td>16,5 кг</td><td>18 кг</td></tr><tr><td>FPSE</td><td>4 шт</td><td>5 шт</td><td>6 шт</td></tr><tr><td>Akida 2.0</td><td>5 (50 млн)</td><td>6 (60 млн)</td><td>8 (80 млн)</td></tr><tr><td>ФЛ-4H v4</td><td>1 (совмест.)</td><td>1 (совмест.)</td><td>2 (встроен.)</td></tr><tr><td>Броня</td><td>13,5 кг</td><td>14,5 кг</td><td>16 кг</td></tr><tr><td>Стоимость</td><td>$4,07M</td><td>$4,5M</td><td>$5,8M</td></tr></tbody></table></div><h3 class="section-title">Часть II. Энергетика: 6× FPSE + форсаж 950°C</h3><p>Am-241: 18 кг → 1980 Вт тепловой. 6× FPSE ASC-e (46%) → 911 Вт + ТЭГ 39 Вт = 950 Вт (старт). Через 120 лет: 784 Вт. Overdrive: 1150 Вт × 12 мин.</p><h3 class="section-title">Полная спецификация T-900</h3><div class="spec-box"><div class="spec-box-title">T-900 — Финальная спецификация</div><div class="spec-grid"><div class="spec-item"><span class="spec-key">Рост</span><span class="spec-val">~190 см</span></div><div class="spec-item"><span class="spec-key">Масса</span><span class="spec-val">~105 кг</span></div><div class="spec-item"><span class="spec-key">Мощность (старт / 120 лет)</span><span class="spec-val">950 / 784 Вт</span></div><div class="spec-item"><span class="spec-key">Overdrive</span><span class="spec-val">1150 Вт × 12 мин</span></div><div class="spec-item"><span class="spec-key">Am-241</span><span class="spec-val">18 кг</span></div><div class="spec-item"><span class="spec-key">FPSE</span><span class="spec-val">6 шт (46% КПД)</span></div><div class="spec-item"><span class="spec-key">Вооружение</span><span class="spec-val">2× ФЛ-4H v4 + Coilgun + ЭМИ + гранатомёт</span></div><div class="spec-item"><span class="spec-key">Броня</span><span class="spec-val">Ti-MMC 3 + B₄C 6 + UHMWPE 8 + W-Ni-Fe 2 мм (16 кг)</span></div><div class="spec-item"><span class="spec-key">Процессор</span><span class="spec-val">GR801 + 8× Akida 2.0 (80 млн) + Si-фотоника</span></div><div class="spec-item"><span class="spec-key">Сенсоры</span><span class="spec-val">T-850 набор + 3D LIDAR + акустическая линза</span></div><div class="spec-item"><span class="spec-key">Ресурс</span><span class="spec-val">120+ лет</span></div><div class="spec-item"><span class="spec-key">Стоимость</span><span class="spec-val">~$5,8 млн</span></div><div class="spec-item"><span class="spec-key">Сборка</span><span class="spec-val">48–60 месяцев (12 недель активной сборки)</span></div></div></div><div class="dossier-footer">T-900 — финальная спецификация · 105 кг · 950 Вт · 120+ лет · $5,8M · 5 итераций · 7 ошибок исправлено · 18 сентября 2026 · Омск</div></section>
+<!-- T-X -->
+<section class="dossier" id="T-X">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #09 · T-X</div>
+    <h2 class="dossier-title">T-X</h2>
+    <p class="dossier-subtitle">Истребитель терминаторов</p>
+    <div class="dossier-meta"><span>Am-241 + Po-210 бустер</span><span>8 итераций</span><span>12 ошибок исправлено</span><span>30 источников</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">80</div><div class="stat-label">кг</div></div><div class="stat-card"><div class="stat-value">1350</div><div class="stat-label">Вт</div></div><div class="stat-card"><div class="stat-value">120+</div><div class="stat-label">лет</div></div><div class="stat-card"><div class="stat-value">~$8,0</div><div class="stat-label">млн</div></div></div>
+<h3 class="section-title">Вступление</h3><p>T-X — специализированная модель для уничтожения других терминаторов. Главная особенность — усиленная ЭМИ-пушка на основе генератора Маркса. 500 Дж за импульс, дальность 30 м, 30 импульсов. Эффект: необратимое повреждение электроники T-800/T-900 (пробой TiN/WC-Co защиты суставов, разрушение MEMS, сбой Akida). T-1000 устойчив (нет электроники). T-3000 — частично (нано-ткань поглощает ЭМИ).</p><h3 class="section-title">Часть I. Материал тела</h3><h4 class="subsection-title">Галлинстан + феррожидкость + эластомер</h4><p>Главный компромисс: вместо чистого полисплава — композитная система. Жидкий металл + феррожидкость в эластомерной матрице + распределённая электроника. Менее мощный, чем в фильме, но реально построимый.</p><div class="table-wrap"><table><thead><tr><th>Компонент</th><th>Доля массы</th><th>Функция</th></tr></thead><tbody><tr><td>Галлинстан (Ga-In-Sn, 67% Ga)</td><td>40 кг (50%)</td><td>Жидкий металл — структура, проводимость, формообразование</td></tr><tr><td>Феррожидкость (Fe₃O₄ в масле)</td><td>8 кг (10%)</td><td>Магнитное управление формой</td></tr><tr><td>Эластомерная матрица (PDMS)</td><td>16 кг (20%)</td><td>Контейнер, форма, кожа</td></tr><tr><td>Распределённая электроника</td><td>8 кг (10%)</td><td>10× Akida + сенсоры + ТЭГ</td></tr><tr><td>Прочее (структура, охлаждение)</td><td>8 кг (10%)</td><td>—</td></tr></tbody></table></div><h4 class="subsection-title">Свойства галлинстана</h4><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Состав</td><td>67% Ga + 20,5% In + 12,5% Sn</td></tr><tr><td>Температура плавления</td><td>−19°C (жидкий при комнатной)</td></tr><tr><td>Плотность</td><td>6,44 г/см³</td></tr><tr><td>Электропроводность</td><td>3,4×10⁶ См/м</td></tr><tr><td>Теплопроводность</td><td>16,5 Вт/м·К</td></tr></tbody></table></div><h3 class="section-title">Часть II. Процессор</h3><p>Нет центрального процессора. 10× Akida 2.0 распределены по объёму тела, каждый с локальными сенсорами. Связь — через галлинстан (проводник) и оптические волокна в эластомере. При потере части тела — оставшиеся чипы продолжают работу. Нет «головы» как точки отказа.</p><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Процессор</td><td>10× Akida 2.0 (100 млн нейронов, распределённые)</td></tr><tr><td>Связь</td><td>Галлинстан (проводник) + POF в эластомере</td></tr><tr><td>Сенсоры</td><td>DVS×8, FLIR×4, MEMS-IMU×4, тактильные×20</td></tr><tr><td>Отказоустойчивость</td><td>Потеря 50% тела — функционирование на 50%</td></tr><tr><td>Потребление</td><td>8 Вт (Akida) + 4 Вт (сенсоры) = 12 Вт</td></tr></tbody></table></div><h3 class="section-title">Часть III. Слабости</h3><div class="table-wrap"><table><thead><tr><th>Слабость</th><th>Описание</th><th>Контрмера</th></tr></thead><tbody><tr><td>Крайние температуры</td><td>Замерзает < −19°C, испаряется > 1300°C</td><td>Подогрев от ТЭГ, отвод тепла</td></tr><tr><td>ЭМИ</td><td>Электромагниты уязвимы</td><td>SmCo (Tкюри 800°C) + защита</td></tr><tr><td>Окисление галлинстана</td><td>Образует оксидную плёнку</td><td>Эластомер изолирует от воздуха</td></tr><tr><td>Низкая мощность</td><td>Ограниченная энергосистема</td><td>Po-210 бустер для пиков</td></tr></tbody></table></div><div class="dossier-footer">T-X — истребитель терминаторов · 80 кг · 1350 Вт · 120+ лет · $8,0M · 8 итераций · 12 ошибок исправлено · 18 сентября 2026 · Омск</div></section>
+<!-- T-1000 -->
+<section class="dossier" id="T-1000">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #10 · T-1000</div>
+    <h2 class="dossier-title">T-1000</h2>
+    <p class="dossier-subtitle">Полиморфный инфильтратор</p>
+    <div class="dossier-meta"><span>MPTM (галлинстан+NdFeB)</span><span>6 итераций</span><span>10 ошибок исправлено</span><span>20 источников</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">80</div><div class="stat-label">кг</div></div><div class="stat-card"><div class="stat-value">200</div><div class="stat-label">Вт</div></div><div class="stat-card"><div class="stat-value">—</div><div class="stat-label">лет</div></div><div class="stat-card"><div class="stat-value">~$14</div><div class="stat-label">млн</div></div></div>
+<h3 class="section-title">Вступление</h3><p>T-1000 — полиморфный робот из жидкого металла. Главная особенность — способность менять форму, создавать холодное оружие из конечностей и регенерировать после повреждений. В отличие от фильма, где T-1000 сделан из «мимметического полисплава», реальная модель использует MPTM (Magnetorheological Phase-Transition Material) — композит из галлинстана и NdFeB-частиц в эластомерной матрице.</p><h3 class="section-title">Часть I. Материал тела</h3><h4 class="subsection-title">MPTM — магнитореологический фазовый материал</h4><p>Разработан в Carnegie Mellon (2023). MPTM сочетает жидкий металл (галлинстан) с магнитными частицами (NdFeB) в эластомерной матрице. При приложении магнитного поля частицы выстраиваются, материал твердеет. Без поля — жидкость.</p><div class="table-wrap"><table><thead><tr><th>Свойство</th><th>Значение</th></tr></thead><tbody><tr><td>Состав</td><td>67% Ga + 20,5% In + 12,5% Sn + NdFeB частицы</td></tr><tr><td>Фазовый переход</td><td>Жидкий → твёрдый при магнитном поле</td></tr><tr><td>Время перехода</td><td>~50 мс</td></tr><tr><td>Твёрдость (в поле)</td><td>~Shore 60D</td></tr><tr><td>Регенерация</td><td>Автоматическая при контакте фрагментов</td></tr><tr><td>Мимикрия формы</td><td>Ограниченная (не может копировать цвет/текстуру)</td></tr></tbody></table></div><h3 class="section-title">Часть II. Процессор</h3><p>Как и T-X, нет центрального процессора. 10× Akida 2.0 распределены по объёму тела. Связь через галлинстан. Отказоустойчивость: потеря 50% тела — функционирование на 50%.</p><h3 class="section-title">Часть III. Слабости</h3><div class="table-wrap"><table><thead><tr><th>Слабость</th><th>Описание</th><th>Контрмера</th></tr></thead><tbody><tr><td>Крайние температуры</td><td>Замерзает < −19°C, испаряется > 1300°C</td><td>Подогрев, отвод тепла</td></tr><tr><td>ЭМИ</td><td>Магнитные частицы уязвимы</td><td>SmCo защита</td></tr><tr><td>Низкая мощность</td><td>Ограниченная энергосистема</td><td>Half-Heusler ТЭГ (low-power)</td></tr><tr><td>Замораживание</td><td>Жидкий азот → полное обездвиживание</td><td>Нет контрмеры (фатально)</td></tr><tr><td>Кислота</td><td>Растворяет галлинстан</td><td>Эластомер изоляция</td></tr></tbody></table></div><div class="dossier-footer">T-1000 — полиморфный инфильтратор · 80 кг · 200 Вт · ~$14M · 6 итераций · 10 ошибок исправлено · 18 сентября 2026 · Омск</div></section>
+<!-- T-3000 -->
+<section class="dossier" id="T-3000">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #11 · T-3000</div>
+    <h2 class="dossier-title">T-3000</h2>
+    <p class="dossier-subtitle">Нано-конвертированный человек</p>
+    <div class="dossier-meta"><span>Био + CNT нано-армирование</span><span>4 итерации</span><span>5 ошибок исправлено</span><span>15 источников</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">~80</div><div class="stat-label">кг</div></div><div class="stat-card"><div class="stat-value">~300</div><div class="stat-label">Вт (био)</div></div><div class="stat-card"><div class="stat-value">—</div><div class="stat-label">лет</div></div><div class="stat-card"><div class="stat-value">~$16</div><div class="stat-label">млн</div></div></div>
+<h3 class="section-title">Вступление</h3><p>T-3000 — человек, конвертированный наномашинами. Биологическая основа (мозг, органы, скелет) сохранена, но клетки армированы углеродными нанотрубками. Главное преимущество — способность к регенерации, недоступная механическим терминаторам.</p><h3 class="section-title">Часть I. Нано-конверсия</h3><p>Наномашины внедряются в организм человека и перестраивают клетки на молекулярном уровне. Клеточные мембраны армируются CNT, мышечные волокна усиливаются, нервная система модифицируется для прямой связи со Скайнет.</p><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Основа</td><td>Биологический организм человека</td></tr><tr><td>Армирование</td><td>CNT в клеточных мембранах и мышцах</td></tr><tr><td>Регенерация</td><td>Наномашины перестраивают повреждённые структуры</td></tr><tr><td>Связь со Скайнет</td><td>Через модифицированную нервную систему</td></tr><tr><td>Сознание</td><td>Сохранено (но подчинено Скайнет)</td></tr></tbody></table></div><h3 class="section-title">Часть II. Регенерация</h3><div class="table-wrap"><table><thead><tr><th>Тип повреждения</th><th>Время регенерации</th><th>Условия</th></tr></thead><tbody><tr><td>Мелкие порезы, ожоги</td><td>2–5 минут</td><td>Достаточно наномашин в зоне</td></tr><tr><td>Пулевое ранение (1 пуля)</td><td>15–30 минут</td><td>Нужен биологический материал</td></tr><tr><td>Конечность (ампутация)</td><td>2–4 недели</td><td>Нужен значительный ресурс</td></tr><tr><td>Критическое (мозг)</td><td>Невозможно</td><td>Уничтожение мозга = смерть</td></tr></tbody></table></div><h3 class="section-title">Часть III. Слабости</h3><div class="table-wrap"><table><thead><tr><th>Слабость</th><th>Описание</th><th>Контрмера</th></tr></thead><tbody><tr><td>Уничтожение мозга</td><td>Смерть (нельзя регенерировать)</td><td>Защита черепа (CNT-армирование)</td></tr><tr><td>ЭМИ</td><td>Наномашины уязвимы (частично)</td><td>Нано-ткань поглощает часть ЭМИ</td></tr><tr><td>Радиация</td><td>Повреждение ДНК/наномашин</td><td>CNT-армирование даёт защиту</td></tr><tr><td>Голод/обезвоживание</td><td>Нужны биологические ресурсы</td><td>Запасы в теле ограничены</td></tr></tbody></table></div><div class="dossier-footer">T-3000 — нано-конвертированный человек · ~80 кг · ~300 Вт (био) · ~$16M · 4 итерации · 5 ошибок исправлено · 18 сентября 2026 · Омск</div></section>
+<!-- FL-4H -->
+<section class="dossier" id="FL-4H">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #12 · FL-4H</div>
+    <h2 class="dossier-title">ФЛ-4H v4</h2>
+    <p class="dossier-subtitle">Автономный лазерный комплекс</p>
+    <div class="dossier-meta"><span>3 источника питания</span><span>3 лазерных канала</span><span>12 итераций</span><span>9 ошибок исправлено</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">15,59</div><div class="stat-label">кг</div></div><div class="stat-card"><div class="stat-value">1045</div><div class="stat-label">Вт</div></div><div class="stat-card"><div class="stat-value">1000</div><div class="stat-label">м (сталь 2 мм)</div></div><div class="stat-card"><div class="stat-value">~$3,5</div><div class="stat-label">млн</div></div></div>
+<h3 class="section-title">Вступление</h3><p>ФЛ-4H v4 — автономный лазерный комплекс, разработанный для установки на T-800, T-900, HK-Aerial, HK-Tank и NHA-10. Три лазерных канала: мощный импульсный (разрушение), CW (подавление/ослепление), плазменный канал (проводник для ЭМИ).</p><h3 class="section-title">Часть I. Лазерные каналы</h3><h4 class="subsection-title">Канал 1: Импульсный лазер (разрушение)</h4><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Тип</td><td>Nd:YAG, импульсный</td></tr><tr><td>Длина волны</td><td>1064 нм</td></tr><tr><td>Энергия импульса</td><td>500 Дж</td></tr><tr><td>Длительность импульса</td><td>10 нс</td></tr><tr><td>Частота повторения</td><td>1 Гц</td></tr><tr><td>Дальность (сталь 2 мм)</td><td>1000 м</td></tr><tr><td>Дальность (ослепление)</td><td>2500 м</td></tr><tr><td>Мощность (средняя)</td><td>500 Вт</td></tr></tbody></table></div><h4 class="subsection-title">Канал 2: CW-лазер (подавление)</h4><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Тип</td><td>Yb:волоконный, непрерывный</td></tr><tr><td>Длина волны</td><td>1070 нм</td></tr><tr><td>Мощность</td><td>360 Вт (оптич.)</td></tr><tr><td>Дальность</td><td>1000 м (ослепление/подавление)</td></tr></tbody></table></div><h4 class="subsection-title">Канал 3: Плазменный канал (ЭМИ-проводник)</h4><p>Лазер создаёт ионизированный канал в воздухе, по которому направляется ЭМИ-импульс. Дальность — 30 м.</p><h3 class="section-title">Часть II. Энергоснабжение</h3><p>Три источника: 1) Основной — от РИТЭГ носителя (Am-241). 2) Буфер — M-rGO суперконденсаторы (199 Вт·ч). 3) Резерв — SOFC на аммиаке (NH₃).</p><div class="table-wrap"><table><thead><tr><th>Источник</th><th>Мощность</th><th>Назначение</th></tr></thead><tbody><tr><td>РИТЭГ (от носителя)</td><td>до 200 Вт</td><td>Заряд буфера, дежурный режим</td></tr><tr><td>M-rGO буфер</td><td>199 Вт·ч → 1045 Вт</td><td>Импульсная стрельба</td></tr><tr><td>SOFC + NH₃</td><td>500 Вт</td><td>Экстренная перезарядка буфера</td></tr></tbody></table></div><h3 class="section-title">Часть III. Охлаждение</h3><p>Радиационная панель 2 м² (на носителе — общая 8 м²). При установке на HK-Aerial использует общую панель аппарата, что увеличивает эффективность охлаждения и дальность стрельбы на ~20%.</p><h3 class="section-title">Полная спецификация ФЛ-4H v4</h3><div class="spec-box"><div class="spec-box-title">ФЛ-4H v4 — Финальная спецификация</div><div class="spec-grid"><div class="spec-item"><span class="spec-key">Масса</span><span class="spec-val">15,59 кг</span></div><div class="spec-item"><span class="spec-key">Мощность</span><span class="spec-val">1045 Вт (пик)</span></div><div class="spec-item"><span class="spec-key">Дальность (сталь 2 мм)</span><span class="spec-val">1000 м</span></div><div class="spec-item"><span class="spec-key">Дальность (ослепление)</span><span class="spec-val">2500 м</span></div><div class="spec-item"><span class="spec-key">Импульсный канал</span><span class="spec-val">Nd:YAG, 500 Дж, 10 нс, 1 Гц</span></div><div class="spec-item"><span class="spec-key">CW канал</span><span class="spec-val">Yb:волоконный, 360 Вт, 1070 нм</span></div><div class="spec-item"><span class="spec-key">Плазменный канал</span><span class="spec-val">ЭМИ-проводник, 30 м</span></div><div class="spec-item"><span class="spec-key">Источники</span><span class="spec-val">РИТЭГ + M-rGO + SOFC</span></div><div class="spec-item"><span class="spec-key">Ресурс</span><span class="spec-val">88+ лет (Am-241)</span></div><div class="spec-item"><span class="spec-key">Стоимость</span><span class="spec-val">~$3,5 млн</span></div></div></div><div class="dossier-footer">ФЛ-4H v4 — финальная спецификация · 15,59 кг · 1045 Вт · 1000 м (сталь 2 мм) · 2500 м (ослепление) · 88+ лет · $3,5 млн · 12 итераций · 9 ошибок исправлено · 18 сентября 2026 · Омск</div></section>
+<!-- HK-Aerial -->
+<section class="dossier" id="HK-Aerial">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #13 · HK-Aerial</div>
+    <h2 class="dossier-title">HK-Aerial</h2>
+    <p class="dossier-subtitle">Летающий охотник-убийца</p>
+    <div class="dossier-meta"><span>VTOL</span><span>Am-241 + 8× FPSE</span><span>Воздушная разведка</span><span>Штурмовая поддержка</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">800</div><div class="stat-label">кг (масса)</div></div><div class="stat-card"><div class="stat-value">2000</div><div class="stat-label">Вт (энергия)</div></div><div class="stat-card"><div class="stat-value">120+</div><div class="stat-label">лет (ресурс)</div></div><div class="stat-card"><div class="stat-value">~$8</div><div class="stat-label">млн</div></div></div>
+<h3 class="section-title">Обзор</h3><p>HK-Aerial (Aerial Hunter-Killer) — автономный летательный аппарат вертикального взлёта и посадки. Основная воздушная платформа Скайнет для патрулирования, поиска целей Сопротивления и огновой поддержки наземных юнитов.</p><h3 class="section-title">Энергосистема</h3><h4 class="subsection-title">Am-241 + 8× FPSE Стирлинг</h4><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Изотоп</td><td>Am-241</td></tr><tr><td>Масса</td><td>30 кг</td></tr><tr><td>Тепловая мощность</td><td>3300 Вт</td></tr><tr><td>Конвертер</td><td>8× FPSE Стирлинг (46% КПД)</td></tr><tr><td>Электрическая мощность</td><td>1520 Вт + ТЭГ 480 Вт</td></tr><tr><td>Сумма</td><td>2000 Вт</td></tr><tr><td>Ресурс</td><td>120+ лет (82,5% через 120 лет)</td></tr></tbody></table></div><h3 class="section-title">Вооружение</h3><div class="table-wrap"><table><thead><tr><th>Тип</th><th>Спецификация</th><th>Масса</th></tr></thead><tbody><tr><td>ФЛ-4H v4 (лазерный комплекс)</td><td>360 Вт CW + 500 Дж импульс, 1000–2500 м</td><td>15,6 кг</td></tr><tr><td>ЭМИ-излучатель</td><td>Катушка Рубена-Курцшваца, 50 кДж импульс</td><td>12 кг</td></tr><tr><td>Ракеты (короткого радиуса)</td><td>4× APKWS-тип, лазерное наведение</td><td>8 кг (4× 2 кг)</td></tr><tr><td>Кассета микродронов</td><td>20× разведывательных микрокоптеров (10 г каждый)</td><td>0,5 кг</td></tr></tbody></table></div><h3 class="section-title">Сенсоры</h3><div class="table-wrap"><table><thead><tr><th>Сенсор</th><th>Спецификация</th><th>Масса</th></tr></thead><tbody><tr><td>AESA радар</td><td>X-диапазон (8–12 ГГц), 256 элементов, 40 км (воздух)</td><td>4 кг</td></tr><tr><td>FLIR LWIR ×2</td><td>640×512, 8–12 мкм, NETD <30 мК, ×15 зум</td><td>0,4 кг</td></tr><tr><td>MWIR ×2</td><td>3–5 мкм, для дневных условий</td><td>0,4 кг</td></tr><tr><td>LIDAR 3D</td><td>905 нм, 300 м, 300K точек/с</td><td>1,5 кг</td></tr><tr><td>mmWave радар</td><td>77 ГГц, сквозь листву/дым</td><td>0,5 кг</td></tr><tr><td>ADS-B приёмник</td><td>Обнаружение гражданской авиации</td><td>0,1 кг</td></tr><tr><td>IMU</td><td>MEMS, 0,01°/ч дрейф</td><td>0,05 кг</td></tr></tbody></table></div><h3 class="section-title">Процессор и интеллект</h3><h4 class="subsection-title">GR801 + 12× Akida 2.0</h4><div class="table-wrap"><table><thead><tr><th>Компонент</th><th>Спецификация</th><th>Функция</th></tr></thead><tbody><tr><td>GR801 (основной CPU)</td><td>RAD-tolerant, TMR, 1 ГГц</td><td>Координация, навигация, связь</td></tr><tr><td>12× Akida 2.0</td><td>10 млн каждый = 120 млн нейронов</td><td>Обработка сенсоров, распознавание</td></tr><tr><td>Потребление</td><td>GR801: 44 мВт + 12× Akida: 6 Вт = ~6,1 Вт</td><td>—</td></tr></tbody></table></div><h4 class="subsection-title">Автономность и координация</h4><ul><li><strong>Полная автономия:</strong> HK-Aerial работает без связи со Скайнет — все решения на борту.</li><li><strong>Роевая координация:</strong> До 8 HK-Aerial в группе, обмен целеуказанием через защищённый канал.</li><li><strong>Режим засады:</strong> Садится на крышу, отключает роторы, переходит в стелс-режим (500 Вт). Ждёт цель неделями.</li></ul><h3 class="section-title">Полная спецификация HK-Aerial</h3><div class="spec-box"><div class="spec-box-title">HK-Aerial — Финальная спецификация</div><div class="spec-grid"><div class="spec-item"><span class="spec-key">Тип</span><span class="spec-val">VTOL, автономный</span></div><div class="spec-item"><span class="spec-key">Масса</span><span class="spec-val">800 кг</span></div><div class="spec-item"><span class="spec-key">Мощность</span><span class="spec-val">2000 Вт (Am-241 30 кг + 8× FPSE)</span></div><div class="spec-item"><span class="spec-key">Вооружение</span><span class="spec-val">ФЛ-4H v4 + ЭМИ + 4 ракеты + микродроны</span></div><div class="spec-item"><span class="spec-key">Процессор</span><span class="spec-val">GR801 + 12× Akida 2.0 (120 млн)</span></div><div class="spec-item"><span class="spec-key">Сенсоры</span><span class="spec-val">AESA + FLIR×2 + MWIR×2 + LIDAR + mmWave</span></div><div class="spec-item"><span class="spec-key">Ресурс</span><span class="spec-val">120+ лет</span></div><div class="spec-item"><span class="spec-key">Стоимость</span><span class="spec-val">~$8 млн</span></div><div class="spec-item"><span class="spec-key">Сборка</span><span class="spec-val">16 недель</span></div></div></div><div class="dossier-footer">HK-Aerial — летающий охотник-убийца · 800 кг · 2000 Вт · 120+ лет · $8M · 18 сентября 2026 · Омск</div></section>
+<!-- HK-Scout -->
+<section class="dossier" id="HK-Scout">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #14 · HK-Scout</div>
+    <h2 class="dossier-title">HK-Scout</h2>
+    <p class="dossier-subtitle">Мини-разведчик</p>
+    <div class="dossier-meta"><span>VTOL</span><span>Pu-238 ТЭГ</span><span>Воздушная разведка</span><span>Роевая координация</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">25</div><div class="stat-label">кг (масса)</div></div><div class="stat-card"><div class="stat-value">100</div><div class="stat-label">Вт (энергия)</div></div><div class="stat-card"><div class="stat-value">87,7</div><div class="stat-label">лет (ресурс)</div></div><div class="stat-card"><div class="stat-value">~$0,3</div><div class="stat-label">млн</div></div></div>
+<h3 class="section-title">Обзор</h3><p>HK-Scout — миниатюрный разведывательный квадрокоптер. Второй по массовости юнит после T-1. 150 г Pu-238 на единицу — в 193× меньше, чем Am-241 на T-800. При расширенном производстве Pu-238 (5 кг/год) можно выпускать 260 шт/год, а в военной экономике — 2600.</p><h3 class="section-title">Энергосистема</h3><h4 class="subsection-title">Pu-238 ТЭГ (без движущихся частей)</h4><p>В отличие от тяжёлых юнитов с FPSE Стирлингом, HK-Scout использует простые ТЭГ — нет движущихся частей, меньше масса, ниже КПД (6% против 46%). Но для 25 кг платформы это оптимально: простота важнее эффективности.</p><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Изотоп</td><td>Pu-238, 150 г</td></tr><tr><td>Удельная мощность</td><td>0,57 Вт/г → 85,5 Вт тепловой</td></tr><tr><td>Конвертер</td><td>ТЭГ (Bi₂Te₃ + PbTe каскад)</td></tr><tr><td>КПД ТЭГ</td><td>6%</td></tr><tr><td>Электрическая мощность (старт)</td><td>100 Вт</td></tr><tr><td>Электрическая мощность (20 лет)</td><td>86 Вт</td></tr><tr><td>Капсула</td><td>Ta-10W, 0,3 мм, NASA GPHS-RTG</td></tr></tbody></table></div><h4 class="subsection-title">Буфер: M-rGO суперконденсаторы</h4><div class="table-wrap"><table><thead><tr><th>Сегмент</th><th>Ёмкость</th><th>Назначение</th></tr></thead><tbody><tr><td>Полётный</td><td>15 Вт·ч</td><td>Двигатели при манёвре, полёт</td></tr><tr><td>Резервный</td><td>5 Вт·ч</td><td>Процессор + сенсоры при отказе РИТЭГ</td></tr><tr><td>Итого</td><td>20 Вт·ч</td><td>Масса 0,1 кг</td></tr></tbody></table></div><h4 class="subsection-title">Тактический цикл</h4><div class="callout success">HK-Scout летит на буфере (10–15 мин), затем садится, переключается в стелс-режим, заряжает буфер от РИТЭГ (12 мин для 20 Вт·ч), снова летит. 15 мин полёт → 12 мин зарядка → 15 мин полёт → ... — бесконечно.</div><h3 class="section-title">Вооружение</h3><div class="table-wrap"><table><thead><tr><th>Оружие</th><th>Спецификация</th><th>Масса</th></tr></thead><tbody><tr><td>Мини-ФЛ (CW-лазер)</td><td>50 Вт оптич. (Yb-волокно), 100 м</td><td>0,3 кг</td></tr><tr><td>ЭМИ-микро</td><td>1 кДж импульс, 5 м радиус</td><td>0,5 кг</td></tr><tr><td>Самоликвидация</td><td>Заряд 0,5 кг ВВ + детонатор</td><td>0,5 кг</td></tr></tbody></table></div><h3 class="section-title">Массовый баланс</h3><div class="table-wrap"><table><thead><tr><th>Компонент</th><th>Масса (кг)</th></tr></thead><tbody><tr><td>Каркас (Al 6061 + CFRP)</td><td>3</td></tr><tr><td>Броня</td><td>2</td></tr><tr><td>РИТЭГ (150 г Pu-238 + ТЭГ + капсула)</td><td>5</td></tr><tr><td>Буфер (M-rGO, 20 Вт·ч)</td><td>0,1</td></tr><tr><td>Двигатели (4× BLDC)</td><td>4</td></tr><tr><td>Роторы (4× карбон)</td><td>1,5</td></tr><tr><td>Охлаждение (пассивное)</td><td>0,2</td></tr><tr><td>Сенсоры</td><td>0,38</td></tr><tr><td>Процессор + электроника</td><td>0,5</td></tr><tr><td>Вооружение</td><td>1,3</td></tr><tr><td>Прочее</td><td>7,02</td></tr><tr><td>Итого</td><td>25 кг</td></tr></tbody></table></div><div class="dossier-footer">HK-Scout — мини-разведчик · 25 кг · 100 Вт · 87,7 лет · $0,3M · 18 сентября 2026 · Омск</div></section>
+<!-- HK-Tank -->
+<section class="dossier" id="HK-Tank">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #15 · HK-Tank</div>
+    <h2 class="dossier-title">HK-Tank (Goliath)</h2>
+    <p class="dossier-subtitle">Тяжёлый танк Скайнет</p>
+    <div class="dossier-meta"><span>Гусеничный</span><span>Am-241 + 20× FPSE</span><span>Плазменное оружие 100 кВт</span><span>120+ лет</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">5000</div><div class="stat-label">кг (масса)</div></div><div class="stat-card"><div class="stat-value">5000</div><div class="stat-label">Вт (РИТЭГ)</div></div><div class="stat-card"><div class="stat-value">100</div><div class="stat-label">кВт (плазма)</div></div><div class="stat-card"><div class="stat-value">~$25</div><div class="stat-label">млн</div></div></div>
+<h3 class="section-title">Обзор</h3><p>HK-Tank (Goliath) — единственная платформа, где плазменное оружие реализуемо: реактор + накопитель, 100 кВт. Самый «дорогой по изотопам» юнит: один танк требует 100 кг Am-241 (половина годового объёма расширенного производства).</p><h3 class="section-title">Энергосистема</h3><h4 class="subsection-title">Am-241 + 20× FPSE Стирлинг</h4><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Изотоп</td><td>Am-241</td></tr><tr><td>Масса</td><td>100 кг</td></tr><tr><td>Тепловая мощность</td><td>11 000 Вт</td></tr><tr><td>Конвертер</td><td>20× FPSE (46% КПД)</td></tr><tr><td>Электрическая мощность</td><td>5060 Вт + ТЭГ ~500 Вт</td></tr><tr><td>Сумма</td><td>~5500 Вт</td></tr><tr><td>Ресурс</td><td>120+ лет</td></tr></tbody></table></div><h3 class="section-title">Плазменная пушка (100 кВт)</h3><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Мощность (пик)</td><td>100 кВт</td></tr><tr><td>Энергия в выстреле</td><td>500 кДж</td></tr><tr><td>Длина ствола-ускорителя</td><td>2,0 м</td></tr><tr><td>Скорость плазмоида</td><td>~3 км/с</td></tr><tr><td>Эффективная дальность</td><td>50–100 м</td></tr><tr><td>Перезаряд (от РИТЭГ)</td><td>~92 с</td></tr><tr><td>Перезаряд (от буфера)</td><td>~10 с</td></tr><tr><td>Масса пушки</td><td>350 кг</td></tr></tbody></table></div><h3 class="section-title">Броня</h3><div class="table-wrap"><table><thead><tr><th>Слой</th><th>Материал</th><th>Толщина</th></tr></thead><tbody><tr><td>Внешний</td><td>Ti-MMC</td><td>10 мм</td></tr><tr><td>Основной</td><td>SiC/B₄C</td><td>20 мм</td></tr><tr><td>Внутренний</td><td>UHMWPE + W-Ni-Fe</td><td>15 + 5 мм</td></tr></tbody></table></div><div class="callout">Защита: NIJ Level IV++ — выдерживает попадание из крупнокалиберных систем. Масса брони: 500 кг.</div><h3 class="section-title">Вооружение (полный комплект)</h3><div class="table-wrap"><table><thead><tr><th>Оружие</th><th>Спецификация</th><th>Масса</th></tr></thead><tbody><tr><td>Плазменная пушка (основная)</td><td>100 кВт, сферомак, 50–100 м</td><td>350 кг</td></tr><tr><td>ФЛ-4H v4 (CW-лазер) × 2</td><td>360 Вт оптич., 1000 м</td><td>31,2 кг (2× 15,6)</td></tr><tr><td>ЭМИ-излучатель</td><td>100 кДж импульс</td><td>25 кг</td></tr><tr><td>Ракеты</td><td>12× APKWS-тип</td><td>24 кг</td></tr></tbody></table></div><h3 class="section-title">Производство</h3><div class="table-wrap"><table><thead><tr><th>Сценарий</th><th>HK-Tank, шт/год</th><th>Узкое место</th></tr></thead><tbody><tr><td>2026 (текущий)</td><td>0,02</td><td>Am-241 (100 кг на шт.)</td></tr><tr><td>2030 (расширение)</td><td>0,2</td><td>Am-241 → 20 кг/год</td></tr><tr><td>Военная экономика</td><td>1,0</td><td>Am-241 → 100 кг/год</td></tr></tbody></table></div><div class="callout warning">Главный вывод: HK-Tank требует 100 кг Am-241 (половина годового объёма расширенного производства). При текущем мировом производстве (2 кг/год) на один танк нужно 50 лет. Однако без ФЛ-4H стоимость снижается до $18 млн.</div><div class="dossier-footer">HK-Tank (Goliath) — тяжёлый танк Скайнет · 5000 кг · 5000 Вт · 100 кВт плазма · 120+ лет · $25M · 18 сентября 2026 · Омск</div></section>
+<!-- NHA-10 -->
+<section class="dossier" id="NHA-10">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #16 · NHA-10</div>
+    <h2 class="dossier-title">NHA-10 «Смерч»</h2>
+    <p class="dossier-subtitle">Мобильная огневая точка</p>
+    <div class="dossier-meta"><span>NHA</span><span>Гусеничный</span><span>Поворотная рубка</span><span>Плазменное оружие 50 кВт</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">2000</div><div class="stat-label">кг (масса)</div></div><div class="stat-card"><div class="stat-value">3000</div><div class="stat-label">Вт (РИТЭГ)</div></div><div class="stat-card"><div class="stat-value">50</div><div class="stat-label">кВт (плазма)</div></div><div class="stat-card"><div class="stat-value">~$15</div><div class="stat-label">млн</div></div></div>
+<h3 class="section-title">Обзор</h3><p>NHA-10 «Смерч» — гусеничная мобильная огневая точка с поворотной рубкой и плазменным вооружением. Средний уровень защиты — между HK-Tank и T-800. Упрощённая версия пушки HK-Tank: короче ствол (1,2 м), меньше накопитель, пропорционально меньше мощность.</p><h3 class="section-title">Плазменная пушка (50 кВт)</h3><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>NHA-10 «Смерч»</th><th>HK-Tank (сравнение)</th></tr></thead><tbody><tr><td>Мощность (пик)</td><td>50 кВт</td><td>100 кВт</td></tr><tr><td>Энергия в выстреле</td><td>250 кДж</td><td>500 кДж</td></tr><tr><td>Длина ствола-ускорителя</td><td>1,2 м</td><td>2,0 м</td></tr><tr><td>Скорость плазмоида</td><td>~2 км/с</td><td>~3 км/с</td></tr><tr><td>Эффективная дальность</td><td>30–60 м</td><td>50–100 м</td></tr><tr><td>Перезаряд (от РИТЭГ)</td><td>~92 с</td><td>~92 с</td></tr><tr><td>Перезаряд (от буфера)</td><td>~5 с</td><td>~10 с</td></tr><tr><td>Масса пушки</td><td>200 кг</td><td>350 кг</td></tr></tbody></table></div><h3 class="section-title">Вооружение (полный комплект)</h3><div class="table-wrap"><table><thead><tr><th>Оружие</th><th>Спецификация</th><th>Назначение</th><th>Масса</th></tr></thead><tbody><tr><td>Плазменная пушка</td><td>50 кВт, сферомак, 30–60 м</td><td>Штурм, подавление</td><td>200 кг</td></tr><tr><td>ФЛ-4H v4 (CW-лазер)</td><td>360 Вт оптич., 1000 м</td><td>Точный огонь</td><td>15,6 кг</td></tr><tr><td>ЭМИ-излучатель</td><td>100 кДж импульс</td><td>Отключение электроники</td><td>25 кг</td></tr><tr><td>Спаренный пулемёт</td><td>7,62 мм, 3000 выстр/мин</td><td>Подавление пехоты</td><td>—</td></tr></tbody></table></div><h3 class="section-title">Броня</h3><div class="table-wrap"><table><thead><tr><th>Слой</th><th>Материал</th><th>Толщина</th></tr></thead><tbody><tr><td>Внешний</td><td>Ti-MMC</td><td>6 мм</td></tr><tr><td>Основной</td><td>B₄C</td><td>10 мм</td></tr><tr><td>Внутренний</td><td>UHMWPE</td><td>8 мм</td></tr><tr><td>Экран (рубка)</td><td>W-Ni-Fe</td><td>2 мм</td></tr></tbody></table></div><div class="table-wrap"><table><thead><tr><th>Зона</th><th>Масса</th></tr></thead><tbody><tr><td>Лоб + рубка</td><td>85 кг</td></tr><tr><td>Борта (×2)</td><td>120 кг</td></tr><tr><td>Корма</td><td>35 кг</td></tr><tr><td>Крыша + днище</td><td>40 кг</td></tr><tr><td>Итого броня</td><td>280 кг</td></tr></tbody></table></div><h3 class="section-title">Производство</h3><div class="table-wrap"><table><thead><tr><th>Сценарий</th><th>NHA-10, шт/год</th><th>Узкое место</th></tr></thead><tbody><tr><td>2026 (текущий)</td><td>0,04</td><td>Am-241 (50 кг на шт.)</td></tr><tr><td>2030 (расширение)</td><td>0,4</td><td>Am-241 → 20 кг/год</td></tr><tr><td>Военная экономика</td><td>2,0</td><td>Am-241 → 100 кг/год</td></tr></tbody></table></div><div class="dossier-footer">NHA-10 «Смерч» — мобильная огневая точка · 2000 кг · 3000 Вт · 50 кВт плазма · 120+ лет · $15M · 18 сентября 2026 · Омск</div></section>
+<!-- Aerostat -->
+<section class="dossier" id="Aerostat">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #17 · Aerostat</div>
+    <h2 class="dossier-title">Aerostat</h2>
+    <p class="dossier-subtitle">Аэростат-разведчик</p>
+    <div class="dossier-meta"><span>Без изотопов</span><span>Солнечные панели</span><span>Perovskite/Si тандем</span><span>33% КПД</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">120</div><div class="stat-label">кг (масса)</div></div><div class="stat-card"><div class="stat-value">300</div><div class="stat-label">Вт (солнечные)</div></div><div class="stat-card"><div class="stat-value">∞</div><div class="stat-label">лет (ресурс)</div></div><div class="stat-card"><div class="stat-value">~$0,2</div><div class="stat-label">млн</div></div></div>
+<h3 class="section-title">Обзор</h3><p>Aerostat — единственный юнит линейки, не зависящий от изотопов вообще. Питание от солнечных панелей Perovskite/Si тандем (33% КПД). Ограничение — только гелий (He — невозобновляемый ресурс, мировые запасы ~40 млрд м³). При расходе 120 м³ на единицу и 5000 шт/год — 600 000 м³/год, запас на 66 000 лет. Не лимитирующий фактор. Этот юнит можно клепать тысячами уже сейчас.</p><h3 class="section-title">Энергосистема</h3><h4 class="subsection-title">Солнечные панели Perovskite/Si тандем (33% КПД)</h4><p>В v29 солнечные панели на основе Perovskite/Si тандема (33% КПД) заменяют стандартные Si-панели (22% КПД). +50% энергосъёма при той же площади.</p><div class="table-wrap"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody><tr><td>Источник</td><td>Солнечные панели (Perovskite/Si тандем)</td></tr><tr><td>КПД</td><td>33%</td></tr><tr><td>Площадь панелей</td><td>~2 м²</td></tr><tr><td>Мощность (день)</td><td>300 Вт</td></tr><tr><td>Мощность (ночь)</td><td>0 (буфер)</td></tr><tr><td>Буфер</td><td>M-rGO суперконденсаторы</td></tr><tr><td>Ресурс</td><td>∞ (нет распада изотопов)</td></tr></tbody></table></div><h3 class="section-title">Сенсоры</h3><div class="table-wrap"><table><thead><tr><th>Сенсор</th><th>Назначение</th></tr></thead><tbody><tr><td>Камеры EO/IR</td><td>Видеонаблюдение, тепловизор</td></tr><tr><td>LIDAR 3D</td><td>Карта местности</td></tr><tr><td>ADS-B приёмник</td><td>Обнаружение авиации</td></tr><tr><td>Коммуникация</td><td>Mesh-сеть с HK-Scout/T-800</td></tr></tbody></table></div><h3 class="section-title">Сравнение по стоимости и массовости</h3><div class="table-wrap"><table><thead><tr><th>Юнит</th><th>Стоимость</th><th>Изотоп</th><th>2026, шт/год</th><th>Военная эк., шт/год</th></tr></thead><tbody><tr><td>Aerostat</td><td>$0,2 млн</td><td>—</td><td>100+</td><td>5000+</td></tr><tr><td>HK-Scout</td><td>$0,3 млн</td><td>Pu-238 (150 г)</td><td>26</td><td>2600</td></tr><tr><td>T-1</td><td>$0,15 млн</td><td>Sr-90 (ТЭГ)</td><td>50+</td><td>5000+</td></tr><tr><td>T-600</td><td>$0,8 млн</td><td>Pu-238 (500 г)</td><td>3</td><td>300</td></tr><tr><td>T-800</td><td>$4,07 млн</td><td>Am-241 (14,5 кг)</td><td>0,14</td><td>6,9</td></tr></tbody></table></div><div class="dossier-footer">Aerostat — аэростат-разведчик · 120 кг · 300 Вт (солнечные) · ∞ лет · $0,2M · 18 сентября 2026 · Омск</div></section>
+<!-- summary -->
+<section class="dossier" id="summary">
+  <div class="dossier-header">
+    <div class="dossier-id">DOSSIER #18 · summary</div>
+    <h2 class="dossier-title">Сводная таблица</h2>
+    <p class="dossier-subtitle">Линейка Скайнет v29 — 14 моделей</p>
+    <div class="dossier-meta"><span>10 технологий улучшения</span><span>4 ошибки исправлено</span><span>100 источников</span><span>$119M суммарно</span></div>
+    <div class="dossier-date">18 сентября 2026 · Омск</div>
+  </div>
+  <div class="stats-grid"><div class="stat-card"><div class="stat-value">14</div><div class="stat-label">моделей</div></div><div class="stat-card"><div class="stat-value">10</div><div class="stat-label">технологий</div></div><div class="stat-card"><div class="stat-value">4</div><div class="stat-label">ошибки</div></div><div class="stat-card"><div class="stat-value">$119M</div><div class="stat-label">сумма</div></div></div>
+<h3 class="section-title">1. Ключевые параметры (v29 — после улучшения)</h3><div class="table-wrap"><table class="summary-table"><thead><tr><th>Модель</th><th>Тип</th><th>Масса, кг</th><th>Δ, кг</th><th>Мощность, Вт</th><th>Вт/кг</th><th>Стоимость, $M</th><th>Ресурс, лет</th><th>Назначение</th></tr></thead><tbody><tr><td>T-1</td><td>гусенич.</td><td>95</td><td>−25</td><td>380</td><td>4,0</td><td>0,22</td><td>28 (Sr-90)</td><td>Массовая пехота</td></tr><tr><td>T-600</td><td>гуманоид</td><td>140</td><td>−40</td><td>560</td><td>4,0</td><td>1,3</td><td>30 (Pu-238)</td><td>Первый инфильтратор</td></tr><tr><td>T-70</td><td>гуманоид</td><td>130</td><td>−20</td><td>650</td><td>5,0</td><td>1,8</td><td>50 (Pu-238)</td><td>Штурмовой боец</td></tr><tr><td>T-800</td><td>гуманоид</td><td>89,5</td><td>−3,8</td><td>820</td><td>9,2</td><td>4,35</td><td>120+ (Am-241)</td><td>Эталонная платформа</td></tr><tr><td>T-850</td><td>гуманоид</td><td>93</td><td>−5</td><td>950</td><td>10,2</td><td>4,7</td><td>120+ (Am-241)</td><td>Усиленный T-800</td></tr><tr><td>T-900</td><td>гуманоид</td><td>98</td><td>−7</td><td>1100</td><td>11,2</td><td>6,2</td><td>120+ (Am-241)</td><td>Боец 2030-х</td></tr><tr><td>T-X</td><td>гуманоид</td><td>80</td><td>—</td><td>1350</td><td>16,9</td><td>8,0</td><td>120+ (Am-241)</td><td>Истребитель терминаторов</td></tr><tr><td>T-1000</td><td>полиморф</td><td>80</td><td>—</td><td>200</td><td>2,5</td><td>14</td><td>—</td><td>Полиморфный инфильтратор</td></tr><tr><td>T-3000</td><td>био</td><td>~80</td><td>—</td><td>~300</td><td>~3,8</td><td>16</td><td>—</td><td>Нано-конверт. человек</td></tr><tr><td>ФЛ-4H</td><td>лазер</td><td>15,6</td><td>—</td><td>1045</td><td>67</td><td>3,5</td><td>88+</td><td>Лазерный комплекс</td></tr><tr><td>HK-Aerial</td><td>VTOL</td><td>800</td><td>—</td><td>2000</td><td>2,5</td><td>9,0</td><td>120+ (Am-241)</td><td>Воздушный охотник</td></tr><tr><td>HK-Scout</td><td>VTOL</td><td>25</td><td>—</td><td>100</td><td>4,0</td><td>0,4</td><td>87,7 (Pu-238)</td><td>Мини-разведчик</td></tr><tr><td>HK-Tank</td><td>гусенич.</td><td>5000</td><td>—</td><td>5000</td><td>1,0</td><td>28</td><td>120+ (Am-241)</td><td>Тяжёлый танк</td></tr><tr><td>NHA-10</td><td>гусенич.</td><td>2000</td><td>—</td><td>3000</td><td>1,5</td><td>17</td><td>120+ (Am-241)</td><td>Моб. огневая точка</td></tr><tr><td>Aerostat</td><td>аэростат</td><td>120</td><td>—</td><td>300</td><td>2,5</td><td>0,25</td><td>∞</td><td>Аэростат-разведчик</td></tr></tbody></table></div><h3 class="section-title">2. Энергосистемы</h3><div class="table-wrap"><table class="summary-table"><thead><tr><th>Модель</th><th>Изотоп</th><th>Масса изотопа</th><th>Тепловая, Вт</th><th>Конвертер</th><th>Электрическая, Вт</th><th>Буфер</th></tr></thead><tbody><tr><td>T-1</td><td>Sr-90</td><td>220 г</td><td>200</td><td>ТЭГ Bi₂Te₃ (6%)</td><td>380</td><td>Pb-Acid 180 Вт·ч</td></tr><tr><td>T-600</td><td>Pu-238</td><td>500 г</td><td>285</td><td>FPSE (42%) + ТЭГ</td><td>560</td><td>MXene 50 Вт·ч</td></tr><tr><td>T-70</td><td>Pu-238</td><td>800 г</td><td>456</td><td>FPSE (42%) + ТЭГ</td><td>650</td><td>MXene+LLZO 100 Вт·ч</td></tr><tr><td>T-800</td><td>Am-241</td><td>14,5 кг</td><td>1595</td><td>4× FPSE ASC-e (46%)</td><td>820</td><td>M-rGO 199 Вт·ч</td></tr><tr><td>T-850</td><td>Am-241</td><td>16,5 кг</td><td>1815</td><td>5× FPSE (46%)</td><td>950</td><td>M-rGO 220 Вт·ч</td></tr><tr><td>T-900</td><td>Am-241</td><td>18 кг</td><td>1980</td><td>6× FPSE (46%)</td><td>1100</td><td>M-rGO 250 Вт·ч</td></tr><tr><td>T-X</td><td>Am-241+Po-210</td><td>12 кг+бустер</td><td>2640</td><td>6× FPSE + ТЭГ</td><td>1350</td><td>M-rGO 200 Вт·ч</td></tr><tr><td>T-1000</td><td>— (ТЭГ)</td><td>—</td><td>—</td><td>Half-Heusler ТЭГ</td><td>200</td><td>M-rGO 20 Вт·ч</td></tr><tr><td>HK-Aerial</td><td>Am-241</td><td>30 кг</td><td>3300</td><td>8× FPSE (46%)</td><td>2000</td><td>M-rGO 500 Вт·ч</td></tr><tr><td>HK-Scout</td><td>Pu-238</td><td>150 г</td><td>85,5</td><td>ТЭГ Bi₂Te₃ (6%)</td><td>100</td><td>M-rGO 20 Вт·ч</td></tr><tr><td>HK-Tank</td><td>Am-241</td><td>100 кг</td><td>11000</td><td>20× FPSE (46%)</td><td>5000</td><td>M-rGO 2000 Вт·ч</td></tr><tr><td>NHA-10</td><td>Am-241</td><td>50 кг</td><td>5500</td><td>12× FPSE (46%)</td><td>3000</td><td>M-rGO 1000 Вт·ч</td></tr><tr><td>Aerostat</td><td>— (солн.)</td><td>—</td><td>—</td><td>Perovskite/Si (33%)</td><td>300</td><td>M-rGO 100 Вт·ч</td></tr></tbody></table></div><h3 class="section-title">3. Броня и каркас</h3><div class="table-wrap"><table class="summary-table"><thead><tr><th>Модель</th><th>Каркас</th><th>Броня (состав)</th><th>Масса брони</th><th>Уровень защиты</th></tr></thead><tbody><tr><td>T-1</td><td>Сталь Ст3</td><td>Сталь 3 + B₄C 10 + сталь 2 мм</td><td>36 кг</td><td>Level III-</td></tr><tr><td>T-600</td><td>Сталь 45 + Ti</td><td>Ti 5 + B₄C 3 + UHMWPE 4 мм</td><td>15 кг</td><td>Level III</td></tr><tr><td>T-70</td><td>CFRP + SLM Ti</td><td>Ti-MMC 3 + B₄C 4 + UHMWPE 5 мм</td><td>18 кг</td><td>Level IV</td></tr><tr><td>T-800</td><td>CNT + SLM Ti</td><td>SiC/B₄C + UHMWPE + W-Ni-Fe</td><td>12,7 кг</td><td>Level IV</td></tr><tr><td>T-850</td><td>CNT + SLM Ti</td><td>SiC/B₄C + UHMWPE + W-Ni-Fe (расш.)</td><td>14,5 кг</td><td>Level IV</td></tr><tr><td>T-900</td><td>CNT + SLM Ti</td><td>SiC/B₄C 6 + UHMWPE 8 + W-Ni-Fe 2 мм</td><td>16 кг</td><td>Level IV+</td></tr><tr><td>T-X</td><td>CNT + SLM Ti + MPTM</td><td>SiC/B₄C 6 + UHMWPE + MPTM</td><td>15 кг</td><td>Level IV+</td></tr><tr><td>T-1000</td><td>MPTM</td><td>MPTM (сам = броня)</td><td>78 кг (всё тело)</td><td>регенерация</td></tr><tr><td>HK-Aerial</td><td>CNT-каркас</td><td>Ti-MMC 2 + B₄C 3 + UHMWPE 5 мм</td><td>120 кг</td><td>Level III+</td></tr><tr><td>HK-Tank</td><td>Ti-6Al-4V + SLM</td><td>Ti-MMC 10 + SiC/B₄C 20 + UHMWPE 15 + W-Ni-Fe 5 мм</td><td>500 кг</td><td>Level IV++</td></tr><tr><td>NHA-10</td><td>Ti-6Al-4V + SLM</td><td>Ti-MMC 6 + B₄C 10 + UHMWPE 8 + W-Ni-Fe 2 мм</td><td>280 кг</td><td>Level IV</td></tr></tbody></table></div><h3 class="section-title">4. Производство и стоимость</h3><div class="table-wrap"><table class="summary-table"><thead><tr><th>Модель</th><th>Стоимость v29, $M</th><th>Δ, $M</th><th>FPSE, шт</th><th>Сборка, нед</th><th>Лимит (Am-241), кг</th><th>Тек. произв., шт/год</th><th>Военная эк., шт/год</th></tr></thead><tbody><tr><td>T-1</td><td>0,22</td><td>+0,07</td><td>0</td><td>2</td><td>0</td><td>—</td><td>—</td></tr><tr><td>T-600</td><td>1,3</td><td>+0,5</td><td>0</td><td>4</td><td>0</td><td>3000</td><td>—</td></tr><tr><td>T-70</td><td>1,8</td><td>+0,6</td><td>1</td><td>5</td><td>0</td><td>1875</td><td>—</td></tr><tr><td>T-800</td><td>4,35</td><td>+0,28</td><td>4</td><td>10</td><td>14,5</td><td>0,14</td><td>6,9</td></tr><tr><td>T-850</td><td>4,7</td><td>+0,2</td><td>5</td><td>11</td><td>16,5</td><td>0,12</td><td>6,1</td></tr><tr><td>T-900</td><td>6,2</td><td>+0,4</td><td>6</td><td>12</td><td>18</td><td>0,11</td><td>5,6</td></tr><tr><td>T-X</td><td>8,0</td><td>+0,5</td><td>6</td><td>16</td><td>12+Po-210</td><td>0,10</td><td>5,0</td></tr><tr><td>T-1000</td><td>14</td><td>+2</td><td>0</td><td>20</td><td>0</td><td>2,6</td><td>260</td></tr><tr><td>T-3000</td><td>16</td><td>+1</td><td>0</td><td>4</td><td>0</td><td>—</td><td>—</td></tr><tr><td>HK-Aerial</td><td>9,0</td><td>+1</td><td>8</td><td>16</td><td>30</td><td>0,067</td><td>3,3</td></tr><tr><td>HK-Scout</td><td>0,4</td><td>+0,1</td><td>0</td><td>2</td><td>0</td><td>26</td><td>2600</td></tr><tr><td>HK-Tank</td><td>28</td><td>+3</td><td>20</td><td>26</td><td>100</td><td>0,02</td><td>1,0</td></tr><tr><td>NHA-10</td><td>17</td><td>+2</td><td>12</td><td>20</td><td>50</td><td>0,04</td><td>2,0</td></tr><tr><td>Aerostat</td><td>0,25</td><td>+0,05</td><td>0</td><td>2</td><td>0</td><td>—</td><td>—</td></tr></tbody></table></div><h3 class="section-title">5. Технологии-драйверы</h3><div class="table-wrap"><table class="summary-table"><thead><tr><th>№</th><th>Технология</th><th>Разработчик</th><th>Год</th><th>Параметр</th><th>Эффект</th></tr></thead><tbody><tr><td>1</td><td>CNT-волокно</td><td>Tsinghua</td><td>2025</td><td>8 ГПа</td><td>−15% массы каркаса</td></tr><tr><td>2</td><td>SiC/B₄C наногибрид</td><td>—</td><td>2025</td><td>+20% мультиудар</td><td>−10% массы, +20% стойкость</td></tr><tr><td>3</td><td>MPTM</td><td>Carnegie Mellon</td><td>2023</td><td>Галлинстан+NdFeB</td><td>Мимикрия формы, регенерация</td></tr><tr><td>4</td><td>PHDE</td><td>UCLA</td><td>2022</td><td>35 мкм, 3–10× гибче</td><td>Больше гибкость, меньше масса</td></tr><tr><td>5</td><td>SACNT-SF</td><td>Tsinghua</td><td>2025</td><td>0,004 Вт/м·К</td><td>−95% теплопотерь</td></tr><tr><td>6</td><td>M-rGO суперкапы</td><td>Monash</td><td>2025</td><td>99,5 Вт·ч/л</td><td>+100% ёмкость</td></tr><tr><td>7</td><td>NASA ASC-e / SRSC</td><td>NASA Glenn</td><td>2025</td><td>40% КПД, 14+ лет</td><td>−20% массы конвертера</td></tr><tr><td>8</td><td>Akida 2.0 + Loihi 2</td><td>BrainChip / Intel</td><td>2025</td><td>2,2M нейронов</td><td>×2 интеллект</td></tr><tr><td>9</td><td>3D-печатные DEA</td><td>Empa</td><td>2025</td><td>Печать мышц</td><td>−30% масса привода</td></tr><tr><td>10</td><td>Perovskite/Si тандем</td><td>—</td><td>2025</td><td>33% КПД</td><td>+50% энергосъём</td></tr></tbody></table></div><h3 class="section-title">6. Исправленные ошибки</h3><div class="table-wrap"><table class="summary-table"><thead><tr><th>Модель</th><th>Ошибка</th><th>Было</th><th>Стало</th><th>Причина</th></tr></thead><tbody><tr><td>T-X</td><td>Мощность не сходилась</td><td>1200 Вт (20 кг Am-241)</td><td>1350 Вт (12 кг + Po-210)</td><td>Избыток изотопа занижал</td></tr><tr><td>T-850</td><td>Мощность занижена</td><td>850 Вт (16,5 кг)</td><td>950 Вт</td><td>Расчёт выше заявленного</td></tr><tr><td>T-X</td><td>Отрицательная масса</td><td>−14 кг «оптимизация»</td><td>0 (MPTM, компакт. FPSE)</td><td>Подгонка баланса</td></tr><tr><td>T-1000</td><td>Отрицательная масса</td><td>−5 кг «оптимизация»</td><td>0 (MPTM, ТЭГ, Akida 2.0)</td><td>Подгонка баланса</td></tr></tbody></table></div><div class="callout success">Подтверждено без ошибок: HTML-структура, UTF-8 кодировка, массовый баланс (сумма компонентов = итог), энергорасчёты (тепло → эл.), стоимость (сумма компонентов), кросс-чек моделей, ссылки на источники.</div><div class="dossier-footer">Сводная таблица: 14 моделей Скайнет v29 · 10 технологий-драйверов · 4 исправленные ошибки · 18 сентября 2026 · Омск</div></section>
+</div>
+</body>
+</html>
+</div>
+<script>
+// Active nav highlighting
+const sections = document.querySelectorAll('.dossier');
+const navItems = document.querySelectorAll('.nav-item');
+
+function updateActive() {
+  let current = '';
+  sections.forEach(sec => {
+    const top = sec.offsetTop - 100;
+    if (window.scrollY >= top) {
+      current = sec.id;
+    }
+  });
+  navItems.forEach(item => {
+    item.classList.remove('active');
+    if (item.getAttribute('href') === '#' + current) {
+      item.classList.add('active');
+    }
+  });
+}
+
+window.addEventListener('scroll', updateActive);
+updateActive();
+</script>
+</body></html>

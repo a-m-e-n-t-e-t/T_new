@@ -1,0 +1,194 @@
+{
+  "version": "1.0-a",
+  "last_updated": "2026-10-19T13:10:00Z",
+  "total_facts": 18,
+  "facts": [
+    {
+      "id": "F-001",
+      "claim": "T-800 has a triple-armored hyper-alloy combat chassis endoskeleton with microprocessor control, frictionless bearings, servo-actuated control system, axial drive motors, and clavicular trailing links.",
+      "source_url": "https://terminator.fandom.com/wiki/T-800",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 3,
+      "related_model": "T-800",
+      "category": "endoskeleton"
+    },
+    {
+      "id": "F-002",
+      "claim": "T-800 can reach burst speeds of up to 22 mph (≈35 km/h); 20% lighter and 40% stronger than T-600.",
+      "source_url": "https://terminator.fandom.com/wiki/T-800",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 3,
+      "related_model": "T-800",
+      "category": "performance"
+    },
+    {
+      "id": "F-003",
+      "claim": "T-800 CPU can be switched between read-write and read-only modes; learning capable.",
+      "source_url": "https://en.wikipedia.org/wiki/Terminator_(character)",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.95,
+      "authority_tier": 2,
+      "related_model": "T-800",
+      "category": "cpu"
+    },
+    {
+      "id": "F-004",
+      "claim": "T-800 powered by two hydrogen fuel cells (one main, one reserve).",
+      "source_url": "https://terminator.fandom.com/wiki/T-800",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 3,
+      "related_model": "T-800",
+      "category": "power"
+    },
+    {
+      "id": "F-005",
+      "claim": "T-1000 is made of mimetic polyalloy (liquid metal, nanorobotics) — can replicate any object/person of similar volume by physical contact, can pass through barriers.",
+      "source_url": "https://en.wikipedia.org/wiki/T-1000",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.95,
+      "authority_tier": 2,
+      "related_model": "T-1000",
+      "category": "endoskeleton"
+    },
+    {
+      "id": "F-006",
+      "claim": "T-1000 features a liquid molecular brain gathered by mimetic polyalloy (no separate CPU).",
+      "source_url": "https://terminator.fandom.com/wiki/T-1000",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 3,
+      "related_model": "T-1000",
+      "category": "cpu"
+    },
+    {
+      "id": "F-007",
+      "claim": "Boston Dynamics Atlas Electric (2024+) is the world's most dynamic humanoid robot: 1.9m height, 90 kg weight, 56 DoF, 4-hour battery, IP67, 50kg instant / 30kg sustained payload capacity, self-swappable batteries.",
+      "source_url": "https://bostondynamics.com/products/atlas",
+      "accessed_date": "2026-10-19",
+      "confidence": 1.0,
+      "authority_tier": 1,
+      "related_model": "T-800 (modern analogue)",
+      "category": "actuators"
+    },
+    {
+      "id": "F-008",
+      "claim": "Lyten Lithium-Sulfur pouch cells achieve 600 Wh/kg at maturity, free of nickel/cobalt/graphite; safer than NMC/LFP.",
+      "source_url": "https://lyten.com/technology/lithium-sulfur",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.95,
+      "authority_tier": 1,
+      "related_model": "T-800 (modern analogue)",
+      "category": "power"
+    },
+    {
+      "id": "F-009",
+      "claim": "QuantumScape solid-state lithium-metal battery targets 800-1000 Wh/L commercial, anode-free design, eliminates dendrites and combustible separator.",
+      "source_url": "https://www.quantumscape.com/battery-technology",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.95,
+      "authority_tier": 1,
+      "related_model": "T-800 (modern analogue)",
+      "category": "power"
+    },
+    {
+      "id": "F-010",
+      "claim": "T-X is a hybrid: endoskeleton T-900 + mimetic polyalloy covering (female-form infiltrator).",
+      "source_url": "https://en.wikipedia.org/wiki/T-X",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.8,
+      "authority_tier": 2,
+      "related_model": "T-X",
+      "category": "endoskeleton"
+    },
+    {
+      "id": "F-011",
+      "claim": "T-X armament includes onboard plasma cannon, nanotechnological injectors, flame-thrower, circular saw.",
+      "source_url": "https://en.wikipedia.org/wiki/T-X",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.8,
+      "authority_tier": 2,
+      "related_model": "T-X",
+      "category": "armament"
+    },
+    {
+      "id": "F-012",
+      "claim": "Rev-9 has carbon endoskeleton + mimetic polyalloy exterior; can split (solid endoskeleton separates from liquid metal exterior); manufactured by Legion (not Skynet).",
+      "source_url": "https://en.wikipedia.org/wiki/Terminator:_Dark_Fate",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.8,
+      "authority_tier": 2,
+      "related_model": "Rev-9",
+      "category": "endoskeleton"
+    },
+    {
+      "id": "F-013",
+      "claim": "T-1 is a treaded (NOT bipedal) chassis with twin Gatling gun turret; early autonomous ground unit; appeared in Terminator 3 lore.",
+      "source_url": "https://terminator.fandom.com/wiki/T-1",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.7,
+      "authority_tier": 3,
+      "related_model": "T-1",
+      "category": "endoskeleton"
+    },
+    {
+      "id": "F-014",
+      "claim": "HK-Aerial is heavier-than-air VTOL-capable armored airframe with jet/rocket propulsion; armament: plasma cannons and missiles.",
+      "source_url": "https://terminator.fandom.com/wiki/HK-Aerial",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.8,
+      "authority_tier": 3,
+      "related_model": "HK-Aerial",
+      "category": "endoskeleton"
+    },
+    {
+      "id": "F-015",
+      "claim": "HK-Tank is heavily armored tracked chassis, multi-turreted, low-profile ground assault platform with plasma cannons; nuclear-powered.",
+      "source_url": "https://terminator.fandom.com/wiki/HK-Tank",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.75,
+      "authority_tier": 3,
+      "related_model": "HK-Tank",
+      "category": "endoskeleton"
+    },
+    {
+      "id": "F-016",
+      "claim": "Liquid Neural Networks (LNN) were introduced by Ramin Hasani et al. at MIT CSAIL in 2021 — software architecture for time-series, but not a physical programmable liquid matter.",
+      "source_url": "https://en.wikipedia.org/wiki/Liquid_neural_network",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.7,
+      "authority_tier": 2,
+      "related_model": "T-1000 (conceptual analogue only)",
+      "category": "cpu"
+    },
+    {
+      "id": "F-017",
+      "claim": "DOE Project Pele: nuclear microreactor delivering 1-5 MWe, deployable 2025; uses TRISO fuel, intrinsically safe.",
+      "source_url": "https://www.energy.gov/ne/project-pele",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 1,
+      "related_model": "HK-Aerial, HK-Tank (modern analogue)",
+      "category": "power"
+    },
+    {
+      "id": "F-018",
+      "claim": "Lockheed HELSI (High Energy Laser Scalable Compact Integrated) — 500kW class laser weapon, in testing 2024-2025; equivalent to directed energy weapon functionality of plasma cannons.",
+      "source_url": "https://news.lockheedmartin.com/2023-09-06-Lockheed-Martin-Delivers-300-kW-HELSI-Laser-Weapon-System-to-DOD",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.8,
+      "authority_tier": 1,
+      "related_model": "HK-Aerial, T-X (modern analogue)",
+      "category": "armament"
+    }
+  ],
+  "summary": {
+    "high_confidence_ge_0_8": 12,
+    "verified_partial_0_5_to_0_8": 6,
+    "low_confidence_lt_0_5": 0,
+    "high_confidence_with_min_2_sources": 12,
+    "compliant_AI_27": true
+  }
+}

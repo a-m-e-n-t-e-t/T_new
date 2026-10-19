@@ -1,0 +1,15 @@
+{
+  "version": "1.0-a",
+  "last_updated": "2026-10-19T13:10:00Z",
+  "total_cross_refs": 8,
+  "cross_references": [
+    {"from_model": "T-800", "to_model": "T-600", "relation": "successor_of", "evidence": "T-800 на 20% легче и 40% сильнее T-600 (F-002)", "schema_ref": "SCHEMA-14 type=successor_of"},
+    {"from_model": "T-1000", "to_model": "T-900", "relation": "paradigm_shift_from", "evidence": "T-1000 полностью liquid; T-900 rigid endoskeleton", "schema_ref": "SCHEMA-14 type=paradigm_shift_from"},
+    {"from_model": "T-X", "to_model": "T-900", "relation": "hybrid_of", "evidence": "T-X = T-900 endoskeleton + T-1000 polyalloy (F-010)", "schema_ref": "SCHEMA-14 type=hybrid_of"},
+    {"from_model": "T-X", "to_model": "T-1000", "relation": "hybrid_of", "evidence": "T-X наследует polyalloy covering от T-1000 (F-010)", "schema_ref": "SCHEMA-14 type=hybrid_of"},
+    {"from_model": "Rev-9", "to_model": "T-X", "relation": "successor_of", "evidence": "Rev-9 — эволюция гибридной архитектуры под Legion", "schema_ref": "SCHEMA-14 type=successor_of"},
+    {"from_model": "Rev-9", "to_model": "T-1000", "relation": "hybrid_of", "evidence": "Rev-9 наследует polyalloy от T-1000 (F-012)", "schema_ref": "SCHEMA-14 type=hybrid_of"},
+    {"from_model": "Rev-9", "to_model": "Rev-7", "relation": "successor_of", "evidence": "Rev-9 — улучшенный Rev-7", "schema_ref": "SCHEMA-14 type=successor_of"},
+    {"from_model": "HK-Tank", "to_model": "Spider_tank", "relation": "variation_of", "evidence": "Spider tank — multi-leg вместо tracks", "schema_ref": "SCHEMA-14 type=variation_of"}
+  ]
+}
