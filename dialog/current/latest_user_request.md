@@ -1,34 +1,18 @@
-# User Request — 2026-10-19 17:00:00 UTC
+# User Request — 2026-10-19 17:20:00 UTC
 
-запусти новую сессию
+циклично выполняй сессии пока не будут выполнены вебпоиски для всех моделей
 
 ## Контекст
 
-После 8 коммитов на GitHub (последний 82a1770 — v1.1.0 EXTEND SCHEMA-6/P4 per H1 + new facts), пользователь дал команду запустить новую сессию.
+После успешной new session (commit `3c07b72` — Hydrobot upgraded), пользователь дал команду циклично выполнять сессии пока не будут выполнены вебпоиски для всех моделей.
 
-Согласно промпту AI-S16 (Восстановление диалога): "при запуске новой сессии агент читает /dialog/CHANGELOG.md и последний /dialog/current/ для восстановления контекста предыдущих итераций."
+Согласно H1 (applied to schema v1.1.0) — auto-execute pending alg_in/alg_out steps в той же итерации.
 
-Также согласно H1 (applied to schema v1.1.0): pending alg_in/alg_out steps должны выполняться автоматически — НЕ переноситься в 'pending improvements'.
+## Запланированные циклические действия
 
-## Запланированные действия для новой сессии
+1. WebSearch batch 1 (5 queries): Harvester, Spider_tank, Mini-Hunter, Serpent, Rimbot — Cloudflare-blocked или low confidence модели
+2. WebSearch batch 2 (5 queries): T-710, T-810, T-820, T-831, T-835 — варианты T-700/T-800
+3. WebSearch batch 3 (5 queries): T-853, T-870, T-882, T-910, T-920 — варианты T-800/T-900
+4. WebSearch batch 4 (5 queries): Serpent (retry), Rimbot (retry), T-20/T-90/T-200/T-300/T-400/T-500 — early_ground_units
 
-1. **AI-S16 — Восстановление контекста**:
-   - Прочитать dialog/CHANGELOG.md (последние обмены)
-   - Прочитать execution_trace.json (последнее состояние)
-   - Прочитать riss.json (unresolved entries)
-
-2. **Создать /dialog/current/** (если не существует):
-   - Скопировать последние диалоговые файлы как latest_*
-   - Создать session_context.json с new session_id
-
-3. **Scheduled tasks check** (per SCHEMA-19, AI-44):
-   - SAO cleanup — проверить, нужна ли (v1.1.0, cleanup at v1.10.0 → не нужно)
-   - Backup — проверить день недели (2026-10-19 = Monday, backup только в Sunday)
-
-4. **Auto-execute pending items** (per H1 applied to schema v1.1.0):
-   - Re-fetch Cloudflare-blocked fandom для Hydrobot, Harvester, Spider_tank
-   - Если найдены новые факты — обновить archive + sources
-
-5. **Save dialog** (3 файла в dialog/2026-10-19/)
-
-6. **git commit + push** в GitHub
+Цель: выполнить web-verification для всех моделей, какие возможно. Модели без отдельных wiki pages — остаются low_confidence per SCHEMA-21 (не исключать).

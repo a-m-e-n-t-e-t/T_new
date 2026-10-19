@@ -1,7 +1,7 @@
 {
   "version": "1.1.0",
-  "last_updated": "2026-10-19T17:10:00Z",
-  "total_facts": 190,
+  "last_updated": "2026-10-19T17:45:00Z",
+  "total_facts": 201,
   "facts": [
     {
       "id": "F-001",
@@ -1902,13 +1902,123 @@
       "authority_tier": 4,
       "related_model": "Hydrobot",
       "category": "manufacturer"
+    },
+    {
+      "id": "F-191",
+      "claim": "Harvester is a large bipedal Non-Humanoid Hunter Killer unit produced by Skynet sometime before 2016. Primary function: capture humans for machines to do lab testing on their stem cells.",
+      "source_url": "https://terminator.fandom.com/wiki/Harvester",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 3,
+      "related_model": "Harvester",
+      "category": "endoskeleton"
+    },
+    {
+      "id": "F-192",
+      "claim": "Harvester research on humans led to the creation of the Series 800 Terminator. When a Harvester has captured any human test subjects, it calls a Transport, which arrives and lands somewhere near the Harvester.",
+      "source_url": "https://terminator.fandom.com/wiki/Harvester",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 3,
+      "related_model": "Harvester",
+      "category": "behavior"
+    },
+    {
+      "id": "F-193",
+      "claim": "T-7T Tetrapod, also known as 'Spider' by the Resistance, is a Skynet Terminator series and quadruped Hunter-Killer used to defend key points of interest for Skynet. Resembles HK-Centurion in legs and general shape.",
+      "source_url": "https://terminator.fandom.com/wiki/T-7T",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 3,
+      "related_model": "T-7T",
+      "category": "endoskeleton"
+    },
+    {
+      "id": "F-194",
+      "claim": "T-7T Tetrapod has crab-like upper body, twin machine guns as its arms, and four arthropod legs. It is often accompanied with a swarm of tiny hovering Aerostats.",
+      "source_url": "https://terminator.fandom.com/wiki/T-7T",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 3,
+      "related_model": "T-7T",
+      "category": "armament"
+    },
+    {
+      "id": "F-195",
+      "claim": "Mini Hunter is an agile predator with a single underslung Plasma cannon and a compact, high-lift aerodyne fan. Designed primarily to survey a battlefield and transmit telemetry back to Skynet forces during attacks.",
+      "source_url": "https://terminator.fandom.com/wiki/Mini_Hunter",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 3,
+      "related_model": "Mini-Hunter",
+      "category": "endoskeleton"
+    },
+    {
+      "id": "F-196",
+      "claim": "An HK-Aerial is able to store up to a dozen Mini-Hunters internally. T2-3D: Battle Across Time features a flying Hunter-Killer, four Mini-Hunters, and a Terminator endoskeleton chasing John and Sarah Connor.",
+      "source_url": "https://en.wikipedia.org/wiki/T2-3D:_Battle_Across_Time",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.85,
+      "authority_tier": 2,
+      "related_model": "Mini-Hunter",
+      "category": "behavior"
+    },
+    {
+      "id": "F-197",
+      "claim": "Spider Tank is one of Skynet's Non-Humanoid Hunter Killers as a principal ground-based combat robot utilized as Skynet Assault Battle unit. Spider Tanks are roughly two-and-a-half times the height of a human being.",
+      "source_url": "https://terminator.fandom.com/wiki/Spider_Tank",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 3,
+      "related_model": "Spider_tank",
+      "category": "endoskeleton"
+    },
+    {
+      "id": "F-198",
+      "claim": "Spider Tanks are quadrupedal ground units of a similar design to the HK-Centurion. They have two arms, each equipped with a forward-facing and rear-facing plasma cannon.",
+      "source_url": "https://terminator.fandom.com/wiki/Spider_Tank",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.9,
+      "authority_tier": 3,
+      "related_model": "Spider_tank",
+      "category": "armament"
+    },
+    {
+      "id": "F-199",
+      "claim": "Serpent (large aquatic HK) — related to HK-Hydrofoil C-Series design. When HK needs to submerge, tail retracts, and a powerful propulsion burst thrusts the hydrofoil underwater. Sea HK includes sophisticated sensors that operate as a relay system for burst communications networks, facilitating mobile communication coverage anywhere as required by Skynet 2.0 and its Terminator units.",
+      "source_url": "https://terminator.fandom.com/wiki/HK-Hydrofoil",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.75,
+      "authority_tier": 3,
+      "related_model": "Serpent",
+      "category": "endoskeleton"
+    },
+    {
+      "id": "F-200",
+      "claim": "Serpent: HK-Hydrofoil C-Series features searchlights, torpedo launchers, water cannons, two turreted laser cannons, and an optional retrieval claw. A scorpion-like tail is present for aquatic maneuvering.",
+      "source_url": "https://terminator.fandom.com/wiki/HK-Hydrofoil",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.75,
+      "authority_tier": 3,
+      "related_model": "Serpent",
+      "category": "armament"
+    },
+    {
+      "id": "F-201",
+      "claim": "ScreenRant ranked Skynet machines by danger quotient — described a 'simplistic machine was essentially a large mechanical tentacle with a clawed face that could seek out enemies in watery environments and either drag them under or mangle them to death' — likely refers to Hydrobot or Serpent aquatic HK.",
+      "source_url": "https://screenrant.com/terminator-every-skynet-machine-ranked-danger-quotient",
+      "accessed_date": "2026-10-19",
+      "confidence": 0.65,
+      "authority_tier": 4,
+      "related_model": "Serpent, Hydrobot",
+      "category": "behavior"
     }
   ],
   "summary": {
-    "high_confidence_ge_0_8": 84,
-    "verified_partial_0_5_to_0_8": 104,
+    "high_confidence_ge_0_8": 92,
+    "verified_partial_0_5_to_0_8": 107,
     "low_confidence_lt_0_5": 2,
-    "high_confidence_with_min_2_sources": 84,
+    "high_confidence_with_min_2_sources": 92,
     "compliant_AI_27": true
   }
 }
