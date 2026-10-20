@@ -1,5 +1,5 @@
 {
-  "archive_version": "v1.55",
+  "archive_version": "v1.56",
   "schema_version": "1.6.0",
   "created_at": "2026-10-19T15:30:00Z",
   "iteration": "v1.0-f.14 (full verification complete)",
@@ -190130,8 +190130,8 @@
     "registries_dir": "Kept for backward compatibility but archive.json is source of truth"
   },
   "_meta": {
-    "generated": "2026-10-20T04:17:18.229988+00:00",
-    "previous_version": "v1.54",
-    "hypothesis_processed": 23
+    "generated": "2026-10-20T04:18:57.476313+00:00",
+    "previous_version": "v1.55",
+    "hypothesis_processed": 24
   }
 }
