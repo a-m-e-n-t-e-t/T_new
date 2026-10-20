@@ -2,7 +2,7 @@
   "registry_name": "model_relations",
   "schema_field": "reg_mdl",
   "prefix": "rel",
-  "count": 71,
+  "count": 80,
   "records": [
     {
       "id": "rel001",
@@ -784,6 +784,60 @@
         "authority_tier": 2,
         "confidence": 0.9
       }
+    },
+    {
+      "from_model": "GRACE-X",
+      "to_model": "T-3000",
+      "type": "succeeds_conceptually",
+      "rationale": "GRACE-X (surgical hybrid, no nanite-domination) succeeds T-3000 (nano-conversion) conceptually"
+    },
+    {
+      "from_model": "T-3000",
+      "to_model": "GRACE-X",
+      "type": "conceptual_predecessor",
+      "rationale": "T-3000 (nanomachine conversion) is conceptual predecessor of GRACE-X (surgical hybrid)"
+    },
+    {
+      "from_model": "GRACE-X",
+      "to_model": "T-800",
+      "type": "uses_component",
+      "rationale": "GRACE-X uses T-800-class artificial pump (60g, 200L/min, 100+y)"
+    },
+    {
+      "from_model": "T-800",
+      "to_model": "GRACE-X",
+      "type": "component_used_by",
+      "rationale": "T-800-class artificial pump used by GRACE-X"
+    },
+    {
+      "from_model": "GRACE-H",
+      "to_model": "T-800",
+      "type": "uses_component",
+      "rationale": "GRACE-H uses T-800-class backup pump"
+    },
+    {
+      "from_model": "GRACE-X",
+      "to_model": "I-950",
+      "type": "canonically_related",
+      "rationale": "Both are human/cybernetic hybrids: Marcus Wright (Salvation) and Serena Burns (Stirling) are twin canon sources"
+    },
+    {
+      "from_model": "T-3000",
+      "to_model": "GRACE-X",
+      "type": "conceptually_succeeded_by",
+      "rationale": "T-3000 (nanite conversion, Genisys 2015) conceptually succeeds Marcus Wright (surgical hybrid, Salvation 2009)"
+    },
+    {
+      "from_model": "GRACE-S",
+      "to_model": "T-888",
+      "type": "different_from",
+      "rationale": "T-888 is factory machine with grown living tissue, NOT augmented human"
+    },
+    {
+      "from_model": "GRACE-L",
+      "to_model": "T-888",
+      "type": "NOT_canon_for",
+      "rationale": "v1 ERROR CORRECTED: Vick T-888 is NOT GRACE-class, factory machine"
     }
   ]
 }

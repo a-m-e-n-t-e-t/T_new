@@ -1,3 +1,35 @@
+
+
+## 2026-10-20 — v1.55: GRACE-спектр интегрирован
+
+### Added
+- 4 новых модели GRACE-spectrum v2 (GRACE-L/S/H/X) в registries/models.json
+- 9 новых отношений в model_relations.json (включая cross-references T-3000↔GRACE-X, T-800↔GRACE-X, GRACE-X↔I-950)
+- 5 HTML досье в article/current/ и article/v1.55/ (GRACE-spectrum, GRACE-L, GRACE-S, GRACE-H, GRACE-X)
+- Concept analysis: concepts/grace_spectrum_integration.md
+- New archive version: archive/v1.55/archive.json
+
+### Канон-верификация (исправлено v1 → v2)
+- GRACE-L: extrapolation от Augment-concept (Dark Fate 2019)
+- GRACE-S: Grace Harper (Dark Fate 2019) ✓ прямой канон
+- GRACE-H: extrapolation (масштабирование GRACE-S вверх)
+- GRACE-X: Marcus Wright (Salvation 2009) ✓ + Serena Burns I-950 (Stirling 2001) alt-канон
+
+### Канон-исправление v2
+- Vick Chamberlain (T-888) УДАЛЁН из GRACE-L canon — он фабричная T-серия, НЕ GRACE-класс
+- Carl (T-800) УДАЛЁН из GRACE-L canon — он T-серия, НЕ GRACE-класс
+- Disambiguation notes фиксируют T-серия ≠ GRACE-класс
+
+### Стратегия
+- Армия Скайнет 100K с GRACE-спектром: $267B
+- 57K GRACE-юнитов (35K L + 15K S + 5K H + 2K X)
+- Канонический путь: +15-20 лет до перемещения во времени (T1 2029→1984)
+
+### Метрики
+- Models: 158 → 162 (+4 GRACE)
+- Model relations: 71 → 80 (+9 cross-references)
+- New concept: grace_spectrum_integration.md
+- Archive version: v1.47 → v1.55
 # Skynet Archive — CHANGELOG
 
 Все значимые изменения проекта. Формат: `Keep a Changelog`, даты ISO-8601 UTC+0 (AI-47).
