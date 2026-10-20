@@ -1,5 +1,18 @@
 
 
+## 2026-10-20 — v1.51
+
+### Generated
+- article/vv1.51/article.md
+- article/vv1.51/article.html
+- article/current/article.md + article.html (обновлены)
+
+### alg_out исполнен для запроса
+```
+проверка что pipeline снова работает корректно
+```
+
+
 ## 2026-10-20 — v1.50
 
 ### Generated
