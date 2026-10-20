@@ -212,17 +212,18 @@ PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 
 
 
 
+
 ---
 
 ## 📊 Last Update (auto-generated)
 
 > Автоматически обновляется pipeline v2 при каждой итерации.
 
-**Дата:** 2026-10-20 (2026-10-20T04:31:58.770964+00:00)
-**Последний commit:** `1752d7b1`
-**Последняя итерация:** H26 (ACCEPTED)
-**Версия архива:** v1.58
-**Версия статьи:** v1.58
+**Дата:** 2026-10-20 (2026-10-20T04:38:04.919916+00:00)
+**Последний commit:** `6d36209a`
+**Последняя итерация:** H27 (ACCEPTED)
+**Версия архива:** v1.59
+**Версия статьи:** v1.59
 
 ### Метрики
 
@@ -234,7 +235,7 @@ PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 
 | Materials | 28 |
 | Subsystems | 12 |
 | Model relations | 80 |
-| Hypotheses accepted | 24 |
+| Hypotheses accepted | 25 |
 | V-rules | 5/6 PASS |
 | Coverage | 100.0% |
 | H7 verification | 0.9998 |
@@ -242,27 +243,27 @@ PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 
 ### Последние коммиты
 
 ```
+6d36209 iteration H27: accepted — почему коммиты все еще не создаются на гитхаб проверь
+b1ef27e fix(grace-spectrum): replace 'cyberbrain concept — не GitS canon' with link to /concepts/gits_design_concept.md
+35d3c22 refactor(canon): полностью переместить GitS в концепции
+48b6054 docs(readme): auto-update for iteration H26
 1752d7b iteration H26: accepted — полностью перемести гитс в концепции
-5041732 fix(canon): Motoko Kusanagi — концепция, не канон-источник
-be99807 docs(readme): auto-update for iteration H25
-da4092b iteration H25: accepted — мотоко - концепция
-fbc73c2 docs(readme): full update — reflect current state
 ```
 
 ### Текущий запрос
 
 ```
-полностью перемести гитс в концепции
+почему коммиты все еще не создаются на гитхаб проверь
 ```
 
 ### Файлы, затронутые в итерации
 
-- `dialog/2026-10-20/04-31-55_user_request.md`
-- `dialog/2026-10-20/04-31-55_ai_response.md`
-- `dialog/2026-10-20/04-31-55_summary.json`
-- `hypotheses/accepted/H26_*.md`
-- `archive/v1.58/archive.json` (если есть новая версия)
-- `article/v1.58/article.md` + `article.html` (если есть новая версия)
+- `dialog/2026-10-20/04-38-01_user_request.md`
+- `dialog/2026-10-20/04-38-01_ai_response.md`
+- `dialog/2026-10-20/04-38-01_summary.json`
+- `hypotheses/accepted/H27_*.md`
+- `archive/v1.59/archive.json` (если есть новая версия)
+- `article/v1.59/article.md` + `article.html` (если есть новая версия)
 - `dialog/CHANGELOG.md` (обновлён)
 - `dialog/current/latest_*.*` (обновлены)
 - `execution_trace.json` (V-rules добавлены)
