@@ -215,17 +215,18 @@ PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 
 *Skynet Archive Manager v5.0 — выполнено по протоколу AI-45 (немедленный запуск) и AI-46 (без запросов уточнений). Pipeline v2 (Meta_H3) обеспечивает полное соответствие промту v5.0 раздел 5.*
 
 
+
 ---
 
 ## 📊 Last Update (auto-generated)
 
 > Автоматически обновляется pipeline v2 при каждой итерации.
 
-**Дата:** 2026-10-20 (2026-10-20T04:25:37.845511+00:00)
-**Последний commit:** `da4092b2`
-**Последняя итерация:** H25 (ACCEPTED)
-**Версия архива:** v1.57
-**Версия статьи:** v1.57
+**Дата:** 2026-10-20 (2026-10-20T04:31:58.770964+00:00)
+**Последний commit:** `1752d7b1`
+**Последняя итерация:** H26 (ACCEPTED)
+**Версия архива:** v1.58
+**Версия статьи:** v1.58
 
 ### Метрики
 
@@ -237,7 +238,7 @@ PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 
 | Materials | 28 |
 | Subsystems | 12 |
 | Model relations | 80 |
-| Hypotheses accepted | 23 |
+| Hypotheses accepted | 24 |
 | V-rules | 5/6 PASS |
 | Coverage | 100.0% |
 | H7 verification | 0.9998 |
@@ -245,27 +246,27 @@ PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 
 ### Последние коммиты
 
 ```
+1752d7b iteration H26: accepted — полностью перемести гитс в концепции
+5041732 fix(canon): Motoko Kusanagi — концепция, не канон-источник
+be99807 docs(readme): auto-update for iteration H25
 da4092b iteration H25: accepted — мотоко - концепция
 fbc73c2 docs(readme): full update — reflect current state
-28ea49b docs(readme): auto-update for iteration H24
-77d0972 iteration H24: accepted — полностью проверь ридми он устарел
-68e34f5 docs(readme): auto-update for iteration H23
 ```
 
 ### Текущий запрос
 
 ```
-мотоко - концепция
+полностью перемести гитс в концепции
 ```
 
 ### Файлы, затронутые в итерации
 
-- `dialog/2026-10-20/04-25-34_user_request.md`
-- `dialog/2026-10-20/04-25-34_ai_response.md`
-- `dialog/2026-10-20/04-25-34_summary.json`
-- `hypotheses/accepted/H25_*.md`
-- `archive/v1.57/archive.json` (если есть новая версия)
-- `article/v1.57/article.md` + `article.html` (если есть новая версия)
+- `dialog/2026-10-20/04-31-55_user_request.md`
+- `dialog/2026-10-20/04-31-55_ai_response.md`
+- `dialog/2026-10-20/04-31-55_summary.json`
+- `hypotheses/accepted/H26_*.md`
+- `archive/v1.58/archive.json` (если есть новая версия)
+- `article/v1.58/article.md` + `article.html` (если есть новая версия)
 - `dialog/CHANGELOG.md` (обновлён)
 - `dialog/current/latest_*.*` (обновлены)
 - `execution_trace.json` (V-rules добавлены)
