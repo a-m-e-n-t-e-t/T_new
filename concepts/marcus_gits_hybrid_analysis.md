@@ -1,3 +1,8 @@
+<!--
+⚠️ GitS перемещён в концепции. Этот файл — анализ Marcus Wright (Salvation) с исторической ссылкой на GitS как дизайн-вдохновение.
+GitS НЕ канон-источник — см. /concepts/gits_design_concept.md
+-->
+
 # Marcus/GitS Hybrid: Living Brain + Endoskeleton + Living Flesh — FEASIBLE with 2026 tech!
 
 ## 5 technologies ALL verified (web-search 2026):

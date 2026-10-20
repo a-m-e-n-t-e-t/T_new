@@ -190132,6 +190132,23 @@
   "_meta": {
     "generated": "2026-10-20T04:31:55.586410+00:00",
     "previous_version": "v1.57",
-    "hypothesis_processed": 26
+    "hypothesis_processed": 26,
+    "gits_moved_to_concepts": {
+      "date": "2026-10-20",
+      "user_request": "полностью перемести гитс в концепции",
+      "action": "GitS полностью перемещён в /concepts/gits_design_concept.md, удалён из всех канон-источников",
+      "files_affected": [
+        "README.md (GitS строка удалена из таблицы канон-верификации)",
+        "article/current/GRACE-X.html (GitS mentions удалены)",
+        "article/current/GRACE-spectrum.html (GitS mention обновлён)",
+        "concepts/gits_design_concept.md (создан новый концепт-файл)",
+        "concepts/grace_spectrum_integration.md (warning обновлён)",
+        "concepts/marcus_gits_hybrid_analysis.md (warning header добавлен)",
+        "sources/cross_references.json (GitS xrefs удалены)",
+        "sources/citations.json (GitS citations удалены)",
+        "registries/sources.json (GITS_SAC_2002 удалён если был)",
+        "archive/current/archive.json (GITS source и Motoko relations удалены)"
+      ]
+    }
   }
 }
