@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-10-20T07:40:25.410456+00:00",
+  "iteration": 48,
+  "schema_version": "1.8.0",
+  "archive_version": "v1.1",
+  "decision": "accepted",
+  "v_rules_passed": 14,
+  "v_rules_total": 16,
+  "pipeline_version": "v3.0",
+  "schema_read_at_runtime": true
+}
