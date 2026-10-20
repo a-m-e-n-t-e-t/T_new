@@ -1,4 +1,4 @@
-# AI Response — 2026-10-20 09:05:46 UTC
+# AI Response — 2026-10-20 09:14:54 UTC
 
 ## Ответ ИИ (pipeline v3.0 — schema-driven)
 
@@ -21,7 +21,7 @@
 - Total: 16
 
 ### Archive
-- Version: v1.9
+- Version: v1.10
 - archive_contract: compliant
 
 ### Pipeline v3.0
