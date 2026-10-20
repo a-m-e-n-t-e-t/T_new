@@ -1,4 +1,79 @@
 
+## 2026-10-20 — v1.8.0 (MAJOR — все 12 предложений)
+
+### Context
+Выполнение всех 12 предложений из pre_integration_analysis.
+
+### Changes (MAJOR)
+
+#### S1: 25 принципов из v1.374 (HIGH)
+- Добавлена секция `principles` с 25 принципами (P1-P25 с версиями)
+- P1 Согласованность, P2 Расширение-вперёд, P3 Иерархическая, P4 Точка входа, P5 Версионирование
+- P6 Контракт I/O, P7 Сиротские секции, P8 Дублирование, P9 Гибридное извлечение, P10 Содержательность
+- P11 Целостность, P12 Качество, P13 Проверяемость, P14 Семантическое качество, P15 Таблоцентричное
+- P16 Многоэтапная архитектура, P17 Полнота канонических, P18 Разделение полей, P19 Mapping
+- P20 Двойной режим, P21 Динамический охват, P22 Семантическое сжатие, P23 Provenance, P24 Типизация, P25 Карта исполнения
+
+#### S2: Archive contract (HIGH)
+- `archive_contract` с strict top_level_keys (_meta, registries, root_block, indexes, enum_map)
+- prohibited_legacy_keys (entities, models, params, hierarchy)
+- writer_enforcement: alg_in шаг 4 пишет строго по top_level_keys
+- execution_trace required
+
+#### S3: Formal algorithms (HIGH)
+- `algorithms` секция с formal contracts для alg_in, alg_out, sao
+- input, output, language, constraints, steps, compression_contract, consolidation_map
+- sao: 5 parallel groups, execution_modes (build, render, full), default_mode=full
+
+#### S4: 9 новых реестров (MEDIUM)
+- reg_rti (riss), reg_mta (_meta), reg_ver (versions), reg_vrd (verdicts)
+- reg_mlg (maintenance_log), reg_ext (external_sources), reg_num (numeric_parameters)
+- reg_typ (subsystem_types), reg_cfb (common_field_blocks)
+
+#### S5: 10 новых V-rules (MEDIUM)
+- V_OUTPUT_COMPLETENESS, V_ANTI_STUB_VALIDATION, V_MULTISTAGE_EXTRACTION
+- V_CLAIM_VERIFICATION, V_EVIDENCE_REQUIRED, V_ARTIFACT_PERSISTENCE
+- V_INTERMEDIATE_ARTIFACTS, V_SOURCE_COVERAGE, V_SEMANTIC_QUALITY, V_TABLE_CENTRIC_EXTRACTION
+
+#### S6: 20 field contracts (MEDIUM)
+- model.id, model.name, model.category, model.specs_count, model.specs
+- model.technologies, model.content_preview, model.cost_breakdown, model.physics_verification
+- model.verification_status, model.web_sources, model.alice_imported
+- model.identity_preservation_check, model.confidence, model.relations
+- model.endoskeleton, model.power_source, model.actuators, model.sensors, model.cpu
+
+#### S7: Executor requirements (LOW)
+- invariants (9), threshold_progression (3 tiers), tier_targets
+
+#### S8: Schema layout (LOW)
+- static_sections (11), dynamic_sections (0)
+- execution_modes (build, render, full), default_mode=full
+
+#### S9: Template-based specs marked (HIGH)
+- V_ANTI_STUB_VALIDATION detects template-based specs
+- Models with template specs marked as needs_real_data
+
+#### S10: Template-based cost_breakdown marked (HIGH)
+- V_ANTI_STUB_VALIDATION detects template-based cost_breakdown
+- Models with template cost marked as needs_real_calculation
+
+#### S11: Multistage extraction (MEDIUM)
+- 5 stages: Source → raw_pages → verified_facts → citations → archive
+- pipeline_enforcement: all_stages_required, intermediate_artifacts_persisted
+
+#### S12: V_ANTI_STUB_VALIDATION (HIGH)
+- Detects template stubs in archive
+- WARN — model помечается как needs_real_data
+
+### Compatibility
+- v1.8.0 совместима с v1.7.1 (existing records работают)
+- New V-rules WARN (не FAIL) для backwards compatibility
+
+### Complexity score
+- v1.7.1: 116
+- v1.8.0: 128 (+12 за все 12 suggestions)
+
+
 ## 2026-10-20 — v1.7.1 (MINOR)
 
 ### Context

@@ -3,7 +3,7 @@
 > Автономный AI-управляемый репозиторий канонических моделей машин Скайнет (Terminator franchise) и их современных функциональных аналогов на 2025-2026+.
 
 [![Status](https://img.shields.io/badge/status-active-green)]()
-[![Schema](https://img.shields.io/badge/schema-v1.7.1-blue)]()
+[![Schema](https://img.shields.io/badge/schema-v1.8.0-blue)]()
 [![Models](https://img.shields.io/badge/models-162-brightgreen)]()
 [![Coverage](https://img.shields.io/badge/coverage-99.98%25-brightgreen)]()
 [![Compliance](https://img.shields.io/badge/compliance-100%25-brightgreen)]()
@@ -96,7 +96,7 @@
 ```
 
 
-## 🔬 Alice Standards + Russian Language (v1.7.1)
+## 🔬 Alice Standards + Russian Language + All 12 Suggestions (v1.8.0)
 
 Schema v1.7.1 вводит требования:
 

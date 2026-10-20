@@ -9792,7 +9792,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Rev-9",
@@ -11009,7 +11010,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "T-70",
@@ -52850,7 +52852,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "T-7T",
@@ -53895,7 +53898,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "HK-Drone",
@@ -54762,7 +54766,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Aerostat",
@@ -57448,7 +57453,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Mototerminator",
@@ -58432,7 +58438,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Harvester",
@@ -59414,7 +59421,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Spider_tank",
@@ -60395,7 +60403,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Hydrobot",
@@ -61438,7 +61447,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Serpent",
@@ -62428,7 +62438,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Rimbot",
@@ -63291,7 +63302,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Rev-7",
@@ -64517,7 +64529,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "T-20",
@@ -65720,7 +65733,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "T-90",
@@ -68103,7 +68117,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "T-300",
@@ -70505,7 +70520,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "T-500",
@@ -71713,7 +71729,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "NHA-10",
@@ -74385,7 +74402,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "T-900_Green",
@@ -84827,7 +84845,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "FK_Tank",
@@ -86067,7 +86086,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "FK_Venom",
@@ -87307,7 +87327,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "FK_Titan",
@@ -88535,7 +88556,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "FK_Carrier",
@@ -89763,7 +89785,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "FK_Bomber",
@@ -90991,7 +91014,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "T-90_Stirling",
@@ -105415,7 +105439,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Goliath_FutureShock",
@@ -106576,7 +106601,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Rev-6",
@@ -110054,7 +110080,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "HK-Crawler",
@@ -111292,7 +111319,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "HK-Heat_Ray",
@@ -112530,7 +112558,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "HK-Hovercraft",
@@ -113768,7 +113797,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "HK-Hydrofoil",
@@ -114849,7 +114879,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "HK-Jet",
@@ -115946,7 +115977,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "HK-Ходок",
@@ -117184,7 +117216,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "HK-Mini_Ходок",
@@ -118422,7 +118455,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "HK-Satellite",
@@ -120492,7 +120526,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "RV-12_Dart",
@@ -121609,7 +121644,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Sea_Scorpion",
@@ -122690,7 +122726,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "TQ-7",
@@ -123928,7 +123965,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "HK-003",
@@ -125166,7 +125204,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "G-22",
@@ -126404,7 +126443,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "NH-101",
@@ -133878,7 +133918,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "LAV-21",
@@ -134997,7 +135038,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "LAV-31",
@@ -136116,7 +136158,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "LAV-41",
@@ -137235,7 +137278,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "LAV-51",
@@ -138354,7 +138398,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "AFJ-60",
@@ -139345,7 +139390,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "AFJ-70",
@@ -140336,7 +140382,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "AFJ-80",
@@ -141327,7 +141374,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "AFJ-90",
@@ -142318,7 +142366,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "AFJ-100",
@@ -143309,7 +143358,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "SD-50",
@@ -144481,7 +144531,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "SD-60",
@@ -145653,7 +145704,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "SD-70",
@@ -146825,7 +146877,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "SD-80",
@@ -147997,7 +148050,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "SD-90",
@@ -149169,7 +149223,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "NHA-17",
@@ -156036,7 +156091,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "M-27",
@@ -156924,7 +156980,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "R95",
@@ -157806,7 +157863,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "V96",
@@ -158697,7 +158755,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "PLM40",
@@ -159585,7 +159644,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "X-90",
@@ -160467,7 +160527,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "RBS-80",
@@ -161342,7 +161403,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "RSB-80",
@@ -162213,7 +162275,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "VSB-90",
@@ -163089,7 +163152,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "VSB-95",
@@ -163954,7 +164018,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Скайнет_Штурм_Cannon",
@@ -164826,7 +164891,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "M-95",
@@ -165739,7 +165805,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "TX_Plasma_Cannon",
@@ -166795,7 +166862,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "TX_Flamethrower",
@@ -167851,7 +167919,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "TX_Grenade_Launcher",
@@ -168743,7 +168812,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "TX_Circular_Saw",
@@ -169636,7 +169706,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "TX_Nanotech_Injectors",
@@ -170531,7 +170602,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "TX_Retractable_Claw",
@@ -171425,7 +171497,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "HK_Plasma_Cannon_100kW",
@@ -172454,7 +172527,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "NHA_Plasma_Cannon_50kW",
@@ -173433,7 +173507,8 @@
             },
             "source": "category template (phase 8)",
             "_template_generated": true
-          }
+          },
+          "physics_verification_needs_real_check": true
         },
         {
           "id": "Harvester_Plasma_Cannon",
@@ -174360,7 +174435,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "FLK_Cannon",
@@ -175229,7 +175305,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "LSA_Machine_Gun",
@@ -176098,7 +176175,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Mimetic_Polyalloy_Оружиеs",
@@ -177159,7 +177237,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Spider_Bomb",
@@ -178105,7 +178184,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Spider_Мина",
@@ -179051,7 +179131,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Seeker",
@@ -179996,7 +180077,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "ARTIE",
@@ -180941,7 +181023,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "IAD-ChemTech",
@@ -181805,7 +181888,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Toxin_Coated_Spike",
@@ -182669,7 +182753,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Nurse_Hobson",
@@ -183533,7 +183618,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Скайнет_Turret",
@@ -184482,7 +184568,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Arm_Mounted_Gatling_Gun",
@@ -185389,7 +185476,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "FN_F2000",
@@ -186253,7 +186341,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Миниган_Скайнет",
@@ -187118,7 +187207,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "FL-4H_v4",
@@ -188166,7 +188256,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "M134_Миниган_Скайнет",
@@ -189070,7 +189161,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Gatling_600rpm_T70",
@@ -189958,7 +190050,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "Rev9_Polyalloy_Оружиеs",
@@ -191025,7 +191118,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "EMP_emitter_NHA10",
@@ -191948,7 +192042,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "APKWS_Rockets",
@@ -192844,7 +192939,8 @@
             },
             "source": "модель-specific generation (Phase 12)",
             "_unique_per_модель": true
-          }
+          },
+          "specs_needs_web_verification": true
         },
         {
           "id": "GRACE-L",
@@ -208184,6 +208280,11 @@
       "date": "2026-10-20",
       "records_fixed": 162,
       "rationale": "field keys должны оставаться English (для schema compliance); только values переведены"
+    },
+    "phase_v1_8_0_template_marking": {
+      "date": "2026-10-20",
+      "models_marked": 95,
+      "suggestions": "S9 + S10"
     }
   }
 }
