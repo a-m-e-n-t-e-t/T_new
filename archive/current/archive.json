@@ -214094,7 +214094,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 1.0
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.375,
+                  "dims_mm": "Ø70.0×350.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.4,
+                  "dims_mm": "Ø60.0×400.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.3,
+                  "dims_mm": "Ø50.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×250.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.125,
+                  "dims_mm": "Ø40.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø25.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.1,
+                  "dims_mm": "Ø40.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø30.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.015,
+                  "dims_mm": "Ø10.0×50.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -214761,7 +214904,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 0.54
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.059,
+                  "dims_mm": "Ø37.8×188.8",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.063,
+                  "dims_mm": "Ø32.4×215.8",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.047,
+                  "dims_mm": "Ø27.0×107.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.031,
+                  "dims_mm": "Ø27.0×134.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.031,
+                  "dims_mm": "Ø27.0×80.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.02,
+                  "dims_mm": "Ø21.6×107.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.012,
+                  "dims_mm": "Ø13.5×53.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.016,
+                  "dims_mm": "Ø21.6×80.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.012,
+                  "dims_mm": "Ø16.2×53.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.002,
+                  "dims_mm": "Ø5.4×27.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -215457,7 +215743,79 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 6.541,
+                  "dims_mm": "Ø181.5×907.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 6.977,
+                  "dims_mm": "Ø155.6×1037.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 5.233,
+                  "dims_mm": "Ø129.7×518.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 3.488,
+                  "dims_mm": "Ø129.7×648.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 3.488,
+                  "dims_mm": "Ø129.7×389.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 2.18,
+                  "dims_mm": "Ø103.7×518.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 1.308,
+                  "dims_mm": "Ø64.8×259.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 1.744,
+                  "dims_mm": "Ø103.7×389.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 1.308,
+                  "dims_mm": "Ø77.8×259.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.262,
+                  "dims_mm": "Ø25.9×129.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -215796,7 +216154,29 @@
               "verification_type": "modern_analogue_industrial",
               "calculation": "actuator type for наземный_HK category (industrial hydraulic heavy)",
               "actuator_type": "hydraulic heavy",
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp074",
+                  "name": "track_drive_motor_heavy",
+                  "position": "varies",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp075",
+                  "name": "turret_rotation_ring",
+                  "position": "varies",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp076",
+                  "name": "arm_cylinder_heavy",
+                  "position": "varies",
+                  "count": 2,
+                  "scale_factor": 1.0
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -216155,7 +216535,79 @@
               "verified": true,
               "verification_type": "modern_analogue_anatomical_hybrid",
               "calculation": "anatomical scaling: T-800 baseline (34 muscles, 5kg) × scale=1.047 → 34 muscles, 5.24kg total",
-              "components": []
+              "components": [],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.393,
+                  "dims_mm": "Ø71.1×355.4",
+                  "material": "McKibben PAM (braided Kevlar sleeve) + polyalloy assist"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.419,
+                  "dims_mm": "Ø60.9×406.2",
+                  "material": "McKibben PAM (braided Kevlar sleeve) + polyalloy assist"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.314,
+                  "dims_mm": "Ø50.8×203.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve) + polyalloy assist"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.209,
+                  "dims_mm": "Ø50.8×253.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve) + polyalloy assist"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.209,
+                  "dims_mm": "Ø50.8×152.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve) + polyalloy assist"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.131,
+                  "dims_mm": "Ø40.6×203.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve) + polyalloy assist"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.079,
+                  "dims_mm": "Ø25.4×101.5",
+                  "material": "McKibben PAM (braided Kevlar sleeve) + polyalloy assist"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.105,
+                  "dims_mm": "Ø40.6×152.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve) + polyalloy assist"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.079,
+                  "dims_mm": "Ø30.5×101.5",
+                  "material": "McKibben PAM (braided Kevlar sleeve) + polyalloy assist"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.016,
+                  "dims_mm": "Ø10.2×50.8",
+                  "material": "McKibben PAM (braided Kevlar sleeve) + polyalloy assist"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -216901,7 +217353,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 0.79
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.185,
+                  "dims_mm": "Ø55.3×276.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.198,
+                  "dims_mm": "Ø47.4×316.2",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.148,
+                  "dims_mm": "Ø39.5×158.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.099,
+                  "dims_mm": "Ø39.5×197.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.099,
+                  "dims_mm": "Ø39.5×118.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.062,
+                  "dims_mm": "Ø31.6×158.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.037,
+                  "dims_mm": "Ø19.8×79.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.049,
+                  "dims_mm": "Ø31.6×118.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.037,
+                  "dims_mm": "Ø23.7×79.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.007,
+                  "dims_mm": "Ø7.9×39.5",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -217447,7 +218042,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 0.934
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 0.934
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 0.934
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 0.934
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 0.934
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 0.934
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 0.934
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 0.934
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 0.934
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 0.934
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.305,
+                  "dims_mm": "Ø65.4×326.8",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.326,
+                  "dims_mm": "Ø56.0×373.5",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.244,
+                  "dims_mm": "Ø46.7×186.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.163,
+                  "dims_mm": "Ø46.7×233.4",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.163,
+                  "dims_mm": "Ø46.7×140.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.102,
+                  "dims_mm": "Ø37.3×186.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.061,
+                  "dims_mm": "Ø23.3×93.4",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.081,
+                  "dims_mm": "Ø37.3×140.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.061,
+                  "dims_mm": "Ø28.0×93.4",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.012,
+                  "dims_mm": "Ø9.3×46.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -217973,7 +218711,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 0.79
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 0.79
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.185,
+                  "dims_mm": "Ø55.3×276.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.198,
+                  "dims_mm": "Ø47.4×316.2",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.148,
+                  "dims_mm": "Ø39.5×158.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.099,
+                  "dims_mm": "Ø39.5×197.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.099,
+                  "dims_mm": "Ø39.5×118.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.062,
+                  "dims_mm": "Ø31.6×158.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.037,
+                  "dims_mm": "Ø19.8×79.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.049,
+                  "dims_mm": "Ø31.6×118.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.037,
+                  "dims_mm": "Ø23.7×79.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.007,
+                  "dims_mm": "Ø7.9×39.5",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -219288,7 +220169,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 1.0
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.375,
+                  "dims_mm": "Ø70.0×350.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.4,
+                  "dims_mm": "Ø60.0×400.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.3,
+                  "dims_mm": "Ø50.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×250.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.125,
+                  "dims_mm": "Ø40.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø25.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.1,
+                  "dims_mm": "Ø40.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø30.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.015,
+                  "dims_mm": "Ø10.0×50.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -219939,7 +220963,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 1.0
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.375,
+                  "dims_mm": "Ø70.0×350.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.4,
+                  "dims_mm": "Ø60.0×400.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.3,
+                  "dims_mm": "Ø50.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×250.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.125,
+                  "dims_mm": "Ø40.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø25.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.1,
+                  "dims_mm": "Ø40.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø30.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.015,
+                  "dims_mm": "Ø10.0×50.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -220590,7 +221757,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 1.0
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.375,
+                  "dims_mm": "Ø70.0×350.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.4,
+                  "dims_mm": "Ø60.0×400.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.3,
+                  "dims_mm": "Ø50.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×250.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.125,
+                  "dims_mm": "Ø40.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø25.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.1,
+                  "dims_mm": "Ø40.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø30.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.015,
+                  "dims_mm": "Ø10.0×50.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -221241,7 +222551,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 1.0
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.375,
+                  "dims_mm": "Ø70.0×350.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.4,
+                  "dims_mm": "Ø60.0×400.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.3,
+                  "dims_mm": "Ø50.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×250.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.125,
+                  "dims_mm": "Ø40.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø25.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.1,
+                  "dims_mm": "Ø40.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø30.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.015,
+                  "dims_mm": "Ø10.0×50.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -221892,7 +223345,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 1.0
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.375,
+                  "dims_mm": "Ø70.0×350.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.4,
+                  "dims_mm": "Ø60.0×400.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.3,
+                  "dims_mm": "Ø50.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×250.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.125,
+                  "dims_mm": "Ø40.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø25.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.1,
+                  "dims_mm": "Ø40.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø30.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.015,
+                  "dims_mm": "Ø10.0×50.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -222543,7 +224139,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 1.03
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 1.03
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 1.03
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 1.03
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 1.03
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 1.03
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 1.03
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 1.03
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 1.03
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 1.03
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.411,
+                  "dims_mm": "Ø72.1×360.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.438,
+                  "dims_mm": "Ø61.8×412.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.328,
+                  "dims_mm": "Ø51.5×206.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.219,
+                  "dims_mm": "Ø51.5×257.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.219,
+                  "dims_mm": "Ø51.5×154.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.137,
+                  "dims_mm": "Ø41.2×206.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.082,
+                  "dims_mm": "Ø25.8×103.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.11,
+                  "dims_mm": "Ø41.2×154.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.082,
+                  "dims_mm": "Ø30.9×103.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.016,
+                  "dims_mm": "Ø10.3×51.5",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -223194,7 +224933,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 1.047
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 1.047
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 1.047
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 1.047
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 1.047
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 1.047
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 1.047
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 1.047
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 1.047
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 1.047
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.431,
+                  "dims_mm": "Ø73.3×366.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.46,
+                  "dims_mm": "Ø62.9×419.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.345,
+                  "dims_mm": "Ø52.4×209.5",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.23,
+                  "dims_mm": "Ø52.4×261.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.23,
+                  "dims_mm": "Ø52.4×157.2",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.144,
+                  "dims_mm": "Ø41.9×209.5",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.086,
+                  "dims_mm": "Ø26.2×104.8",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.115,
+                  "dims_mm": "Ø41.9×157.2",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.086,
+                  "dims_mm": "Ø31.4×104.8",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.017,
+                  "dims_mm": "Ø10.5×52.4",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -223845,7 +225727,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 1.0
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.375,
+                  "dims_mm": "Ø70.0×350.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.4,
+                  "dims_mm": "Ø60.0×400.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.3,
+                  "dims_mm": "Ø50.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×250.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.125,
+                  "dims_mm": "Ø40.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø25.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.1,
+                  "dims_mm": "Ø40.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø30.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.015,
+                  "dims_mm": "Ø10.0×50.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -224496,7 +226521,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 1.0
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.375,
+                  "dims_mm": "Ø70.0×350.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.4,
+                  "dims_mm": "Ø60.0×400.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.3,
+                  "dims_mm": "Ø50.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×250.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.125,
+                  "dims_mm": "Ø40.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø25.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.1,
+                  "dims_mm": "Ø40.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø30.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.015,
+                  "dims_mm": "Ø10.0×50.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -225147,7 +227315,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 1.0
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.375,
+                  "dims_mm": "Ø70.0×350.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.4,
+                  "dims_mm": "Ø60.0×400.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.3,
+                  "dims_mm": "Ø50.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×250.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.2,
+                  "dims_mm": "Ø50.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.125,
+                  "dims_mm": "Ø40.0×200.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø25.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.1,
+                  "dims_mm": "Ø40.0×150.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.075,
+                  "dims_mm": "Ø30.0×100.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.015,
+                  "dims_mm": "Ø10.0×50.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -225804,7 +228115,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 0.617
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 0.617
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 0.617
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 0.617
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 0.617
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 0.617
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 0.617
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 0.617
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 0.617
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 0.617
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.088,
+                  "dims_mm": "Ø43.2×216.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.094,
+                  "dims_mm": "Ø37.0×246.8",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.07,
+                  "dims_mm": "Ø30.9×123.4",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.047,
+                  "dims_mm": "Ø30.9×154.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.047,
+                  "dims_mm": "Ø30.9×92.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.029,
+                  "dims_mm": "Ø24.7×123.4",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.018,
+                  "dims_mm": "Ø15.4×61.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.024,
+                  "dims_mm": "Ø24.7×92.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.018,
+                  "dims_mm": "Ø18.5×61.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.004,
+                  "dims_mm": "Ø6.2×30.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -227574,7 +230028,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 0.54
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 0.54
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.059,
+                  "dims_mm": "Ø37.8×188.8",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.063,
+                  "dims_mm": "Ø32.4×215.8",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.047,
+                  "dims_mm": "Ø27.0×107.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.031,
+                  "dims_mm": "Ø27.0×134.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.031,
+                  "dims_mm": "Ø27.0×80.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.02,
+                  "dims_mm": "Ø21.6×107.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.012,
+                  "dims_mm": "Ø13.5×53.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.016,
+                  "dims_mm": "Ø21.6×80.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.012,
+                  "dims_mm": "Ø16.2×53.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.002,
+                  "dims_mm": "Ø5.4×27.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -228101,7 +230698,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 1.799
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 1.799
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 1.799
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 1.799
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 1.799
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 1.799
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 1.799
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 1.799
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 1.799
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 1.799
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 2.18,
+                  "dims_mm": "Ø125.9×629.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 2.326,
+                  "dims_mm": "Ø107.9×719.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 1.744,
+                  "dims_mm": "Ø89.9×359.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 1.163,
+                  "dims_mm": "Ø89.9×449.5",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 1.163,
+                  "dims_mm": "Ø89.9×269.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.727,
+                  "dims_mm": "Ø71.9×359.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.436,
+                  "dims_mm": "Ø45.0×179.8",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.581,
+                  "dims_mm": "Ø71.9×269.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.436,
+                  "dims_mm": "Ø53.9×179.8",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.087,
+                  "dims_mm": "Ø18.0×89.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -228565,7 +231305,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 0.627
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 0.627
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 0.627
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 0.627
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 0.627
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 0.627
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 0.627
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 0.627
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 0.627
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 0.627
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.093,
+                  "dims_mm": "Ø43.9×219.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.099,
+                  "dims_mm": "Ø37.6×251.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.074,
+                  "dims_mm": "Ø31.4×125.5",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.049,
+                  "dims_mm": "Ø31.4×156.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.049,
+                  "dims_mm": "Ø31.4×94.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.031,
+                  "dims_mm": "Ø25.1×125.5",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.019,
+                  "dims_mm": "Ø15.7×62.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.025,
+                  "dims_mm": "Ø25.1×94.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.019,
+                  "dims_mm": "Ø18.8×62.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.004,
+                  "dims_mm": "Ø6.3×31.4",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -229561,7 +232444,15 @@
               "verification_type": "modern_analogue_industrial",
               "calculation": "actuator type for наземный_HK category (industrial hydraulic crab)",
               "actuator_type": "hydraulic crab",
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp080",
+                  "name": "claw_cylinder",
+                  "position": "varies",
+                  "count": 4,
+                  "scale_factor": 1.0
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -229994,7 +232885,22 @@
               "verification_type": "modern_analogue_industrial",
               "calculation": "actuator type for воздушный_HK category (industrial electric micro)",
               "actuator_type": "electric micro",
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp085",
+                  "name": "micro_servo_aerostat",
+                  "position": "varies",
+                  "count": 4,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp086",
+                  "name": "micro_brushless_aerostat",
+                  "position": "varies",
+                  "count": 4,
+                  "scale_factor": 1.0
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -230273,7 +233179,15 @@
               "verification_type": "modern_analogue_industrial",
               "calculation": "actuator type for воздушный_HK category (industrial electric)",
               "actuator_type": "electric",
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp087",
+                  "name": "ducted_fan_motor",
+                  "position": "varies",
+                  "count": 4,
+                  "scale_factor": 1.0
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -230552,7 +233466,29 @@
               "verification_type": "modern_analogue_industrial",
               "calculation": "actuator type for наземный_HK category (industrial electric hub)",
               "actuator_type": "electric hub",
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp073",
+                  "name": "servo_control_surface",
+                  "position": "varies",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp081",
+                  "name": "wheel_hub_motor",
+                  "position": "varies",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp083",
+                  "name": "jaw_actuator",
+                  "position": "varies",
+                  "count": 2,
+                  "scale_factor": 1.0
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -230831,7 +233767,29 @@
               "verification_type": "modern_analogue_industrial",
               "calculation": "actuator type for наземный_HK category (industrial hydraulic massive)",
               "actuator_type": "hydraulic massive",
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp076",
+                  "name": "arm_cylinder_heavy",
+                  "position": "varies",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp077",
+                  "name": "leg_cylinder_massive",
+                  "position": "varies",
+                  "count": 2,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp078",
+                  "name": "plasma_cannon_actuator",
+                  "position": "varies",
+                  "count": 2,
+                  "scale_factor": 1.0
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -231110,7 +234068,15 @@
               "verification_type": "modern_analogue_industrial",
               "calculation": "actuator type for наземный_HK category (industrial hydraulic quadruped)",
               "actuator_type": "hydraulic quadruped",
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp079",
+                  "name": "leg_cylinder_quadruped",
+                  "position": "varies",
+                  "count": 4,
+                  "scale_factor": 1.0
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -231388,7 +234354,29 @@
               "verified": true,
               "verification_type": "modern_analogue_industrial",
               "actuator_type": "hydraulic serpentine",
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp073",
+                  "name": "servo_control_surface",
+                  "position": "varies",
+                  "count": 8,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp082",
+                  "name": "joint_cylinder_serpentine",
+                  "position": "varies",
+                  "count": 8,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp083",
+                  "name": "jaw_actuator",
+                  "position": "varies",
+                  "count": 8,
+                  "scale_factor": 1.0
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -231666,7 +234654,15 @@
               "verified": true,
               "verification_type": "modern_analogue_industrial",
               "actuator_type": "hydraulic serpentine large",
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp084",
+                  "name": "propulsion_pump_large",
+                  "position": "varies",
+                  "count": 12,
+                  "scale_factor": 1.0
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -233383,7 +236379,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 4.881
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 4.881
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 4.881
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 4.881
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 4.881
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 4.881
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 4.881
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 4.881
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 4.881
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 4.881
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 43.605,
+                  "dims_mm": "Ø341.7×1708.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 46.512,
+                  "dims_mm": "Ø292.9×1952.4",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 34.884,
+                  "dims_mm": "Ø244.0×976.2",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 23.256,
+                  "dims_mm": "Ø244.0×1220.2",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 23.256,
+                  "dims_mm": "Ø244.0×732.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 14.535,
+                  "dims_mm": "Ø195.2×976.2",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 8.721,
+                  "dims_mm": "Ø122.0×488.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 11.628,
+                  "dims_mm": "Ø195.2×732.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 8.721,
+                  "dims_mm": "Ø146.4×488.1",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 1.744,
+                  "dims_mm": "Ø48.8×244.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -243912,7 +247051,22 @@
               "verified": true,
               "verification_type": "modern_analogue_industrial",
               "actuator_type": "electric",
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp088",
+                  "name": "turret_servo_weapon",
+                  "position": "varies",
+                  "count": 1,
+                  "scale_factor": 1.0
+                },
+                {
+                  "component_id": "comp089",
+                  "name": "trigger_actuator",
+                  "position": "varies",
+                  "count": 1,
+                  "scale_factor": 1.0
+                }
+              ]
             },
             {
               "subsystem": "sensors",
@@ -250131,7 +253285,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 1.051
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.436,
+                  "dims_mm": "Ø73.6×368.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.465,
+                  "dims_mm": "Ø63.1×420.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.349,
+                  "dims_mm": "Ø52.6×210.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.233,
+                  "dims_mm": "Ø52.6×262.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.233,
+                  "dims_mm": "Ø52.6×157.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.145,
+                  "dims_mm": "Ø42.1×210.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.087,
+                  "dims_mm": "Ø26.3×105.2",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.116,
+                  "dims_mm": "Ø42.1×157.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.087,
+                  "dims_mm": "Ø31.5×105.2",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.017,
+                  "dims_mm": "Ø10.5×52.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -250613,7 +253910,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 1.051
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.436,
+                  "dims_mm": "Ø73.6×368.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.465,
+                  "dims_mm": "Ø63.1×420.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.349,
+                  "dims_mm": "Ø52.6×210.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.233,
+                  "dims_mm": "Ø52.6×262.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.233,
+                  "dims_mm": "Ø52.6×157.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.145,
+                  "dims_mm": "Ø42.1×210.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.087,
+                  "dims_mm": "Ø26.3×105.2",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.116,
+                  "dims_mm": "Ø42.1×157.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.087,
+                  "dims_mm": "Ø31.5×105.2",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.017,
+                  "dims_mm": "Ø10.5×52.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -251095,7 +254535,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 1.051
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.436,
+                  "dims_mm": "Ø73.6×368.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.465,
+                  "dims_mm": "Ø63.1×420.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.349,
+                  "dims_mm": "Ø52.6×210.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.233,
+                  "dims_mm": "Ø52.6×262.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.233,
+                  "dims_mm": "Ø52.6×157.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.145,
+                  "dims_mm": "Ø42.1×210.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.087,
+                  "dims_mm": "Ø26.3×105.2",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.116,
+                  "dims_mm": "Ø42.1×157.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.087,
+                  "dims_mm": "Ø31.5×105.2",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.017,
+                  "dims_mm": "Ø10.5×52.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -251577,7 +255160,150 @@
                   "material": "McKibben PAM (braided Kevlar sleeve)"
                 }
               ],
-              "components": []
+              "components": [
+                {
+                  "component_id": "comp061",
+                  "name": "thighs_quadriceps_hamstrings",
+                  "position": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp062",
+                  "name": "back_erector_spinae",
+                  "position": "back (erector spinae)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp063",
+                  "name": "chest_pectoralis_major",
+                  "position": "chest (pectoralis major)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp064",
+                  "name": "calves_gastrocnemius",
+                  "position": "calves (gastrocnemius)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp065",
+                  "name": "shoulders_deltoid",
+                  "position": "shoulders (deltoid)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp066",
+                  "name": "upper_arms_biceps_triceps",
+                  "position": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp067",
+                  "name": "forearms_flexors_extensors",
+                  "position": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp068",
+                  "name": "abdomen_rectus_abdominis",
+                  "position": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp069",
+                  "name": "neck_sternocleidomastoid",
+                  "position": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "scale_factor": 1.051
+                },
+                {
+                  "component_id": "comp070",
+                  "name": "hands_fingers_lumbricals",
+                  "position": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "scale_factor": 1.051
+                }
+              ],
+              "muscle_groups_deprecated": [
+                {
+                  "body_part": "thighs (quadriceps+hamstrings)",
+                  "count": 4,
+                  "mass_kg_each": 0.436,
+                  "dims_mm": "Ø73.6×368.0",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "back (erector spinae)",
+                  "count": 2,
+                  "mass_kg_each": 0.465,
+                  "dims_mm": "Ø63.1×420.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "chest (pectoralis major)",
+                  "count": 2,
+                  "mass_kg_each": 0.349,
+                  "dims_mm": "Ø52.6×210.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "calves (gastrocnemius)",
+                  "count": 2,
+                  "mass_kg_each": 0.233,
+                  "dims_mm": "Ø52.6×262.9",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "shoulders (deltoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.233,
+                  "dims_mm": "Ø52.6×157.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "upper arms (biceps+triceps)",
+                  "count": 4,
+                  "mass_kg_each": 0.145,
+                  "dims_mm": "Ø42.1×210.3",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "forearms (flexors+extensors)",
+                  "count": 4,
+                  "mass_kg_each": 0.087,
+                  "dims_mm": "Ø26.3×105.2",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "abdomen (rectus abdominis)",
+                  "count": 2,
+                  "mass_kg_each": 0.116,
+                  "dims_mm": "Ø42.1×157.7",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "neck (sternocleidomastoid)",
+                  "count": 2,
+                  "mass_kg_each": 0.087,
+                  "dims_mm": "Ø31.5×105.2",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                },
+                {
+                  "body_part": "hands/fingers (lumbricals)",
+                  "count": 10,
+                  "mass_kg_each": 0.017,
+                  "dims_mm": "Ø10.5×52.6",
+                  "material": "McKibben PAM (braided Kevlar sleeve)"
+                }
+              ]
             },
             {
               "subsystem": "cpu",
@@ -252695,10 +256421,445 @@
           "first_seen_in": "T-800",
           "verified": true,
           "verification_type": "category_specific"
+        },
+        {
+          "id": "comp061",
+          "name": "thighs_quadriceps_hamstrings",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø70×350mm",
+          "default_mass_kg_each": 0.375,
+          "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "anatomical",
+          "instance_count": 24,
+          "first_seen_in": "T-800",
+          "verified": true,
+          "verification_type": "modern_analogue_anatomical"
+        },
+        {
+          "id": "comp062",
+          "name": "back_erector_spinae",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø60×400mm",
+          "default_mass_kg_each": 0.4,
+          "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "anatomical",
+          "instance_count": 24,
+          "first_seen_in": "T-800",
+          "verified": true,
+          "verification_type": "modern_analogue_anatomical"
+        },
+        {
+          "id": "comp063",
+          "name": "chest_pectoralis_major",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø50×200mm",
+          "default_mass_kg_each": 0.3,
+          "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "anatomical",
+          "instance_count": 24,
+          "first_seen_in": "T-800",
+          "verified": true,
+          "verification_type": "modern_analogue_anatomical"
+        },
+        {
+          "id": "comp064",
+          "name": "calves_gastrocnemius",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø50×250mm",
+          "default_mass_kg_each": 0.2,
+          "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "anatomical",
+          "instance_count": 24,
+          "first_seen_in": "T-800",
+          "verified": true,
+          "verification_type": "modern_analogue_anatomical"
+        },
+        {
+          "id": "comp065",
+          "name": "shoulders_deltoid",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø50×150mm",
+          "default_mass_kg_each": 0.2,
+          "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "anatomical",
+          "instance_count": 24,
+          "first_seen_in": "T-800",
+          "verified": true,
+          "verification_type": "modern_analogue_anatomical"
+        },
+        {
+          "id": "comp066",
+          "name": "upper_arms_biceps_triceps",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø40×200mm",
+          "default_mass_kg_each": 0.125,
+          "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "anatomical",
+          "instance_count": 24,
+          "first_seen_in": "T-800",
+          "verified": true,
+          "verification_type": "modern_analogue_anatomical"
+        },
+        {
+          "id": "comp067",
+          "name": "forearms_flexors_extensors",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø25×100mm",
+          "default_mass_kg_each": 0.075,
+          "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "anatomical",
+          "instance_count": 24,
+          "first_seen_in": "T-800",
+          "verified": true,
+          "verification_type": "modern_analogue_anatomical"
+        },
+        {
+          "id": "comp068",
+          "name": "abdomen_rectus_abdominis",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø40×150mm",
+          "default_mass_kg_each": 0.1,
+          "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "anatomical",
+          "instance_count": 24,
+          "first_seen_in": "T-800",
+          "verified": true,
+          "verification_type": "modern_analogue_anatomical"
+        },
+        {
+          "id": "comp069",
+          "name": "neck_sternocleidomastoid",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø30×100mm",
+          "default_mass_kg_each": 0.075,
+          "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "anatomical",
+          "instance_count": 24,
+          "first_seen_in": "T-800",
+          "verified": true,
+          "verification_type": "modern_analogue_anatomical"
+        },
+        {
+          "id": "comp070",
+          "name": "hands_fingers_lumbricals",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø10×50mm",
+          "default_mass_kg_each": 0.015,
+          "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "anatomical",
+          "instance_count": 24,
+          "first_seen_in": "T-800",
+          "verified": true,
+          "verification_type": "modern_analogue_anatomical"
+        },
+        {
+          "id": "comp071",
+          "name": "hydraulic_cylinder_aerial",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø60×300mm",
+          "default_mass_kg_each": 100,
+          "default_material_str": "Hydraulic cylinder ISO 6020-2 + Maxon EC-4less 200 brushless",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 0,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp072",
+          "name": "brushless_motor_lift_fan",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø200×400mm",
+          "default_mass_kg_each": 50,
+          "default_material_str": "Maxon EC-4less 200 brushless motor",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 0,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp073",
+          "name": "servo_control_surface",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø30×80mm",
+          "default_mass_kg_each": 1,
+          "default_material_str": "Industrial servo actuator",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 2,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp074",
+          "name": "track_drive_motor_heavy",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø300×600mm",
+          "default_mass_kg_each": 1500,
+          "default_material_str": "Parker heavy hydraulic track drive motor",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 1,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp075",
+          "name": "turret_rotation_ring",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø1500×200mm",
+          "default_mass_kg_each": 500,
+          "default_material_str": "Slewing ring bearing (heavy turret rotation)",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 1,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp076",
+          "name": "arm_cylinder_heavy",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø100×800mm",
+          "default_mass_kg_each": 100,
+          "default_material_str": "Parker hydraulic arm cylinder",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 2,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp077",
+          "name": "leg_cylinder_massive",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø200×1500mm",
+          "default_mass_kg_each": 500,
+          "default_material_str": "Massive hydraulic leg cylinder (Harvester-class)",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 1,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp078",
+          "name": "plasma_cannon_actuator",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø50×200mm",
+          "default_mass_kg_each": 20,
+          "default_material_str": "Plasma cannon actuator (heavy)",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 1,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp079",
+          "name": "leg_cylinder_quadruped",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø150×800mm",
+          "default_mass_kg_each": 100,
+          "default_material_str": "Boston Dynamics Spot-class quadrupedal hydraulic leg cylinder",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 1,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp080",
+          "name": "claw_cylinder",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø50×150mm",
+          "default_mass_kg_each": 10,
+          "default_material_str": "Hydraulic claw cylinder (T-7T crab)",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 1,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp081",
+          "name": "wheel_hub_motor",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø150×200mm",
+          "default_mass_kg_each": 10,
+          "default_material_str": "Energica Ego+ 107 kW in-wheel hub motor",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 1,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp082",
+          "name": "joint_cylinder_serpentine",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø40×150mm",
+          "default_mass_kg_each": 2,
+          "default_material_str": "Serpentine joint cylinder IP68 (Hydrobot-class)",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 1,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp083",
+          "name": "jaw_actuator",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø30×80mm",
+          "default_mass_kg_each": 1,
+          "default_material_str": "Hydraulic jaw actuator (Hydrobot-class)",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 2,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp084",
+          "name": "propulsion_pump_large",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø100×300mm",
+          "default_mass_kg_each": 10,
+          "default_material_str": "Large propulsion pump IP68 (Serpent-class)",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 1,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp085",
+          "name": "micro_servo_aerostat",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø5×20mm",
+          "default_mass_kg_each": 0.05,
+          "default_material_str": "Sub-micro servo (Aerostat-class)",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 1,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp086",
+          "name": "micro_brushless_aerostat",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø15×30mm",
+          "default_mass_kg_each": 0.05,
+          "default_material_str": "Maxon EC-4less 15 micro brushless motor",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 1,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp087",
+          "name": "ducted_fan_motor",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø80×100mm",
+          "default_mass_kg_each": 5,
+          "default_material_str": "Maxon EC-4less 80 brushless motor (ducted fan)",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 1,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp088",
+          "name": "turret_servo_weapon",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø60×150mm",
+          "default_mass_kg_each": 5,
+          "default_material_str": "Turret rotation servo (M-25 plasma cannon)",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 1,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
+        },
+        {
+          "id": "comp089",
+          "name": "trigger_actuator",
+          "subsystem_type": "actuators",
+          "default_dims_mm": "Ø20×50mm",
+          "default_mass_kg_each": 0.5,
+          "default_material_str": "Trigger actuator (electric)",
+          "material_id": null,
+          "technology_id": null,
+          "scaling": "fixed",
+          "instance_count": 1,
+          "first_seen_in": "various non-humanoid",
+          "verified": true,
+          "verification_type": "modern_analogue_industrial"
         }
       ],
       "description": "Catalog of unique component types across all models. Each component has FK to reg_materials (material_id) and reg_technologies (technology_id).",
-      "record_count": 60
+      "record_count": 89
     }
   },
   "_meta": {
@@ -253537,6 +257698,15 @@
       "savings_vs_inline": "~98% (catalog vs inline instances)",
       "structure": "reg_sub_layout[].subsystem_layout[].components[]: each entry has component_id (FK→reg_components) + count + position + scale_factor",
       "subsystems_cleanup": "Removed materials_ref[] and technologies_ref[] from subsystems registry (now per-component via reg_components)"
+    },
+    "locomotor_normalization_fix": {
+      "date": "2026-10-20T17:45:57.154150+00:00",
+      "issue_found": "Variant C script processed components[] field, but actuators used muscle_groups[] field — actuators array was NOT normalized into reg_components catalog",
+      "fix_applied": "Added 10 McKibben muscle types + 19 non-humanoid actuator types to reg_components catalog; refactored actuators muscle_groups[] → components[] (FK references)",
+      "new_catalog_entries": 29,
+      "humanoid_actuators_refactored": 24,
+      "non_humanoid_actuators_refactored": 16,
+      "backwards_compat": "muscle_groups[] preserved as muscle_groups_deprecated for safety"
     }
   },
   "root_block": {
