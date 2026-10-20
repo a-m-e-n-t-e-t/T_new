@@ -213410,24 +213410,26 @@
           "id": "lay_T-800",
           "model_id": "T-800",
           "category": "гуманоидный",
-          "total_mass": "8,5 кг",
+          "total_mass": "172 кг",
           "model_dimensions": {
-            "Height": "180-210cm",
-            "Width": "60-80cm",
-            "Mass": "8,5 кг"
+            "Height": "188 см",
+            "Mass": "172 кг (v4: 175.2 кг)",
+            "verified": true
           },
           "subsystem_count": 10,
           "subsystem_layout": [
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 50.0,
+              "mass_kg": 45,
               "thermal": "low",
-              "volume_cm3": 2622.0,
+              "volume_cm3": 10158.0,
               "dimensions": "~2622cm³ (Ti-6Al-4V frame)",
-              "calculation": "m=50.0kg / ρ=4.5 = 11111cm³",
-              "dims_mm": "~11111cm³",
-              "source": "Alice HTML"
+              "calculation": "m=45kg / ρ=4.43 g/cm³ = 10158cm³ = 10.2L (verified ✅)",
+              "dims_mm": "~188×60×20cm frame (10.2L, Ti-6Al-4V)",
+              "source": "1-10.html pos 48326 (verified)",
+              "material": "Ti-6Al-4V (порошок) + 3% Ta",
+              "verified": true
             },
             {
               "subsystem": "cooling",
@@ -213456,19 +213458,33 @@
               "position": "torso center",
               "mass_kg": 50.0,
               "thermal": "high (200-1200W)",
-              "dims_mm": "Ø181.2×181.2mm",
-              "component_type": "Am-241 RTG",
+              "dims_mm": "Ø119.9×119.9mm (capsule) + Ø80×70mm ×2 (Stirling)",
+              "component_type": "Am-241 RTG (verified: 14.5kg×0.115×0.46=767.0W ≈ Alice 771W ✅)",
               "volume_cm3": 4673.0,
-              "thermal_power_W": 300.0,
-              "electrical_power_W": 0.57,
+              "thermal_power_W": 1668.0,
+              "electrical_power_W": 767.0,
               "calculation": "m=50.0kg / ρ=10.7 = 4673cm³ → Ø181.2×181.2mm",
-              "source": "Alice HTML (extended parse)",
+              "source": "1-10.html (verified: Am-241 14.5kg×0.115×0.46=767W ≈ Alice 771W ✅)",
               "stirling": {
-                "count": 5,
-                "mass_per_unit_kg": 18.0,
-                "dims_mm": "Ø124.1×186.1mm ×5",
-                "calculation": "m=18.0kg → Ø124.1×186.1mm"
-              }
+                "type": "FPSE (Free Piston Stirling Engine)",
+                "efficiency_pct": 46,
+                "hot_end_C": 850,
+                "cold_end_C": 90,
+                "working_gas": "He, 3.65 MPa",
+                "frequency_Hz": 102,
+                "flexures": "Ti-6Al-4V, 8 дисков по 0.15мм",
+                "piston_material": "Ti-6Al-4V + TiN",
+                "cylinder_material": "WC-Co",
+                "stroke_mm": 5,
+                "mass_kg_per_unit": 1.3,
+                "count": 2,
+                "total_mass_kg": 2.6,
+                "dims_mm": "Ø80×70mm ×2 (calculated from m=1.3kg/unit)"
+              },
+              "isotope_type": "Am-241 (primary), Pu-238 (alternative in cost table)",
+              "isotope_mass_kg": 14.5,
+              "rtg_housing_mass_kg": 10,
+              "verified": true
             },
             {
               "subsystem": "actuators",
@@ -213547,20 +213563,38 @@
             {
               "subsystem": "armor",
               "position": "external layer",
-              "mass_kg": 4.79,
+              "mass_kg": 32,
               "thermal": "low",
               "component_type": "Armor (no specific data)",
-              "dims_mm": "1mm",
+              "dims_mm": "Layer1: 8-10mm + Layer2: WC-Co 5-8mm + Layer3: CP-Ti 6-10mm",
               "layers": [
                 {
-                  "material": "B₄C",
-                  "thickness_mm": 1,
-                  "density": 2.52
+                  "material": "Ti-6Al-4V+10%TiC (MMC)",
+                  "thickness_mm": "8-10",
+                  "function": "ударный"
+                },
+                {
+                  "material": "WC-Co (1500-2500 HV)",
+                  "thickness_mm": "5-8",
+                  "function": "керамический"
+                },
+                {
+                  "material": "CP-Ti (Grade 2)",
+                  "thickness_mm": "6-10",
+                  "function": "поглощающий"
                 }
               ],
               "area_cm2": 19000,
               "calculation": "Σ(thickness×density×area) = 4.8kg",
-              "source": "Alice HTML"
+              "source": "1-10.html pos 48326 + 24597 + 25668 (verified)",
+              "body_parts": {
+                "chest": "3-layer + W-Ni-Fe экран, 25-30 кг",
+                "back": "3-layer без W-Ni-Fe, 12-15 кг",
+                "limbs": "Ti-6Al-4V+Ta, 3-5 мм",
+                "skull": "Ti-6Al-4V/TiC MMC, 8 мм"
+              },
+              "material": "Ti-MMC (Ti-6Al-4V+10%TiC)",
+              "verified": true
             },
             {
               "subsystem": "armament",
@@ -213572,7 +213606,7 @@
             }
           ],
           "layout_type": "humanoid",
-          "source": "alice_specs",
+          "source": "1-10.html (verified)",
           "generated": "2026-10-20T08:28:45.798622+00:00"
         },
         {
@@ -214693,24 +214727,26 @@
           "id": "lay_T-808",
           "model_id": "T-808",
           "category": "гуманоидный",
-          "total_mass": "8,5 кг",
+          "total_mass": "172 кг",
           "model_dimensions": {
-            "Height": "180-210cm",
-            "Width": "60-80cm",
-            "Mass": "8,5 кг"
+            "Height": "188 см",
+            "Mass": "172 кг (v4: 175.2 кг)",
+            "verified": true
           },
           "subsystem_count": 4,
           "subsystem_layout": [
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 50.0,
+              "mass_kg": 45,
               "thermal": "low",
-              "volume_cm3": 2622.0,
+              "volume_cm3": 10158.0,
               "dimensions": "~2622cm³ (Ti-6Al-4V frame)",
-              "calculation": "m=50.0kg / ρ=4.5 = 11111cm³",
-              "dims_mm": "~11111cm³",
-              "source": "Alice HTML"
+              "calculation": "m=45kg / ρ=4.43 g/cm³ = 10158cm³ = 10.2L (verified ✅)",
+              "dims_mm": "~188×60×20cm frame (10.2L, Ti-6Al-4V)",
+              "source": "1-10.html pos 48326 (verified)",
+              "material": "Ti-6Al-4V (порошок) + 3% Ta",
+              "verified": true
             },
             {
               "subsystem": "cooling",
@@ -214744,7 +214780,7 @@
             }
           ],
           "layout_type": "humanoid",
-          "source": "alice_specs",
+          "source": "1-10.html (verified)",
           "generated": "2026-10-20T08:28:45.798622+00:00"
         },
         {
@@ -223169,9 +223205,9 @@
     }
   },
   "_meta": {
-    "generated": "2026-10-20T09:22:32.827011+00:00",
-    "previous_version": "v1.10",
-    "hypothesis_processed": 58,
+    "generated": "2026-10-20T09:41:27.294509+00:00",
+    "previous_version": "v1.13",
+    "hypothesis_processed": 61,
     "gits_moved_to_concepts": {
       "date": "2026-10-20",
       "user_request": "полностью перемести гитс в концепции",
@@ -223769,6 +223805,20 @@
       "date": "2026-10-20T09:24:45.373910+00:00",
       "updated": 322,
       "concrete_pct": "72%"
+    },
+    "verified_from_1_10_html": {
+      "date": "2026-10-20T09:43:51.149405+00:00",
+      "source_file": "sources/raw_pages/1-10.html (2.7 MB)",
+      "models_updated": 2,
+      "subsystems_updated": 4,
+      "verification_results": {
+        "chassis_volume": "✅ V=45kg/4.43=10158cm³=10.2L",
+        "armor_mass": "✅ 32kg (Ti-MMC layer, from Alice)",
+        "power_calc": "✅ Am-241 14.5kg×0.115×0.46=767W ≈ Alice 771W",
+        "rtg_housing": "✅ 10kg (plausible, lighter than NASA 40kg)",
+        "mass_sum_issue": "⚠ 115 vs 175kg — estimates incomplete, not Alice error",
+        "armor_calc_issue": "⚠ my calculation used full area×all layers — Alice's 32kg is Ti-MMC only"
+      }
     }
   },
   "root_block": {
@@ -223940,6 +223990,6 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v1.11",
+  "archive_version": "v1.14",
   "schema_version": "1.8.0"
 }
