@@ -280,17 +280,18 @@ PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 
 
 
 
+
 ---
 
 ## 📊 Last Update (auto-generated)
 
 > Автоматически обновляется pipeline v2 при каждой итерации.
 
-**Дата:** 2026-10-20 (2026-10-20T06:51:23.962726+00:00)
-**Последний commit:** `2fe71c96`
-**Последняя итерация:** H41 (ACCEPTED)
-**Версия архива:** v1.73
-**Версия статьи:** v1.73
+**Дата:** 2026-10-20 (2026-10-20T06:55:30.317195+00:00)
+**Последний commit:** `c5ba1760`
+**Последняя итерация:** H43 (ACCEPTED)
+**Версия архива:** v1.76
+**Версия статьи:** v1.76
 
 ### Метрики
 
@@ -302,35 +303,35 @@ PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 
 | Materials | 28 |
 | Subsystems | 12 |
 | Model relations | 80 |
-| Hypotheses accepted | 39 |
-| V-rules | 4/7 PASS |
+| Hypotheses accepted | 41 |
+| V-rules | 17/22 PASS |
 | Coverage | 100.0% |
 | H7 verification | 0.9998 |
 
 ### Последние коммиты
 
 ```
+c5ba176 iteration H43: accepted — тест фикс records
+8ac8821 fix(alignment): add 16 missing V-rules to pipeline_v2.py — total 22 V-rules
+4705e8f fix(alignment): согласовать схему v1.8.0, скрипты, и архив
+c83b914 docs(readme): auto-update for iteration H41
 2fe71c9 iteration H41: accepted — мне кажется что схема скрипт и архив не согласованы между со
-d00a3dd feat(schema-v1.8.0): MAJOR — все 12 предложений по улучшению выполнены
-ec8844b docs(readme): auto-update for iteration H40
-b93cd3c iteration H40: accepted — выполни все 12 предложений по улучшению
-4d0a57e docs(pre-integration): comprehensive analysis before Alice's schema v1.374 integration
 ```
 
 ### Текущий запрос
 
 ```
-мне кажется что схема скрипт и архив не согласованы между собой
+тест фикс records
 ```
 
 ### Файлы, затронутые в итерации
 
-- `dialog/2026-10-20/06-51-18_user_request.md`
-- `dialog/2026-10-20/06-51-18_ai_response.md`
-- `dialog/2026-10-20/06-51-18_summary.json`
-- `hypotheses/accepted/H41_*.md`
-- `archive/v1.73/archive.json` (если есть новая версия)
-- `article/v1.73/article.md` + `article.html` (если есть новая версия)
+- `dialog/2026-10-20/06-55-24_user_request.md`
+- `dialog/2026-10-20/06-55-24_ai_response.md`
+- `dialog/2026-10-20/06-55-24_summary.json`
+- `hypotheses/accepted/H43_*.md`
+- `archive/v1.76/archive.json` (если есть новая версия)
+- `article/v1.76/article.md` + `article.html` (если есть новая версия)
 - `dialog/CHANGELOG.md` (обновлён)
 - `dialog/current/latest_*.*` (обновлены)
 - `execution_trace.json` (V-rules добавлены)
