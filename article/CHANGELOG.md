@@ -1,5 +1,18 @@
 
 
+## 2026-10-20 — v1.65
+
+### Generated
+- article/vv1.65/article.md
+- article/vv1.65/article.html
+- article/current/article.md + article.html (обновлены)
+
+### alg_out исполнен для запроса
+```
+я имел ввиду что некоторые поля архива содержат одни и те же данные
+```
+
+
 ## 2026-10-20 — v1.64
 
 ### Generated
