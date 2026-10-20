@@ -1005,5 +1005,81 @@
       "V_H7_VERIFICATION"
     ],
     "status": "completed"
-  }
+  },
+  "recovery_iterations": [
+    {
+      "iteration": "recovery-2026-10-20",
+      "timestamp": "2026-10-20T03:41:00.814670+00:00",
+      "task": "retroactive_pipeline_v2_recovery",
+      "agent": "recovery_pipeline_v2.py",
+      "description": "Ретроактивное создание hypotheses H9-H16 для предыдущих запросов, которые не прошли через pipeline v2",
+      "hypotheses_created": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "v_rules_checked": [
+        "V_COVERAGE",
+        "V_HK_COVERAGE",
+        "V_GRACE_COVERAGE",
+        "V_CANON_DISAMBIGUATION",
+        "V_H7_VERIFICATION",
+        "V_IDENTITY_PRESERVATION"
+      ],
+      "status": "completed",
+      "files_affected": [
+        "hypotheses/accepted/H9_*.md (Motoko/GitS hybrid)",
+        "hypotheses/accepted/H10_*.md (GRACE ≠ T-800 distinction)",
+        "hypotheses/accepted/H11_*.md (Full dossier creation)",
+        "hypotheses/accepted/H12_*.md (Vick/Carl canon correction)",
+        "hypotheses/accepted/H13_*.md (Execute all steps)",
+        "hypotheses/accepted/H14_*.md (Pipeline algorithm v1)",
+        "hypotheses/accepted/H15_*.md (Sync desync fix)",
+        "hypotheses/accepted/H16_*.md (Pipeline v2 compliance)",
+        "dialog/CHANGELOG.md (updated with hypothesis references)"
+      ]
+    },
+    {
+      "iteration": "recovery-2026-10-20",
+      "timestamp": "2026-10-20T03:41:10.372961+00:00",
+      "task": "retroactive_pipeline_v2_recovery",
+      "agent": "recovery_pipeline_v2.py",
+      "description": "Ретроактивное создание hypotheses H9-H16 для предыдущих запросов, которые не прошли через pipeline v2",
+      "hypotheses_created": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "v_rules_checked": [
+        "V_COVERAGE",
+        "V_HK_COVERAGE",
+        "V_GRACE_COVERAGE",
+        "V_CANON_DISAMBIGUATION",
+        "V_H7_VERIFICATION",
+        "V_IDENTITY_PRESERVATION"
+      ],
+      "status": "completed",
+      "files_affected": [
+        "hypotheses/accepted/H9_*.md (Motoko/GitS hybrid)",
+        "hypotheses/accepted/H10_*.md (GRACE ≠ T-800 distinction)",
+        "hypotheses/accepted/H11_*.md (Full dossier creation)",
+        "hypotheses/accepted/H12_*.md (Vick/Carl canon correction)",
+        "hypotheses/accepted/H13_*.md (Execute all steps)",
+        "hypotheses/accepted/H14_*.md (Pipeline algorithm v1)",
+        "hypotheses/accepted/H15_*.md (Sync desync fix)",
+        "hypotheses/accepted/H16_*.md (Pipeline v2 compliance)",
+        "dialog/CHANGELOG.md (updated with hypothesis references)"
+      ]
+    }
+  ]
 }

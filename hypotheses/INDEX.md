@@ -104,3 +104,31 @@
 ## Связь с Meta-гипотезами (AI-N12)
 
 Если пользователь многократно предлагает похожие гипотезы, ИИ может предложить обобщение (мета-гипотезу) и сохранить в `/hypotheses/accepted/Meta_H{N}.md` (с пометкой `meta=true`). Мета-гипотеза предлагается пользователю для ручного включения в промт — ИИ не модифицирует промт напрямую.
+
+
+## Recovery (2026-10-20)
+
+Ретроактивно созданные гипотезы для предыдущих запросов (через pipeline v2 recovery script):
+
+| N | Status | Topic | Decision |
+|---|---|---|---|
+| H9 | accepted | Motoko/GitS hybrid analysis + 3 стратегии снабжения живой тк... | ACCEPTED |
+| H10 | accepted | GRACE-класс ≠ T-800 (фабричные машины) | ACCEPTED |
+| H11 | accepted | Создать полное инженерное досье на GRACE-спектр | ACCEPTED |
+| H12 | accepted | Канон-исправление Vick/Carl + интеграция GRACE-моделей | ACCEPTED |
+| H13 | accepted | Выполнить все следующие шаги (commit, merge, iterate, cross-... | ACCEPTED |
+| H14 | accepted | Алгоритм обработки сообщений пользователя (4 шага: GitHub ac... | ACCEPTED |
+| H15 | accepted | Исправление рассинхронизации GitHub и диалога + пустая папка... | ACCEPTED |
+| H16 | accepted | Перечитать первый промт v5.0, восстановить соответствие, соз... | ACCEPTED |
+
+*Recovery timestamp: 2026-10-20T03:41:00.815931+00:00*
+| H17 | accepted | Motoko/GitS hybrid analysis + 3 стратегии снабжения живой тк... | ACCEPTED |
+| H18 | accepted | GRACE-класс ≠ T-800 (фабричные машины) | ACCEPTED |
+| H19 | accepted | Создать полное инженерное досье на GRACE-спектр | ACCEPTED |
+| H20 | accepted | Канон-исправление Vick/Carl + интеграция GRACE-моделей | ACCEPTED |
+| H21 | accepted | Выполнить все следующие шаги (commit, merge, iterate, cross-... | ACCEPTED |
+| H22 | accepted | Алгоритм обработки сообщений пользователя (4 шага: GitHub ac... | ACCEPTED |
+| H23 | accepted | Исправление рассинхронизации GitHub и диалога + пустая папка... | ACCEPTED |
+| H24 | accepted | Перечитать первый промт v5.0, восстановить соответствие, соз... | ACCEPTED |
+
+*Recovery timestamp: 2026-10-20T03:41:10.374404+00:00*

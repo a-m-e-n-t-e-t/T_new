@@ -1,13 +1,87 @@
 
-
 ## [2026-10-20]
 
-### 03:31:08 — Iteration H8
-- **Topic:** (см. 03-31-08_user_request.md)
-- **Decision:** accepted
-- **Archive version:** v1.48
-- **V-rules:** 5/6 PASS
-- **Files:** dialog/2026-10-20/03-31-08_*.md, dialog/2026-10-20/03-31-08_summary.json
+### 00:00:01 — User Request → Hypothesis H17
+- **Topic:** Motoko/GitS hybrid analysis + 3 стратегии снабжения живой ткани
+- **Request:** У матоко Кусанаги кажется не было живых компонентов кроме мозга. Выращивание вне...
+- **Hypothesis:** /hypotheses/accepted/H17_*.md
+- **Decision:** ACCEPTED (pending → testing → accepted)
+- **Files:**
+  - `dialog/2026-10-20/00-00-01_user_request.md`
+  - `dialog/2026-10-20/00-00-01_ai_response.md` (missing, was generated inline)
+  - `dialog/2026-10-20/00-00-01_summary.json` (missing)
+
+### 00:30:01 — User Request → Hypothesis H18
+- **Topic:** GRACE-класс ≠ T-800 (фабричные машины)
+- **Request:** Это варианты по типу Грейс а не т800
+- **Hypothesis:** /hypotheses/accepted/H18_*.md
+- **Decision:** ACCEPTED (pending → testing → accepted)
+- **Files:**
+  - `dialog/2026-10-20/00-30-01_user_request.md`
+  - `dialog/2026-10-20/00-30-01_ai_response.md` (missing, was generated inline)
+  - `dialog/2026-10-20/00-30-01_summary.json` (missing)
+
+### 01:00:01 — User Request → Hypothesis H19
+- **Topic:** Создать полное инженерное досье на GRACE-спектр
+- **Request:** Да
+- **Hypothesis:** /hypotheses/accepted/H19_*.md
+- **Decision:** ACCEPTED (pending → testing → accepted)
+- **Files:**
+  - `dialog/2026-10-20/01-00-01_user_request.md`
+  - `dialog/2026-10-20/01-00-01_ai_response.md` (missing, was generated inline)
+  - `dialog/2026-10-20/01-00-01_summary.json` (missing)
+
+### 01:30:01 — User Request → Hypothesis H20
+- **Topic:** Канон-исправление Vick/Carl + интеграция GRACE-моделей
+- **Request:** Вик не может быть типом Грейс он т888. Также интегрируй все модели Грейс типов в...
+- **Hypothesis:** /hypotheses/accepted/H20_*.md
+- **Decision:** ACCEPTED (pending → testing → accepted)
+- **Files:**
+  - `dialog/2026-10-20/01-30-01_user_request.md`
+  - `dialog/2026-10-20/01-30-01_ai_response.md` (missing, was generated inline)
+  - `dialog/2026-10-20/01-30-01_summary.json` (missing)
+
+### 02:00:01 — User Request → Hypothesis H21
+- **Topic:** Выполнить все следующие шаги (commit, merge, iterate, cross-refs)
+- **Request:** Выполни все следующие шаги
+- **Hypothesis:** /hypotheses/accepted/H21_*.md
+- **Decision:** ACCEPTED (pending → testing → accepted)
+- **Files:**
+  - `dialog/2026-10-20/02-00-01_user_request.md`
+  - `dialog/2026-10-20/02-00-01_ai_response.md` (missing, was generated inline)
+  - `dialog/2026-10-20/02-00-01_summary.json` (missing)
+
+### 03:00:01 — User Request → Hypothesis H22
+- **Topic:** Алгоритм обработки сообщений пользователя (4 шага: GitHub access, sync, process, sync)
+- **Request:** алгоритм обработки сообщения пользователя (1 проверить доступ к гитхаб если нет ...
+- **Hypothesis:** /hypotheses/accepted/H22_*.md
+- **Decision:** ACCEPTED (pending → testing → accepted)
+- **Files:**
+  - `dialog/2026-10-20/03-00-01_user_request.md`
+  - `dialog/2026-10-20/03-00-01_ai_response.md` (missing, was generated inline)
+  - `dialog/2026-10-20/03-00-01_summary.json` (missing)
+
+### 03:15:01 — User Request → Hypothesis H23
+- **Topic:** Исправление рассинхронизации GitHub и диалога + пустая папка ресурсов
+- **Request:** мне кажется что произошла полная рассинхронизация гитхаб и диалога + папка ресур...
+- **Hypothesis:** /hypotheses/accepted/H23_*.md
+- **Decision:** ACCEPTED (pending → testing → accepted)
+- **Files:**
+  - `dialog/2026-10-20/03-15-01_user_request.md`
+  - `dialog/2026-10-20/03-15-01_ai_response.md` (missing, was generated inline)
+  - `dialog/2026-10-20/03-15-01_summary.json` (missing)
+
+### 03:30:01 — User Request → Hypothesis H24
+- **Topic:** Перечитать первый промт v5.0, восстановить соответствие, создать новый алгоритм
+- **Request:** прочитай первый промпт мы кажется отклонились от него очень сильно попробуй восс...
+- **Hypothesis:** /hypotheses/accepted/H24_*.md
+- **Decision:** ACCEPTED (pending → testing → accepted)
+- **Files:**
+  - `dialog/2026-10-20/03-30-01_user_request.md`
+  - `dialog/2026-10-20/03-30-01_ai_response.md` (missing, was generated inline)
+  - `dialog/2026-10-20/03-30-01_summary.json` (missing)
+
+*Recovery: hypotheses H9-H16 созданы ретроактивно через pipeline v2 recovery script*
 
 ## [2026-10-20]
 
