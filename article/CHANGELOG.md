@@ -1,5 +1,18 @@
 
 
+## 2026-10-20 — v1.67
+
+### Generated
+- article/vv1.67/article.md
+- article/vv1.67/article.html
+- article/current/article.md + article.html (обновлены)
+
+### alg_out исполнен для запроса
+```
+добавь что при обновлении архива значение полей должны быть на русском
+```
+
+
 ## 2026-10-20 — v1.66
 
 ### Generated
