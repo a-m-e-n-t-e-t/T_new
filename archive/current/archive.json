@@ -1,5 +1,5 @@
 {
-  "archive_version": "v1.76",
+  "archive_version": "v1.77",
   "schema_version": "1.8.0",
   "created_at": "2026-10-20T06:53:49.676187+00:00",
   "iteration": "v1.0-f.14 (full verification complete)",
@@ -208265,9 +208265,9 @@
     "registries_dir": "Kept for backward compatibility but archive.json is source of truth"
   },
   "_meta": {
-    "generated": "2026-10-20T06:55:24.353148+00:00",
-    "previous_version": "v1.75",
-    "hypothesis_processed": 43,
+    "generated": "2026-10-20T07:01:13.457102+00:00",
+    "previous_version": "v1.76",
+    "hypothesis_processed": 44,
     "gits_moved_to_concepts": {
       "date": "2026-10-20",
       "user_request": "полностью перемести гитс в концепции",
