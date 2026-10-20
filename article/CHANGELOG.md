@@ -1,5 +1,18 @@
 
 
+## 2026-10-20 — v1.66
+
+### Generated
+- article/vv1.66/article.md
+- article/vv1.66/article.html
+- article/current/article.md + article.html (обновлены)
+
+### alg_out исполнен для запроса
+```
+архив должен быть на русском
+```
+
+
 ## 2026-10-20 — v1.65
 
 ### Generated
