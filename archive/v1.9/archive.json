@@ -214491,15 +214491,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 0.7,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 0.7kg (ratio=0.348)",
+              "dims_mm": "~156cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.17,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "57.8×57.8×57.8mm",
+              "calculation": "proportional: Q=45900J → V=193cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -214537,15 +214542,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 0.7,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 0.7kg (ratio=0.348)",
+              "dims_mm": "~156cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.17,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "57.8×57.8×57.8mm",
+              "calculation": "proportional: Q=45900J → V=193cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -214583,15 +214593,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 0.7,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 0.7kg (ratio=0.348)",
+              "dims_mm": "~156cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.17,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "57.8×57.8×57.8mm",
+              "calculation": "proportional: Q=45900J → V=193cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -214686,15 +214701,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=1.6)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 1.07,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "106.6×106.6×106.6mm",
+              "calculation": "proportional: Q=288000J → V=1212cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -214732,15 +214752,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=1.6)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 1.07,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "106.6×106.6×106.6mm",
+              "calculation": "proportional: Q=288000J → V=1212cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -214778,15 +214803,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=1.6)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 1.07,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "106.6×106.6×106.6mm",
+              "calculation": "proportional: Q=288000J → V=1212cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -214824,15 +214854,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=1.6)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 1.07,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "106.6×106.6×106.6mm",
+              "calculation": "proportional: Q=288000J → V=1212cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -215029,15 +215064,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=1.6)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 1.07,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "106.6×106.6×106.6mm",
+              "calculation": "proportional: Q=288000J → V=1212cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -215320,15 +215360,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 6.26,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 6.26kg (ratio=0.348)",
+              "dims_mm": "~1391cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 1.53,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "120.3×120.3×120.3mm",
+              "calculation": "proportional: Q=413220J → V=1739cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -215366,15 +215411,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 6.26,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 6.26kg (ratio=0.348)",
+              "dims_mm": "~1391cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 1.53,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "120.3×120.3×120.3mm",
+              "calculation": "proportional: Q=413220J → V=1739cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -215412,15 +215462,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 6.26,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 6.26kg (ratio=0.348)",
+              "dims_mm": "~1391cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 1.53,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "120.3×120.3×120.3mm",
+              "calculation": "proportional: Q=413220J → V=1739cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -215458,15 +215513,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 6.26,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 6.26kg (ratio=0.348)",
+              "dims_mm": "~1391cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 1.53,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "120.3×120.3×120.3mm",
+              "calculation": "proportional: Q=413220J → V=1739cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -215755,9 +215815,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=10.0)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -215778,8 +215840,13 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 1950.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø628.5×628.5mm",
+              "component_type": "Ni-63 RTG (proportional)",
+              "thermal_power_W": null,
+              "calculation": "proportional from T-1000: ratio=10.0, m=1950.0kg",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "actuators",
@@ -216057,14 +216124,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 43.48,
+              "thermal": "low",
+              "dims_mm": "~9662cm³",
+              "calculation": "proportional: 43.48kg (ratio=21.739)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 10.63,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "229.4×229.4×229.4mm",
+              "calculation": "proportional: Q=2869560J → V=12077cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -216079,8 +216152,13 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 3260.87,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø729.4×729.4mm",
+              "component_type": "Am-241 RTG (proportional)",
+              "thermal_power_W": 4782.6,
+              "calculation": "proportional from T-70: ratio=21.739, m=3260.87kg",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "actuators",
@@ -216124,14 +216202,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 465.04,
+              "thermal": "low",
+              "dims_mm": "~103342cm³",
+              "calculation": "proportional: 465.04kg (ratio=32.072)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.04,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "35.9×35.9×35.9mm",
+              "calculation": "proportional: Q=10980J → V=46cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -216250,14 +216334,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 568.97,
+              "thermal": "low",
+              "dims_mm": "~126438cm³",
+              "calculation": "proportional: 568.97kg (ratio=34.483)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 22.99,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "296.7×296.7×296.7mm",
+              "calculation": "proportional: Q=6206880J → V=26123cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -216272,8 +216362,13 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 1724.14,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø589.8×589.8mm",
+              "component_type": "Am-241 RTG (proportional)",
+              "thermal_power_W": 10344.8,
+              "calculation": "proportional from Aerostat: ratio=34.483, m=1724.14kg",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "actuators",
@@ -216318,8 +216413,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5000.0,
+              "thermal": "low",
+              "dims_mm": "~1111111cm³",
+              "calculation": "proportional: 5000.0kg (ratio=625.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -216340,8 +216438,13 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 121875.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø2494.3×2494.3mm",
+              "component_type": "Ni-63 RTG (proportional)",
+              "thermal_power_W": null,
+              "calculation": "proportional from T-1: ratio=625.0, m=121875.0kg",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "actuators",
@@ -216386,8 +216489,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5000.0,
+              "thermal": "low",
+              "dims_mm": "~1111111cm³",
+              "calculation": "proportional: 5000.0kg (ratio=625.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -216408,8 +216514,13 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 121875.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø2494.3×2494.3mm",
+              "component_type": "Ni-63 RTG (proportional)",
+              "thermal_power_W": null,
+              "calculation": "proportional from T-1: ratio=625.0, m=121875.0kg",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "actuators",
@@ -216454,8 +216565,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5000.0,
+              "thermal": "low",
+              "dims_mm": "~1111111cm³",
+              "calculation": "proportional: 5000.0kg (ratio=625.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -216476,8 +216590,13 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 121875.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø2494.3×2494.3mm",
+              "component_type": "Ni-63 RTG (proportional)",
+              "thermal_power_W": null,
+              "calculation": "proportional from T-1: ratio=625.0, m=121875.0kg",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "actuators",
@@ -216519,8 +216638,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 51.28,
+              "thermal": "low",
+              "dims_mm": "~11396cm³",
+              "calculation": "proportional: 51.28kg (ratio=1.026)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -216541,8 +216663,13 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 200.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø287.6×287.6mm",
+              "component_type": "Am-241 RTG (proportional)",
+              "thermal_power_W": null,
+              "calculation": "proportional from Rev-9: ratio=1.026, m=200.0kg",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "actuators",
@@ -216584,8 +216711,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 51.28,
+              "thermal": "low",
+              "dims_mm": "~11396cm³",
+              "calculation": "proportional: 51.28kg (ratio=1.026)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -216606,8 +216736,13 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 200.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø287.6×287.6mm",
+              "component_type": "Am-241 RTG (proportional)",
+              "thermal_power_W": null,
+              "calculation": "proportional from Rev-9: ratio=1.026, m=200.0kg",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "actuators",
@@ -217553,14 +217688,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 11.62,
+              "thermal": "low",
+              "dims_mm": "~2582cm³",
+              "calculation": "proportional: 11.62kg (ratio=2.5)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 4.34,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "170.3×170.3×170.3mm",
+              "calculation": "proportional: Q=1173000J → V=4937cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -217599,14 +217740,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 116.25,
+              "thermal": "low",
+              "dims_mm": "~25833cm³",
+              "calculation": "proportional: 116.25kg (ratio=25.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 43.44,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "366.8×366.8×366.8mm",
+              "calculation": "proportional: Q=11730000J → V=49369cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -217644,14 +217791,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 11.62,
+              "thermal": "low",
+              "dims_mm": "~2582cm³",
+              "calculation": "proportional: 11.62kg (ratio=2.5)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 4.34,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "170.3×170.3×170.3mm",
+              "calculation": "proportional: Q=1173000J → V=4937cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -217690,14 +217843,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 116.25,
+              "thermal": "low",
+              "dims_mm": "~25833cm³",
+              "calculation": "proportional: 116.25kg (ratio=25.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 43.44,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "366.8×366.8×366.8mm",
+              "calculation": "proportional: Q=11730000J → V=49369cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -217735,14 +217894,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 11.62,
+              "thermal": "low",
+              "dims_mm": "~2582cm³",
+              "calculation": "proportional: 11.62kg (ratio=2.5)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 4.34,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "170.3×170.3×170.3mm",
+              "calculation": "proportional: Q=1173000J → V=4937cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -217780,14 +217945,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 11.62,
+              "thermal": "low",
+              "dims_mm": "~2582cm³",
+              "calculation": "proportional: 11.62kg (ratio=2.5)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 4.34,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "170.3×170.3×170.3mm",
+              "calculation": "proportional: Q=1173000J → V=4937cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -217867,9 +218038,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=10.0)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -217919,9 +218092,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=10.0)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -217959,9 +218134,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=10.0)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -217999,9 +218176,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=10.0)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -218039,9 +218218,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=10.0)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -218079,9 +218260,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=10.0)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -218119,9 +218302,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=10.0)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -218159,9 +218344,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=10.0)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -218197,8 +218384,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 25.64,
+              "thermal": "low",
+              "dims_mm": "~5698cm³",
+              "calculation": "proportional: 25.64kg (ratio=0.513)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -218237,8 +218427,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5000.0,
+              "thermal": "low",
+              "dims_mm": "~1111111cm³",
+              "calculation": "proportional: 5000.0kg (ratio=625.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -218324,9 +218517,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=10.0)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -218365,14 +218560,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 4650.42,
+              "thermal": "low",
+              "dims_mm": "~1033427cm³",
+              "calculation": "proportional: 4650.42kg (ratio=320.718)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.41,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "77.3×77.3×77.3mm",
+              "calculation": "proportional: Q=109680J → V=462cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -218405,14 +218606,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 4650.42,
+              "thermal": "low",
+              "dims_mm": "~1033427cm³",
+              "calculation": "proportional: 4650.42kg (ratio=320.718)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.41,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "77.3×77.3×77.3mm",
+              "calculation": "proportional: Q=109680J → V=462cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -218445,14 +218652,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 4650.42,
+              "thermal": "low",
+              "dims_mm": "~1033427cm³",
+              "calculation": "proportional: 4650.42kg (ratio=320.718)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.41,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "77.3×77.3×77.3mm",
+              "calculation": "proportional: Q=109680J → V=462cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -218485,14 +218698,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 4650.42,
+              "thermal": "low",
+              "dims_mm": "~1033427cm³",
+              "calculation": "proportional: 4650.42kg (ratio=320.718)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.41,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "77.3×77.3×77.3mm",
+              "calculation": "proportional: Q=109680J → V=462cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -218522,14 +218741,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 186.02,
+              "thermal": "low",
+              "dims_mm": "~41338cm³",
+              "calculation": "proportional: 186.02kg (ratio=12.829)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.02,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "26.4×26.4×26.4mm",
+              "calculation": "proportional: Q=4380J → V=18cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -218561,14 +218786,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 465.04,
+              "thermal": "low",
+              "dims_mm": "~103342cm³",
+              "calculation": "proportional: 465.04kg (ratio=32.072)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.04,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "35.9×35.9×35.9mm",
+              "calculation": "proportional: Q=10980J → V=46cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -218601,14 +218832,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 4650.42,
+              "thermal": "low",
+              "dims_mm": "~1033427cm³",
+              "calculation": "proportional: 4650.42kg (ratio=320.718)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.41,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "77.3×77.3×77.3mm",
+              "calculation": "proportional: Q=109680J → V=462cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -218641,14 +218878,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 4650.42,
+              "thermal": "low",
+              "dims_mm": "~1033427cm³",
+              "calculation": "proportional: 4650.42kg (ratio=320.718)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.41,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "77.3×77.3×77.3mm",
+              "calculation": "proportional: Q=109680J → V=462cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -218720,14 +218963,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 568.97,
+              "thermal": "low",
+              "dims_mm": "~126438cm³",
+              "calculation": "proportional: 568.97kg (ratio=34.483)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 22.99,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "296.7×296.7×296.7mm",
+              "calculation": "proportional: Q=6206880J → V=26123cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -218759,14 +219008,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 568.97,
+              "thermal": "low",
+              "dims_mm": "~126438cm³",
+              "calculation": "proportional: 568.97kg (ratio=34.483)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 22.99,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "296.7×296.7×296.7mm",
+              "calculation": "proportional: Q=6206880J → V=26123cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -218796,8 +219051,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 51.28,
+              "thermal": "low",
+              "dims_mm": "~11396cm³",
+              "calculation": "proportional: 51.28kg (ratio=1.026)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -218836,8 +219094,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5000.0,
+              "thermal": "low",
+              "dims_mm": "~1111111cm³",
+              "calculation": "proportional: 5000.0kg (ratio=625.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -218876,14 +219137,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 4650.42,
+              "thermal": "low",
+              "dims_mm": "~1033427cm³",
+              "calculation": "proportional: 4650.42kg (ratio=320.718)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.41,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "77.3×77.3×77.3mm",
+              "calculation": "proportional: Q=109680J → V=462cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -218916,8 +219183,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5000.0,
+              "thermal": "low",
+              "dims_mm": "~1111111cm³",
+              "calculation": "proportional: 5000.0kg (ratio=625.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -218955,9 +219225,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=10.0)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -218995,9 +219267,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=10.0)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -219035,9 +219309,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=10.0)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -219075,9 +219351,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=10.0)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -219115,9 +219393,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 80.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "proportional: 80.0kg (ratio=10.0)",
+              "dims_mm": "~17778cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -219156,8 +219436,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5000.0,
+              "thermal": "low",
+              "dims_mm": "~1111111cm³",
+              "calculation": "proportional: 5000.0kg (ratio=625.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -219196,8 +219479,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5000.0,
+              "thermal": "low",
+              "dims_mm": "~1111111cm³",
+              "calculation": "proportional: 5000.0kg (ratio=625.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -219236,8 +219522,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5000.0,
+              "thermal": "low",
+              "dims_mm": "~1111111cm³",
+              "calculation": "proportional: 5000.0kg (ratio=625.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -219276,8 +219565,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5000.0,
+              "thermal": "low",
+              "dims_mm": "~1111111cm³",
+              "calculation": "proportional: 5000.0kg (ratio=625.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -219316,8 +219608,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5000.0,
+              "thermal": "low",
+              "dims_mm": "~1111111cm³",
+              "calculation": "proportional: 5000.0kg (ratio=625.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -219355,14 +219650,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 568.97,
+              "thermal": "low",
+              "dims_mm": "~126438cm³",
+              "calculation": "proportional: 568.97kg (ratio=34.483)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 22.99,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "296.7×296.7×296.7mm",
+              "calculation": "proportional: Q=6206880J → V=26123cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -219394,14 +219695,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 568.97,
+              "thermal": "low",
+              "dims_mm": "~126438cm³",
+              "calculation": "proportional: 568.97kg (ratio=34.483)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 22.99,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "296.7×296.7×296.7mm",
+              "calculation": "proportional: Q=6206880J → V=26123cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -219433,14 +219740,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 568.97,
+              "thermal": "low",
+              "dims_mm": "~126438cm³",
+              "calculation": "proportional: 568.97kg (ratio=34.483)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 22.99,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "296.7×296.7×296.7mm",
+              "calculation": "proportional: Q=6206880J → V=26123cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -219472,14 +219785,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 568.97,
+              "thermal": "low",
+              "dims_mm": "~126438cm³",
+              "calculation": "proportional: 568.97kg (ratio=34.483)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 22.99,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "296.7×296.7×296.7mm",
+              "calculation": "proportional: Q=6206880J → V=26123cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -219511,14 +219830,20 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 568.97,
+              "thermal": "low",
+              "dims_mm": "~126438cm³",
+              "calculation": "proportional: 568.97kg (ratio=34.483)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 22.99,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "296.7×296.7×296.7mm",
+              "calculation": "proportional: Q=6206880J → V=26123cm³",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "communication",
@@ -219551,8 +219876,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5000.0,
+              "thermal": "low",
+              "dims_mm": "~1111111cm³",
+              "calculation": "proportional: 5000.0kg (ratio=625.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -219591,8 +219919,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5000.0,
+              "thermal": "low",
+              "dims_mm": "~1111111cm³",
+              "calculation": "proportional: 5000.0kg (ratio=625.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -219631,8 +219962,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5000.0,
+              "thermal": "low",
+              "dims_mm": "~1111111cm³",
+              "calculation": "proportional: 5000.0kg (ratio=625.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -219671,8 +220005,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5000.0,
+              "thermal": "low",
+              "dims_mm": "~1111111cm³",
+              "calculation": "proportional: 5000.0kg (ratio=625.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -219711,8 +220048,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5000.0,
+              "thermal": "low",
+              "dims_mm": "~1111111cm³",
+              "calculation": "proportional: 5000.0kg (ratio=625.0)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -221493,8 +221833,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 4.28,
+              "thermal": "low",
+              "dims_mm": "~951cm³",
+              "calculation": "proportional: 4.28kg (ratio=0.086)",
+              "source": "proportional_estimate"
             },
             {
               "subsystem": "cooling",
@@ -222179,9 +222522,9 @@
     }
   },
   "_meta": {
-    "generated": "2026-10-20T09:05:46.697274+00:00",
-    "previous_version": "v1.8",
-    "hypothesis_processed": 56,
+    "generated": "2026-10-20T09:14:55.073965+00:00",
+    "previous_version": "v1.9",
+    "hypothesis_processed": 57,
     "gits_moved_to_concepts": {
       "date": "2026-10-20",
       "user_request": "полностью перемести гитс в концепции",
@@ -222762,6 +223105,13 @@
       "models_with_data": 29,
       "subsystems_updated": 99,
       "concrete_pct": "39%"
+    },
+    "manual_review_43_html": {
+      "date": "2026-10-20T09:16:01.690585+00:00",
+      "total_extractions": 45195,
+      "proportional_models": 73,
+      "subsystems_updated": 118,
+      "concrete_pct": "55%"
     }
   },
   "root_block": {
@@ -222933,6 +223283,6 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v1.9",
+  "archive_version": "v1.10",
   "schema_version": "1.8.0"
 }
