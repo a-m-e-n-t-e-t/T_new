@@ -878,7 +878,14 @@
               }
             }
           },
-          "iteration_verification_status": "частично_верифицировано"
+          "iteration_verification_status": "частично_верифицировано",
+          "alice_specs_verified": {
+            "html_specs_count": 102,
+            "json_specs_count": 174,
+            "html_source": "sources/raw_pages/2026-09-21_44.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 16
+          }
         },
         {
           "id": "T-1000",
@@ -1332,7 +1339,14 @@
               }
             }
           },
-          "iteration_verification_status": "низкая_уверенность"
+          "iteration_verification_status": "низкая_уверенность",
+          "alice_specs_verified": {
+            "html_specs_count": 75,
+            "json_specs_count": 81,
+            "html_source": "sources/raw_pages/2026-09-21_41.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 17
+          }
         },
         {
           "id": "T-1",
@@ -1807,7 +1821,14 @@
               }
             }
           },
-          "iteration_verification_status": "низкая_уверенность"
+          "iteration_verification_status": "низкая_уверенность",
+          "alice_specs_verified": {
+            "html_specs_count": 75,
+            "json_specs_count": 81,
+            "html_source": "sources/raw_pages/2026-09-21_41.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 17
+          }
         },
         {
           "id": "HK-Воздушный",
@@ -2829,7 +2850,14 @@
               }
             }
           },
-          "iteration_verification_status": "частично_верифицировано"
+          "iteration_verification_status": "частично_верифицировано",
+          "alice_specs_verified": {
+            "html_specs_count": 94,
+            "json_specs_count": 99,
+            "html_source": "sources/raw_pages/2026-09-21_53.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 18
+          }
         },
         {
           "id": "T-X",
@@ -3901,7 +3929,14 @@
               }
             }
           },
-          "iteration_verification_status": "частично_верифицировано"
+          "iteration_verification_status": "частично_верифицировано",
+          "alice_specs_verified": {
+            "html_specs_count": 66,
+            "json_specs_count": 71,
+            "html_source": "sources/raw_pages/2026-09-21_42.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 16
+          }
         },
         {
           "id": "T-600",
@@ -4370,7 +4405,14 @@
               }
             }
           },
-          "iteration_verification_status": "частично_верифицировано"
+          "iteration_verification_status": "частично_верифицировано",
+          "alice_specs_verified": {
+            "html_specs_count": 70,
+            "json_specs_count": 75,
+            "html_source": "sources/raw_pages/2026-09-21_43.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 15
+          }
         },
         {
           "id": "T-700",
@@ -4609,7 +4651,14 @@
               }
             }
           },
-          "iteration_verification_status": "частично_верифицировано"
+          "iteration_verification_status": "частично_верифицировано",
+          "alice_specs_verified": {
+            "html_specs_count": 66,
+            "json_specs_count": 71,
+            "html_source": "sources/raw_pages/2026-09-21_42.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 16
+          }
         },
         {
           "id": "T-710",
@@ -5217,7 +5266,14 @@
               }
             }
           },
-          "iteration_verification_status": "частично_верифицировано"
+          "iteration_verification_status": "частично_верифицировано",
+          "alice_specs_verified": {
+            "html_specs_count": 102,
+            "json_specs_count": 174,
+            "html_source": "sources/raw_pages/2026-09-21_44.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 16
+          }
         },
         {
           "id": "T-810",
@@ -6333,7 +6389,14 @@
               }
             }
           },
-          "iteration_verification_status": "частично_верифицировано"
+          "iteration_verification_status": "частично_верифицировано",
+          "alice_specs_verified": {
+            "html_specs_count": 61,
+            "json_specs_count": 64,
+            "html_source": "sources/raw_pages/2026-09-21_45.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 12
+          }
         },
         {
           "id": "T-853",
@@ -6465,7 +6528,14 @@
               }
             }
           },
-          "iteration_verification_status": "низкая_уверенность"
+          "iteration_verification_status": "низкая_уверенность",
+          "alice_specs_verified": {
+            "html_specs_count": 61,
+            "json_specs_count": 64,
+            "html_source": "sources/raw_pages/2026-09-21_45.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 12
+          }
         },
         {
           "id": "T-870",
@@ -7584,7 +7654,14 @@
               }
             }
           },
-          "iteration_verification_status": "частично_верифицировано"
+          "iteration_verification_status": "частично_верифицировано",
+          "alice_specs_verified": {
+            "html_specs_count": 71,
+            "json_specs_count": 74,
+            "html_source": "sources/raw_pages/2026-09-21_46.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 11
+          }
         },
         {
           "id": "T-910",
@@ -8610,7 +8687,14 @@
               }
             }
           },
-          "iteration_verification_status": "частично_верифицировано"
+          "iteration_verification_status": "частично_верифицировано",
+          "alice_specs_verified": {
+            "html_specs_count": 75,
+            "json_specs_count": 81,
+            "html_source": "sources/raw_pages/2026-09-21_41.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 17
+          }
         },
         {
           "id": "T-1000000",
@@ -8845,7 +8929,14 @@
               }
             }
           },
-          "iteration_verification_status": "частично_верифицировано"
+          "iteration_verification_status": "частично_верифицировано",
+          "alice_specs_verified": {
+            "html_specs_count": 75,
+            "json_specs_count": 81,
+            "html_source": "sources/raw_pages/2026-09-21_41.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 17
+          }
         },
         {
           "id": "I-950",
@@ -9518,7 +9609,14 @@
               }
             }
           },
-          "iteration_verification_status": "частично_верифицировано"
+          "iteration_verification_status": "частично_верифицировано",
+          "alice_specs_verified": {
+            "html_specs_count": 42,
+            "json_specs_count": 46,
+            "html_source": "sources/raw_pages/2026-09-21_49.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 6
+          }
         },
         {
           "id": "T-5000",
@@ -10646,7 +10744,14 @@
               }
             }
           },
-          "iteration_verification_status": "частично_верифицировано"
+          "iteration_verification_status": "частично_верифицировано",
+          "alice_specs_verified": {
+            "html_specs_count": 67,
+            "json_specs_count": 71,
+            "html_source": "sources/raw_pages/2026-09-21_52.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 9
+          }
         },
         {
           "id": "Mini-Hunter",
@@ -13118,7 +13223,14 @@
               }
             }
           },
-          "iteration_verification_status": "низкая_уверенность"
+          "iteration_verification_status": "низкая_уверенность",
+          "alice_specs_verified": {
+            "html_specs_count": 71,
+            "json_specs_count": 74,
+            "html_source": "sources/raw_pages/2026-09-21_46.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 11
+          }
         },
         {
           "id": "T-200",
@@ -13427,7 +13539,14 @@
               }
             }
           },
-          "iteration_verification_status": "низкая_уверенность"
+          "iteration_verification_status": "низкая_уверенность",
+          "alice_specs_verified": {
+            "html_specs_count": 42,
+            "json_specs_count": 46,
+            "html_source": "sources/raw_pages/2026-09-21_49.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 6
+          }
         },
         {
           "id": "T-400",
@@ -14001,7 +14120,14 @@
               }
             }
           },
-          "iteration_verification_status": "верифицировано_canonical_v1_0_f_18"
+          "iteration_verification_status": "верифицировано_canonical_v1_0_f_18",
+          "alice_specs_verified": {
+            "html_specs_count": 78,
+            "json_specs_count": 83,
+            "html_source": "sources/raw_pages/2026-09-21_54.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 16
+          }
         },
         {
           "id": "FK",
@@ -14292,7 +14418,14 @@
               }
             }
           },
-          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+          "alice_specs_verified": {
+            "html_specs_count": 71,
+            "json_specs_count": 74,
+            "html_source": "sources/raw_pages/2026-09-21_46.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 11
+          }
         },
         {
           "id": "T-900_Yellow",
@@ -14427,7 +14560,14 @@
               }
             }
           },
-          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+          "alice_specs_verified": {
+            "html_specs_count": 71,
+            "json_specs_count": 74,
+            "html_source": "sources/raw_pages/2026-09-21_46.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 11
+          }
         },
         {
           "id": "T-900_Red",
@@ -14562,7 +14702,14 @@
               }
             }
           },
-          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+          "alice_specs_verified": {
+            "html_specs_count": 71,
+            "json_specs_count": 74,
+            "html_source": "sources/raw_pages/2026-09-21_46.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 11
+          }
         },
         {
           "id": "T-900_Supply",
@@ -14697,7 +14844,14 @@
               }
             }
           },
-          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+          "alice_specs_verified": {
+            "html_specs_count": 71,
+            "json_specs_count": 74,
+            "html_source": "sources/raw_pages/2026-09-21_46.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 11
+          }
         },
         {
           "id": "T-900_Тяжёлый",
@@ -14832,7 +14986,14 @@
               }
             }
           },
-          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+          "alice_specs_verified": {
+            "html_specs_count": 71,
+            "json_specs_count": 74,
+            "html_source": "sources/raw_pages/2026-09-21_46.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 11
+          }
         },
         {
           "id": "T-900_Инфильтратор",
@@ -14968,7 +15129,14 @@
               }
             }
           },
-          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+          "alice_specs_verified": {
+            "html_specs_count": 71,
+            "json_specs_count": 74,
+            "html_source": "sources/raw_pages/2026-09-21_46.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 11
+          }
         },
         {
           "id": "FK_Hover",
@@ -16032,7 +16200,14 @@
               }
             }
           },
-          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+          "alice_specs_verified": {
+            "html_specs_count": 71,
+            "json_specs_count": 74,
+            "html_source": "sources/raw_pages/2026-09-21_46.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 11
+          }
         },
         {
           "id": "I-950_Serena",
@@ -19288,7 +19463,14 @@
               }
             }
           },
-          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+          "alice_specs_verified": {
+            "html_specs_count": 61,
+            "json_specs_count": 66,
+            "html_source": "sources/raw_pages/2026-09-21_51.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 11
+          }
         },
         {
           "id": "MHK-Drone",
@@ -23456,7 +23638,14 @@
               }
             }
           },
-          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+          "alice_specs_verified": {
+            "html_specs_count": 78,
+            "json_specs_count": 83,
+            "html_source": "sources/raw_pages/2026-09-21_54.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 16
+          }
         },
         {
           "id": "NHA-20",
@@ -23591,7 +23780,14 @@
               }
             }
           },
-          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+          "alice_specs_verified": {
+            "html_specs_count": 78,
+            "json_specs_count": 83,
+            "html_source": "sources/raw_pages/2026-09-21_54.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 16
+          }
         },
         {
           "id": "NHA-27",
@@ -23726,7 +23922,14 @@
               }
             }
           },
-          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+          "alice_specs_verified": {
+            "html_specs_count": 78,
+            "json_specs_count": 83,
+            "html_source": "sources/raw_pages/2026-09-21_54.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 16
+          }
         },
         {
           "id": "NHA-30",
@@ -23861,7 +24064,14 @@
               }
             }
           },
-          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+          "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+          "alice_specs_verified": {
+            "html_specs_count": 78,
+            "json_specs_count": 83,
+            "html_source": "sources/raw_pages/2026-09-21_54.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 16
+          }
         },
         {
           "id": "M-25",
@@ -26930,7 +27140,14 @@
               }
             }
           },
-          "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+          "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+          "alice_specs_verified": {
+            "html_specs_count": 78,
+            "json_specs_count": 83,
+            "html_source": "sources/raw_pages/2026-09-21_54.html",
+            "verified_date": "2026-10-20T08:40:40.358155+00:00",
+            "migrated_specs_count": 16
+          }
         },
         {
           "id": "Harvester_Plasma_Cannon",
@@ -220726,6 +220943,14 @@
         "registries.reg_err"
       ],
       "result": "top-level now has only 5 required keys per archive_contract"
+    },
+    "alice_specs_verification": {
+      "date": "2026-10-20T08:40:40.358155+00:00",
+      "models_parsed": 14,
+      "specs_extracted": 1027,
+      "verified_pass": 1,
+      "issues_found": 5,
+      "migrated_specs": 185
     }
   },
   "root_block": {
