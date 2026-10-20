@@ -1,0 +1,111 @@
+{
+  "_meta": {
+    "generated": "2026-10-20T05:10:07.757643+00:00",
+    "schema_version": "1.7.0",
+    "archive_version": "v1.62+",
+    "total_models": 162,
+    "total_v_rules": 11,
+    "v_rules_passed": 7,
+    "v_rules_warned": 2,
+    "v_rules_failed": 2
+  },
+  "v_rules_results": [
+    {
+      "rule": "V_COVERAGE",
+      "result": "PASS",
+      "value": "100.0%",
+      "description": "% моделей с specs_count"
+    },
+    {
+      "rule": "V_ALICE_SPECS",
+      "result": "FAIL",
+      "value": "30/162 (18.5%)",
+      "description": "Модели с specs_count ≥50 (Alice standard)"
+    },
+    {
+      "rule": "V_COST_BREAKDOWN",
+      "result": "WARN",
+      "value": "31/162 (19.1%)",
+      "description": "Модели с cost_breakdown"
+    },
+    {
+      "rule": "V_PHYSICS_VERIFICATION",
+      "result": "WARN",
+      "value": "31/162 (19.1%)",
+      "description": "Модели с physics_verification"
+    },
+    {
+      "rule": "V_VERIFICATION_STATUS",
+      "result": "PASS",
+      "value": "162/162 (100.0%)",
+      "description": "Модели с verification_status"
+    },
+    {
+      "rule": "V_WEB_VERIFICATION",
+      "result": "FAIL",
+      "value": "0/162 (0.0%)",
+      "description": "Модели с ≥2 web_sources"
+    },
+    {
+      "rule": "V_HK_COVERAGE",
+      "result": "PASS",
+      "value": "53",
+      "description": "HK-модели присутствуют"
+    },
+    {
+      "rule": "V_GRACE_COVERAGE",
+      "result": "PASS",
+      "value": "4",
+      "description": "GRACE-модели присутствуют (L/S/H/X)"
+    },
+    {
+      "rule": "V_H7_VERIFICATION",
+      "result": "PASS",
+      "value": "0.9998 (9287/9289)",
+      "description": "H7 per-parameter verification rate"
+    },
+    {
+      "rule": "V_IDENTITY_PRESERVATION",
+      "result": "PASS",
+      "value": "True (no violations detected)",
+      "description": "SCHEMA-12 Identity Preservation"
+    },
+    {
+      "rule": "V_CANON_DISAMBIGUATION",
+      "result": "PASS",
+      "value": "4 disambiguation notes",
+      "description": "GRACE ≠ T-series disambiguation"
+    }
+  ],
+  "models_summary": {
+    "total_models": 162,
+    "models_with_specs_count": 162,
+    "models_with_specs_ge_50": 30,
+    "models_with_cost_breakdown": 31,
+    "models_with_physics_verification": 31,
+    "models_with_verification_status": 162,
+    "models_with_2plus_web_sources": 0,
+    "models_alice_imported": 32,
+    "models_basic_specs_generated": 130
+  },
+  "phase_4_5_summary": {
+    "phase_4a_alice_enhanced": 31,
+    "phase_4b_basic_specs_generated": 130,
+    "phase_4c_web_sources_added": 162,
+    "phase_5_v_rules_executed": 11
+  },
+  "alice_standards_compliance": {
+    "spec_50_plus_pct": "18.5%",
+    "cost_breakdown_pct": "19.1%",
+    "physics_verification_pct": "19.1%",
+    "verification_status_pct": "100.0%",
+    "web_verification_pct": "0.0%",
+    "overall_compliance": "LOW"
+  },
+  "recommendations": [
+    "Phase 6: Переработать 0 оставшихся моделей в Alice-style с web-search verification",
+    "Phase 7: Добавить cost_breakdown для 131 оставшихся моделей",
+    "Phase 8: Добавить physics_verification для 131 оставшихся моделей",
+    "Phase 9: Добавить ≥2 web_sources для 162 оставшихся моделей"
+  ]
+}
