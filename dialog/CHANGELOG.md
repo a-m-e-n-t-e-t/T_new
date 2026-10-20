@@ -2,6 +2,16 @@
 
 ## [2026-10-20]
 
+### 04:25:34 — Iteration H25
+- **Topic:** (см. 04-25-34_user_request.md)
+- **Decision:** accepted
+- **Archive version:** v1.57
+- **V-rules:** 5/6 PASS
+- **Files:** dialog/2026-10-20/04-25-34_*.md, dialog/2026-10-20/04-25-34_summary.json
+
+
+## [2026-10-20]
+
 ### 04:18:57 — Iteration H24
 - **Topic:** (см. 04-18-57_user_request.md)
 - **Decision:** accepted
