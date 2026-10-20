@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-10-20T04:50:31.695277+00:00",
+  "iteration": 28,
+  "schema_version": "1.6.0",
+  "archive_version": "v1.60",
+  "article_version": "v1.60",
+  "commits": [],
+  "topics": [
+    "general Skynet models"
+  ],
+  "decision": "accepted",
+  "v_rules_passed": 5,
+  "v_rules_total": 6
+}
