@@ -1,0 +1,203 @@
+{
+  "_meta": {
+    "generated": "2026-10-20T06:03:52.990123+00:00",
+    "total_scripts": 19,
+    "categories": [
+      "schema_upgrade",
+      "initial_setup",
+      "main_pipeline",
+      "canon_fix",
+      "migration",
+      "recovery",
+      "grace",
+      "docs"
+    ],
+    "versions": [
+      "v1",
+      "v1.7.0",
+      "v2",
+      "v1.7.1"
+    ]
+  },
+  "scripts": [
+    {
+      "filename": "pipeline_v2.py",
+      "version": "v2",
+      "category": "main_pipeline",
+      "description": "Основной pipeline (12+1 шагов v5.0) — полный цикл обработки сообщений пользователя",
+      "lines": 1500,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "message_pipeline.py",
+      "version": "v1",
+      "category": "main_pipeline",
+      "description": "Pipeline v1 (4 шага) — legacy/backup версия",
+      "lines": 510,
+      "status": "legacy",
+      "depends_on": []
+    },
+    {
+      "filename": "recovery_pipeline_v2.py",
+      "version": "v2",
+      "category": "recovery",
+      "description": "Ретроактивная обработка прошлых запросов через pipeline v2",
+      "lines": 430,
+      "status": "active",
+      "depends_on": [
+        "pipeline_v2.py"
+      ]
+    },
+    {
+      "filename": "sync_full.py",
+      "version": "v2",
+      "category": "recovery",
+      "description": "Emergency sync tool — для исправления рассинхронизации GitHub",
+      "lines": 290,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "build_repo_structure.py",
+      "version": "v1",
+      "category": "initial_setup",
+      "description": "Генератор структуры репозитория (по схеме v5.0)",
+      "lines": 540,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "generate_grace_spectrum.py",
+      "version": "v1",
+      "category": "grace",
+      "description": "Генератор GRACE-спектр HTML досье (v1, устарел)",
+      "lines": 747,
+      "status": "legacy",
+      "depends_on": []
+    },
+    {
+      "filename": "generate_grace_archive_v2.py",
+      "version": "v2",
+      "category": "grace",
+      "description": "Генератор GRACE-спектр HTML досье + archive_grace.json (v2, исправленный канон)",
+      "lines": 1132,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "grace_x_alice_style.py",
+      "version": "v2",
+      "category": "grace",
+      "description": "Переработка GRACE-X в стиле Alice (87 specs + 12 verified technologies)",
+      "lines": 440,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "schema_v1.7.0_alice_standards.py",
+      "version": "v1.7.0",
+      "category": "schema_upgrade",
+      "description": "Schema v1.7.0 — интеграция стандартов Alice (5 новых V-rules)",
+      "lines": 700,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "schema_v1.7.1_russian_requirement.py",
+      "version": "v1.7.1",
+      "category": "schema_upgrade",
+      "description": "Schema v1.7.1 — требование русского языка для значений полей",
+      "lines": 450,
+      "status": "active",
+      "depends_on": [
+        "schema_v1.7.0_alice_standards.py"
+      ]
+    },
+    {
+      "filename": "phase_4_5_cost_physics_verification.py",
+      "version": "v2",
+      "category": "migration",
+      "description": "Phase 4-5: cost_breakdown + physics_verification + V-rules execution",
+      "lines": 480,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "phase_6_9_expand_specs.py",
+      "version": "v2",
+      "category": "migration",
+      "description": "Phase 6-9: расширение specs до ≥50 + cost/physics/web templates",
+      "lines": 470,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "phase_10_11_continue_dedup.py",
+      "version": "v2",
+      "category": "migration",
+      "description": "Phase 10-11: улучшение качества + проверка дублирования",
+      "lines": 580,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "phase_12_uniqify_content.py",
+      "version": "v2",
+      "category": "migration",
+      "description": "Phase 12: уникализация cost_breakdown + physics_verification (убрать template-based duplication)",
+      "lines": 370,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "phase_13_translate_to_russian.py",
+      "version": "v2",
+      "category": "migration",
+      "description": "Phase 13: перевод архива на русский (значения полей)",
+      "lines": 370,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "phase_13b_restore_keys.py",
+      "version": "v2",
+      "category": "migration",
+      "description": "Phase 13b: восстановление field keys (English) для schema compliance",
+      "lines": 150,
+      "status": "active",
+      "depends_on": [
+        "phase_13_translate_to_russian.py"
+      ]
+    },
+    {
+      "filename": "update_readme_full.py",
+      "version": "v2",
+      "category": "docs",
+      "description": "Полное обновление README.md с актуальными метриками",
+      "lines": 406,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "motoko_concept_fix.py",
+      "version": "v2",
+      "category": "canon_fix",
+      "description": "Motoko Kusanagi — концепция, не канон-источник",
+      "lines": 295,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "gits_move_to_concepts.py",
+      "version": "v2",
+      "category": "canon_fix",
+      "description": "Полное перемещение GitS в концепции",
+      "lines": 380,
+      "status": "active",
+      "depends_on": [
+        "motoko_concept_fix.py"
+      ]
+    }
+  ]
+}
