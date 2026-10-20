@@ -1,5 +1,18 @@
 
 
+## 2026-10-20 — v1.64
+
+### Generated
+- article/vv1.64/article.md
+- article/vv1.64/article.html
+- article/current/article.md + article.html (обновлены)
+
+### alg_out исполнен для запроса
+```
+продолжи и потом проверь архив на дублирование
+```
+
+
 ## 2026-10-20 — v1.63
 
 ### Generated
