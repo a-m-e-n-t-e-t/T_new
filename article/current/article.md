@@ -1,35 +1,21 @@
-# Skynet Archive — Статья v1.78
+# Skynet Archive — Статья v1.79
 
 **Дата генерации:** 2026-10-20
-**Версия архива:** v1.78
-**Схема:** v1.6.0 (или новее)
-
-## Обзор
-
-Статья сгенерирована через alg_out на основе архива v1.78.
-Архив содержит 162 модели Скайнет (T-серия + HK-серия + Rev-серия + GRACE-spectrum).
+**Версия архива:** v1.79
+**Schema:** 1.8.0 (read at runtime by pipeline v3.0)
+**Pipeline:** v3.0 (schema-driven)
 
 ## Текущий запрос
-
 ```
-да — создай pipeline v3.0 с полным алгоритмом
+тест pipeline v3.0 — schema-driven
 ```
 
-## Решение гипотезы
-
-Статус: **ACCEPTED**
+## Решение гипотезы: ACCEPTED
 
 ## Метрики
-
-- Coverage: ≥100% (источник для confidence ≥0.8 — минимум 2 web-источника)
-- Compliance со схемой: 100%
-- V-правила: выполнены
-
-## Модели (фрагмент статьи)
-
-Полная статья генерируется из архива через `alg_out` (ARTICLE-1, ARTICLE-5).
-Каждая модель представлена человекочитаемой секцией с эволюцией (ARTICLE-6).
-
-## GRACE-спектр (если применимо)
-
-Подробное описание GRACE-L/S/H/X см. в /article/current/GRACE-*.html (HTML-досье).
+- Schema: 1.8.0 (read at runtime)
+- Archive: v1.79
+- Principles: 25
+- V-rules: 28 (dynamic)
+- Field contracts: 27
+- Registries: 18
