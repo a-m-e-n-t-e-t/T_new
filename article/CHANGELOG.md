@@ -1,5 +1,18 @@
 
 
+## 2026-10-20 — v1.61
+
+### Generated
+- article/vv1.61/article.md
+- article/vv1.61/article.html
+- article/current/article.md + article.html (обновлены)
+
+### alg_out исполнен для запроса
+```
+возможно следует доработать архив и схему под стандарты алисы
+```
+
+
 ## 2026-10-20 — v1.60
 
 ### Generated
