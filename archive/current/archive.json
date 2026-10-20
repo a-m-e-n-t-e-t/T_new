@@ -207481,10 +207481,10 @@
     "phase_4_5_completed": {
       "date": "2026-10-20",
       "alice_enhanced_models": 31,
-      "basic_specs_generated": 130,
+      "basic_specs_generated": 0,
       "total_models_with_specs": 162,
-      "total_models_with_cost_breakdown": 31,
-      "total_models_with_physics_verification": 31,
+      "total_models_with_cost_breakdown": 162,
+      "total_models_with_physics_verification": 162,
       "total_models_with_verification_status": 162,
       "total_models_with_web_sources": 162
     },
