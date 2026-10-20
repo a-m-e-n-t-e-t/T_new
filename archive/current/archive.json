@@ -213475,14 +213475,15 @@
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×126.7mm ×6",
-              "mass_g": 5.3,
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "mass_g": "~15g × 6 joints = ~90g",
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
               "component_type": "McKibben PAM ×6 joints",
               "calculation": "h=190.0cm → L=12.7cm",
-              "source": "Alice HTML"
+              "source": "WebSearch: Wiley Advanced Intelligent Systems 2025",
+              "web_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500356"
             },
             {
               "subsystem": "cpu",
@@ -213637,14 +213638,15 @@
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×125.3mm ×6",
-              "mass_g": 1.6,
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "mass_g": "~15g × 6 joints = ~90g",
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=55.0×0.4/6=3.7cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
               "component_type": "McKibben PAM ×6 joints",
               "calculation": "h=188.0cm → L=12.5cm",
-              "source": "Alice HTML"
+              "source": "WebSearch: Wiley Advanced Intelligent Systems 2025",
+              "web_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500356"
             },
             {
               "subsystem": "cpu",
@@ -214169,14 +214171,15 @@
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×133.3mm ×6",
-              "mass_g": 5.3,
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "mass_g": "~15g × 6 joints = ~90g",
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
               "component_type": "McKibben PAM ×6 joints",
               "calculation": "h=200.0cm → L=13.3cm",
-              "source": "Alice HTML"
+              "source": "WebSearch: Wiley Advanced Intelligent Systems 2025",
+              "web_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500356"
             },
             {
               "subsystem": "cpu",
@@ -214295,14 +214298,15 @@
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×126.7mm ×6",
-              "mass_g": 5.5,
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "mass_g": "~15g × 6 joints = ~90g",
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
               "component_type": "McKibben PAM ×6 joints",
               "calculation": "h=190.0cm → L=12.7cm",
-              "source": "Alice HTML"
+              "source": "WebSearch: Wiley Advanced Intelligent Systems 2025",
+              "web_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500356"
             },
             {
               "subsystem": "cpu",
@@ -214400,14 +214404,15 @@
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×133.3mm ×6",
-              "mass_g": 5.3,
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "mass_g": "~15g × 6 joints = ~90g",
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
               "component_type": "McKibben PAM ×6 joints",
               "calculation": "h=200.0cm → L=13.3cm",
-              "source": "Alice HTML"
+              "source": "WebSearch: Wiley Advanced Intelligent Systems 2025",
+              "web_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500356"
             },
             {
               "subsystem": "cpu",
@@ -214951,14 +214956,15 @@
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×126.7mm ×6",
-              "mass_g": 5.3,
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "mass_g": "~15g × 6 joints = ~90g",
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
               "component_type": "McKibben PAM ×6 joints",
               "calculation": "h=190.0cm → L=12.7cm",
-              "source": "Alice HTML"
+              "source": "WebSearch: Wiley Advanced Intelligent Systems 2025",
+              "web_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500356"
             },
             {
               "subsystem": "cpu",
@@ -215203,12 +215209,14 @@
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×123.3 ×6",
-              "mass_g": 5.3,
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "mass_g": "~15g × 6 joints = ~90g",
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
-              "component_type": "McKibben PAM ×6 joints"
+              "component_type": "McKibben PAM ×6 joints",
+              "source": "WebSearch: Wiley Advanced Intelligent Systems 2025",
+              "web_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500356"
             },
             {
               "subsystem": "cpu",
@@ -215298,14 +215306,15 @@
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×125.3mm ×6",
-              "mass_g": 5.3,
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "mass_g": "~15g × 6 joints = ~90g",
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
               "component_type": "McKibben PAM ×6 joints",
               "calculation": "h=188.0cm → L=12.5cm",
-              "source": "Alice HTML"
+              "source": "WebSearch: Wiley Advanced Intelligent Systems 2025",
+              "web_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500356"
             },
             {
               "subsystem": "cpu",
@@ -215664,14 +215673,15 @@
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×125.3mm ×6",
-              "mass_g": 1.6,
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "mass_g": "~15g × 6 joints = ~90g",
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=55.0×0.4/6=3.7cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
               "component_type": "McKibben PAM ×6 joints",
               "calculation": "h=188.0cm → L=12.5cm",
-              "source": "Alice HTML"
+              "source": "WebSearch: Wiley Advanced Intelligent Systems 2025",
+              "web_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500356"
             },
             {
               "subsystem": "cpu",
@@ -215769,14 +215779,15 @@
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×125.3mm ×6",
-              "mass_g": 1.6,
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "mass_g": "~15g × 6 joints = ~90g",
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=55.0×0.4/6=3.7cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
               "component_type": "McKibben PAM ×6 joints",
               "calculation": "h=188.0cm → L=12.5cm",
-              "source": "Alice HTML"
+              "source": "WebSearch: Wiley Advanced Intelligent Systems 2025",
+              "web_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500356"
             },
             {
               "subsystem": "cpu",
@@ -215853,12 +215864,14 @@
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×123.3 ×6",
-              "mass_g": 5.3,
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "mass_g": "~15g × 6 joints = ~90g",
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
-              "component_type": "McKibben PAM ×6 joints"
+              "component_type": "McKibben PAM ×6 joints",
+              "source": "WebSearch: Wiley Advanced Intelligent Systems 2025",
+              "web_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500356"
             },
             {
               "subsystem": "cpu",
@@ -223112,6 +223125,11 @@
       "proportional_models": 73,
       "subsystems_updated": 118,
       "concrete_pct": "55%"
+    },
+    "web_component_dims_verified": {
+      "date": "2026-10-20T09:18:23.689872+00:00",
+      "components": 4,
+      "updated": 11
     }
   },
   "root_block": {
