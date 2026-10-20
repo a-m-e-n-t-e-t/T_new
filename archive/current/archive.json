@@ -213421,20 +213421,33 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 11.8,
+              "thermal": "low",
+              "volume_cm3": 2622.0,
+              "dimensions": "~2622cm³ (Ti-6Al-4V frame)",
+              "calculation": "m=11.8kg / ρ=4.5 g/cm³ = 2622cm³"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3.54,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "159.1×159.1×159.1",
+              "volume_cm3": 4027.8,
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "formula": "Q=957000.0J → V=957000.0/(0.88×(2.0×35+200))=4028cm³",
+              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
+              "calculation": "Q=957000.0J → V=957000.0/(0.88×(2.0×35+200))=4028cm³"
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -213446,19 +213459,61 @@
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø7.2×123.3 ×6",
+              "mass_g": 5.3,
+              "n_segments": 6,
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
+              "component_type": "McKibben PAM ×6 joints"
             },
             {
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 SoC"
             },
             {
               "subsystem": "sensors",
               "position": "head+body",
               "mass_kg": "0.1-2.0",
-              "thermal": "low"
+              "thermal": "low",
+              "components": [
+                {
+                  "name": "FLIR Lepton 3.5",
+                  "dims_mm": "11.4×12.7×5.8",
+                  "mass_g": 0.5,
+                  "source": "FLIR datasheet",
+                  "position": "head"
+                },
+                {
+                  "name": "Camera 1080p ×2",
+                  "dims_mm": "8×8×6",
+                  "mass_g": 2,
+                  "source": "industrial",
+                  "position": "head"
+                },
+                {
+                  "name": "IMU ×10",
+                  "dims_mm": "2.5×3×0.9",
+                  "mass_g": 0.05,
+                  "source": "TDK datasheet",
+                  "position": "body"
+                },
+                {
+                  "name": "MEMS mic ×2",
+                  "dims_mm": "3×4×1",
+                  "mass_g": 0.1,
+                  "source": "industrial",
+                  "position": "head"
+                }
+              ],
+              "total_mass_g": 2.65,
+              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
             },
             {
               "subsystem": "covering",
@@ -213470,7 +213525,8 @@
               "subsystem": "armor",
               "position": "external layer",
               "mass_kg": "3-15",
-              "thermal": "low"
+              "thermal": "low",
+              "component_type": "Armor (no specific data)"
             },
             {
               "subsystem": "armament",
@@ -213499,20 +213555,31 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5.5,
+              "thermal": "low",
+              "calculation": "height=55.0cm × 0.1 kg/cm = 5.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.44,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "79.6×79.6×79.6",
+              "volume_cm3": 505.1,
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "formula": "Q=120000.0J → V=120000.0/(0.88×(2.0×35+200))=505cm³",
+              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
+              "calculation": "Q=120000.0J → V=120000.0/(0.88×(2.0×35+200))=505cm³"
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -213524,19 +213591,61 @@
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø7.2×36.7 ×6",
+              "mass_g": 1.6,
+              "n_segments": 6,
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "formula": "L=55.0×0.4/6=3.7cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
+              "component_type": "McKibben PAM ×6 joints"
             },
             {
               "subsystem": "cpu",
-              "position": "skull",
+              "position": "body",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "14×14×1.4",
+              "mass_g": 1,
+              "source": "ST datasheet",
+              "component_type": "STM32H7"
             },
             {
               "subsystem": "sensors",
               "position": "head+body",
               "mass_kg": "0.1-2.0",
-              "thermal": "low"
+              "thermal": "low",
+              "components": [
+                {
+                  "name": "FLIR Lepton 3.5",
+                  "dims_mm": "11.4×12.7×5.8",
+                  "mass_g": 0.5,
+                  "source": "FLIR datasheet",
+                  "position": "head"
+                },
+                {
+                  "name": "Camera 1080p ×2",
+                  "dims_mm": "8×8×6",
+                  "mass_g": 2,
+                  "source": "industrial",
+                  "position": "head"
+                },
+                {
+                  "name": "IMU ×10",
+                  "dims_mm": "2.5×3×0.9",
+                  "mass_g": 0.05,
+                  "source": "TDK datasheet",
+                  "position": "body"
+                },
+                {
+                  "name": "MEMS mic ×2",
+                  "dims_mm": "3×4×1",
+                  "mass_g": 0.1,
+                  "source": "industrial",
+                  "position": "head"
+                }
+              ],
+              "total_mass_g": 2.65,
+              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
             },
             {
               "subsystem": "armament",
@@ -213571,14 +213680,24 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.44,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "79.6×79.6×79.6",
+              "volume_cm3": 505.1,
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "formula": "Q=120000.0J → V=120000.0/(0.88×(2.0×35+200))=505cm³",
+              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
+              "calculation": "Q=120000.0J → V=120000.0/(0.88×(2.0×35+200))=505cm³"
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -213588,9 +213707,13 @@
             },
             {
               "subsystem": "cpu",
-              "position": "skull",
+              "position": "body",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "14×14×1.4",
+              "mass_g": 1,
+              "source": "ST datasheet",
+              "component_type": "STM32H7"
             },
             {
               "subsystem": "armament",
@@ -213629,9 +213752,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -213649,13 +213776,18 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "armor",
               "position": "external layer",
               "mass_kg": "3-15",
-              "thermal": "low"
+              "thermal": "low",
+              "component_type": "Armor (no specific data)"
             },
             {
               "subsystem": "armament",
@@ -213690,14 +213822,24 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 20.17,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "284.0×284.0×284.0",
+              "volume_cm3": 22916.7,
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "formula": "Q=5445000.0J → V=5445000.0/(0.88×(2.0×35+200))=22917cm³",
+              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
+              "calculation": "Q=5445000.0J → V=5445000.0/(0.88×(2.0×35+200))=22917cm³"
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -213715,7 +213857,11 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 SoC"
             },
             {
               "subsystem": "armament",
@@ -213752,9 +213898,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -213772,7 +213922,11 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "armament",
@@ -213809,9 +213963,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -213829,7 +213987,11 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "armament",
@@ -213857,20 +214019,33 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 22.0,
+              "thermal": "low",
+              "volume_cm3": 4889.0,
+              "dimensions": "~4889cm³ (Ti-6Al-4V frame)",
+              "calculation": "m=22.0kg / ρ=4.5 g/cm³ = 4889cm³"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 1.01,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "104.8×104.8×104.8",
+              "volume_cm3": 1151.5,
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "formula": "Q=273600.0J → V=273600.0/(0.88×(2.0×35+200))=1152cm³",
+              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
+              "calculation": "Q=273600.0J → V=273600.0/(0.88×(2.0×35+200))=1152cm³"
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -213882,19 +214057,43 @@
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø7.2×123.3 ×6",
+              "mass_g": 5.3,
+              "n_segments": 6,
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
+              "component_type": "McKibben PAM ×6 joints"
             },
             {
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 SoC"
             },
             {
               "subsystem": "armor",
               "position": "external layer",
-              "mass_kg": "3-15",
-              "thermal": "low"
+              "mass_kg": 28.37,
+              "thermal": "low",
+              "dims_mm": "9mm thick",
+              "layers": [
+                {
+                  "material": "B₄C",
+                  "thickness_mm": 4
+                },
+                {
+                  "material": "UHMWPE",
+                  "thickness_mm": 5
+                }
+              ],
+              "area_cm2": 19000,
+              "formula": "V=4×19000 + 5×19000 = 28.4kg",
+              "component_type": "Multi-layer ceramic armor"
             },
             {
               "subsystem": "armament",
@@ -213920,20 +214119,33 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 35.0,
+              "thermal": "low",
+              "volume_cm3": 7778.0,
+              "dimensions": "~7778cm³ (Ti-6Al-4V frame)",
+              "calculation": "m=35.0kg / ρ=4.5 g/cm³ = 7778cm³"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.63,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "89.6×89.6×89.6",
+              "volume_cm3": 719.7,
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "formula": "Q=171000.0J → V=171000.0/(0.88×(2.0×35+200))=720cm³",
+              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
+              "calculation": "Q=171000.0J → V=171000.0/(0.88×(2.0×35+200))=720cm³"
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -213945,13 +214157,23 @@
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø7.2×123.3 ×6",
+              "mass_g": 5.3,
+              "n_segments": 6,
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
+              "component_type": "McKibben PAM ×6 joints"
             },
             {
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "100×87×5",
+              "mass_g": 150,
+              "source": "NVIDIA datasheet",
+              "component_type": "Jetson Orin"
             },
             {
               "subsystem": "covering",
@@ -213985,20 +214207,33 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 22.0,
+              "thermal": "low",
+              "volume_cm3": 4889.0,
+              "dimensions": "~4889cm³ (Ti-6Al-4V frame)",
+              "calculation": "m=22.0kg / ρ=4.5 g/cm³ = 4889cm³"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 1.01,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "104.8×104.8×104.8",
+              "volume_cm3": 1151.5,
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "formula": "Q=273600.0J → V=273600.0/(0.88×(2.0×35+200))=1152cm³",
+              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
+              "calculation": "Q=273600.0J → V=273600.0/(0.88×(2.0×35+200))=1152cm³"
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -214010,19 +214245,61 @@
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø7.2×123.3 ×6",
+              "mass_g": 5.3,
+              "n_segments": 6,
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
+              "component_type": "McKibben PAM ×6 joints"
             },
             {
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 SoC"
             },
             {
               "subsystem": "sensors",
               "position": "head+body",
               "mass_kg": "0.1-2.0",
-              "thermal": "low"
+              "thermal": "low",
+              "components": [
+                {
+                  "name": "FLIR Lepton 3.5",
+                  "dims_mm": "11.4×12.7×5.8",
+                  "mass_g": 0.5,
+                  "source": "FLIR datasheet",
+                  "position": "head"
+                },
+                {
+                  "name": "Camera 1080p ×2",
+                  "dims_mm": "8×8×6",
+                  "mass_g": 2,
+                  "source": "industrial",
+                  "position": "head"
+                },
+                {
+                  "name": "IMU ×10",
+                  "dims_mm": "2.5×3×0.9",
+                  "mass_g": 0.05,
+                  "source": "TDK datasheet",
+                  "position": "body"
+                },
+                {
+                  "name": "MEMS mic ×2",
+                  "dims_mm": "3×4×1",
+                  "mass_g": 0.1,
+                  "source": "industrial",
+                  "position": "head"
+                }
+              ],
+              "total_mass_g": 2.65,
+              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
             },
             {
               "subsystem": "covering",
@@ -214056,8 +214333,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214067,9 +214345,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -214097,8 +214379,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214108,9 +214391,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -214138,8 +214425,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214149,9 +214437,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -214179,20 +214471,33 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 11.8,
+              "thermal": "low",
+              "volume_cm3": 2622.0,
+              "dimensions": "~2622cm³ (Ti-6Al-4V frame)",
+              "calculation": "m=11.8kg / ρ=4.5 g/cm³ = 2622cm³"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3.54,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "159.1×159.1×159.1",
+              "volume_cm3": 4027.8,
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "formula": "Q=957000.0J → V=957000.0/(0.88×(2.0×35+200))=4028cm³",
+              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
+              "calculation": "Q=957000.0J → V=957000.0/(0.88×(2.0×35+200))=4028cm³"
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -214220,8 +214525,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214231,9 +214537,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -214261,8 +214571,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214272,9 +214583,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -214302,8 +214617,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214313,9 +214629,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -214343,8 +214663,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214354,9 +214675,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -214384,8 +214709,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214395,9 +214721,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -214409,19 +214739,39 @@
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø7.2×123.3 ×6",
+              "mass_g": 5.3,
+              "n_segments": 6,
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
+              "component_type": "McKibben PAM ×6 joints"
             },
             {
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 SoC"
             },
             {
               "subsystem": "armor",
               "position": "external layer",
-              "mass_kg": "3-15",
-              "thermal": "low"
+              "mass_kg": 4.79,
+              "thermal": "low",
+              "dims_mm": "1mm thick",
+              "layers": [
+                {
+                  "material": "B₄C",
+                  "thickness_mm": 1
+                }
+              ],
+              "area_cm2": 19000,
+              "formula": "V=1×19000 = 4.8kg",
+              "component_type": "Multi-layer ceramic armor"
             },
             {
               "subsystem": "armament",
@@ -214449,8 +214799,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214460,9 +214811,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -214490,8 +214845,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214501,9 +214857,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -214531,8 +214891,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214542,9 +214903,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -214572,8 +214937,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214583,9 +214949,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -214597,13 +214967,23 @@
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø7.2×123.3 ×6",
+              "mass_g": 5.3,
+              "n_segments": 6,
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
+              "component_type": "McKibben PAM ×6 joints"
             },
             {
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "covering",
@@ -214637,8 +215017,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214648,9 +215029,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -214662,19 +215047,30 @@
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø7.2×123.3 ×6",
+              "mass_g": 5.3,
+              "n_segments": 6,
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
+              "component_type": "McKibben PAM ×6 joints"
             },
             {
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 SoC"
             },
             {
               "subsystem": "armor",
               "position": "external layer",
               "mass_kg": "3-15",
-              "thermal": "low"
+              "thermal": "low",
+              "component_type": "Armor (no specific data)"
             },
             {
               "subsystem": "armament",
@@ -214702,8 +215098,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214713,9 +215110,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -214743,8 +215144,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214754,9 +215156,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -214784,8 +215190,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214795,9 +215202,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -214825,8 +215236,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214836,9 +215248,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -214866,8 +215282,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -214877,9 +215294,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -214908,20 +215329,31 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5.5,
+              "thermal": "low",
+              "calculation": "height=55.0cm × 0.1 kg/cm = 5.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.44,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "79.6×79.6×79.6",
+              "volume_cm3": 505.1,
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "formula": "Q=120000.0J → V=120000.0/(0.88×(2.0×35+200))=505cm³",
+              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
+              "calculation": "Q=120000.0J → V=120000.0/(0.88×(2.0×35+200))=505cm³"
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -214933,13 +215365,23 @@
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø7.2×36.7 ×6",
+              "mass_g": 1.6,
+              "n_segments": 6,
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "formula": "L=55.0×0.4/6=3.7cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
+              "component_type": "McKibben PAM ×6 joints"
             },
             {
               "subsystem": "cpu",
-              "position": "skull",
+              "position": "body",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "14×14×1.4",
+              "mass_g": 1,
+              "source": "ST datasheet",
+              "component_type": "STM32H7"
             },
             {
               "subsystem": "covering",
@@ -214974,20 +215416,31 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 5.5,
+              "thermal": "low",
+              "calculation": "height=55.0cm × 0.1 kg/cm = 5.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.44,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "79.6×79.6×79.6",
+              "volume_cm3": 505.1,
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "formula": "Q=120000.0J → V=120000.0/(0.88×(2.0×35+200))=505cm³",
+              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
+              "calculation": "Q=120000.0J → V=120000.0/(0.88×(2.0×35+200))=505cm³"
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -214999,13 +215452,23 @@
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø7.2×36.7 ×6",
+              "mass_g": 1.6,
+              "n_segments": 6,
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "formula": "L=55.0×0.4/6=3.7cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
+              "component_type": "McKibben PAM ×6 joints"
             },
             {
               "subsystem": "cpu",
-              "position": "skull",
+              "position": "body",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "14×14×1.4",
+              "mass_g": 1,
+              "source": "ST datasheet",
+              "component_type": "STM32H7"
             },
             {
               "subsystem": "armament",
@@ -215033,8 +215496,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -215044,9 +215508,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -215058,13 +215526,23 @@
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø7.2×123.3 ×6",
+              "mass_g": 5.3,
+              "n_segments": 6,
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
+              "component_type": "McKibben PAM ×6 joints"
             },
             {
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "armament",
@@ -215101,9 +215579,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -215121,7 +215603,11 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "covering",
@@ -215133,7 +215619,8 @@
               "subsystem": "armor",
               "position": "external layer",
               "mass_kg": "3-15",
-              "thermal": "low"
+              "thermal": "low",
+              "component_type": "Armor (no specific data)"
             },
             {
               "subsystem": "armament",
@@ -215170,9 +215657,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "actuators",
@@ -215184,7 +215675,11 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "covering",
@@ -215230,9 +215725,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -215250,7 +215749,11 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "armament",
@@ -215289,9 +215792,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -215328,9 +215835,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -215348,7 +215859,11 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "armament",
@@ -215387,9 +215902,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -215407,7 +215926,11 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "armament",
@@ -215447,9 +215970,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -215467,7 +215994,11 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "armament",
@@ -215507,9 +216038,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -215527,7 +216062,11 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "armament",
@@ -215567,9 +216106,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -215587,7 +216130,11 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "armament",
@@ -215624,9 +216171,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -215644,7 +216195,11 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "armament",
@@ -215681,9 +216236,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -215701,7 +216260,11 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "armament",
@@ -215738,9 +216301,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -215777,9 +216344,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -215797,7 +216368,11 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "armament",
@@ -215837,9 +216412,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -215879,9 +216458,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -215921,9 +216504,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -215963,9 +216550,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -216005,9 +216596,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -216047,9 +216642,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -216081,14 +216680,24 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 10.08,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "225.5×225.5×225.5",
+              "volume_cm3": 11459.6,
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "formula": "Q=2722800.0J → V=2722800.0/(0.88×(2.0×35+200))=11460cm³",
+              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
+              "calculation": "Q=2722800.0J → V=2722800.0/(0.88×(2.0×35+200))=11460cm³"
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -216106,13 +216715,49 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "sensors",
               "position": "head+body",
               "mass_kg": "0.1-2.0",
-              "thermal": "low"
+              "thermal": "low",
+              "components": [
+                {
+                  "name": "FLIR Lepton 3.5",
+                  "dims_mm": "11.4×12.7×5.8",
+                  "mass_g": 0.5,
+                  "source": "FLIR datasheet",
+                  "position": "head"
+                },
+                {
+                  "name": "Camera 1080p ×2",
+                  "dims_mm": "8×8×6",
+                  "mass_g": 2,
+                  "source": "industrial",
+                  "position": "head"
+                },
+                {
+                  "name": "IMU ×10",
+                  "dims_mm": "2.5×3×0.9",
+                  "mass_g": 0.05,
+                  "source": "TDK datasheet",
+                  "position": "body"
+                },
+                {
+                  "name": "MEMS mic ×2",
+                  "dims_mm": "3×4×1",
+                  "mass_g": 0.1,
+                  "source": "industrial",
+                  "position": "head"
+                }
+              ],
+              "total_mass_g": 2.65,
+              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
             },
             {
               "subsystem": "covering",
@@ -216124,7 +216769,8 @@
               "subsystem": "armor",
               "position": "external layer",
               "mass_kg": "3-15",
-              "thermal": "low"
+              "thermal": "low",
+              "component_type": "Armor (no specific data)"
             },
             {
               "subsystem": "armament",
@@ -216163,9 +216809,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -216193,8 +216843,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -216204,9 +216855,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -216234,8 +216889,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -216245,9 +216901,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -216275,8 +216935,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -216286,9 +216947,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -216316,8 +216981,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -216327,9 +216993,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -216357,8 +217027,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -216368,9 +217039,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -216398,8 +217073,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -216409,9 +217085,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -216450,9 +217130,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -216492,9 +217176,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -216533,9 +217221,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -216575,9 +217267,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -216616,9 +217312,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -216657,9 +217357,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -216687,8 +217391,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -216698,9 +217403,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "humanoid",
@@ -216722,8 +217431,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -216733,9 +217443,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "covering",
@@ -216769,8 +217483,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -216780,9 +217495,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "humanoid",
@@ -216804,8 +217523,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -216815,9 +217535,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "humanoid",
@@ -216839,8 +217563,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -216850,9 +217575,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "humanoid",
@@ -216874,8 +217603,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -216885,9 +217615,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "humanoid",
@@ -216909,8 +217643,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -216920,9 +217655,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "humanoid",
@@ -216944,8 +217683,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -216955,9 +217695,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "humanoid",
@@ -216979,8 +217723,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -216990,9 +217735,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "humanoid",
@@ -217023,9 +217772,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "other",
@@ -217059,9 +217812,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -217089,8 +217846,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -217100,9 +217858,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "humanoid",
@@ -217124,8 +217886,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -217135,9 +217898,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "humanoid",
@@ -217171,9 +217938,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -217207,9 +217978,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -217243,9 +218018,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -217279,9 +218058,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -217312,9 +218095,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "other",
@@ -217347,9 +218134,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "aerial",
@@ -217383,9 +218174,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -217419,9 +218214,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -217452,9 +218251,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "other",
@@ -217487,9 +218290,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "aerial",
@@ -217522,9 +218329,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "aerial",
@@ -217555,9 +218366,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "other",
@@ -217591,9 +218406,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -217627,9 +218446,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -217663,9 +218486,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -217687,8 +218514,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -217698,9 +218526,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "humanoid",
@@ -217722,8 +218554,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -217733,9 +218566,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "humanoid",
@@ -217757,8 +218594,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -217768,9 +218606,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "humanoid",
@@ -217792,8 +218634,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -217803,9 +218646,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "humanoid",
@@ -217827,8 +218674,9 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.5,
+              "thermal": "low",
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
             },
             {
               "subsystem": "cooling",
@@ -217838,9 +218686,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "humanoid",
@@ -217874,9 +218726,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -217910,9 +218766,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -217946,9 +218806,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -217982,9 +218846,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -218018,9 +218886,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -218053,9 +218925,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "aerial",
@@ -218088,9 +218964,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "aerial",
@@ -218123,9 +219003,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "aerial",
@@ -218158,9 +219042,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "aerial",
@@ -218193,9 +219081,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "aerial",
@@ -218229,9 +219121,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -218265,9 +219161,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -218301,9 +219201,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -218337,9 +219241,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -218373,9 +219281,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -218401,14 +219313,24 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 10.08,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "225.5×225.5×225.5",
+              "volume_cm3": 11459.6,
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "formula": "Q=2722800.0J → V=2722800.0/(0.88×(2.0×35+200))=11460cm³",
+              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
+              "calculation": "Q=2722800.0J → V=2722800.0/(0.88×(2.0×35+200))=11460cm³"
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -218434,14 +219356,24 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 10.08,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "225.5×225.5×225.5",
+              "volume_cm3": 11459.6,
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "formula": "Q=2722800.0J → V=2722800.0/(0.88×(2.0×35+200))=11460cm³",
+              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
+              "calculation": "Q=2722800.0J → V=2722800.0/(0.88×(2.0×35+200))=11460cm³"
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -218467,14 +219399,24 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 10.08,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "225.5×225.5×225.5",
+              "volume_cm3": 11459.6,
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "formula": "Q=2722800.0J → V=2722800.0/(0.88×(2.0×35+200))=11460cm³",
+              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
+              "calculation": "Q=2722800.0J → V=2722800.0/(0.88×(2.0×35+200))=11460cm³"
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -218500,14 +219442,24 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 10.08,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "225.5×225.5×225.5",
+              "volume_cm3": 11459.6,
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "formula": "Q=2722800.0J → V=2722800.0/(0.88×(2.0×35+200))=11460cm³",
+              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
+              "calculation": "Q=2722800.0J → V=2722800.0/(0.88×(2.0×35+200))=11460cm³"
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             }
           ],
           "layout_type": "ground",
@@ -218538,9 +219490,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -218558,7 +219514,39 @@
               "subsystem": "sensors",
               "position": "head+body",
               "mass_kg": "0.1-2.0",
-              "thermal": "low"
+              "thermal": "low",
+              "components": [
+                {
+                  "name": "FLIR Lepton 3.5",
+                  "dims_mm": "11.4×12.7×5.8",
+                  "mass_g": 0.5,
+                  "source": "FLIR datasheet",
+                  "position": "head"
+                },
+                {
+                  "name": "Camera 1080p ×2",
+                  "dims_mm": "8×8×6",
+                  "mass_g": 2,
+                  "source": "industrial",
+                  "position": "head"
+                },
+                {
+                  "name": "IMU ×10",
+                  "dims_mm": "2.5×3×0.9",
+                  "mass_g": 0.05,
+                  "source": "TDK datasheet",
+                  "position": "body"
+                },
+                {
+                  "name": "MEMS mic ×2",
+                  "dims_mm": "3×4×1",
+                  "mass_g": 0.1,
+                  "source": "industrial",
+                  "position": "head"
+                }
+              ],
+              "total_mass_g": 2.65,
+              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
             },
             {
               "subsystem": "armament",
@@ -218595,9 +219583,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -218634,9 +219626,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -218673,9 +219669,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -218712,9 +219712,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -218751,9 +219755,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -218790,9 +219798,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -218829,9 +219841,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -218868,9 +219884,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -218907,9 +219927,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -218946,9 +219970,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -218985,9 +220013,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219024,9 +220056,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219063,9 +220099,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219102,9 +220142,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219141,9 +220185,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219180,9 +220228,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219219,9 +220271,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219258,9 +220314,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219292,14 +220352,24 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 10.08,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "225.5×225.5×225.5",
+              "volume_cm3": 11459.6,
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "formula": "Q=2722800.0J → V=2722800.0/(0.88×(2.0×35+200))=11460cm³",
+              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
+              "calculation": "Q=2722800.0J → V=2722800.0/(0.88×(2.0×35+200))=11460cm³"
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219336,9 +220406,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219375,9 +220449,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219414,9 +220492,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219453,9 +220535,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219492,9 +220578,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219531,9 +220621,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219570,9 +220664,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219609,9 +220707,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219648,9 +220750,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219687,9 +220793,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219726,9 +220836,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219765,9 +220879,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219804,9 +220922,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219843,9 +220965,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219882,9 +221008,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219921,9 +221051,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219960,9 +221094,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -219999,9 +221137,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -220038,9 +221180,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -220077,9 +221223,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -220116,9 +221266,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "armament",
@@ -220155,9 +221309,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -220175,13 +221333,49 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "sensors",
               "position": "head+body",
               "mass_kg": "0.1-2.0",
-              "thermal": "low"
+              "thermal": "low",
+              "components": [
+                {
+                  "name": "FLIR Lepton 3.5",
+                  "dims_mm": "11.4×12.7×5.8",
+                  "mass_g": 0.5,
+                  "source": "FLIR datasheet",
+                  "position": "head"
+                },
+                {
+                  "name": "Camera 1080p ×2",
+                  "dims_mm": "8×8×6",
+                  "mass_g": 2,
+                  "source": "industrial",
+                  "position": "head"
+                },
+                {
+                  "name": "IMU ×10",
+                  "dims_mm": "2.5×3×0.9",
+                  "mass_g": 0.05,
+                  "source": "TDK datasheet",
+                  "position": "body"
+                },
+                {
+                  "name": "MEMS mic ×2",
+                  "dims_mm": "3×4×1",
+                  "mass_g": 0.1,
+                  "source": "industrial",
+                  "position": "head"
+                }
+              ],
+              "total_mass_g": 2.65,
+              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
             },
             {
               "subsystem": "covering",
@@ -220224,9 +221418,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -220244,13 +221442,49 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "sensors",
               "position": "head+body",
               "mass_kg": "0.1-2.0",
-              "thermal": "low"
+              "thermal": "low",
+              "components": [
+                {
+                  "name": "FLIR Lepton 3.5",
+                  "dims_mm": "11.4×12.7×5.8",
+                  "mass_g": 0.5,
+                  "source": "FLIR datasheet",
+                  "position": "head"
+                },
+                {
+                  "name": "Camera 1080p ×2",
+                  "dims_mm": "8×8×6",
+                  "mass_g": 2,
+                  "source": "industrial",
+                  "position": "head"
+                },
+                {
+                  "name": "IMU ×10",
+                  "dims_mm": "2.5×3×0.9",
+                  "mass_g": 0.05,
+                  "source": "TDK datasheet",
+                  "position": "body"
+                },
+                {
+                  "name": "MEMS mic ×2",
+                  "dims_mm": "3×4×1",
+                  "mass_g": 0.1,
+                  "source": "industrial",
+                  "position": "head"
+                }
+              ],
+              "total_mass_g": 2.65,
+              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
             },
             {
               "subsystem": "covering",
@@ -220293,9 +221527,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -220313,13 +221551,49 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "sensors",
               "position": "head+body",
               "mass_kg": "0.1-2.0",
-              "thermal": "low"
+              "thermal": "low",
+              "components": [
+                {
+                  "name": "FLIR Lepton 3.5",
+                  "dims_mm": "11.4×12.7×5.8",
+                  "mass_g": 0.5,
+                  "source": "FLIR datasheet",
+                  "position": "head"
+                },
+                {
+                  "name": "Camera 1080p ×2",
+                  "dims_mm": "8×8×6",
+                  "mass_g": 2,
+                  "source": "industrial",
+                  "position": "head"
+                },
+                {
+                  "name": "IMU ×10",
+                  "dims_mm": "2.5×3×0.9",
+                  "mass_g": 0.05,
+                  "source": "TDK datasheet",
+                  "position": "body"
+                },
+                {
+                  "name": "MEMS mic ×2",
+                  "dims_mm": "3×4×1",
+                  "mass_g": 0.1,
+                  "source": "industrial",
+                  "position": "head"
+                }
+              ],
+              "total_mass_g": 2.65,
+              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
             },
             {
               "subsystem": "covering",
@@ -220362,9 +221636,13 @@
             },
             {
               "subsystem": "communication",
-              "position": "neck/spine base",
+              "position": "neck",
               "mass_kg": "0.05-0.2",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "mass_g": 5,
+              "source": "industrial",
+              "component_type": "6G uplink module"
             },
             {
               "subsystem": "power_source",
@@ -220382,13 +221660,49 @@
               "subsystem": "cpu",
               "position": "skull",
               "mass_kg": "0.05-0.5",
-              "thermal": "low"
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "mass_g": 5,
+              "source": "BrainChip datasheet",
+              "component_type": "Akida 2.0 (default)"
             },
             {
               "subsystem": "sensors",
               "position": "head+body",
               "mass_kg": "0.1-2.0",
-              "thermal": "low"
+              "thermal": "low",
+              "components": [
+                {
+                  "name": "FLIR Lepton 3.5",
+                  "dims_mm": "11.4×12.7×5.8",
+                  "mass_g": 0.5,
+                  "source": "FLIR datasheet",
+                  "position": "head"
+                },
+                {
+                  "name": "Camera 1080p ×2",
+                  "dims_mm": "8×8×6",
+                  "mass_g": 2,
+                  "source": "industrial",
+                  "position": "head"
+                },
+                {
+                  "name": "IMU ×10",
+                  "dims_mm": "2.5×3×0.9",
+                  "mass_g": 0.05,
+                  "source": "TDK datasheet",
+                  "position": "body"
+                },
+                {
+                  "name": "MEMS mic ×2",
+                  "dims_mm": "3×4×1",
+                  "mass_g": 0.1,
+                  "source": "industrial",
+                  "position": "head"
+                }
+              ],
+              "total_mass_g": 2.65,
+              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
             },
             {
               "subsystem": "covering",
@@ -220951,6 +222265,20 @@
       "verified_pass": 1,
       "issues_found": 5,
       "migrated_specs": 185
+    },
+    "subsystem_dimensions_calculated": {
+      "date": "2026-10-20T08:52:39.940128+00:00",
+      "models_updated": 162,
+      "calculation_methods": [
+        "isotope capsule (from mass × density)",
+        "Stirling engine (from power)",
+        "TEG (from power × ΔT × ZT)",
+        "McKibben PAM (from height)",
+        "Armor (from surface area × layers)",
+        "CPU/sensors (known industrial datasheets)",
+        "PCM (from heat energy)",
+        "Supercapacitor (from energy)"
+      ]
     }
   },
   "root_block": {
