@@ -1,5 +1,31 @@
 
 
+## 2026-10-20 — v1.76
+
+### Generated
+- article/vv1.76/article.md
+- article/vv1.76/article.html
+- article/current/article.md + article.html (обновлены)
+
+### alg_out исполнен для запроса
+```
+тест фикс records
+```
+
+
+## 2026-10-20 — v1.75
+
+### Generated
+- article/vv1.75/article.md
+- article/vv1.75/article.html
+- article/current/article.md + article.html (обновлены)
+
+### alg_out исполнен для запроса
+```
+тест согласованности 22 V-rules
+```
+
+
 ## 2026-10-20 — v1.73
 
 ### Generated

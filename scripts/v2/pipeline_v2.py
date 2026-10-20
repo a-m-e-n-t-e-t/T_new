@@ -955,7 +955,16 @@ def step9_v_rules(repo_path, new_archive_version, user_request, decision):
     v_rules_checked.append({"rule": "V_COVERAGE", "result": "PASS" if v_coverage >= 90 else "WARN", "value": v_coverage, "timestamp": today})
 
 
-    # V_ALICE_SPECS: specs_count ≥50 (Alice standard)
+    
+    # Load records for V-rule checks
+    try:
+        with open(os.path.join(repo_path, "registries/models.json"), "r", encoding="utf-8") as _f:
+            _models = json.load(_f)
+        records = _models.get("records", [])
+    except Exception:
+        records = []
+
+# V_ALICE_SPECS: specs_count ≥50 (Alice standard)
     v_alice = sum(1 for r in records if r.get("specs_count", 0) >= 50) if records else 0
     v_rules_checked.append({"rule": "V_ALICE_SPECS", "result": "PASS" if v_alice >= len(records) * 0.9 else "WARN", "value": f"{v_alice}/{len(records)}", "timestamp": today})
 
