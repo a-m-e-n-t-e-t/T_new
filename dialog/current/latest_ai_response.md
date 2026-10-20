@@ -1,4 +1,4 @@
-# AI Response — 2026-10-20 07:40:25 UTC
+# AI Response — 2026-10-20 08:16:23 UTC
 
 ## Ответ ИИ (pipeline v3.0 — schema-driven)
 
@@ -15,13 +15,13 @@
 - Registries: 18
 
 ### V-rules (dynamic from schema)
-- PASS: 14
-- WARN: 2
+- PASS: 16
+- WARN: 0
 - FAIL: 0
 - Total: 16
 
 ### Archive
-- Version: v1.1
+- Version: v1.2
 - archive_contract: compliant
 
 ### Pipeline v3.0

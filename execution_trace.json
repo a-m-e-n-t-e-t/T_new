@@ -1455,6 +1455,100 @@
       ],
       "schema_source": "v1.8.0 (read at runtime)",
       "status": "completed"
+    },
+    {
+      "iteration": "pipeline_v3_081624",
+      "timestamp": "2026-10-20T08:16:24.249553+00:00",
+      "v_rules_dynamic": true,
+      "v_rules_from_schema": 28,
+      "v_rules_executed": 16,
+      "v_rules_passed": 16,
+      "v_rules_warned": 0,
+      "v_rules_failed": 0,
+      "v_rules_results": [
+        {
+          "rule": "V_ALICE_SPECS",
+          "result": "PASS",
+          "timestamp": "2026-10-20T08:16:24.249553+00:00"
+        },
+        {
+          "rule": "V_COST_BREAKDOWN",
+          "result": "PASS",
+          "timestamp": "2026-10-20T08:16:24.249553+00:00"
+        },
+        {
+          "rule": "V_PHYSICS_VERIFICATION",
+          "result": "PASS",
+          "timestamp": "2026-10-20T08:16:24.249553+00:00"
+        },
+        {
+          "rule": "V_WEB_VERIFICATION",
+          "result": "PASS",
+          "timestamp": "2026-10-20T08:16:24.249553+00:00"
+        },
+        {
+          "rule": "V_VERIFICATION_STATUS",
+          "result": "PASS",
+          "timestamp": "2026-10-20T08:16:24.249553+00:00"
+        },
+        {
+          "rule": "V_RUSSIAN_LANGUAGE",
+          "result": "PASS",
+          "timestamp": "2026-10-20T08:16:24.249553+00:00"
+        },
+        {
+          "rule": "V_OUTPUT_COMPLETENESS",
+          "result": "PASS",
+          "timestamp": "2026-10-20T08:16:24.249553+00:00"
+        },
+        {
+          "rule": "V_ANTI_STUB_VALIDATION",
+          "result": "PASS",
+          "timestamp": "2026-10-20T08:16:24.249553+00:00"
+        },
+        {
+          "rule": "V_MULTISTAGE_EXTRACTION",
+          "result": "PASS",
+          "timestamp": "2026-10-20T08:16:24.249553+00:00"
+        },
+        {
+          "rule": "V_CLAIM_VERIFICATION",
+          "result": "PASS",
+          "timestamp": "2026-10-20T08:16:24.249553+00:00"
+        },
+        {
+          "rule": "V_EVIDENCE_REQUIRED",
+          "result": "PASS",
+          "timestamp": "2026-10-20T08:16:24.249553+00:00"
+        },
+        {
+          "rule": "V_ARTIFACT_PERSISTENCE",
+          "result": "PASS",
+          "timestamp": "2026-10-20T08:16:24.249553+00:00"
+        },
+        {
+          "rule": "V_INTERMEDIATE_ARTIFACTS",
+          "result": "PASS",
+          "timestamp": "2026-10-20T08:16:24.249553+00:00"
+        },
+        {
+          "rule": "V_SOURCE_COVERAGE",
+          "result": "PASS",
+          "timestamp": "2026-10-20T08:16:24.249553+00:00"
+        },
+        {
+          "rule": "V_SEMANTIC_QUALITY",
+          "result": "PASS",
+          "timestamp": "2026-10-20T08:16:24.249553+00:00"
+        },
+        {
+          "rule": "V_TABLE_CENTRIC_EXTRACTION",
+          "result": "PASS",
+          "timestamp": "2026-10-20T08:16:24.249553+00:00"
+        }
+      ],
+      "schema_source": "v1.8.0 (read at runtime)",
+      "status": "completed"
     }
   ]
 }
