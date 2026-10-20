@@ -250,17 +250,18 @@ PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 
 
 
 
+
 ---
 
 ## 📊 Last Update (auto-generated)
 
 > Автоматически обновляется pipeline v2 при каждой итерации.
 
-**Дата:** 2026-10-20 (2026-10-20T05:19:08.413393+00:00)
-**Последний commit:** `5c93916e`
-**Последняя итерация:** H32 (ACCEPTED)
-**Версия архива:** v1.64
-**Версия статьи:** v1.64
+**Дата:** 2026-10-20 (2026-10-20T05:24:25.852619+00:00)
+**Последний commit:** `68e83a4d`
+**Последняя итерация:** H33 (ACCEPTED)
+**Версия архива:** v1.65
+**Версия статьи:** v1.65
 
 ### Метрики
 
@@ -272,7 +273,7 @@ PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 
 | Materials | 28 |
 | Subsystems | 12 |
 | Model relations | 80 |
-| Hypotheses accepted | 30 |
+| Hypotheses accepted | 31 |
 | V-rules | 5/6 PASS |
 | Coverage | 100.0% |
 | H7 verification | 0.9998 |
@@ -280,27 +281,27 @@ PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 
 ### Последние коммиты
 
 ```
+68e83a4 iteration H33: accepted — я имел ввиду что некоторые поля архива содержат одни и те же
+8aacfc6 feat(dedup): archive is clean — 0 duplicates found in 11 checks
+fb589cd docs(readme): auto-update for iteration H32
 5c93916 iteration H32: accepted — продолжи и потом проверь архив на дублирование
 7c06726 feat(phase-4-5): Alice standards verification — 11/11 V-rules PASS
-cfc1355 fix(phase-6-final): expand all 162 models to specs_count ≥50
-dde8acc feat(phase-6-9): Alice standards expansion — 10/11 V-rules PASS
-32e3199 docs(readme): auto-update for iteration H31
 ```
 
 ### Текущий запрос
 
 ```
-продолжи и потом проверь архив на дублирование
+я имел ввиду что некоторые поля архива содержат одни и те же данные
 ```
 
 ### Файлы, затронутые в итерации
 
-- `dialog/2026-10-20/05-19-04_user_request.md`
-- `dialog/2026-10-20/05-19-04_ai_response.md`
-- `dialog/2026-10-20/05-19-04_summary.json`
-- `hypotheses/accepted/H32_*.md`
-- `archive/v1.64/archive.json` (если есть новая версия)
-- `article/v1.64/article.md` + `article.html` (если есть новая версия)
+- `dialog/2026-10-20/05-24-22_user_request.md`
+- `dialog/2026-10-20/05-24-22_ai_response.md`
+- `dialog/2026-10-20/05-24-22_summary.json`
+- `hypotheses/accepted/H33_*.md`
+- `archive/v1.65/archive.json` (если есть новая версия)
+- `article/v1.65/article.md` + `article.html` (если есть новая версия)
 - `dialog/CHANGELOG.md` (обновлён)
 - `dialog/current/latest_*.*` (обновлены)
 - `execution_trace.json` (V-rules добавлены)
