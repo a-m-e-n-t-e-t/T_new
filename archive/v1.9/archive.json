@@ -213421,11 +213421,13 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 11.8,
+              "mass_kg": 50.0,
               "thermal": "low",
               "volume_cm3": 2622.0,
               "dimensions": "~2622cm³ (Ti-6Al-4V frame)",
-              "calculation": "m=11.8kg / ρ=4.5 g/cm³ = 2622cm³"
+              "calculation": "m=50.0kg / ρ=4.5 = 11111cm³",
+              "dims_mm": "~11111cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -213452,20 +213454,35 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 50.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø181.2×181.2mm",
+              "component_type": "Am-241 RTG",
+              "volume_cm3": 4673.0,
+              "thermal_power_W": 300.0,
+              "electrical_power_W": 0.57,
+              "calculation": "m=50.0kg / ρ=10.7 = 4673cm³ → Ø181.2×181.2mm",
+              "source": "Alice HTML (extended parse)",
+              "stirling": {
+                "count": 5,
+                "mass_per_unit_kg": 18.0,
+                "dims_mm": "Ø124.1×186.1mm ×5",
+                "calculation": "m=18.0kg → Ø124.1×186.1mm"
+              }
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×123.3 ×6",
+              "dims_mm": "Ø7.2×126.7mm ×6",
               "mass_g": 5.3,
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
-              "component_type": "McKibben PAM ×6 joints"
+              "component_type": "McKibben PAM ×6 joints",
+              "calculation": "h=190.0cm → L=12.7cm",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cpu",
@@ -213480,7 +213497,7 @@
             {
               "subsystem": "sensors",
               "position": "head+body",
-              "mass_kg": "0.1-2.0",
+              "mass_kg": 0.3,
               "thermal": "low",
               "components": [
                 {
@@ -213513,7 +213530,8 @@
                 }
               ],
               "total_mass_g": 2.65,
-              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
+              "calculation": "Alice: 0.3kg",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "covering",
@@ -213527,7 +213545,7 @@
               "mass_kg": 4.79,
               "thermal": "low",
               "component_type": "Armor (no specific data)",
-              "dims_mm": "1mm thick",
+              "dims_mm": "1mm",
               "layers": [
                 {
                   "material": "B₄C",
@@ -213542,8 +213560,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 50.0,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -213566,9 +213585,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 5.5,
+              "mass_kg": 8.0,
               "thermal": "low",
-              "calculation": "height=55.0cm × 0.1 kg/cm = 5.5kg (estimate)"
+              "calculation": "m=8.0kg / ρ=4.5 = 1778cm³",
+              "dims_mm": "~1778cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -213595,20 +213616,35 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 195.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø303.3×303.3mm",
+              "component_type": "Ni-63 RTG",
+              "volume_cm3": 21910.0,
+              "thermal_power_W": null,
+              "electrical_power_W": null,
+              "calculation": "m=195.0kg / ρ=8.9 = 21910cm³ → Ø303.3×303.3mm",
+              "source": "Alice HTML (extended parse)",
+              "stirling": {
+                "count": 4,
+                "mass_per_unit_kg": 17.2,
+                "dims_mm": "Ø122.2×183.3mm ×4",
+                "calculation": "m=17.2kg → Ø122.2×183.3mm"
+              }
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×36.7 ×6",
+              "dims_mm": "Ø7.2×125.3mm ×6",
               "mass_g": 1.6,
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=55.0×0.4/6=3.7cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
-              "component_type": "McKibben PAM ×6 joints"
+              "component_type": "McKibben PAM ×6 joints",
+              "calculation": "h=188.0cm → L=12.5cm",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cpu",
@@ -213661,8 +213697,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 17.2,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -213685,8 +213722,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 8.0,
+              "thermal": "low",
+              "dims_mm": "~1778cm³",
+              "calculation": "m=8.0kg / ρ=4.5 = 1778cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -213713,8 +213753,21 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 195.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø303.3×303.3mm",
+              "component_type": "Ni-63 RTG",
+              "volume_cm3": 21910.0,
+              "thermal_power_W": null,
+              "electrical_power_W": null,
+              "calculation": "m=195.0kg / ρ=8.9 = 21910cm³ → Ø303.3×303.3mm",
+              "source": "Alice HTML (extended parse)",
+              "stirling": {
+                "count": 4,
+                "mass_per_unit_kg": 17.2,
+                "dims_mm": "Ø122.2×183.3mm ×4",
+                "calculation": "m=17.2kg → Ø122.2×183.3mm"
+              }
             },
             {
               "subsystem": "cpu",
@@ -213729,8 +213782,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 17.2,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "ground",
@@ -213827,8 +213881,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 14.5,
+              "thermal": "low",
+              "dims_mm": "~3222cm³",
+              "calculation": "m=14.5kg / ρ=4.5 = 3222cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -213855,8 +213912,21 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 5.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø84.1×84.1mm",
+              "component_type": "Am-241 RTG",
+              "volume_cm3": 467.0,
+              "thermal_power_W": 0.57,
+              "electrical_power_W": 0.57,
+              "calculation": "m=5.0kg / ρ=10.7 = 467cm³ → Ø84.1×84.1mm",
+              "source": "Alice HTML (extended parse)",
+              "stirling": {
+                "count": 100,
+                "mass_per_unit_kg": 25.0,
+                "dims_mm": "Ø138.4×207.6mm ×100",
+                "calculation": "m=25.0kg → Ø138.4×207.6mm"
+              }
             },
             {
               "subsystem": "actuators",
@@ -213877,8 +213947,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 10.0,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "ground",
@@ -213963,8 +214034,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 50.0,
+              "thermal": "low",
+              "dims_mm": "~11111cm³",
+              "calculation": "m=50.0kg / ρ=4.5 = 11111cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -213985,14 +214059,24 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 195.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø285.2×285.2mm",
+              "component_type": "Am-241 RTG",
+              "volume_cm3": 18224.0,
+              "thermal_power_W": null,
+              "electrical_power_W": null,
+              "calculation": "m=195.0kg / ρ=10.7 = 18224cm³ → Ø285.2×285.2mm",
+              "source": "Alice HTML (extended parse)"
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø7.2×125.3mm ×6",
+              "calculation": "h=188.0cm → L=12.5cm",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cpu",
@@ -214007,8 +214091,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 13.5,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "other",
@@ -214030,11 +214115,13 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 22.0,
+              "mass_kg": 2.0,
               "thermal": "low",
               "volume_cm3": 4889.0,
               "dimensions": "~4889cm³ (Ti-6Al-4V frame)",
-              "calculation": "m=22.0kg / ρ=4.5 g/cm³ = 4889cm³"
+              "calculation": "m=2.0kg / ρ=4.5 = 444cm³",
+              "dims_mm": "~444cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -214061,20 +214148,35 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 150.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø261.3×261.3mm",
+              "component_type": "Am-241 RTG",
+              "volume_cm3": 14019.0,
+              "thermal_power_W": 220.0,
+              "electrical_power_W": 220.0,
+              "calculation": "m=150.0kg / ρ=10.7 = 14019cm³ → Ø261.3×261.3mm",
+              "source": "Alice HTML (extended parse)",
+              "stirling": {
+                "count": 2,
+                "mass_per_unit_kg": 2.0,
+                "dims_mm": "Ø59.6×89.5mm ×2",
+                "calculation": "m=2.0kg → Ø59.6×89.5mm"
+              }
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×123.3 ×6",
+              "dims_mm": "Ø7.2×133.3mm ×6",
               "mass_g": 5.3,
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
-              "component_type": "McKibben PAM ×6 joints"
+              "component_type": "McKibben PAM ×6 joints",
+              "calculation": "h=200.0cm → L=13.3cm",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cpu",
@@ -214089,28 +214191,37 @@
             {
               "subsystem": "armor",
               "position": "external layer",
-              "mass_kg": 28.37,
+              "mass_kg": 64.49,
               "thermal": "low",
-              "dims_mm": "9mm thick",
+              "dims_mm": "12mm",
               "layers": [
                 {
+                  "material": "Ti-6Al-4V",
+                  "thickness_mm": 5,
+                  "density": 4.5
+                },
+                {
                   "material": "B₄C",
-                  "thickness_mm": 4
+                  "thickness_mm": 3,
+                  "density": 2.52
                 },
                 {
                   "material": "UHMWPE",
-                  "thickness_mm": 5
+                  "thickness_mm": 4,
+                  "density": 0.97
                 }
               ],
               "area_cm2": 19000,
               "formula": "V=4×19000 + 5×19000 = 28.4kg",
-              "component_type": "Multi-layer ceramic armor"
+              "component_type": "Multi-layer ceramic armor",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 2.0,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -214130,11 +214241,13 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 35.0,
+              "mass_kg": 30.0,
               "thermal": "low",
               "volume_cm3": 7778.0,
               "dimensions": "~7778cm³ (Ti-6Al-4V frame)",
-              "calculation": "m=35.0kg / ρ=4.5 g/cm³ = 7778cm³"
+              "calculation": "m=30.0kg / ρ=4.5 = 6667cm³",
+              "dims_mm": "~6667cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -214161,8 +214274,21 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 230.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø301.4×301.4mm",
+              "component_type": "Am-241 RTG",
+              "volume_cm3": 21495.0,
+              "thermal_power_W": 0.57,
+              "electrical_power_W": 140.0,
+              "calculation": "m=230.0kg / ρ=10.7 = 21495cm³ → Ø301.4×301.4mm",
+              "source": "Alice HTML (extended parse)",
+              "stirling": {
+                "count": 2,
+                "mass_per_unit_kg": 0.3,
+                "dims_mm": "Ø31.7×47.5mm ×2",
+                "calculation": "m=0.3kg → Ø31.7×47.5mm"
+              }
             },
             {
               "subsystem": "actuators",
@@ -214175,7 +214301,7 @@
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
               "component_type": "McKibben PAM ×6 joints",
-              "calculation": "h=190.0cm → L=12.7cm, D=7.2mm",
+              "calculation": "h=190.0cm → L=12.7cm",
               "source": "Alice HTML"
             },
             {
@@ -214220,11 +214346,13 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 22.0,
+              "mass_kg": 2.0,
               "thermal": "low",
               "volume_cm3": 4889.0,
               "dimensions": "~4889cm³ (Ti-6Al-4V frame)",
-              "calculation": "m=22.0kg / ρ=4.5 g/cm³ = 4889cm³"
+              "calculation": "m=2.0kg / ρ=4.5 = 444cm³",
+              "dims_mm": "~444cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -214251,20 +214379,35 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 150.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø261.3×261.3mm",
+              "component_type": "Am-241 RTG",
+              "volume_cm3": 14019.0,
+              "thermal_power_W": 220.0,
+              "electrical_power_W": 220.0,
+              "calculation": "m=150.0kg / ρ=10.7 = 14019cm³ → Ø261.3×261.3mm",
+              "source": "Alice HTML (extended parse)",
+              "stirling": {
+                "count": 2,
+                "mass_per_unit_kg": 2.0,
+                "dims_mm": "Ø59.6×89.5mm ×2",
+                "calculation": "m=2.0kg → Ø59.6×89.5mm"
+              }
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×123.3 ×6",
+              "dims_mm": "Ø7.2×133.3mm ×6",
               "mass_g": 5.3,
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
-              "component_type": "McKibben PAM ×6 joints"
+              "component_type": "McKibben PAM ×6 joints",
+              "calculation": "h=200.0cm → L=13.3cm",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cpu",
@@ -214279,7 +214422,7 @@
             {
               "subsystem": "sensors",
               "position": "head+body",
-              "mass_kg": "0.1-2.0",
+              "mass_kg": 2.0,
               "thermal": "low",
               "components": [
                 {
@@ -214312,7 +214455,8 @@
                 }
               ],
               "total_mass_g": 2.65,
-              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
+              "calculation": "Alice: 2.0kg",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "covering",
@@ -214323,8 +214467,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 2.0,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -214484,11 +214629,13 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 11.8,
+              "mass_kg": 50.0,
               "thermal": "low",
               "volume_cm3": 2622.0,
               "dimensions": "~2622cm³ (Ti-6Al-4V frame)",
-              "calculation": "m=11.8kg / ρ=4.5 g/cm³ = 2622cm³"
+              "calculation": "m=50.0kg / ρ=4.5 = 11111cm³",
+              "dims_mm": "~11111cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -214515,8 +214662,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 50.0,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -214722,9 +214870,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 13.5,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "m=13.5kg / ρ=4.5 = 3000cm³",
+              "dims_mm": "~3000cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -214745,20 +214895,35 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 195.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø303.3×303.3mm",
+              "component_type": "Ni-63 RTG",
+              "volume_cm3": 21910.0,
+              "thermal_power_W": 1815.0,
+              "electrical_power_W": null,
+              "calculation": "m=195.0kg / ρ=8.9 = 21910cm³ → Ø303.3×303.3mm",
+              "source": "Alice HTML (extended parse)",
+              "stirling": {
+                "count": 6,
+                "mass_per_unit_kg": 17.2,
+                "dims_mm": "Ø122.2×183.3mm ×6",
+                "calculation": "m=17.2kg → Ø122.2×183.3mm"
+              }
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×123.3 ×6",
+              "dims_mm": "Ø7.2×126.7mm ×6",
               "mass_g": 5.3,
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
-              "component_type": "McKibben PAM ×6 joints"
+              "component_type": "McKibben PAM ×6 joints",
+              "calculation": "h=190.0cm → L=12.7cm",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cpu",
@@ -214773,24 +214938,27 @@
             {
               "subsystem": "armor",
               "position": "external layer",
-              "mass_kg": 4.79,
+              "mass_kg": 14.74,
               "thermal": "low",
-              "dims_mm": "1mm thick",
+              "dims_mm": "8mm",
               "layers": [
                 {
-                  "material": "B₄C",
-                  "thickness_mm": 1
+                  "material": "UHMWPE",
+                  "thickness_mm": 8,
+                  "density": 0.97
                 }
               ],
               "area_cm2": 19000,
               "formula": "V=1×19000 = 4.8kg",
-              "component_type": "Multi-layer ceramic armor"
+              "component_type": "Multi-layer ceramic armor",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 17.2,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -214812,9 +214980,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 13.5,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "m=13.5kg / ρ=4.5 = 3000cm³",
+              "dims_mm": "~3000cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -214835,8 +215005,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 17.2,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -214904,9 +215075,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 50.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "m=50.0kg / ρ=4.5 = 11111cm³",
+              "dims_mm": "~11111cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -214950,9 +215123,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 50.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "m=50.0kg / ρ=4.5 = 11111cm³",
+              "dims_mm": "~11111cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -214973,8 +215148,15 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 50.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø181.2×181.2mm",
+              "component_type": "Am-241 RTG",
+              "volume_cm3": 4673.0,
+              "thermal_power_W": null,
+              "electrical_power_W": null,
+              "calculation": "m=50.0kg / ρ=10.7 = 4673cm³ → Ø181.2×181.2mm",
+              "source": "Alice HTML (extended parse)"
             },
             {
               "subsystem": "actuators",
@@ -215030,9 +215212,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 18.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "m=18.0kg / ρ=4.5 = 4000cm³",
+              "dims_mm": "~4000cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -215053,20 +215237,35 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 230.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø301.4×301.4mm",
+              "component_type": "Am-241 RTG",
+              "volume_cm3": 21495.0,
+              "thermal_power_W": 1980.0,
+              "electrical_power_W": null,
+              "calculation": "m=230.0kg / ρ=10.7 = 21495cm³ → Ø301.4×301.4mm",
+              "source": "Alice HTML (extended parse)",
+              "stirling": {
+                "count": 5,
+                "mass_per_unit_kg": 17.2,
+                "dims_mm": "Ø122.2×183.3mm ×5",
+                "calculation": "m=17.2kg → Ø122.2×183.3mm"
+              }
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×123.3 ×6",
+              "dims_mm": "Ø7.2×125.3mm ×6",
               "mass_g": 5.3,
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
-              "component_type": "McKibben PAM ×6 joints"
+              "component_type": "McKibben PAM ×6 joints",
+              "calculation": "h=188.0cm → L=12.5cm",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cpu",
@@ -215081,15 +215280,25 @@
             {
               "subsystem": "armor",
               "position": "external layer",
-              "mass_kg": "3-15",
+              "mass_kg": 14.74,
               "thermal": "low",
-              "component_type": "Armor (no specific data)"
+              "component_type": "Armor (no specific data)",
+              "dims_mm": "8mm",
+              "layers": [
+                {
+                  "material": "UHMWPE",
+                  "thickness_mm": 8,
+                  "density": 0.97
+                }
+              ],
+              "source": "Alice HTML"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 17.2,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -215318,8 +215527,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 2.0,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -215342,9 +215552,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 5.5,
+              "mass_kg": 8.0,
               "thermal": "low",
-              "calculation": "height=55.0cm × 0.1 kg/cm = 5.5kg (estimate)"
+              "calculation": "m=8.0kg / ρ=4.5 = 1778cm³",
+              "dims_mm": "~1778cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -215371,20 +215583,35 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 195.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø303.3×303.3mm",
+              "component_type": "Ni-63 RTG",
+              "volume_cm3": 21910.0,
+              "thermal_power_W": null,
+              "electrical_power_W": null,
+              "calculation": "m=195.0kg / ρ=8.9 = 21910cm³ → Ø303.3×303.3mm",
+              "source": "Alice HTML (extended parse)",
+              "stirling": {
+                "count": 4,
+                "mass_per_unit_kg": 17.2,
+                "dims_mm": "Ø122.2×183.3mm ×4",
+                "calculation": "m=17.2kg → Ø122.2×183.3mm"
+              }
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×36.7 ×6",
+              "dims_mm": "Ø7.2×125.3mm ×6",
               "mass_g": 1.6,
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=55.0×0.4/6=3.7cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
-              "component_type": "McKibben PAM ×6 joints"
+              "component_type": "McKibben PAM ×6 joints",
+              "calculation": "h=188.0cm → L=12.5cm",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cpu",
@@ -215405,8 +215632,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 17.2,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -215429,9 +215657,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 5.5,
+              "mass_kg": 8.0,
               "thermal": "low",
-              "calculation": "height=55.0cm × 0.1 kg/cm = 5.5kg (estimate)"
+              "calculation": "m=8.0kg / ρ=4.5 = 1778cm³",
+              "dims_mm": "~1778cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -215458,20 +215688,35 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 195.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø303.3×303.3mm",
+              "component_type": "Ni-63 RTG",
+              "volume_cm3": 21910.0,
+              "thermal_power_W": null,
+              "electrical_power_W": null,
+              "calculation": "m=195.0kg / ρ=8.9 = 21910cm³ → Ø303.3×303.3mm",
+              "source": "Alice HTML (extended parse)",
+              "stirling": {
+                "count": 4,
+                "mass_per_unit_kg": 17.2,
+                "dims_mm": "Ø122.2×183.3mm ×4",
+                "calculation": "m=17.2kg → Ø122.2×183.3mm"
+              }
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×36.7 ×6",
+              "dims_mm": "Ø7.2×125.3mm ×6",
               "mass_g": 1.6,
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=55.0×0.4/6=3.7cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
-              "component_type": "McKibben PAM ×6 joints"
+              "component_type": "McKibben PAM ×6 joints",
+              "calculation": "h=188.0cm → L=12.5cm",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cpu",
@@ -215486,8 +215731,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 17.2,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -215581,8 +215827,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 3.0,
+              "thermal": "low",
+              "dims_mm": "~667cm³",
+              "calculation": "m=3.0kg / ρ=4.5 = 667cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -215603,14 +215852,30 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 3.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø70.9×70.9mm",
+              "component_type": "Am-241 RTG",
+              "volume_cm3": 280.0,
+              "thermal_power_W": 771.0,
+              "electrical_power_W": null,
+              "calculation": "m=3.0kg / ρ=10.7 = 280cm³ → Ø70.9×70.9mm",
+              "source": "Alice HTML (extended parse)",
+              "stirling": {
+                "count": 2,
+                "mass_per_unit_kg": 3.0,
+                "dims_mm": "Ø68.3×102.4mm ×2",
+                "calculation": "m=3.0kg → Ø68.3×102.4mm"
+              }
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø7.2×125.3mm ×6",
+              "calculation": "h=188.0cm → L=12.5cm",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cpu",
@@ -215631,15 +215896,80 @@
             {
               "subsystem": "armor",
               "position": "external layer",
-              "mass_kg": "3-15",
+              "mass_kg": 480.45,
               "thermal": "low",
-              "component_type": "Armor (no specific data)"
+              "component_type": "Armor (no specific data)",
+              "dims_mm": "90mm",
+              "layers": [
+                {
+                  "material": "B₄C",
+                  "thickness_mm": 3,
+                  "density": 2.52
+                },
+                {
+                  "material": "UHMWPE",
+                  "thickness_mm": 5,
+                  "density": 0.97
+                },
+                {
+                  "material": "B₄C",
+                  "thickness_mm": 6,
+                  "density": 2.52
+                },
+                {
+                  "material": "UHMWPE",
+                  "thickness_mm": 8,
+                  "density": 0.97
+                },
+                {
+                  "material": "B₄C",
+                  "thickness_mm": 6,
+                  "density": 2.52
+                },
+                {
+                  "material": "B₄C",
+                  "thickness_mm": 3,
+                  "density": 2.52
+                },
+                {
+                  "material": "UHMWPE",
+                  "thickness_mm": 5,
+                  "density": 0.97
+                },
+                {
+                  "material": "B₄C",
+                  "thickness_mm": 20,
+                  "density": 2.52
+                },
+                {
+                  "material": "UHMWPE",
+                  "thickness_mm": 15,
+                  "density": 0.97
+                },
+                {
+                  "material": "B₄C",
+                  "thickness_mm": 8,
+                  "density": 2.52
+                },
+                {
+                  "material": "UHMWPE",
+                  "thickness_mm": 10,
+                  "density": 0.97
+                },
+                {
+                  "material": "B₄C",
+                  "thickness_mm": 1,
+                  "density": 2.52
+                }
+              ],
+              "source": "Alice HTML"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 13.5,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "other",
@@ -215837,8 +216167,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 16.5,
+              "thermal": "low",
+              "dims_mm": "~3667cm³",
+              "calculation": "m=16.5kg / ρ=4.5 = 3667cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -215859,8 +216192,21 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 50.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø181.2×181.2mm",
+              "component_type": "Am-241 RTG",
+              "volume_cm3": 4673.0,
+              "thermal_power_W": 300.0,
+              "electrical_power_W": 99.5,
+              "calculation": "m=50.0kg / ρ=10.7 = 4673cm³ → Ø181.2×181.2mm",
+              "source": "Alice HTML (extended parse)",
+              "stirling": {
+                "count": 2,
+                "mass_per_unit_kg": 14.5,
+                "dims_mm": "Ø115.4×173.2mm ×2",
+                "calculation": "m=14.5kg → Ø115.4×173.2mm"
+              }
             },
             {
               "subsystem": "actuators",
@@ -216346,8 +216692,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 50.0,
+              "thermal": "low",
+              "dims_mm": "~11111cm³",
+              "calculation": "m=50.0kg / ρ=4.5 = 11111cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -216368,14 +216717,24 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 195.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø285.2×285.2mm",
+              "component_type": "Am-241 RTG",
+              "volume_cm3": 18224.0,
+              "thermal_power_W": null,
+              "electrical_power_W": null,
+              "calculation": "m=195.0kg / ρ=10.7 = 18224cm³ → Ø285.2×285.2mm",
+              "source": "Alice HTML (extended parse)"
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø7.2×125.3mm ×6",
+              "calculation": "h=188.0cm → L=12.5cm",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cpu",
@@ -216390,8 +216749,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 13.5,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "other",
@@ -216460,8 +216820,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 18.0,
+              "thermal": "low",
+              "dims_mm": "~4000cm³",
+              "calculation": "m=18.0kg / ρ=4.5 = 4000cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -216482,8 +216845,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 17.2,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "ground",
@@ -216552,8 +216916,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 3.0,
+              "thermal": "low",
+              "dims_mm": "~667cm³",
+              "calculation": "m=3.0kg / ρ=4.5 = 667cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -216574,8 +216941,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 13.5,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "ground",
@@ -216687,8 +217055,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 14.5,
+              "thermal": "low",
+              "dims_mm": "~3222cm³",
+              "calculation": "m=14.5kg / ρ=4.5 = 3222cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -216715,8 +217086,21 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 50.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø181.2×181.2mm",
+              "component_type": "Am-241 RTG",
+              "volume_cm3": 4673.0,
+              "thermal_power_W": 5500.0,
+              "electrical_power_W": 5500.0,
+              "calculation": "m=50.0kg / ρ=10.7 = 4673cm³ → Ø181.2×181.2mm",
+              "source": "Alice HTML (extended parse)",
+              "stirling": {
+                "count": 100,
+                "mass_per_unit_kg": 14.5,
+                "dims_mm": "Ø115.4×173.2mm ×100",
+                "calculation": "m=14.5kg → Ø115.4×173.2mm"
+              }
             },
             {
               "subsystem": "actuators",
@@ -216781,15 +217165,30 @@
             {
               "subsystem": "armor",
               "position": "external layer",
-              "mass_kg": "3-15",
+              "mass_kg": 164.8,
               "thermal": "low",
-              "component_type": "Armor (no specific data)"
+              "component_type": "Armor (no specific data)",
+              "dims_mm": "18mm",
+              "layers": [
+                {
+                  "material": "B₄C",
+                  "thickness_mm": 10,
+                  "density": 2.52
+                },
+                {
+                  "material": "UHMWPE",
+                  "thickness_mm": 8,
+                  "density": 0.97
+                }
+              ],
+              "source": "Alice HTML"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 50.0,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "ground",
@@ -216811,8 +217210,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 4.65,
+              "thermal": "low",
+              "dims_mm": "~1033cm³",
+              "calculation": "m=4.65kg / ρ=4.5 = 1033cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -216833,8 +217235,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 3.35,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "aerial",
@@ -216856,9 +217259,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 18.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "m=18.0kg / ρ=4.5 = 4000cm³",
+              "dims_mm": "~4000cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -216879,8 +217284,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 17.2,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -216902,9 +217308,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 18.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "m=18.0kg / ρ=4.5 = 4000cm³",
+              "dims_mm": "~4000cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -216925,8 +217333,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 17.2,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -216948,9 +217357,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 18.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "m=18.0kg / ρ=4.5 = 4000cm³",
+              "dims_mm": "~4000cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -216971,8 +217382,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 17.2,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -216994,9 +217406,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 18.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "m=18.0kg / ρ=4.5 = 4000cm³",
+              "dims_mm": "~4000cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -217017,8 +217431,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 17.2,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -217040,9 +217455,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 18.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "m=18.0kg / ρ=4.5 = 4000cm³",
+              "dims_mm": "~4000cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -217063,8 +217480,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 17.2,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -217086,9 +217504,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 18.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "m=18.0kg / ρ=4.5 = 4000cm³",
+              "dims_mm": "~4000cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -217109,8 +217529,9 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 17.2,
+              "thermal": "medium",
+              "source": "Alice HTML"
             }
           ],
           "layout_type": "humanoid",
@@ -217404,9 +217825,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 18.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "m=18.0kg / ρ=4.5 = 4000cm³",
+              "dims_mm": "~4000cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -217859,9 +218282,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": 50.0,
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "m=50.0kg / ρ=4.5 = 11111cm³",
+              "dims_mm": "~11111cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -218253,8 +218678,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 25.0,
+              "thermal": "low",
+              "dims_mm": "~5556cm³",
+              "calculation": "m=25.0kg / ρ=4.5 = 5556cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -219320,8 +219748,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 14.5,
+              "thermal": "low",
+              "dims_mm": "~3222cm³",
+              "calculation": "m=14.5kg / ρ=4.5 = 3222cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -219363,8 +219794,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 14.5,
+              "thermal": "low",
+              "dims_mm": "~3222cm³",
+              "calculation": "m=14.5kg / ρ=4.5 = 3222cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -219406,8 +219840,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 14.5,
+              "thermal": "low",
+              "dims_mm": "~3222cm³",
+              "calculation": "m=14.5kg / ρ=4.5 = 3222cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -219449,8 +219886,11 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 14.5,
+              "thermal": "low",
+              "dims_mm": "~3222cm³",
+              "calculation": "m=14.5kg / ρ=4.5 = 3222cm³",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cooling",
@@ -222313,6 +222753,15 @@
         "weapon_data": 0
       },
       "subsystems_updated": 2
+    },
+    "extended_html_parse_43": {
+      "date": "2026-10-20T09:07:41.588673+00:00",
+      "files_parsed": 43,
+      "text_chunks": 33153,
+      "dim_extractions": 2372,
+      "models_with_data": 29,
+      "subsystems_updated": 99,
+      "concrete_pct": "39%"
     }
   },
   "root_block": {
