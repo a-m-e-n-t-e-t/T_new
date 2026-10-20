@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-10-20T06:35:25.456703+00:00",
-  "iteration": 40,
+  "timestamp": "2026-10-20T06:51:18.370259+00:00",
+  "iteration": 41,
   "schema_version": "1.6.0",
-  "archive_version": "v1.72",
-  "article_version": "v1.72",
+  "archive_version": "v1.73",
+  "article_version": "v1.73",
   "commits": [],
   "topics": [
     "general Skynet models"

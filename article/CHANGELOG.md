@@ -1,5 +1,18 @@
 
 
+## 2026-10-20 — v1.73
+
+### Generated
+- article/vv1.73/article.md
+- article/vv1.73/article.html
+- article/current/article.md + article.html (обновлены)
+
+### alg_out исполнен для запроса
+```
+мне кажется что схема скрипт и архив не согласованы между собой
+```
+
+
 ## 2026-10-20 — v1.72
 
 ### Generated
