@@ -1,5 +1,18 @@
 
 
+## 2026-10-20 — v1.52
+
+### Generated
+- article/vv1.52/article.md
+- article/vv1.52/article.html
+- article/current/article.md + article.html (обновлены)
+
+### alg_out исполнен для запроса
+```
+редме также должен обновлятся
+```
+
+
 ## 2026-10-20 — v1.51
 
 ### Generated
