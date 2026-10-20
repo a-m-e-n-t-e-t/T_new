@@ -1,0 +1,481 @@
+{
+  "T-200": {
+    "total_mass_kg": 200.0
+  },
+  "T-888": {
+    "isotope_type": "Am-241",
+    "isotope_source": "1-10.html",
+    "isotope_mass_kg": 50.0,
+    "chassis_mass_kg": 50.0,
+    "total_mass_kg": 50.0
+  },
+  "FKM": {
+    "stirling_mass_kg": 9.0,
+    "chassis_mass_kg": 4.65,
+    "sensor_mass_kg": 9.0,
+    "isotope_type": "Am-241",
+    "isotope_source": "1-10.html",
+    "isotope_mass_kg": 200.0,
+    "total_mass_kg": 200.0,
+    "thermal_power_W": 782.0,
+    "weapon_mass_kg": 3.35
+  },
+  "T-800": {
+    "isotope_type": "Am-241",
+    "isotope_source": "1-10.html",
+    "isotope_mass_kg": 50.0,
+    "chassis_mass_kg": 50.0,
+    "total_mass_kg": 50.0,
+    "weapon_mass_kg": 50.0,
+    "stirling_mass_kg": 18.0,
+    "thermal_power_W": 300.0,
+    "height_cm": 190.0,
+    "sensor_mass_kg": 0.3,
+    "stirling_count": 5,
+    "armor_layers": [
+      {
+        "material": "B₄C",
+        "thickness_mm": 1,
+        "density": 2.52
+      }
+    ],
+    "electrical_power_W": 0.57
+  },
+  "T-20": {
+    "total_mass_kg": 200.0
+  },
+  "Rev-9": {
+    "isotope_type": "Am-241",
+    "isotope_source": "1-10.html",
+    "isotope_mass_kg": 195.0,
+    "chassis_mass_kg": 50.0,
+    "height_cm": 188.0,
+    "total_mass_kg": 195.0,
+    "weapon_mass_kg": 13.5
+  },
+  "T-1000": {
+    "isotope_type": "Ni-63",
+    "isotope_source": "1-10.html",
+    "height_cm": 188.0,
+    "chassis_mass_kg": 8.0,
+    "total_mass_kg": 8.0,
+    "isotope_mass_kg": 195.0,
+    "stirling_mass_kg": 17.2,
+    "weapon_mass_kg": 17.2,
+    "stirling_count": 4,
+    "armor_layers": [
+      {
+        "material": "Steel",
+        "thickness_mm": 2,
+        "density": 7.85
+      }
+    ]
+  },
+  "T-70": {
+    "isotope_type": "Am-241",
+    "isotope_source": "1-10.html",
+    "total_mass_kg": 230.0,
+    "isotope_mass_kg": 150.0,
+    "thermal_power_W": 220.0,
+    "electrical_power_W": 220.0,
+    "chassis_mass_kg": 2.0,
+    "height_cm": 200.0,
+    "stirling_mass_kg": 2.0,
+    "sensor_mass_kg": 2.0,
+    "weapon_mass_kg": 2.0,
+    "armor_layers": [
+      {
+        "material": "Ti-6Al-4V",
+        "thickness_mm": 5,
+        "density": 4.5
+      },
+      {
+        "material": "B₄C",
+        "thickness_mm": 3,
+        "density": 2.52
+      },
+      {
+        "material": "UHMWPE",
+        "thickness_mm": 4,
+        "density": 0.97
+      }
+    ]
+  },
+  "T-950": {
+    "isotope_type": "Am-241",
+    "isotope_source": "1-10.html",
+    "isotope_mass_kg": 195.0,
+    "total_mass_kg": 192.0,
+    "height_cm": 188.0,
+    "stirling_mass_kg": 2.0,
+    "weapon_mass_kg": 2.0
+  },
+  "T-600": {
+    "total_mass_kg": 230.0,
+    "isotope_type": "Am-241",
+    "isotope_source": "1-10.html",
+    "isotope_mass_kg": 230.0,
+    "height_cm": 190.0,
+    "thermal_power_W": 0.57,
+    "stirling_mass_kg": 0.3,
+    "sensor_mass_kg": 0.3,
+    "electrical_power_W": 140.0,
+    "armor_layers": [
+      {
+        "material": "Steel",
+        "thickness_mm": 3,
+        "density": 7.85
+      },
+      {
+        "material": "B₄C",
+        "thickness_mm": 10,
+        "density": 2.52
+      },
+      {
+        "material": "Steel",
+        "thickness_mm": 2,
+        "density": 7.85
+      }
+    ],
+    "chassis_mass_kg": 30.0
+  },
+  "T-111": {
+    "chassis_mass_kg": 2.0,
+    "stirling_mass_kg": 2.0
+  },
+  "T-1": {
+    "chassis_mass_kg": 2.0,
+    "stirling_mass_kg": 2.0,
+    "isotope_type": "Ni-63",
+    "isotope_source": "1-10.html",
+    "height_cm": 188.0,
+    "total_mass_kg": 8.0,
+    "isotope_mass_kg": 195.0,
+    "weapon_mass_kg": 17.2,
+    "thermal_power_W": 200.0,
+    "electrical_power_W": 0.57,
+    "sensor_mass_kg": 5.0,
+    "armor_layers": [
+      {
+        "material": "Steel",
+        "thickness_mm": 3,
+        "density": 7.85
+      },
+      {
+        "material": "Steel",
+        "thickness_mm": 3,
+        "density": 7.85
+      },
+      {
+        "material": "B₄C",
+        "thickness_mm": 10,
+        "density": 2.52
+      }
+    ],
+    "stirling_count": 4
+  },
+  "T-3000": {
+    "isotope_type": "Am-241",
+    "isotope_source": "1-10.html",
+    "isotope_mass_kg": 3.0,
+    "chassis_mass_kg": 3.0,
+    "total_mass_kg": 3.0,
+    "stirling_mass_kg": 3.0,
+    "height_cm": 188.0,
+    "weapon_mass_kg": 13.5,
+    "thermal_power_W": 771.0,
+    "armor_layers": [
+      {
+        "material": "B₄C",
+        "thickness_mm": 3,
+        "density": 2.52
+      },
+      {
+        "material": "UHMWPE",
+        "thickness_mm": 5,
+        "density": 0.97
+      },
+      {
+        "material": "B₄C",
+        "thickness_mm": 6,
+        "density": 2.52
+      },
+      {
+        "material": "UHMWPE",
+        "thickness_mm": 8,
+        "density": 0.97
+      },
+      {
+        "material": "B₄C",
+        "thickness_mm": 6,
+        "density": 2.52
+      },
+      {
+        "material": "B₄C",
+        "thickness_mm": 3,
+        "density": 2.52
+      },
+      {
+        "material": "UHMWPE",
+        "thickness_mm": 5,
+        "density": 0.97
+      },
+      {
+        "material": "B₄C",
+        "thickness_mm": 20,
+        "density": 2.52
+      },
+      {
+        "material": "UHMWPE",
+        "thickness_mm": 15,
+        "density": 0.97
+      },
+      {
+        "material": "B₄C",
+        "thickness_mm": 8,
+        "density": 2.52
+      },
+      {
+        "material": "UHMWPE",
+        "thickness_mm": 10,
+        "density": 0.97
+      },
+      {
+        "material": "B₄C",
+        "thickness_mm": 1,
+        "density": 2.52
+      }
+    ]
+  },
+  "T-500": {
+    "total_mass_kg": 200.0,
+    "isotope_type": "Ni-63",
+    "isotope_source": "1-10.html"
+  },
+  "T-850": {
+    "isotope_type": "Ni-63",
+    "isotope_source": "1-10.html",
+    "isotope_mass_kg": 195.0,
+    "total_mass_kg": 230.0,
+    "stirling_mass_kg": 17.2,
+    "weapon_mass_kg": 17.2,
+    "stirling_count": 6,
+    "chassis_mass_kg": 13.5,
+    "armor_layers": [
+      {
+        "material": "UHMWPE",
+        "thickness_mm": 8,
+        "density": 0.97
+      }
+    ],
+    "sensor_mass_kg": 4.5,
+    "height_cm": 190.0,
+    "thermal_power_W": 1815.0
+  },
+  "T-300": {
+    "isotope_type": "Am-241",
+    "isotope_source": "1-10.html",
+    "isotope_mass_kg": 3.0,
+    "chassis_mass_kg": 3.0,
+    "total_mass_kg": 3.0,
+    "stirling_mass_kg": 3.0,
+    "height_cm": 188.0,
+    "weapon_mass_kg": 13.5
+  },
+  "T-900": {
+    "isotope_type": "Am-241",
+    "isotope_source": "1-10.html",
+    "isotope_mass_kg": 230.0,
+    "total_mass_kg": 230.0,
+    "stirling_mass_kg": 17.2,
+    "weapon_mass_kg": 17.2,
+    "armor_layers": [
+      {
+        "material": "UHMWPE",
+        "thickness_mm": 8,
+        "density": 0.97
+      }
+    ],
+    "chassis_mass_kg": 18.0,
+    "height_cm": 188.0,
+    "thermal_power_W": 1980.0,
+    "stirling_count": 5
+  },
+  "T-222": {
+    "chassis_mass_kg": 2.0,
+    "stirling_mass_kg": 2.0
+  },
+  "T-5000": {
+    "isotope_type": "Ni-63",
+    "isotope_source": "1-10.html"
+  },
+  "Rev-7": {
+    "isotope_type": "Ni-63",
+    "isotope_source": "1-10.html"
+  },
+  "T-700": {
+    "total_mass_kg": 230.0
+  },
+  "T-400": {
+    "total_mass_kg": 200.0
+  },
+  "ФЛ": {
+    "isotope_type": "Pu-238",
+    "isotope_source": "2026-09-21_39.html",
+    "isotope_mass_kg": 15.59,
+    "armor_layers": [
+      {
+        "material": "Steel",
+        "thickness_mm": 2,
+        "density": 7.85
+      }
+    ],
+    "stirling_mass_kg": 12.0,
+    "stirling_count": 1,
+    "sensor_mass_kg": 3.0,
+    "weapon_mass_kg": 3.0,
+    "chassis_mass_kg": 16.0,
+    "height_cm": 190.0,
+    "thermal_power_W": 500.0,
+    "electrical_power_W": 500.0,
+    "total_mass_kg": 40.0
+  },
+  "HK-Aerial": {
+    "isotope_type": "Am-241",
+    "isotope_source": "2026-09-21_50.html",
+    "isotope_mass_kg": 30.0,
+    "thermal_power_W": 500.0,
+    "stirling_mass_kg": 15.59,
+    "chassis_mass_kg": 14.5,
+    "armor_layers": [
+      {
+        "material": "Steel",
+        "thickness_mm": 2,
+        "density": 7.85
+      },
+      {
+        "material": "UHMWPE",
+        "thickness_mm": 4,
+        "density": 0.97
+      }
+    ],
+    "electrical_power_W": 0.57,
+    "total_mass_kg": 15.59,
+    "stirling_count": 100
+  },
+  "HK-Tank": {
+    "isotope_type": "Am-241",
+    "isotope_source": "2026-09-21_51.html",
+    "isotope_mass_kg": 5.0,
+    "thermal_power_W": 0.57,
+    "electrical_power_W": 0.57,
+    "sensor_mass_kg": 5.0,
+    "weapon_mass_kg": 10.0,
+    "stirling_mass_kg": 25.0,
+    "chassis_mass_kg": 14.5,
+    "armor_layers": [
+      {
+        "material": "Steel",
+        "thickness_mm": 2,
+        "density": 7.85
+      },
+      {
+        "material": "UHMWPE",
+        "thickness_mm": 4,
+        "density": 0.97
+      },
+      {
+        "material": "UHMWPE",
+        "thickness_mm": 5,
+        "density": 0.97
+      }
+    ],
+    "total_mass_kg": 15.59,
+    "stirling_count": 100
+  },
+  "HK-Scout": {
+    "isotope_type": "Pu-238",
+    "isotope_source": "2026-09-21_51.html",
+    "isotope_mass_kg": 25.0,
+    "stirling_mass_kg": 25.0,
+    "electrical_power_W": 20.0,
+    "thermal_power_W": 0.57,
+    "sensor_mass_kg": 5.0,
+    "chassis_mass_kg": 25.0,
+    "total_mass_kg": 3.0,
+    "stirling_count": 260,
+    "weapon_mass_kg": 5.0,
+    "armor_layers": [
+      {
+        "material": "Steel",
+        "thickness_mm": 2,
+        "density": 7.85
+      },
+      {
+        "material": "UHMWPE",
+        "thickness_mm": 4,
+        "density": 0.97
+      },
+      {
+        "material": "UHMWPE",
+        "thickness_mm": 5,
+        "density": 0.97
+      }
+    ]
+  },
+  "Aerostat": {
+    "isotope_mass_kg": 50.0,
+    "isotope_type": "Am-241",
+    "isotope_source": "2026-09-21_52.html",
+    "total_mass_kg": 14.5,
+    "thermal_power_W": 300.0,
+    "stirling_mass_kg": 14.5,
+    "chassis_mass_kg": 16.5,
+    "armor_layers": [
+      {
+        "material": "Steel",
+        "thickness_mm": 2,
+        "density": 7.85
+      },
+      {
+        "material": "UHMWPE",
+        "thickness_mm": 4,
+        "density": 0.97
+      },
+      {
+        "material": "UHMWPE",
+        "thickness_mm": 5,
+        "density": 0.97
+      }
+    ],
+    "electrical_power_W": 99.5
+  },
+  "NHA-10": {
+    "isotope_type": "Am-241",
+    "isotope_source": "2026-09-21_54.html",
+    "isotope_mass_kg": 50.0,
+    "thermal_power_W": 5500.0,
+    "electrical_power_W": 5500.0,
+    "weapon_mass_kg": 50.0,
+    "armor_layers": [
+      {
+        "material": "B₄C",
+        "thickness_mm": 10,
+        "density": 2.52
+      },
+      {
+        "material": "UHMWPE",
+        "thickness_mm": 8,
+        "density": 0.97
+      }
+    ],
+    "stirling_mass_kg": 14.5,
+    "chassis_mass_kg": 14.5,
+    "total_mass_kg": 15.59,
+    "stirling_count": 100
+  },
+  "HK-серия": {
+    "isotope_type": "Am-241",
+    "isotope_source": "2026-09-21_57.html"
+  }
+}

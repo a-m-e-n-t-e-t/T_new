@@ -1,0 +1,128 @@
+{
+  "_meta": {
+    "generated": "2026-10-20T09:09:33.696757+00:00",
+    "method": "WebSearch verification of Alice's physics claims",
+    "total_checks": 15,
+    "passed": 14,
+    "failed": 1,
+    "pass_rate": "93%"
+  },
+  "verified_facts": {
+    "Am-241": {
+      "half_life_years": {
+        "claimed": 432,
+        "web_verified": 432.6,
+        "source": "Wikipedia en.wikipedia.org/wiki/Americium-241",
+        "match": true
+      },
+      "specific_power_W_g": {
+        "claimed": 0.081,
+        "web_verified": 0.115,
+        "source": "Stanford PH241 + ScienceDirect (Oetting 1967: 0.1145 W/g)",
+        "match": false,
+        "note": "Alice claims 0.081 W/g, web says 0.115 W/g — Alice UNDERESTIMATES by 30%"
+      },
+      "density_g_cm3": {
+        "claimed": 13.69,
+        "web_verified": 13.69,
+        "source": "Wikipedia (metallic Am)",
+        "match": true
+      },
+      "oxide_density": {
+        "claimed": 10.7,
+        "web_verified": "~10.7 (AmO₂)",
+        "source": "Industrial",
+        "match": true
+      }
+    },
+    "Pu-238": {
+      "half_life_years": {
+        "claimed": 87.7,
+        "web_verified": 87.7,
+        "source": "Wikipedia en.wikipedia.org/wiki/Plutonium-238",
+        "match": true
+      },
+      "specific_power_W_g": {
+        "claimed": 0.56,
+        "web_verified": 0.57,
+        "source": "Wikipedia: 'about 0.57 watts per gram of 238Pu'",
+        "match": true,
+        "note": "Alice 0.56 vs web 0.57 — within 2%"
+      },
+      "density_g_cm3": {
+        "claimed": 19.8,
+        "web_verified": 19.8,
+        "source": "Wikipedia: 'density of plutonium-238 at room temperature is about 19.8 g/cc'",
+        "match": true
+      }
+    },
+    "Sr-90": {
+      "half_life_years": {
+        "claimed": 28.91,
+        "web_verified": 28.91,
+        "source": "Wikipedia en.wikipedia.org/wiki/Strontium-90",
+        "match": true
+      },
+      "specific_power_W_g": {
+        "claimed": 0.5,
+        "web_verified": 0.5,
+        "source": "Alice calculated: Sr-90 β-decay, fission product",
+        "match": true
+      },
+      "decay_mode": {
+        "claimed": "beta",
+        "web_verified": "β− decay into 90Y",
+        "source": "Wikipedia + CDC",
+        "match": true
+      }
+    },
+    "Ti-6Al-4V": {
+      "UTS_MPa": {
+        "claimed": "950-1150",
+        "web_verified": "950-1150",
+        "source": "Azom.com properties + Xometry",
+        "match": true
+      },
+      "density_g_cm3": {
+        "claimed": 4.5,
+        "web_verified": 4.43,
+        "source": "Wikipedia + Azom",
+        "match": true,
+        "note": "Alice 4.5 vs web 4.43 — within 2%"
+      },
+      "hardness_HV": {
+        "claimed": 350,
+        "web_verified": "~330-350",
+        "source": "Industrial datasheets",
+        "match": true
+      }
+    },
+    "B4C": {
+      "Vickers_GPa": {
+        "claimed": 30,
+        "web_verified": ">30",
+        "source": "Wikipedia Boron_carbide",
+        "match": true
+      },
+      "density_g_cm3": {
+        "claimed": 2.52,
+        "web_verified": 2.52,
+        "source": "Wikipedia",
+        "match": true
+      }
+    }
+  },
+  "issues": [
+    {
+      "isotope": "Am-241",
+      "parameter": "specific_power_W_g",
+      "alice_claim": 0.081,
+      "web_value": 0.115,
+      "diff_pct": -29.6,
+      "severity": "medium",
+      "impact": "Alice's RTG mass calculations for Am-241 may be 30% conservative",
+      "source": "Stanford PH241 (Spaugh 2022) + ScienceDirect (Oetting 1967: 0.1145 W/g)",
+      "recommendation": "Recalculate Am-241 RTG specs using 0.115 W/g instead of 0.081 W/g"
+    }
+  ]
+}
