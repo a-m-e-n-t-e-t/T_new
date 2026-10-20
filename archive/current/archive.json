@@ -213524,9 +213524,20 @@
             {
               "subsystem": "armor",
               "position": "external layer",
-              "mass_kg": "3-15",
+              "mass_kg": 4.79,
               "thermal": "low",
-              "component_type": "Armor (no specific data)"
+              "component_type": "Armor (no specific data)",
+              "dims_mm": "1mm thick",
+              "layers": [
+                {
+                  "material": "B₄C",
+                  "thickness_mm": 1,
+                  "density": 2.52
+                }
+              ],
+              "area_cm2": 19000,
+              "calculation": "Σ(thickness×density×area) = 4.8kg",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "armament",
@@ -214158,12 +214169,14 @@
               "position": "joints",
               "mass_kg": "2-8",
               "thermal": "medium",
-              "dims_mm": "Ø7.2×123.3 ×6",
-              "mass_g": 5.3,
+              "dims_mm": "Ø7.2×126.7mm ×6",
+              "mass_g": 5.5,
               "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
               "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
-              "component_type": "McKibben PAM ×6 joints"
+              "component_type": "McKibben PAM ×6 joints",
+              "calculation": "h=190.0cm → L=12.7cm, D=7.2mm",
+              "source": "Alice HTML"
             },
             {
               "subsystem": "cpu",
@@ -222279,6 +222292,27 @@
         "PCM (from heat energy)",
         "Supercapacitor (from energy)"
       ]
+    },
+    "full_html_parse_43_files": {
+      "date": "2026-10-20T09:01:53.893869+00:00",
+      "files_parsed": 43,
+      "total_tables": 3620,
+      "total_rows": 29546,
+      "extracted_categories": {
+        "isotope_data": 11,
+        "armor_layers": 1,
+        "stirling_data": 0,
+        "teg_data": 0,
+        "mckibben_data": 0,
+        "chassis_mass": 0,
+        "sensor_mass": 0,
+        "supercap_data": 0,
+        "pcm_data": 0,
+        "model_heights": 1,
+        "body_mass": 0,
+        "weapon_data": 0
+      },
+      "subsystems_updated": 2
     }
   },
   "root_block": {
