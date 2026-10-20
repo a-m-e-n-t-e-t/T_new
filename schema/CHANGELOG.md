@@ -1,4 +1,48 @@
 
+## 2026-10-20 — v1.7.1 (MINOR)
+
+### Context
+По запросу пользователя — все значения полей архива должны быть на русском.
+
+### Changes (MINOR)
+
+#### New field contract: russian_language_standard
+- Все string values в records должны быть на русском языке
+- Exceptions (preserved English patterns):
+  - URLs (http://, https://)
+  - IDs (T-800, GRACE-X, HK-Aerial, Rev-9, NHA-10, I-950, M-25, FK_Venom)
+  - Technical formulas (Ti-6Al-4V, B₄C, Mg₃Sb₂, Bi₂Te₃, LLZO, MnSb₂, etc.)
+  - Isotopes (Am-241, Pu-238, Sr-90, Po-210, Th-232, Ni-63, Y-90)
+  - Brand names (Akida 2.0, BrainChip, BrainCo, FLIR Lepton, Boston Dynamics, etc.)
+  - Dates (YYYY-MM-DD)
+  - Numbers with units (200 Вт, 950-1150 МПа, 380 HV, 35 км/ч)
+  - Field keys (for schema compliance — power_source, endoskeleton, etc.)
+
+#### New V-rule: V_RUSSIAN_LANGUAGE
+- Check: for each string value in records, latin_chars / total_alpha < 0.5 (после исключения preserved patterns)
+- Fail action: WARN — value помечается как needs_russian_translation
+- Applies to: ALL registries (models, sources, materials, technologies, subsystems, errors, sao_iterations, model_relations, tech_analogues)
+
+#### Modified algorithms:
+- alg_in: при добавлении новых records — translate to Russian (если English)
+- alg_out: при генерации статьи — Russian content
+- sao: проверяет V_RUSSIAN_LANGUAGE
+
+#### Translation method:
+- Use comprehensive translation map (см. concepts/russian_translation_map.json)
+- Longest match first (avoids partial translation)
+- Word boundaries for short terms
+- Preserve URLs, IDs, dates, numbers, technical formulas
+
+### Compatibility
+- v1.7.1 совместима с v1.7.0 (existing records работают)
+- V_RUSSIAN_LANGUAGE WARN (не FAIL) для значений без русского — value помечается как needs_russian_translation
+
+### Complexity score
+- v1.7.0: 115
+- v1.7.1: 116 (+1 за V_RUSSIAN_LANGUAGE)
+
+
 ## 2026-10-20 — v1.7.0 (MAJOR)
 
 ### Context

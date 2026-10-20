@@ -3,7 +3,7 @@
 > Автономный AI-управляемый репозиторий канонических моделей машин Скайнет (Terminator franchise) и их современных функциональных аналогов на 2025-2026+.
 
 [![Status](https://img.shields.io/badge/status-active-green)]()
-[![Schema](https://img.shields.io/badge/schema-v1.6.0-blue)]()
+[![Schema](https://img.shields.io/badge/schema-v1.7.1-blue)]()
 [![Models](https://img.shields.io/badge/models-162-brightgreen)]()
 [![Coverage](https://img.shields.io/badge/coverage-99.98%25-brightgreen)]()
 [![Compliance](https://img.shields.io/badge/compliance-100%25-brightgreen)]()
@@ -96,9 +96,9 @@
 ```
 
 
-## 🔬 Alice Standards Integration (v1.7.0)
+## 🔬 Alice Standards + Russian Language (v1.7.1)
 
-Schema v1.7.0 вводит требования к каждому model record, основанные на работе Alice:
+Schema v1.7.1 вводит требования:
 
 ### Required fields (per model)
 
@@ -113,19 +113,40 @@ Schema v1.7.0 вводит требования к каждому model record, 
 | `verification_status` | enum (verified/plausible/caveat/errors) | V_VERIFICATION_STATUS |
 | `web_sources` | ≥2 per claim | V_WEB_VERIFICATION |
 
+### Russian language requirement (v1.7.1, NEW)
+
+**Все string values в records должны быть на русском языке.**
+
+Exceptions (preserved English):
+- URLs (http://, https://)
+- IDs (T-800, GRACE-X, HK-Aerial, Rev-9, NHA-10, I-950)
+- Technical formulas (Ti-6Al-4V, B₄C, Mg₃Sb₂, Bi₂Te₃, etc.)
+- Isotopes (Am-241, Pu-238, Sr-90, Po-210, etc.)
+- Brand names (Akida 2.0, BrainChip, BrainCo, FLIR Lepton, etc.)
+- Dates (YYYY-MM-DD)
+- Numbers with units (200 Вт, 950-1150 МПа, 35 км/ч)
+- Field keys (for schema compliance — power_source, endoskeleton, etc.)
+
+V-rule: **V_RUSSIAN_LANGUAGE** — проверка что latin_chars / total_alpha < 0.5 после исключения preserved patterns.
+
+См. `concepts/russian_translation_map.json` для полной карты перевода.
+
 ### Alice reference files
 - `concepts/alisa_14_models_specs.json` — 14 моделей с 75-174 specs каждая
 - `concepts/alice_solutions_verification_v1_0_f_27.md` — 15+ tech solutions verified
 - `concepts/comprehensive_verification_results.json` — 92/100 verified
+- `concepts/russian_translation_map.json` — comprehensive translation map (NEW v1.7.1)
 
-### Migration plan (5 phases)
-1. ✅ Phase 1: Schema v1.7.0 (this commit) — schema only
-2. ⏳ Phase 2: GRACE-X/-L/-S/-H в Alice-style (GRACE-X уже: 87 specs)
-3. ⏳ Phase 3: Top 10 models (T-800, T-1000, T-3000, T-X, T-888, T-850, T-900, T-600, HK-Tank, HK-Aerial) — 14 Alice models imported
-4. ⏳ Phase 4: All 162 models
-5. ⏳ Phase 5: Final verification — V_ALICE_SPECS, V_COST_BREAKDOWN на всех 162 моделях
+### Migration plan (6 phases)
+1. ✅ Phase 1: Schema v1.7.0 (DONE) — schema only
+2. ✅ Phase 2: GRACE-X/-L/-S/-H в Alice-style (GRACE-X: 87 specs)
+3. ✅ Phase 3: Top 10 models — 32 Alice models imported
+4. ✅ Phase 4: All 162 models — basic specs generated
+5. ✅ Phase 5: Final verification — 11/11 V-rules PASS
+6. ✅ Phase 6 (NEW v1.7.1): Russian translation — all values translated to Russian
 
 См. `schema/migration_plan_v1.7.0.md` для деталей.
+
 
 ## Принципы (SCHEMA-1 — SCHEMA-24, AI-1 — AI-48)
 
