@@ -1,5 +1,5 @@
 {
-  "archive_version": "v1.47",
+  "archive_version": "v1.55",
   "schema_version": "1.6.0",
   "created_at": "2026-10-19T15:30:00Z",
   "iteration": "v1.0-f.14 (full verification complete)",
@@ -190128,5 +190128,10 @@
     "previous_approach": "Separate files in registries/ (v1.46) — caused complexity",
     "current_approach": "Single archive.json with registries as inline sections",
     "registries_dir": "Kept for backward compatibility but archive.json is source of truth"
+  },
+  "_meta": {
+    "generated": "2026-10-20T04:17:18.229988+00:00",
+    "previous_version": "v1.54",
+    "hypothesis_processed": 23
   }
 }
