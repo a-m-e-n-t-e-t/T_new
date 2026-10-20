@@ -275,17 +275,18 @@ PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 
 
 
 
+
 ---
 
 ## 📊 Last Update (auto-generated)
 
 > Автоматически обновляется pipeline v2 при каждой итерации.
 
-**Дата:** 2026-10-20 (2026-10-20T05:58:04.182539+00:00)
-**Последний commit:** `389a22f8`
-**Последняя итерация:** H36 (ACCEPTED)
-**Версия архива:** v1.68
-**Версия статьи:** v1.68
+**Дата:** 2026-10-20 (2026-10-20T06:01:17.576130+00:00)
+**Последний commit:** `21ad26b4`
+**Последняя итерация:** H37 (ACCEPTED)
+**Версия архива:** v1.69
+**Версия статьи:** v1.69
 
 ### Метрики
 
@@ -297,7 +298,7 @@ PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 
 | Materials | 28 |
 | Subsystems | 12 |
 | Model relations | 80 |
-| Hypotheses accepted | 34 |
+| Hypotheses accepted | 35 |
 | V-rules | 4/7 PASS |
 | Coverage | 100.0% |
 | H7 verification | 0.9998 |
@@ -305,27 +306,27 @@ PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 
 ### Последние коммиты
 
 ```
+21ad26b iteration H37: accepted — возможно питон скрипты тоже следует хранить по версиям на ги
+333ad15 docs(readme): auto-update for iteration H36
 389a22f iteration H36: accepted — тест pipeline v2 с проверкой русского языка
 f560d76 feat(schema-v1.7.1): Russian language requirement for archive values
 d09ffd1 docs(readme): auto-update for iteration H35
-b9417a2 iteration H35: accepted — добавь что при обновлении архива значение полей должны быть
-abce159 fix(phase-13b): restore field keys to English (schema compliance)
 ```
 
 ### Текущий запрос
 
 ```
-тест pipeline v2 с проверкой русского языка
+возможно питон скрипты тоже следует хранить по версиям на гитхаб
 ```
 
 ### Файлы, затронутые в итерации
 
-- `dialog/2026-10-20/05-57-58_user_request.md`
-- `dialog/2026-10-20/05-57-58_ai_response.md`
-- `dialog/2026-10-20/05-57-58_summary.json`
-- `hypotheses/accepted/H36_*.md`
-- `archive/v1.68/archive.json` (если есть новая версия)
-- `article/v1.68/article.md` + `article.html` (если есть новая версия)
+- `dialog/2026-10-20/06-01-12_user_request.md`
+- `dialog/2026-10-20/06-01-12_ai_response.md`
+- `dialog/2026-10-20/06-01-12_summary.json`
+- `hypotheses/accepted/H37_*.md`
+- `archive/v1.69/archive.json` (если есть новая версия)
+- `article/v1.69/article.md` + `article.html` (если есть новая версия)
 - `dialog/CHANGELOG.md` (обновлён)
 - `dialog/current/latest_*.*` (обновлены)
 - `execution_trace.json` (V-rules добавлены)
