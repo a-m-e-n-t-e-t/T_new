@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HK-Aerial — летающий охотник-убийца</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 900px; margin: 0 auto; padding: 20px; line-height: 1.7; color: #1a1a1a; }
+h1 { font-size: 2em; border-bottom: 2px solid #333; padding-bottom: 10px; }
+h2 { font-size: 1.5em; margin-top: 30px; border-bottom: 1px solid #ccc; padding-bottom: 5px; }
+h3 { font-size: 1.2em; margin-top: 20px; color: #333; }
+table { border-collapse: collapse; width: 100%; margin: 15px 0; font-size: 0.95em; }
+th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; }
+th { background-color: #f5f5f5; font-weight: 600; }
+tr:nth-child(even) { background-color: #fafafa; }
+.spec-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0; }
+.spec-card { background: #f8f9fa; border-radius: 8px; padding: 15px; text-align: center; }
+.spec-card .value { font-size: 1.8em; font-weight: 700; color: #0066cc; }
+.spec-card .label { font-size: 0.9em; color: #666; margin-top: 4px; }
+.tag { display: inline-block; background: #e3f2fd; color: #1565c0; border-radius: 12px; padding: 2px 12px; font-size: 0.85em; margin: 2px; }
+.warning { background: #fff3e0; border-left: 4px solid #ff9800; padding: 10px 15px; margin: 15px 0; border-radius: 4px; }
+.info { background: #e8f5e9; border-left: 4px solid #4caf50; padding: 10px 15px; margin: 15px 0; border-radius: 4px; }
+code { background: #f0f0f0; padding: 2px 6px; border-radius: 3px; font-size: 0.9em; }
+</style>
+</head>
+<body>
+
+<h1>HK-Aerial — летающий охотник-убийца</h1>
+<p><em>Воздушная платформа VTOL для штурмовой поддержки и поиска целей.</em></p>
+
+<div class="spec-grid">
+<div class="spec-card"><div class="value">800 кг</div><div class="label">Масса</div></div>
+<div class="spec-card"><div class="value">2000 Вт</div><div class="label">Энергия</div></div>
+<div class="spec-card"><div class="value">$8 млн</div><div class="label">Стоимость</div></div>
+<div class="spec-card"><div class="value">16 недель</div><div class="label">Сборка</div></div>
+<div class="spec-card"><div class="value">120+ лет</div><div class="label">Ресурс (Am-241)</div></div>
+<div class="spec-card"><div class="value">120 млн</div><div class="label">Нейронов</div></div>
+</div>
+
+<div>
+<span class="tag">VTOL</span>
+<span class="tag">Воздушная разведка</span>
+<span class="tag">Штурмовая поддержка</span>
+<span class="tag">Am-241</span>
+<span class="tag">Лазерное вооружение</span>
+</div>
+
+<h2>Обзор</h2>
+<p>HK-Aerial (Aerial Hunter-Killer) — автономный летательный аппарат вертикального взлёта и посадки. Основная воздушная платформа Скайнет для патрулирования, поиска целей Сопротивления и огневой поддержки наземных юнитов. Конструкция основана на технологиях 2026 года с масштабированием данных из файлов Т-800 и ФЛ-4H v4.</p>
+
+<h2>Энергосистема</h2>
+
+<h3>Am-241 + 8× FPSE Стирлинг</h3>
+<p>Принципиальная схема та же, что у Т-800, но масштабированная: больше изотопа, больше конвертеров, больше мощности.</p>
+
+<table>
+<tr><th>Параметр</th><th>Значение</th><th>Источник</th></tr>
+<tr><td>Изотоп</td><td>Am-241, 30 кг (в виде AmO₂ — 33,8 кг)</td><td>Т-800 файл: 14,5 кг → 771 Вт; масштаб ×2,07</td></tr>
+<tr><td>Тепловая мощность (старт)</td><td>3300 Вт</td><td>30 кг × 0,11 Вт/г</td></tr>
+<tr><td>Тепловая мощность (120 лет)</td><td>2723 Вт</td><td>3300 × 0,825</td></tr>
+<tr><td>Конвертер</td><td>8× FPSE Стирлинг (Si₃N₄, He 10 МПа)</td><td>Т-800 файл: 4× → 8×</td></tr>
+<tr><td>КПД конвертера</td><td>46% (Карно 65,5% при 850 °C)</td><td>Т-800 файл</td></tr>
+<tr><td>Электрическая мощность (старт)</td><td>1518 Вт</td><td>3300 × 0,46</td></tr>
+<tr><td>Электрическая мощность (120 лет)</td><td>1253 Вт</td><td>2723 × 0,46</td></tr>
+<tr><td>Вторичный сбор (ТЭГ + TPV)</td><td>150 Вт</td><td>Т-800 файл: 38 Вт × 4 модуля</td></tr>
+<tr><td><strong>Итого (старт)</strong></td><td><strong>~2000 Вт</strong></td><td></td></tr>
+<tr><td><strong>Итого (120 лет)</strong></td><td><strong>~1650 Вт</strong></td><td></td></tr>
+</table>
+
+<h3>Буфер: M-rGO суперконденсаторы</h3>
+<table>
+<tr><th>Сегмент</th><th>Ёмкость</th><th>Назначение</th></tr>
+<tr><td>Боевой (A)</td><td>200 Вт·ч</td><td>Лазеры + двигатели при манёвре</td></tr>
+<tr><td>Резерв (B)</td><td>80 Вт·ч</td><td>Аварийное питание</td></tr>
+<tr><td>Критический (C)</td><td>60 Вт·ч</td><td>Процессор + сенсоры + связь</td></tr>
+<tr><td>Итого</td><td>340 Вт·ч</td><td>Масса 1,7 кг</td></tr>
+</table>
+
+<h3>Расход мощности в режимах</h3>
+<table>
+<tr><th>Режим</th><th>Потребление</th><th>Источник</th><th>Автономность буфера</th></tr>
+<tr><td>Патрулирование (крейсер)</td><td>1800 Вт</td><td>РИТЭГ + буфер</td><td>Буфер: ~11 мин без РИТЭГ</td></tr>
+<tr><td>Боевой (лазер + манёвр)</td><td>3500 Вт (пик)</td><td>РИТЭГ + буфер (разряд)</td><td>Буфер: ~6 мин форсажа</td></tr>
+<tr><td>Стелс (дрифт, мин. мощность)</td><td>500 Вт</td><td>Только РИТЭГ</td><td>∞ (РИТЭГ покрывает)</td></tr>
+<tr><td>Зависание (VTOL)</td><td>4500 Вт (пик)</td><td>РИТЭГ + буфер (макс. разряд)</td><td>Буфер: ~4 мин зависания</td></tr>
+</table>
+
+<h2>Конструкция и аэродинамика</h2>
+
+<h3>Компоновка</h3>
+<p>Схема квадрокоптера с наклонными роторами (tiltrotor). Четыре держателя роторов на углепластиковой раме, каждый с электромотором на постоянных магнитах (Neodymium N52). Наклон роторов 0–90°: 0° — вертикальный полёт, 90° — горизонтальный крейсер.</p>
+
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Размах роторов</td><td>4× Ø1,2 м, карбоновые лопасти</td></tr>
+<tr><td>Моторы</td><td>4× BLDC, 15 кВт пиковый каждый, КПД 92%</td></tr>
+<tr><td>Тяга (вертикальная)</td><td>4× 18 кН = 72 кН (при 800 кг → запас 9,2×)</td></tr>
+<tr><td>Крейсерская скорость</td><td>180 км/ч</td></tr>
+<tr><td>Максимальная скорость</td><td>320 км/ч</td></tr>
+<tr><td>Практический потолок</td><td>5500 м (ограничение: охлаждение Стирлинга)</td></tr>
+<tr><td>Время патрулирования</td><td>8 часов (крейсер, 180 км/ч)</td></tr>
+<tr><td>Дальность</td><td>~1440 км (без боевого расхода)</td></tr>
+</table>
+
+<h3>Радиационная панель охлаждения</h3>
+<p>8 м² PDMS/SiO₂/Ag плёнка (ε = 0,99 в окне 8–13 мкм) + каркас CFRP. Тепло от 8 Стирлингов поднимается по LHP к панели. На высоте 3000+ м воздух холодный, радиационное охлаждение работает эффективнее.</p>
+
+<table>
+<tr><th>T панели</th><th>Охлаждение (нетто)</th></tr>
+<tr><td>30 °C</td><td>~100–130 Вт/м²</td></tr>
+<tr><td>80 °C</td><td>~300 Вт/м²</td></tr>
+</table>
+<p>При 8 м² и 60 °C — ~1600 Вт. Достаточно для отвода тепла от РИТЭГ в крейсерском режиме.</p>
+
+<h2>Броня</h2>
+<p>Лёгкая броня — HK-Aerial оптимизирован для скорости, не для огневой защиты.</p>
+
+<table>
+<tr><th>Зона</th><th>Состав</th><th>Толщина</th><th>Масса</th></tr>
+<tr><td>Корпус (несущая часть)</td><td>Ti-MMC + B₄C + UHMWPE</td><td>5 + 3 + 3 мм</td><td>45 кг</td></tr>
+<tr><td>Кабина процессора/РИТЭГ</td><td>+ W-Ni-Fe экран</td><td>+ 1,5 мм</td><td>+ 12 кг</td></tr>
+<tr><td>Роторные держатели</td><td>Ti-6Al-4V SLM</td><td>3 мм</td><td>8 кг</td></tr>
+<tr><td>Лопасти</td><td>CFRP T1100G, передняя кромка Ti</td><td>—</td><td>5 кг</td></tr>
+<tr><td>Итого броня</td><td>—</td><td>—</td><td>70 кг</td></tr>
+</table>
+
+<div class="info">
+<strong>Стандарт защиты:</strong> Корпус держит 7,62 мм бронебойный. Рotorные держатели — 5,56 мм. Лопасти уязвимы к крупному калибру. Это компромисс: тяжёлая броня = меньше полезной нагрузки.
+</div>
+
+<h2>Вооружение</h2>
+
+<h3>2× ФЛ-4H v4 (лазерные комплексы)</h3>
+<p>Полная спецификация — из файла ФЛ-4H v4. Краткое резюме:</p>
+
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Масса (каждый)</td><td>15,59 кг (3,42 ружьё + 12,17 ранец)</td></tr>
+<tr><td>Мощность (бой)</td><td>1045 Вт (Pu-238 + Po-210, гибрид)</td></tr>
+<tr><td>CW-канал</td><td>360 Вт оптич., 12× Yb-модулей CBC, 1060–1080 нм</td></tr>
+<tr><td>Дальность (сталь 2 мм)</td><td>~1000 м</td></tr>
+<tr><td>Ослепление ИК-сенсоров</td><td>2500 м (QCL, 3–20 мкм)</td></tr>
+<tr><td>Филаментация (USPL)</td><td>500 Гц, 5 мДж, 10 ГВт пик</td></tr>
+<tr><td>Радиационная панель</td><td>2 м² (VO₂ адаптивный стелс)</td></tr>
+<tr><td>Стоимость (каждый)</td><td>$3,5 млн</td></tr>
+</table>
+
+<div class="warning">
+<strong>Модификация для HK-Aerial:</strong> ФЛ-4H v4 на борту использует общую радиационную панель аппарата (8 м²) вместо своей (2 м²), что увеличивает эффективность охлаждения и дальность стрельбы на ~20%.
+</div>
+
+<h3>Дополнительное вооружение</h3>
+<table>
+<tr><th>Тип</th><th>Спецификация</th><th>Масса</th></tr>
+<tr><td>ЭМИ-излучатель</td><td>Катушка Рубена-Курцшваца, 50 кДж импульс, 1 импульс/3 с</td><td>12 кг</td></tr>
+<tr><td>Ракеты (короткого радиуса)</td><td>4× APKWS-тип, лазерное наведение, 2 кг каждая</td><td>8 кг</td></tr>
+<tr><td>Кассета микродронов</td><td>20× разведывательных микрокоптеров (10 г каждый)</td><td>0,5 кг</td></tr>
+</table>
+
+<h2>Сенсоры</h2>
+<table>
+<tr><th>Сенсор</th><th>Спецификация</th><th>Масса</th></tr>
+<tr><td>AESA радар</td><td>X-диапазон (8–12 ГГц), 256 элементов, дальность 40 км (воздух), 15 км (наземные цели)</td><td>4 кг</td></tr>
+<tr><td>FLIR LWIR ×2</td><td>640×512, 8–12 мкм, NETD <30 мК, цифровой зум ×15</td><td>0,4 кг</td></tr>
+<tr><td>MWIR ×2</td><td>3–5 мкм, для дневных условий (меньше засветки)</td><td>0,4 кг</td></tr>
+<tr><td>LIDAR 3D</td><td>905 нм, 300 м, 300K точек/с, для навигации и картографии</td><td>1,5 кг</td></tr>
+<tr><td>mmWave радар</td><td>77 ГГц, для обнаружения замаскированных целей сквозь листву/дым</td><td>0,5 кг</td></tr>
+<tr><td>ADS-B приёмник</td><td>Обнаружение гражданской авиации</td><td>0,1 кг</td></tr>
+<tr><td>IMU</td><td>MEMS, 0,01°/ч дрейф</td><td>0,05 кг</td></tr>
+<tr><td>Итого сенсоры</td><td>—</td><td>~7 кг</td></tr>
+</table>
+
+<h2>Процессор и интеллект</h2>
+
+<h3>GR801 + 12× Akida 2.0</h3>
+<table>
+<tr><th>Компонент</th><th>Спецификация</th><th>Функция</th></tr>
+<tr><td>GR801 (основной CPU)</td><td>RAD-tolerant, TMR, 1 ГГц</td><td>Координация, навигация, связь со Скайнет</td></tr>
+<tr><td>12× Akida 2.0</td><td>10 млн нейронов каждый = 120 млн нейронов</td><td>Обработка сенсоров, распознавание целей, тактика</td></tr>
+<tr><td>Потребление</td><td>GR801: 44 мВт + 12× Akida: 6 Вт = ~6,1 Вт</td><td>—</td></tr>
+<tr><td>Обучение</td><td>Онлайн (on-chip learning), адаптация к новым угрозам</td><td>—</td></tr>
+</table>
+
+<h3>Автономность и координация</h3>
+<ul>
+<li><strong>Полная автономия:</strong> HK-Aerial работает без связи со Скайнет — все решения на борту.</li>
+<li><strong>Роевая координация:</strong> До 8 HK-Aerial в группе, обмен целеуказанием через защищённый канал.</li>
+<li><strong>Режим засады:</strong> Садится на крышу, отключает роторы, переходит в стелс-режим (500 Вт). Ждёт цель неделями.</li>
+</ul>
+
+<h2>Массовый баланс</h2>
+<table>
+<tr><th>Компонент</th><th>Масса (кг)</th></tr>
+<tr><td>Каркас (CFRP T1100G + Ti SLM)</td><td>120</td></tr>
+<tr><td>Броня</td><td>70</td></tr>
+<tr><td>РИТЭГ (Am-241 + капсулы + 8× FPSE)</td><td>180</td></tr>
+<tr><td>Буфер (M-rGO, 340 Вт·ч)</td><td>1,7</td></tr>
+<tr><td>Двигатели (4× BLDC)</td><td>40</td></tr>
+<tr><td>Роторы (4× карбон)</td><td>20</td></tr>
+<tr><td>Радиационная панель (8 м²)</td><td>0,5</td></tr>
+<tr><td>Охлаждение (LHP + PCM)</td><td>25</td></tr>
+<tr><td>Сенсоры</td><td>7</td></tr>
+<tr><td>Процессор + электроника</td><td>3</td></tr>
+<tr><td>Вооружение (2× ФЛ-4H + ЭМИ + ракеты + микродроны)</td><td>52</td></tr>
+<tr><td>Прочее (кабели, крепёж, корпус)</td><td>80</td></tr>
+<tr><td>Запас нагрузки</td><td>200,8</td></tr>
+<tr><td><strong>Итого</strong></td><td><strong>800 кг</strong></td></tr>
+</table>
+
+<h2>Стоимость</h2>
+<table>
+<tr><th>Компонент</th><th>Стоимость</th></tr>
+<tr><td>РИТЭГ (30 кг Am-241 + 8× FPSE + капсулы)</td><td>$3,1 млн</td></tr>
+<tr><td>2× ФЛ-4H v4</td><td>$7,0 млн</td></tr>
+<tr><td>Каркас + броня</td><td>$0,5 млн</td></tr>
+<tr><td>Двигатели + роторы</td><td>$0,3 млн</td></tr>
+<tr><td>Сенсоры</td><td>$0,8 млн</td></tr>
+<tr><td>Процессор (GR801 + 12× Akida 2.0)</td><td>$0,15 млн</td></tr>
+<tr><td>Прочее</td><td>$0,15 млн</td></tr>
+<tr><td><strong>Итого (без ФЛ-4H)</strong></td><td><strong>$1,0 млн</strong></td></tr>
+<tr><td><strong>Итого (с 2× ФЛ-4H)</strong></td><td><strong>$8,0 млн</strong></td></tr>
+</table>
+
+<div class="warning">
+<strong>Примечание:</strong> ФЛ-4H v4 составляет 87,5% стоимости. Версия без лазеров (только разведка) стоит ~$1 млн. Версия с 1 лазером — ~$4,5 млн.
+</div>
+
+<h2>Производство</h2>
+<table>
+<tr><th>Сценарий</th><th>HK-Aerial, шт/год</th><th>Узкое место</th></tr>
+<tr><td>2026 (текущий)</td><td>0,067</td><td>Am-241 (30 кг на шт.) и FPSE (8 на шт.)</td></tr>
+<tr><td>2030 (расширение)</td><td>0,67</td><td>Am-241 → 20 кг/год</td></tr>
+<tr><td>Военная экономика</td><td>3,3</td><td>Am-241 → 100 кг/год; FPSE → 5000 шт/год</td></tr>
+</table>
+
+</body>
+</html>

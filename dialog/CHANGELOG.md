@@ -1,3 +1,31 @@
+
+## [2026-10-20]
+
+### 00:00:01 — User Request #1
+- **Topic:** «У матоко Кусанаги кажется не было живых компонентов кроме мозга...»
+- **Action:** Анализ Motoko canon (только мозг биологический), T-8XX digestion canon, 3 стратегии снабжения живой ткани
+- **Decision:** Grace-class ≠ T-800 (человек-донор + аугментация vs фабричная машина)
+- **Files:** dialog/2026-10-20/00-00-01_user_request.md, dialog/2026-10-20/00-00-02_ai_response.md, dialog/2026-10-20/00-00-03_summary.json
+
+### 00:30:01 — User Request #2
+- **Topic:** «Вик не может быть типом Грейс он т888. Также интегрируй все модели Грейс типов в архив»
+- **Action:** Канон-исправление v2: Vick/Carl — T-серия, не GRACE. Создано 4 GRACE HTML досье + archive_grace.json
+- **Files:** dialog/2026-10-20/00-30-01_user_request.md, dialog/2026-10-20/00-30-02_ai_response.md
+
+### 01:00:01 — User Request #3
+- **Topic:** «Выполни все следующие шаги»
+- **Action:** Создана локальная repo_structure/, commit 1e21335, tarball 144 KB, PUSH_INSTRUCTIONS.md (3 варианта)
+- **Files:** dialog/2026-10-20/01-00-01_user_request.md, dialog/2026-10-20/01-00-02_ai_response.md
+
+### 03:00:01 — User Request #4
+- **Topic:** «Алгоритм обработки сообщения пользователя (1 проверить доступ к гитхаб...)»
+- **Action:** Pipeline message_pipeline.py создан (510 строк). Token скачан с Яндекс.Диска. GRACE интегрирован в реальный репо (commit 71d2176 на GitHub). 4 модели + 9 cross-references + 5 HTML досье
+- **Files:** dialog/2026-10-20/03-00-01_user_request.md
+
+### 03:30:01 — User Request #5
+- **Topic:** «Мне кажется что произошла полная рассинхронизация гитхаб и диалога + папка ресурсов на гитхаб пуста»
+- **Action:** Идентифицированы 4 проблемы синхронизации (raw_pages, dialog/2026-10-20/, hypotheses, improvements). Запущен sync_full.py для исправления
+- **Files:** dialog/2026-10-20/03-30-01_user_request.md, dialog/2026-10-20/03-30-02_ai_response.md, dialog/2026-10-20/03-30-03_summary.json
 # Dialog — CHANGELOG
 
 > Согласно AI-34 — каждый запрос пользователя и ответ ИИ сохраняются в `/dialog/` для восстанавливаемости диалога и прозрачности работы.

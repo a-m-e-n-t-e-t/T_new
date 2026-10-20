@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Т-800: Оптимальные схемы подсистем (исправленная версия)</title>
+<style>
+  :root {
+    --bg: #1a1a2e;
+    --card: #16213e;
+    --accent: #0f3460;
+    --text: #e0e0e0;
+    --green: #4caf50;
+    --yellow: #ffc107;
+    --red: #f44336;
+    --blue: #2196f3;
+    --border: #2a2a4a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    padding: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  h1 {
+    text-align: center;
+    color: var(--blue);
+    margin-bottom: 8px;
+    font-size: 1.6em;
+  }
+  .subtitle {
+    text-align: center;
+    color: #888;
+    margin-bottom: 24px;
+    font-size: 0.9em;
+  }
+  .correction-banner {
+    background: #2d1b1b;
+    border: 1px solid var(--red);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 24px;
+  }
+  .correction-banner h2 {
+    color: var(--red);
+    font-size: 1.1em;
+    margin-bottom: 8px;
+  }
+  .correction-banner ul { padding-left: 20px; }
+  .correction-banner li { margin: 4px 0; }
+  .summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .summary-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px;
+    text-align: center;
+  }
+  .summary-card .num {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: var(--blue);
+  }
+  .summary-card .label {
+    font-size: 0.8em;
+    color: #aaa;
+    margin-top: 4px;
+  }
+  .nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 20px;
+    justify-content: center;
+  }
+  .nav a {
+    background: var(--accent);
+    color: var(--text);
+    text-decoration: none;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    transition: background 0.2s;
+  }
+  .nav a:hover { background: var(--blue); color: white; }
+  .section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+  .section h3 {
+    color: var(--blue);
+    margin-bottom: 10px;
+    font-size: 1.05em;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.75em;
+    font-weight: bold;
+    margin-left: 6px;
+  }
+  .badge-high { background: #1b5e20; color: #a5d6a7; }
+  .badge-mid  { background: #4e342e; color: #ffb74d; }
+  .badge-low  { background: #4a1b1b; color: #ef9a9a; }
+  .badge-corrected { background: #4a0000; color: #ef5350; border: 1px solid #f44336; }
+  .file-data {
+    background: rgba(76, 175, 80, 0.08);
+    border-left: 3px solid var(--green);
+    padding: 10px 14px;
+    margin: 8px 0;
+    border-radius: 0 4px 4px 0;
+  }
+  .estimate {
+    background: rgba(33, 150, 243, 0.08);
+    border-left: 3px solid var(--blue);
+    padding: 10px 14px;
+    margin: 8px 0;
+    border-radius: 0 4px 4px 0;
+  }
+  .file-data .tag, .estimate .tag {
+    font-size: 0.75em;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .file-data .tag { color: var(--green); }
+  .estimate .tag { color: var(--blue); }
+  .formula {
+    background: #0d1b2a;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 8px 12px;
+    margin: 6px 0;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 0.9em;
+    color: #80cbc4;
+    overflow-x: auto;
+  }
+  .correction {
+    background: rgba(244, 67, 54, 0.08);
+    border-left: 3px solid var(--red);
+    padding: 10px 14px;
+    margin: 8px 0;
+    border-radius: 0 4px 4px 0;
+  }
+  .correction .tag {
+    font-size: 0.75em;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 4px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+    font-size: 0.88em;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 6px 10px;
+    text-align: left;
+  }
+  th {
+    background: var(--accent);
+    color: #bbb;
+    font-weight: 600;
+  }
+  tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+  .result-box {
+    background: #0d1b2a;
+    border: 1px solid var(--blue);
+    border-radius: 4px;
+    padding: 10px 14px;
+    margin: 8px 0;
+    font-weight: bold;
+    color: var(--blue);
+  }
+  .legend {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    font-size: 0.85em;
+    justify-content: center;
+  }
+  .legend span { display: flex; align-items: center; gap: 5px; }
+  .legend .dot {
+    width: 12px; height: 12px;
+    border-radius: 3px;
+    display: inline-block;
+  }
+  footer {
+    text-align: center;
+    color: #666;
+    margin-top: 30px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.8em;
+  }
+</style>
+</head>
+<body>
+
+<h1>Т-800: Оптимальные схемы подсистем</h1>
+<p class="subtitle">Исправленная версия после проверки на галлюцинации · Все данные сверены с файлом напрямую</p>
+
+<div class="correction-banner">
+  <h2>Исправления относительно предыдущей версии</h2>
+  <ul>
+    <li><b>ТЭГ Bi₂Te₃:</b> «11 модулей» → «количество модулей не указано». Файл даёт 11 Вт суммарной мощности (8 Вт на масле + 3 Вт на муфтах), а не 11 модулей. Достоверность: низкая.</li>
+    <li><b>Гибкие шланги:</b> 26 → <b>24</b>. Файл прямо указывает «24 rotary unions → гибкие шланги». COPV (0,6 л) — это сосуд-аккумулятор давления, а не шланг. Достоверность: высокая.</li>
+    <li><b>MXene суперкапы:</b> достоверность «средняя» → «низкая». Значения 3 В, 2000 Ф, 5 банков × 16 — мои допущения, не из файла.</li>
+    <li><b>Cu шины:</b> достоверность «средняя» → «низкая». Распределение «6 шт по зонам» — моё допущение. Файл лишь упоминает «Cu шины Ø2 мм» в позвоночнике без указания количества.</li>
+    <li><b>Микрополяризация:</b> достоверность «средняя» → «низкая». Допущение «2 (стерео)» не обосновано. Файл указывает технологию Polaris Sensor [T34] в подсистеме 47, без количества.</li>
+  </ul>
+</div>
+
+<div class="summary-grid">
+  <div class="summary-card"><div class="num">19</div><div class="label">позиций проанализировано</div></div>
+  <div class="summary-card"><div class="num">3</div><div class="label">прямое указание в файле</div></div>
+  <div class="summary-card"><div class="num">5</div><div class="label">расчёт по данным файла</div></div>
+  <div class="summary-card"><div class="num">11</div><div class="label">оценки (требуют CAD)</div></div>
+  <div class="summary-card"><div class="num">5</div><div class="label">исправлено</div></div>
+</div>
+
+<div class="legend">
+  <span><span class="dot" style="background:#4caf50"></span> Данные из файла</span>
+  <span><span class="dot" style="background:#2196f3"></span> Расчёт / оценка</span>
+  <span><span class="dot" style="background:#f44336"></span> Исправлено</span>
+  <span><span class="badge badge-high">высокая</span></span>
+  <span><span class="badge badge-mid">средняя</span></span>
+  <span><span class="badge badge-low">низкая</span></span>
+</div>
+
+<div class="nav">
+  <a href="#mckibben">1. McKibben</a>
+  <a href="#sma">2. SMA</a>
+  <a href="#tcp">3. TCP</a>
+  <a href="#halve">4. HALVE</a>
+  <a href="#cfrp">5. CFRP трубы</a>
+  <a href="#slm">6. SLM Ti узлы</a>
+  <a href="#bolts">7. Болты</a>
+  <a href="#armor">8. Бронеплиты</a>
+  <a href="#capsules">9. Капсулы</a>
+  <a href="#teg-bi">10. ТЭГ Bi₂Te₃</a>
+  <a href="#teg-hh">11. ТЭГ Half-Heusler</a>
+  <a href="#mxene">12. MXene</a>
+  <a href="#belleville">13. Belleville</a>
+  <a href="#microchan">14. Микроканалы</a>
+  <a href="#hoses">15. Шланги</a>
+  <a href="#fpc">16. FPC</a>
+  <a href="#cu">17. Cu шины</a>
+  <a href="#polar">18. Микрополяризация</a>
+  <a href="#peltier">19. Пельтье</a>
+</div>
+
+<!-- 1. McKibben -->
+<div class="section" id="mckibben">
+  <h3>1. McKibben мышцы <span class="badge badge-mid">средняя</span></h3>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    «McKibben — Kevlar 49 [M19], [EMIM][TFSI] [M21] 21 МПа, 40 кН (46 форсаж)»<br>
+    «24 rotary unions → гибкие шланги EPDM-кевлар Ø1,5 мм»<br>
+    <b>Формула:</b> F = 21 × 10⁶ × π × 0,015² × 3,5 = 52 кН (теор.), 35 кН (раб.), 40 кН (+SMA)
+  </div>
+  <div class="estimate">
+    <div class="tag">Оценка количества</div>
+    <b>48 мышц (24 пары)</b><br>
+    Файл указывает 24 rotary unions = 24 гидроконтура. Каждый контур питает антагонистическую пару (агонист + антагонист) — это стандартная схема McKibben-привода.<br>
+    24 контура × 2 мышцы = 48 мышц.<br>
+    Сила одной мышцы: 35 кН (рабочая), 52 кН (теоретическая) — из файла.
+  </div>
+  <div class="formula">
+    Проверка: 24 пары × 35 кН/мышцу = 840 кН суммарной тяговой способности<br>
+    Файл: «40 кН (46 форсаж)» — это пиковая сила системы, не суммарная
+  </div>
+  <div class="result-box">Количество: 48 (24 пары) · Метод: 24 rotary unions × 2 (агонист/антагонист)</div>
+</div>
+
+<!-- 2. SMA -->
+<div class="section" id="sma">
+  <h3>2. SMA (нитинол) <span class="badge badge-low">низкая</span></h3>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    «SMA: нитинол (NiTi), 3 кг, VAR/EBR (усталость +275%). Активация при 60 °C»<br>
+    Размещение: «Предплечье пр.: ... SMA» и «Предплечье лв.: ... SMA»<br>
+    «40 кН (+SMA)» — SMA добавляет ~5 кН к силе McKibben
+  </div>
+  <div class="estimate">
+    <div class="tag">Оценка количества</div>
+    <b>~40 элементов (оценка)</b><br>
+    3 кг / типичная масса одного SMA-актуатора. Типичная масса нитинолового актуатора с усилием ~250 Н составляет 50–100 г.<br>
+    3000 г / 75 г ≈ 40 элементов.<br>
+    Дополнительная сила: 40 × 125 Н ≈ 5 кН — согласуется с «40 кН (+SMA)» в файле.<br>
+    <b>Внимание:</b> масса 75 г на элемент — моё допущение. Файл не указывает ни количество, ни массу одного актуатора.
+  </div>
+  <div class="result-box">Количество: ~40 (оценка) · Метод: 3 кг / 75 г на элемент · Требует уточнения массы актуатора</div>
+</div>
+
+<!-- 3. TCP -->
+<div class="section" id="tcp">
+  <h3>3. TCP (PEEK + CF) <span class="badge badge-low">низкая</span></h3>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    «TCP — PEEK + CF [M20], точный контроль»<br>
+    «Биометрия (пьезонасосы + TCP тремор)» — TCP используется для имитации тремора и точного контроля
+  </div>
+  <div class="estimate">
+    <div class="tag">Оценка количества</div>
+    <b>Неизвестно</b><br>
+    Файл не указывает ни массу, ни количество TCP-актуаторов. Указаны только материал (PEEK + CF) и назначение (точный контроль, биометрия тремора).<br>
+    TCP-актуаторы (Twisted and Coiled Polymer) — для мелкой моторики пальцев, запястий, мимических микродвижений. Типичное количество для антропоморфной руки: 10–15 на кисть.<br>
+    Предварительная оценка: ~20–30 (для двух кистей + биометрия), но без данных файла это чистая спекуляция.
+  </div>
+  <div class="result-box">Количество: ~20–30 (грубая оценка) · Метод: по аналогии с антропоморфными роботами · Требует CAD</div>
+</div>
+
+<!-- 4. HALVE -->
+<div class="section" id="halve">
+  <h3>4. HALVE <span class="badge badge-high">высокая</span></h3>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    Раздел «Лицо»: «24 HALVE [M29]» — прямо указано для лица<br>
+    Смета маскировки: «30 HALVE (мимика + дыхание)» — суммарно<br>
+    Размещение: «Предплечье пр.: ... HALVE» и «Предплечье лв.: ... HALVE»
+  </div>
+  <div class="estimate">
+    <div class="tag">Расчёт</div>
+    <b>30 шт</b> — прямое указание в смете<br>
+    Распределение: 24 (лицо) + 3 (предплечье пр.) + 3 (предплечье лв.) = 30<br>
+    Разница 30 − 24 = 6 соответствует предплечьям (упомянуты в таблице размещения).<br>
+    Согласуется с обоими указаниями файла: «24 HALVE» в разделе лица и «30 HALVE» в смете.
+  </div>
+  <div class="result-box">Количество: 30 · Метод: прямое указание в смете + таблица размещения · Источник: файл</div>
+</div>
+
+<!-- 5. CFRP -->
+<div class="section" id="cfrp">
+  <h3>5. CFRP трубы <span class="badge badge-low">низкая</span></h3>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    «Основные трубы — углепластик Toray T1100G [M1], прочность 7000 МПа, стенка 1,1 мм»<br>
+    «Внутри — плавающий вкладыш из алюминия 6061-T6 [M2] (0,2 мм)»<br>
+    Позвоночник: «титановая труба Ø20 мм, 5 сегментов»<br>
+    «Соединение CFRP-Ti: клей DP460 (113 кН) + 4 болта M6 (88 кН) = 201 кН»
+  </div>
+  <div class="estimate">
+    <div class="tag">Оценка количества</div>
+    <b>Неизвестно</b><br>
+    Файл указывает материал, толщину стенки и прочность труб, но не количество отрезков.<br>
+    Для оценки нужен эскиз каркаса с длинами сегментов. Основные трубчатые элементы: бёдра (2), голени (2), плечи (2), предплечья (2), туловище (2–3), плюс 5 сегментов позвоночника.<br>
+    Предварительная оценка: ~15–25 отрезков, но это требует CAD-модели.
+  </div>
+  <div class="result-box">Количество: ~15–25 (грубая оценка) · Метод: по анатомии каркаса · Требует CAD</div>
+</div>
+
+<!-- 6. SLM Ti -->
+<div class="section" id="slm">
+  <h3>6. SLM Ti узлы <span class="badge badge-low">низкая</span></h3>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    «Узлы каркаса — SLM-печать EOS M290 [T2] из Ti-6Al-4V [M3], затем HIP [T3] (920 °C, 100 МПа)»<br>
+    «Топологическая оптимизация [T13] экономит до 60% массы»<br>
+    Позвоночник: «5 сегментов» (титановая труба, не SLM)
+  </div>
+  <div class="estimate">
+    <div class="tag">Оценка количества</div>
+    <b>Неизвестно</b><br>
+    SLM-узлы — это литые соединительные элементы каркаса (суставные узлы, фланцы, крепления). Количество зависит от кинематической схемы.<br>
+    Основные суставы: плечи (2), локти (2), запястья (2), бёдра (2), колени (2), голеностопы (2) = 12 узлов. Плюс узлы позвоночника (5 сегментов → 4 соединения) и крепления к туловищу (~6).<br>
+    Предварительная оценка: ~18–24, но это требует CAD-модели.
+  </div>
+  <div class="result-box">Количество: ~18–24 (грубая оценка) · Метод: по анатомии суставов · Требует CAD</div>
+</div>
+
+<!-- 7. Bolts -->
+<div class="section" id="bolts">
+  <h3>7. Болтовые соединения <span class="badge badge-low">низкая</span></h3>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    «Соединение CFRP-Ti: клей DP460 (113 кН) + 4 болта M6 (88 кН) = 201 кН»<br>
+    «Падение с 2 м — 36,6 кН, запас 5,5»<br>
+    «Болты: 201 / 36,6 = 5,5×» — запас при падении
+  </div>
+  <div class="estimate">
+    <div class="tag">Оценка количества</div>
+    <b>Неизвестно</b><br>
+    Файл указывает 4 болта M6 на одно соединение, но не количество соединений.<br>
+    Если SLM-узлов ~20 (оценка выше), и каждый узел имеет 1–3 CFRP-Ti соединения, то: 20 × 2 ≈ 40 соединений × 4 болта = ~160 болтов.<br>
+    <b>Внимание:</b> количество соединений зависит от CAD-модели каркаса.
+  </div>
+  <div class="result-box">Количество: ~40 соединений (~160 болтов M6) · Метод: 4 болта/соединение × оценка узлов · Требует CAD</div>
+</div>
+
+<!-- 8. Armor -->
+<div class="section" id="armor">
+  <h3>8. Бронеплиты <span class="badge badge-mid">средняя</span></h3>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    4 зоны брони:<br>
+    <table>
+      <tr><th>Зона</th><th>Толщина</th><th>Масса</th></tr>
+      <tr><td>Грудь (+ W-Ni-Fe экран)</td><td>15,5 мм</td><td>7,3 кг</td></tr>
+      <tr><td>Бёдра и плечи</td><td>10 мм</td><td>3,1 кг</td></tr>
+      <tr><td>Предплечья и голени</td><td>7 мм</td><td>2,4 кг</td></tr>
+      <tr><td>Кисти и стопы (Si₃N₄)</td><td>5 мм</td><td>0,66 кг</td></tr>
+      <tr><td>Итого</td><td>—</td><td>13,5 кг</td></tr>
+    </table>
+  </div>
+  <div class="estimate">
+    <div class="tag">Оценка количества</div>
+    <b>~16 плит</b><br>
+    Парная симметрия тела робота:<br>
+    • Грудь: 1–2 плиты (передняя, возможно задняя) → 2<br>
+    • Бёдра: 2 (лево/право) → 2<br>
+    • Плечи: 2 (лево/право) → 2<br>
+    • Предплечья: 2 (лево/право) → 2<br>
+    • Голени: 2 (лево/право) → 2<br>
+    • Кисти: 2 (лево/право) → 2<br>
+    • Стопы: 2 (лево/право) → 2<br>
+    Итого: ~14–16 отдельных плит<br>
+    Файл даёт 4 зоны и массы, но не разбивку на отдельные плиты.
+  </div>
+  <div class="result-box">Количество: ~16 · Метод: 4 зоны × парная симметрия · Основано на данных файла</div>
+</div>
+
+<!-- 9. Capsules -->
+<div class="section" id="capsules">
+  <h3>9. Эпоксид-амин капсулы <span class="badge badge-mid">средняя</span></h3>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    «Самогерметизация: капсулы Epon 828 + TETA [M22] (эпоксид-амин), 50+ лет»<br>
+    «10–50 мкм капсулы» (размер капсул)<br>
+    «Epon 828+TETA, 300 г» (смета маскировки)<br>
+    «50+ лет (до 50 ремонтов)» (расходники)
+  </div>
+  <div class="estimate">
+    <div class="tag">Расчёт</div>
+    <b>~18 млрд капсул (оценка)</b><br>
+    Масса: 300 г<br>
+    Плотность эпоксид-аминовой смолы: ~1,2 г/см³<br>
+    Объём: 300 / 1,2 = 250 см³ = 250 000 мм³<br>
+    Средний диаметр капсулы: 30 мкм (среднее между 10 и 50 мкм)<br>
+    Объём одной капсулы: V = 4/3 × π × (15 мкм)³ = 4/3 × π × 3375 мкм³ ≈ 14 137 мкм³ = 1,41 × 10⁻⁵ мм³<br>
+    Количество: 250 000 / 1,41 × 10⁻⁵ ≈ 1,77 × 10¹⁰ ≈ <b>18 млрд</b><br>
+    <b>Внимание:</b> реальный коэффициент упаковки < 1 (между капсулами есть зазоры), поэтому фактическое число меньше.
+  </div>
+  <div class="result-box">Количество: ~18 млрд (оценка) · Метод: 300 г / плотность / объём капсулы Ø30 мкм</div>
+</div>
+
+<!-- 10. ТЭГ Bi₂Te₃ -->
+<div class="section" id="teg-bi">
+  <h3>10. ТЭГ Bi₂Te₃ <span class="badge badge-low">низкая</span> <span class="badge badge-corrected">ИСПРАВЛЕНО</span></h3>
+  <div class="correction">
+    <div class="tag">Исправление</div>
+    <b>Было:</b> «11 модулей» с достоверностью «средняя»<br>
+    <b>Стало:</b> «количество модулей не указано» с достоверностью «низкая»<br>
+    <b>Причина:</b> я перепутала 11 Вт суммарной мощности с 11 модулями. Файл даёт мощность, а не количество.
+  </div>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    <table>
+      <tr><th>Источник</th><th>Материал</th><th>ΔT</th><th>Мощность</th></tr>
+      <tr><td>ТЭГ на масле</td><td>Bi₂Te₃ [M15]</td><td>25 °C</td><td>8 Вт</td></tr>
+      <tr><td>ТЭГ на муфтах</td><td>Bi₂Te₃</td><td>малый</td><td>3 Вт</td></tr>
+    </table>
+    Суммарно: <b>11 Вт</b> (8 + 3) — это мощность, не количество модулей!<br>
+    «ТЭГ Bi₂Te₃ при 60 °C, ZT ≈ 0,618: η = 0,93%, P = 861 × 0,0093 = 8 Вт (не 70!)»
+  </div>
+  <div class="estimate">
+    <div class="tag">Оценка количества</div>
+    <b>Количество модулей неизвестно</b><br>
+    Файл указывает только суммарную мощность (11 Вт) и материал (Bi₂Te₃).<br>
+    Типичный коммерческий ТЭГ-модуль Bi₂Te₃ (например, Laird Thermal [M15]) даёт 0,5–2 Вт при ΔT 25 °C.<br>
+    Грубая оценка: 11 Вт / 1 Вт на модуль ≈ 11 модулей — но это совпадение с числом ватт, а не указание файла.<br>
+    <b>Правильный ответ:</b> файл не указывает количество модулей. Можно лишь сказать, что суммарная мощность 11 Вт.
+  </div>
+  <div class="result-box">Количество: неизвестно (11 Вт мощности) · Метод: файл даёт только мощность · Оценка ~6–22 модулей по справочным данным</div>
+</div>
+
+<!-- 11. ТЭГ Half-Heusler -->
+<div class="section" id="teg-hh">
+  <h3>11. ТЭГ Half-Heusler <span class="badge badge-low">низкая</span></h3>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    «ТЭГ на обходе: Half-Heusler (Hf₀,₅Zr₀,₅NiSn), 790 °C, 11 Вт»<br>
+    «Half-Heusler при 850 °C, ZT ≈ 1,0: η ≈ 17%, P = 67 × 0,17 = 11 Вт»
+  </div>
+  <div class="estimate">
+    <div class="tag">Оценка количества</div>
+    <b>Количество модулей неизвестно</b><br>
+    Файл указывает только суммарную мощность (11 Вт).<br>
+    Типичный Half-Heusler модуль даёт 1–5 Вт при высоком ΔT.<br>
+    Грубая оценка: 11 Вт / 3 Вт на модуль ≈ 3–4 модуля, но это справочное допущение.
+  </div>
+  <div class="result-box">Количество: неизвестно (11 Вт мощности) · Метод: файл даёт только мощность · Оценка ~3–5 модулей</div>
+</div>
+
+<!-- 12. MXene -->
+<div class="section" id="mxene">
+  <h3>12. MXene суперкапы <span class="badge badge-low">низкая</span> <span class="badge badge-corrected">ИСПРАВЛЕНО</span></h3>
+  <div class="correction">
+    <div class="tag">Исправление</div>
+    <b>Было:</b> достоверность «средняя»<br>
+    <b>Стало:</b> достоверность «низкая»<br>
+    <b>Причина:</b> значения 3 В, 2000 Ф, 5 банков × 16 — мои допущения, не из файла.
+  </div>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    «Суперкапы: MXene Ti₃C₂Tₓ [M17] + LLZO Li₇La₃Zr₂O₁₂ [M18], 199 Вт·ч, 1,11 кг»<br>
+    «Твёрдый электролит — 200+ лет (ошибка 44: графеновые с жидким — 80–120 лет)»
+  </div>
+  <div class="estimate">
+    <div class="tag">Оценка количества</div>
+    <b>Количество ячеек неизвестно</b><br>
+    Файл даёт суммарную ёмкость (199 Вт·ч) и массу (1,11 кг), но не количество ячеек или топологию батареи.<br>
+    Моя оценка: 5 банков × 16 ячеек последовательно = 80 ячеек (предполагая 3 В, 2000 Ф на ячейку).<br>
+    <b>Внимание:</b> все параметры ячейки (3 В, 2000 Ф) — мои допущения. Файл их не указывает.
+  </div>
+  <div class="result-box">Количество: ~80 ячеек (оценка) · Метод: 199 Вт·ч / предполагаемые параметры ячейки · Все параметры ячейки — допущения</div>
+</div>
+
+<!-- 13. Belleville -->
+<div class="section" id="belleville">
+  <h3>13. Шайбы Belleville <span class="badge badge-low">низкая</span></h3>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    «UHMWPE: гамма-сшивка (ползучесть 20%→4%) + шайбы Belleville (500 Н/плиту)»<br>
+    «Бронеплиты» — 4 зоны (см. позицию 8)
+  </div>
+  <div class="estimate">
+    <div class="tag">Оценка количества</div>
+    <b>Неизвестно</b><br>
+    Файл указывает «500 Н/плиту» — силу натяга шайб на одну плиту, но не количество плит или шайб.<br>
+    Если бронеплит ~16 (оценка из позиции 8), и на каждую плиту ставится 3–4 шайбы Belleville в точках крепления:<br>
+    16 плит × 4 точки × 3 шайбы = ~192 шайбы.<br>
+    <b>Внимание:</b> количество плит и шайб на плиту — мои допущения.
+  </div>
+  <div class="result-box">Количество: ~192 (грубая оценка) · Метод: 16 плит × 4 точки × 3 шайбы · Требует CAD</div>
+</div>
+
+<!-- 14. Microchannels -->
+<div class="section" id="microchan">
+  <h3>14. Микроканалы кожи <span class="badge badge-low">низкая</span></h3>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    «Дерма (FKM + микроканалы + эпоксид-амин [M22])» — 7-слойная кожа<br>
+    «Микроканалы: морщины, пот, румянец, бледность» — лицо<br>
+    «Сосудистая система (микроканалы + масло)» — $3000 в смете<br>
+    3x LHP [T27] — охлаждение (петли)
+  </div>
+  <div class="estimate">
+    <div class="tag">Оценка количества</div>
+    <b>Неизвестно</b><br>
+    Файл упоминает микроканалы как часть сосудистой системы кожи и лица, но не указывает их количество.<br>
+    Площадь кожи робота: ~1,5–1,8 м² (по аналогии с человеком).<br>
+    3 контура LHP × ветвление капилляров — количество отдельных ветвей зависит от топологии.<br>
+    Оценка: ~1000–1500 ветвей микроканалов, но это чистая спекуляция.
+  </div>
+  <div class="result-box">Количество: ~1000–1500 ветвей (грубая оценка) · Метод: по аналогии с сосудистой системой · Требует CAD</div>
+</div>
+
+<!-- 15. Hoses -->
+<div class="section" id="hoses">
+  <h3>15. Гибкие шланги <span class="badge badge-high">высокая</span> <span class="badge badge-corrected">ИСПРАВЛЕНО</span></h3>
+  <div class="correction">
+    <div class="tag">Исправление</div>
+    <b>Было:</b> 26 (24 контура + 2 COPV) с достоверностью «высокая»<br>
+    <b>Стало:</b> 24 с достоверностью «высокая»<br>
+    <b>Причина:</b> COPV (Composite Overwrapped Pressure Vessel, 0,6 л) — это сосуд-аккумулятор давления, а не шланг. Файл прямо указывает «24 rotary unions → гибкие шланги EPDM-кевлар Ø1,5 мм».
+  </div>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    «24 rotary unions → гибкие шланги EPDM-кевлар Ø1,5 мм. 0 точек утечки»<br>
+    «COPV-аккумулятор 0,6 л (30 сек при отказе)» — отдельный компонент, не шланг<br>
+    В таблице подсистем: «27. Гибкие шланги: EPDM-кевлар Ø1,5 мм, 0 точек утечки (ошибка 43)»
+  </div>
+  <div class="result-box">Количество: 24 · Метод: прямое указание в файле · «24 rotary unions → гибкие шланги»</div>
+</div>
+
+<!-- 16. FPC -->
+<div class="section" id="fpc">
+  <h3>16. FPC шины <span class="badge badge-low">низкая</span></h3>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    Позвоночник: «12 POF [T23], FPC [S7], Cu шины Ø2 мм, 2 трубки жидкости, 2 канала воздуха»<br>
+    «FPC: Циклический изгиб >10⁸, IPC-6013 [S7]» — ресурс указан, количество — нет
+  </div>
+  <div class="estimate">
+    <div class="tag">Оценка количества</div>
+    <b>Неизвестно</b><br>
+    Файл упоминает FPC (Flexible Printed Circuit) в позвоночнике без указания количества.<br>
+    FPC шины обычно прокладываются по основным магистралям: позвоночник (1–2), руки (2), ноги (2), грудь (1–2).<br>
+    Оценка: ~6–8, но это моё допущение по аналогии.
+  </div>
+  <div class="result-box">Количество: ~6–8 (грубая оценка) · Метод: по аналогии с антропоморфными роботами · Требует CAD</div>
+</div>
+
+<!-- 17. Cu busbars -->
+<div class="section" id="cu">
+  <h3>17. Cu шины Ø2 мм <span class="badge badge-low">низкая</span> <span class="badge badge-corrected">ИСПРАВЛЕНО</span></h3>
+  <div class="correction">
+    <div class="tag">Исправление</div>
+    <b>Было:</b> 6 шт с достоверностью «средняя»<br>
+    <b>Стало:</b> «неизвестно» с достоверностью «низкая»<br>
+    <b>Причина:</b> распределение «6 шт по зонам» — моё допущение. Файл лишь упоминает «Cu шины Ø2 мм» в позвоночнике.
+  </div>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    Позвоночник: «12 POF [T23], FPC [S7], Cu шины Ø2 мм, 2 трубки жидкости, 2 канала воздуха»<br>
+    Заполнение: «<60%» — общее для позвоночника
+  </div>
+  <div class="estimate">
+    <div class="tag">Оценка количества</div>
+    <b>Неизвестно</b><br>
+    Файл указывает только диаметр (Ø2 мм) и расположение (позвоночник).<br>
+    Cu шины Ø2 мм в позвоночнике — это силовые шины для распределения постоянного тока от энергосистемы к потребителям.<br>
+    Минимум 2 (плюс/минус), возможно 4–6 (для резервирования и распределения по зонам).<br>
+    Файл не указывает количество.
+  </div>
+  <div class="result-box">Количество: 2–6 (оценка) · Метод: минимум для питания + резервирование · Требует схему электропитания</div>
+</div>
+
+<!-- 18. Micropolarization -->
+<div class="section" id="polar">
+  <h3>18. Микрополяризация <span class="badge badge-low">низкая</span> <span class="badge badge-corrected">ИСПРАВЛЕНО</span></h3>
+  <div class="correction">
+    <div class="tag">Исправление</div>
+    <b>Было:</b> «2 (стерео)» с достоверностью «средняя»<br>
+    <b>Стало:</b> «неизвестно» с достоверностью «низкая»<br>
+    <b>Причина:</b> допущение «2 (стерео)» не обосновано. Файл не указывает количество.
+  </div>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    Подсистема 47: «IMU + поляризация: MEMS-IMU [T40] + микрополяризация [T34]»<br>
+    «Дрейф 0,1°/ч, металл/пластик»<br>
+    Технология: «T34: Микрополяризация, Polaris Sensor, Металл/пластик»
+  </div>
+  <div class="estimate">
+    <div class="tag">Оценка количества</div>
+    <b>Неизвестно</b><br>
+    Файл указывает технологию (Polaris Sensor [T34]) и назначение (металл/пластик — распознавание материалов), но не количество датчиков.<br>
+    Моё допущение «2 (стерео)» не имеет основания — микрополяризационный датчик может быть один, так как это не визуальная система, а спектральная.
+  </div>
+  <div class="result-box">Количество: 1–2 (оценка) · Метод: по аналогии с поляриметрами · Файл не указывает количество</div>
+</div>
+
+<!-- 19. Peltier -->
+<div class="section" id="peltier">
+  <h3>19. Пельтье <span class="badge badge-high">высокая</span></h3>
+  <div class="file-data">
+    <div class="tag">Из файла</div>
+    Смета маскировки: «Пельтье (6 шт) — $2 000»<br>
+    Расходники: «Пельтье — ~50 лет»
+  </div>
+  <div class="result-box">Количество: 6 · Метод: прямое указание в смете · Источник: файл</div>
+</div>
+
+<!-- Summary table -->
+<div class="section">
+  <h3>Сводная таблица</h3>
+  <table>
+    <tr>
+      <th>№</th>
+      <th>Подсистема</th>
+      <th>Количество</th>
+      <th>Достоверность</th>
+      <th>Метод</th>
+      <th>Исправлено?</th>
+    </tr>
+    <tr>
+      <td>1</td><td>McKibben мышцы</td><td>48 (24 пары)</td>
+      <td><span class="badge badge-mid">средняя</span></td>
+      <td>24 rotary unions × 2</td><td>—</td>
+    </tr>
+    <tr>
+      <td>2</td><td>SMA (нитинол)</td><td>~40</td>
+      <td><span class="badge badge-low">низкая</span></td>
+      <td>3 кг / 75 г (оценка)</td><td>—</td>
+    </tr>
+    <tr>
+      <td>3</td><td>TCP (PEEK+CF)</td><td>~20–30</td>
+      <td><span class="badge badge-low">низкая</span></td>
+      <td>По аналогии, требует CAD</td><td>—</td>
+    </tr>
+    <tr>
+      <td>4</td><td>HALVE</td><td><b>30</b></td>
+      <td><span class="badge badge-high">высокая</span></td>
+      <td>Прямое указание в смете</td><td>—</td>
+    </tr>
+    <tr>
+      <td>5</td><td>CFRP трубы</td><td>~15–25</td>
+      <td><span class="badge badge-low">низкая</span></td>
+      <td>По анатомии каркаса, требует CAD</td><td>—</td>
+    </tr>
+    <tr>
+      <td>6</td><td>SLM Ti узлы</td><td>~18–24</td>
+      <td><span class="badge badge-low">низкая</span></td>
+      <td>По анатомии суставов, требует CAD</td><td>—</td>
+    </tr>
+    <tr>
+      <td>7</td><td>Болтовые соединения</td><td>~40 соед. (~160 болтов)</td>
+      <td><span class="badge badge-low">низкая</span></td>
+      <td>4 болта/соед. × оценка узлов</td><td>—</td>
+    </tr>
+    <tr>
+      <td>8</td><td>Бронеплиты</td><td>~16</td>
+      <td><span class="badge badge-mid">средняя</span></td>
+      <td>4 зоны × парная симметрия</td><td>—</td>
+    </tr>
+    <tr>
+      <td>9</td><td>Эпоксид-амин капсулы</td><td>~18 млрд</td>
+      <td><span class="badge badge-mid">средняя</span></td>
+      <td>300 г / плотность / V капсулы</td><td>—</td>
+    </tr>
+    <tr style="background: rgba(244,67,54,0.05)">
+      <td>10</td><td>ТЭГ Bi₂Te₃</td><td>неизвестно (11 Вт)</td>
+      <td><span class="badge badge-low">низкая</span></td>
+      <td>Файл даёт мощность, не кол-во</td><td><span class="badge badge-corrected">Да</span></td>
+    </tr>
+    <tr>
+      <td>11</td><td>ТЭГ Half-Heusler</td><td>неизвестно (11 Вт)</td>
+      <td><span class="badge badge-low">низкая</span></td>
+      <td>Файл даёт мощность, не кол-во</td><td>—</td>
+    </tr>
+    <tr style="background: rgba(244,67,54,0.05)">
+      <td>12</td><td>MXene суперкапы</td><td>~80 ячеек</td>
+      <td><span class="badge badge-low">низкая</span></td>
+      <td>Параметры ячейки — допущения</td><td><span class="badge badge-corrected">Да</span></td>
+    </tr>
+    <tr>
+      <td>13</td><td>Шайбы Belleville</td><td>~192</td>
+      <td><span class="badge badge-low">низкая</span></td>
+      <td>16 плит × 4 точки × 3 шайбы</td><td>—</td>
+    </tr>
+    <tr>
+      <td>14</td><td>Микроканалы кожи</td><td>~1000–1500</td>
+      <td><span class="badge badge-low">низкая</span></td>
+      <td>По аналогии, требует CAD</td><td>—</td>
+    </tr>
+    <tr style="background: rgba(244,67,54,0.05)">
+      <td>15</td><td>Гибкие шланги</td><td><b>24</b></td>
+      <td><span class="badge badge-high">высокая</span></td>
+      <td>Прямое указание: «24 rotary unions»</td><td><span class="badge badge-corrected">Да</span></td>
+    </tr>
+    <tr>
+      <td>16</td><td>FPC шины</td><td>~6–8</td>
+      <td><span class="badge badge-low">низкая</span></td>
+      <td>По аналогии, требует CAD</td><td>—</td>
+    </tr>
+    <tr style="background: rgba(244,67,54,0.05)">
+      <td>17</td><td>Cu шины Ø2 мм</td><td>2–6</td>
+      <td><span class="badge badge-low">низкая</span></td>
+      <td>Минимум для питания</td><td><span class="badge badge-corrected">Да</span></td>
+    </tr>
+    <tr style="background: rgba(244,67,54,0.05)">
+      <td>18</td><td>Микрополяризация</td><td>1–2</td>
+      <td><span class="badge badge-low">низкая</span></td>
+      <td>Файл не указывает количество</td><td><span class="badge badge-corrected">Да</span></td>
+    </tr>
+    <tr>
+      <td>19</td><td>Пельтье</td><td><b>6</b></td>
+      <td><span class="badge badge-high">высокая</span></td>
+      <td>Прямое указание в смете</td><td>—</td>
+    </tr>
+  </table>
+</div>
+
+<!-- Verification -->
+<div class="section">
+  <h3>Проверка формул из файла</h3>
+  <table>
+    <tr><th>Формула</th><th>Результат в файле</th><th>Расчёт</th><th>Статус</th></tr>
+    <tr>
+      <td>McKibben: F = 21×10⁶ × π × 0,015² × 3,5</td>
+      <td>52 кН</td>
+      <td>52,0 кН</td>
+      <td style="color:#4caf50">✓</td>
+    </tr>
+    <tr>
+      <td>Стирлинг: P = 1595 × 0,46</td>
+      <td>733 Вт</td>
+      <td>733,7 Вт</td>
+      <td style="color:#4caf50">✓</td>
+    </tr>
+    <tr>
+      <td>ТЭГ Bi₂Te₃: P = 861 × 0,0093</td>
+      <td>8 Вт</td>
+      <td>8,0 Вт</td>
+      <td style="color:#4caf50">✓</td>
+    </tr>
+    <tr>
+      <td>Half-Heusler: P = 67 × 0,17</td>
+      <td>11 Вт</td>
+      <td>11,4 Вт</td>
+      <td style="color:#4caf50">✓</td>
+    </tr>
+    <tr>
+      <td>He: P = (9,15 × 8,314 × 1123) / 0,000424</td>
+      <td>201 МПа</td>
+      <td>201,5 МПа</td>
+      <td style="color:#4caf50">✓</td>
+    </tr>
+    <tr>
+      <td>Соединение: DP460 + 4×M6 = 113 + 88</td>
+      <td>201 кН</td>
+      <td>201 кН</td>
+      <td style="color:#4caf50">✓</td>
+    </tr>
+  </table>
+</div>
+
+<footer>
+  <p>Исправленная версия от 2026-09-20. Все данные сверены с файлом «Т-800: боевой робот на технологиях 2026 года».</p>
+  <p>5 исправлений: ТЭГ Bi₂Te₃ (путаница Вт/модули), шланги (COPV ≠ шланг), MXene/Cu/микрополяризация (завышенная достоверность).</p>
+  <p>Формулы: 6 из 6 проверены — все сходятся.</p>
+</footer>
+
+</body>
+</html>

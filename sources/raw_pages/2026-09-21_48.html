@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T-X: истребитель терминаторов на технологиях 2026 года</title>
+<style>
+:root { --bg: #1a1a2e; --card: #16213e; --text: #e0e0e0; --accent: #0f3460; --highlight: #e94560; --table-bg: #0a0a1a; --table-border: #2a2a4a; }
+body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', Tahoma, sans-serif; line-height: 1.7; max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+h1 { color: var(--highlight); font-size: 2em; border-bottom: 2px solid var(--accent); padding-bottom: 10px; }
+h2 { color: #4ea8de; font-size: 1.5em; margin-top: 40px; border-left: 4px solid var(--highlight); padding-left: 12px; }
+h3 { color: #a8d0e6; font-size: 1.2em; margin-top: 25px; }
+p { margin: 10px 0; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; background: var(--table-bg); border: 1px solid var(--table-border); }
+th, td { border: 1px solid var(--table-border); padding: 8px 12px; text-align: left; }
+th { background: var(--accent); color: #fff; }
+tr:nth-child(even) { background: rgba(15,52,96,0.15); }
+.stats { display: flex; flex-wrap: wrap; gap: 15px; margin: 20px 0; }
+.stat-card { background: var(--card); border: 1px solid var(--accent); border-radius: 8px; padding: 15px 20px; min-width: 120px; text-align: center; }
+.stat-value { font-size: 1.8em; font-weight: bold; color: var(--highlight); }
+.stat-label { font-size: 0.85em; color: #888; margin-top: 4px; }
+.meta { color: #888; font-size: 0.9em; margin-bottom: 20px; }
+.formula { background: var(--table-bg); border: 1px solid var(--table-border); border-radius: 6px; padding: 12px 16px; margin: 10px 0; font-family: 'Cambria Math', serif; overflow-x: auto; }
+hr { border: none; border-top: 1px solid var(--accent); margin: 30px 0; }
+</style>
+</head>
+<body>
+
+<h1>T-X</h1>
+<p style="font-size:1.3em; color:#888;">Истребитель терминаторов на технологиях 2026 года</p>
+<p class="meta">Am-241 + Po-210 бустер + жидкокристаллический эластомер · 10 итераций · 14 ошибок исправлено · 58 источников<br>18 сентября 2026 · Омск</p>
+
+<div class="stats">
+  <div class="stat-card"><div class="stat-value">110</div><div class="stat-label">кг</div></div>
+  <div class="stat-card"><div class="stat-value">1200</div><div class="stat-label">Вт</div></div>
+  <div class="stat-card"><div class="stat-value">120+</div><div class="stat-label">лет (база)</div></div>
+  <div class="stat-card"><div class="stat-value">~$7,5</div><div class="stat-label">млн</div></div>
+</div>
+
+<h2>Вступление</h2>
+<p>T-X — «истребитель терминаторов»: создан для уничтожения других роботов Скайнет, в случае их перепрограммирования или бунта. Гибрид эндоскелета (как у T-900) и ограниченной мимикрии (жидкокристаллический эластомер вместо полисплава). Главная особенность — ЭМИ-пушка для отключения электроники терминаторов и встроенный лазер с плазменным каналом.</p>
+
+<hr>
+
+<h2>Часть I. Мимикрия формы</h2>
+<h3>1. Жидкокристаллический эластомер (LCE)</h3>
+<p>В отличие от T-1000 (полностью из мимикрирующего полисплава), T-X имеет эндоскелет T-900 с внешним слоем жидкокристаллического эластомера (LCE). LCE — полимер, который меняет форму при нагреве/облучении УФ. Ограниченная мимикрия: может принимать гуманоидные очертания разной комплекции, но не превращается в нечеловеческие формы.</p>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Материал</td><td>Жидкокристаллический эластомер (LCE, Main-chain)</td></tr>
+<tr><td>Толщина</td><td>5–15 мм</td></tr>
+<tr><td>Масса</td><td>8 кг</td></tr>
+<tr><td>Изменение формы</td><td>±10% объёма, гуманоидные очертания</td></tr>
+<tr><td>Время смены</td><td>30 сек (нагрев + УФ)</td></tr>
+<tr><td>Точность мимикрии</td><td>Общая комплекция, цвет кожи, волосы</td></tr>
+<tr><td>Не может</td><td>Превращаться в предметы, сужаться до ножа</td></tr>
+<tr><td>Регенерация</td><td>Малые повреждения — 5 мин, крупные — замена секции</td></tr>
+<tr><td>Ресурс</td><td>15 лет (деградация LCE от УФ-циклов)</td></tr>
+</table>
+
+<hr>
+
+<h2>Часть II. Энергетика</h2>
+<h3>2. Am-241 + Po-210 бустер</h3>
+<table>
+<tr><th>Источник</th><th>Мощность</th><th>Ресурс</th><th>Масса</th></tr>
+<tr><td>Am-241 (база)</td><td>950 Вт (эл.)</td><td>120+ лет</td><td>18 кг</td></tr>
+<tr><td>Po-210 бустер</td><td>500 Вт (эл.)</td><td>6 месяцев</td><td>8,5 г + картридж</td></tr>
+<tr><td>6× FPSE Стирлинг</td><td>—</td><td>—</td><td>6 кг</td></tr>
+<tr><td>ТЭГ вторичный</td><td>+39 Вт</td><td>—</td><td>—</td></tr>
+<tr><td><strong>Сумма (старт)</strong></td><td><strong>1200 Вт</strong></td><td>—</td><td>~30 кг</td></tr>
+</table>
+<div class="formula">P = 950 (Am-241) + 500 (Po-210) + 39 (ТЭГ) − 289 (охлаждение Po-210) = 1200 Вт</div>
+<p>Po-210 — сменный картридж (как в ФЛ-4H v4). Вставляется только для боя. В стелсе — 950 Вт (как T-900).</p>
+
+<hr>
+
+<h2>Часть III. Броня</h2>
+<table>
+<tr><th>Слой</th><th>Материал</th><th>Толщина</th></tr>
+<tr><td>Внешний (мимикрия)</td><td>LCE</td><td>5–15 мм</td></tr>
+<tr><td>Ударный</td><td>Ti-MMC</td><td>3 мм</td></tr>
+<tr><td>Керамика</td><td>B<sub>4</sub>C</td><td>6 мм</td></tr>
+<tr><td>Поглотитель</td><td>UHMWPE Dyneema</td><td>8 мм</td></tr>
+<tr><td>γ-экран</td><td>W-Ni-Fe</td><td>2 мм</td></tr>
+</table>
+
+<hr>
+
+<h2>Часть IV. Вооружение</h2>
+<table>
+<tr><th>Оружие</th><th>Параметры</th><th>Назначение</th></tr>
+<tr><td>ФЛ-4H v4 (плазменный канал)</td><td>360 Вт CW + USPL филаментация</td><td>Лазерное поражение + плазменный проводник</td></tr>
+<tr><td>ЭМИ-пушка (усиленная)</td><td>500 Дж, 30 м, 30 импульсов</td><td>Отключение электроники терминаторов</td></tr>
+<tr><td>Coilgun</td><td>500/60 Дж, 65 выстр.</td><td>Кинетическое поражение</td></tr>
+<tr><td>WC-Co+Ti клинок</td><td>30 см, выдвижной</td><td>Ближний бой</td></tr>
+<tr><td>Удар</td><td>~4500 Дж</td><td>—</td></tr>
+</table>
+
+<h3>ЭМИ-пушка (ключевое оружие)</h3>
+<p>Главная особенность T-X — усиленная ЭМИ-пушка на основе генератора Маркса. 500 Дж за импульс, дальность 30 м, 30 импульсов. Эффект: необратимое повреждение электроники T-800/T-900 (пробой TiN/WC-Co защиты суставов, разрушение MEMS, сбой Akida). T-1000 устойчив (нет электроники). T-3000 — частично (нано-ткань поглощает ЭМИ).</p>
+
+<h3>Плазменный канал лазера</h3>
+<p>Встроенный ФЛ-4H v4 использует мини-USPL для создания плазменного филамента. Лазерный луч проходит по филаменту с пониженной плотностью воздуха — дальность поражения увеличивается на 30–50%. Это даёт T-X преимущество в дуэльных ситуациях с другими терминаторами.</p>
+
+<hr>
+
+<h2>Часть V. Процессор и сенсоры</h2>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Процессор</td><td>GR801 + 10× Akida 2.0 (100 млн нейронов)</td></tr>
+<tr><td>Связь</td><td>Si-фотоника + 3D-стек (interposer)</td></tr>
+<tr><td>Сенсоры</td><td>T-900 набор + 3D LIDAR + акустическая линза</td></tr>
+<tr><td>Спец. сенсоры</td><td>ЭМИ-детектор, спектрометр (материалы цели)</td></tr>
+<tr><td>Обучение</td><td>Онлайн STDP + предиктивная модель (T-900 база)</td></tr>
+</table>
+
+<hr>
+
+<h2>Часть VI. Расчёты</h2>
+<h3>Масса</h3>
+<table>
+<tr><th>Компонент</th><th>кг</th></tr>
+<tr><td>Эндоскелет (T-900 база)</td><td>75</td></tr>
+<tr><td>LCE мимикрия</td><td>8</td></tr>
+<tr><td>Po-210 бустер + контейнер</td><td>1</td></tr>
+<tr><td>ЭМИ-пушка (усиленная)</td><td>2</td></tr>
+<tr><td>ФЛ-4H v4 (встроен.)</td><td>5</td></tr>
+<tr><td>3D-стек interposer</td><td>0,5</td></tr>
+<tr><td>Спец. сенсоры</td><td>1</td></tr>
+<tr><td>Прочее (охлаждение, буфер, привод)</td><td>17,5</td></tr>
+<tr><td><strong>Итого</strong></td><td><strong>~110</strong></td></tr>
+</table>
+
+<h3>Стоимость</h3>
+<table>
+<tr><th>Компонент</th><th>$</th></tr>
+<tr><td>База T-900</td><td>5 800 000</td></tr>
+<tr><td>LCE мимикрия (кастом)</td><td>300 000</td></tr>
+<tr><td>Po-210 (8,5 г × 4 картриджа)</td><td>170 000</td></tr>
+<tr><td>ЭМИ-пушка (усиленная)</td><td>200 000</td></tr>
+<tr><td>ФЛ-4H v4 (встроен., без ранца)</td><td>500 000</td></tr>
+<tr><td>3D-стек + доп. Akida</td><td>150 000</td></tr>
+<tr><td>Спец. сенсоры</td><td>80 000</td></tr>
+<tr><td>Прочее</td><td>300 000</td></tr>
+<tr><td><strong>Итого</strong></td><td><strong>~$7 500 000</strong></td></tr>
+</table>
+
+<hr>
+
+<h2>Часть VII. Производство</h2>
+<table>
+<tr><th>Компонент</th><th>Срок</th></tr>
+<tr><td>Am-241 (18 кг)</td><td>48–60 мес</td></tr>
+<tr><td>Po-210 (8,5 г × 4)</td><td>6–12 мес</td></tr>
+<tr><td>LCE мимикрия (кастом)</td><td>12–18 мес</td></tr>
+<tr><td>ЭМИ-пушка (кастом)</td><td>6–12 мес</td></tr>
+<tr><td>3D-стек interposer</td><td>6–12 мес</td></tr>
+</table>
+<p>Общий срок — 48–60 месяцев. Тройное узкое место: Am-241 + Po-210 + LCE (кастомная разработка).</p>
+
+<hr>
+
+<h2>Часть VIII. Ошибки (14)</h2>
+<table>
+<tr><th>№</th><th>Ошибка</th><th>Исправлено</th></tr>
+<tr><td>E1</td><td>LCE без УФ-защиты</td><td>Добавлен УФ-фильтр (ресурс 15 лет)</td></tr>
+<tr><td>E2</td><td>ЭМИ-пушка повреждает собственную электронику</td><td>Усиленная клетка Фарадея + GDT</td></tr>
+<tr><td>E3</td><td>Po-210 бустер без радиатора</td><td>Мини-радиатор (как ФЛ-4H)</td></tr>
+<tr><td>E4</td><td>110 кг — маскировка не вмещает LCE + броню</td><td>Уменьшена толщина UHMWPE на 1 мм</td></tr>
+<tr><td>E5</td><td>ЭМИ 200 Дж (мало для T-900)</td><td>500 Дж (пробивает TiN защиту)</td></tr>
+<tr><td>E6</td><td>10× Akida без 3D-стека</td><td>Interposer TSV (черезкремниевые)</td></tr>
+<tr><td>E7</td><td>Регенерация LCE слишком медленная</td><td>Микроканалы с горячей жидкостью</td></tr>
+<tr><td>E8</td><td>LCE не выдерживает баллистику</td><td>LCE — только мимикрия, броня под ней</td></tr>
+<tr><td>E9</td><td>Плазменный канал без калибровки</td><td>SPGD (как ФЛ-4H v4)</td></tr>
+<tr><td>E10</td><td>ЭМИ не работает на T-1000</td><td>Осознанное ограничение — задача T-X: анти-T-800/T-900</td></tr>
+<tr><td>E11</td><td>Смена формы LCE > 30 сек</td><td>Двухступенчатый нагрев (УФ + термо)</td></tr>
+<tr><td>E12</td><td>Буфер не увеличен</td><td>MXene 280 Вт·ч</td></tr>
+<tr><td>E13</td><td>Охлаждение Po-210 в стелсе</td><td>Контейнер с мини-радиатором</td></tr>
+<tr><td>E14</td><td>Стоимость занижена ($6,5M)</td><td>$7,5M (LCE + ЭМИ + 3D-стек)</td></tr>
+</table>
+
+<hr>
+
+<h2>Полная спецификация T-X</h2>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Рост</td><td>~188 см (переменный ±5 см)</td></tr>
+<tr><td>Масса</td><td>~110 кг</td></tr>
+<tr><td>Мощность (стелс / бой)</td><td>950 / 1200 Вт</td></tr>
+<tr><td>Мимикрия</td><td>LCE — гуманоидные очертания, смена 30 сек</td></tr>
+<tr><td>Am-241 + Po-210</td><td>18 кг + 8,5 г (сменный)</td></tr>
+<tr><td>Вооружение</td><td>ФЛ-4H (плазм. канал) + ЭМИ-пушка 500 Дж + Coilgun + клинок</td></tr>
+<tr><td>Броня</td><td>LCE + Ti-MMC + B<sub>4</sub>C + UHMWPE + W-Ni-Fe</td></tr>
+<tr><td>Процессор</td><td>GR801 + 10× Akida 2.0 (100 млн) + 3D-стек</td></tr>
+<tr><td>Ресурс (база / LCE)</td><td>120+ лет / 15 лет</td></tr>
+<tr><td>Стоимость</td><td>~$7,5 млн</td></tr>
+<tr><td>Сборка</td><td>48–60 месяцев (16 недель активной сборки)</td></tr>
+</table>
+
+<p style="text-align:center; color:#666; margin-top:40px;">
+T-X — финальная спецификация<br>
+110 кг · 1200 Вт · 120+ лет (база) · $7,5M<br>
+10 итераций · 14 ошибок исправлено<br><br>
+18 сентября 2026 · Омск
+</p>
+
+</body>
+</html>

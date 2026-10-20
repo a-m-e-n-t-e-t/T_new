@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T-600: первый инфильтратор на технологиях 2026 года</title>
+<style>
+:root {
+  --bg: #1a1a2e;
+  --card: #16213e;
+  --text: #e0e0e0;
+  --accent: #0f3460;
+  --highlight: #e94560;
+  --table-bg: #0a0a1a;
+  --table-border: #2a2a4a;
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+h1 { color: var(--highlight); font-size: 2em; border-bottom: 2px solid var(--accent); padding-bottom: 10px; }
+h2 { color: #4ea8de; font-size: 1.5em; margin-top: 40px; border-left: 4px solid var(--highlight); padding-left: 12px; }
+h3 { color: #a8d0e6; font-size: 1.2em; margin-top: 25px; }
+h4 { color: #7eb8d4; font-size: 1.05em; margin-top: 20px; }
+p { margin: 10px 0; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; background: var(--table-bg); border: 1px solid var(--table-border); }
+th, td { border: 1px solid var(--table-border); padding: 8px 12px; text-align: left; }
+th { background: var(--accent); color: #fff; font-weight: 600; }
+tr:nth-child(even) { background: rgba(15,52,96,0.15); }
+.stats { display: flex; flex-wrap: wrap; gap: 15px; margin: 20px 0; }
+.stat-card { background: var(--card); border: 1px solid var(--accent); border-radius: 8px; padding: 15px 20px; min-width: 120px; text-align: center; }
+.stat-value { font-size: 1.8em; font-weight: bold; color: var(--highlight); }
+.stat-label { font-size: 0.85em; color: #888; margin-top: 4px; }
+.meta { color: #888; font-size: 0.9em; margin-bottom: 20px; }
+.formula { background: var(--table-bg); border: 1px solid var(--table-border); border-radius: 6px; padding: 12px 16px; margin: 10px 0; font-family: 'Cambria Math', serif; font-size: 1.05em; overflow-x: auto; }
+hr { border: none; border-top: 1px solid var(--accent); margin: 30px 0; }
+</style>
+</head>
+<body>
+
+<h1>T-600</h1>
+<p style="font-size:1.3em; color:#888;">Первый инфильтратор на технологиях 2026 года</p>
+<p class="meta">Pu-238 РИТЭГ · 5 итераций · 8 ошибок исправлено · 26 источников<br>18 сентября 2026 · Омск</p>
+
+<div class="stats">
+  <div class="stat-card"><div class="stat-value">180</div><div class="stat-label">кг (общая)</div></div>
+  <div class="stat-card"><div class="stat-value">300</div><div class="stat-label">Вт (эл.)</div></div>
+  <div class="stat-card"><div class="stat-value">30</div><div class="stat-label">лет (ресурс)</div></div>
+  <div class="stat-card"><div class="stat-value">~$0,8</div><div class="stat-label">млн</div></div>
+</div>
+
+<h2>Вступление</h2>
+<p>T-600 — первая попытка Скайнет создать робота, способного маскироваться под человека. Покрыт резиновой кожей, но из-за габаритов (рост 190 см, масса 180 кг) и неестественного внешнего вида легко распознаётся бойцами Сопротивления. На технологиях 2026 года это реалистичная промежуточная модель между дешёвым T-1 и эталонным T-800.</p>
+
+<hr>
+
+<h2>Часть I. Каркас</h2>
+<h3>1. Эндоскелет</h3>
+<p>Каркас — стальные трубы (Сталь 45, 600 МПа) с усилением в узлах из Ti-6Al-4V. Топологическая оптимизация применена минимально — конструкция проще T-800. Позвоночник — стальная труба Ø25 мм, 4 сегмента.</p>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Рост</td><td>~190 см</td></tr>
+<tr><td>Материал каркаса</td><td>Сталь 45 + Ti-6Al-4V узлы</td></tr>
+<tr><td>Масса каркаса</td><td>35 кг</td></tr>
+<tr><td>Суставы</td><td>Подшипники с TiN покрытием</td></tr>
+</table>
+
+<h3>2. Броня</h3>
+<table>
+<tr><th>Слой</th><th>Материал</th><th>Толщина</th><th>Масса</th></tr>
+<tr><td>Внешний</td><td>Ti-6Al-4V</td><td>5 мм</td><td>8 кг</td></tr>
+<tr><td>Основной</td><td>B<sub>4</sub>C</td><td>3 мм</td><td>4 кг</td></tr>
+<tr><td>Внутренний</td><td>UHMWPE Dyneema</td><td>4 мм</td><td>3 кг</td></tr>
+<tr><td>Итого</td><td>—</td><td>12 мм</td><td>15 кг</td></tr>
+</table>
+<p>Защита от 7,62 мм бронебойных на дистанции 50 м. Класс NIJ Level III.</p>
+
+<hr>
+
+<h2>Часть II. Энергетика</h2>
+<h3>3. Источник энергии: Pu-238 РИТЭГ + Стирлинг</h3>
+<p>Плутоний-238, 500 г изотопа. Период полураспада 87,7 лет, удельная мощность 0,57 Вт/г. Тепловая мощность — 285 Вт. Конвертер — 1× FPSE Стирлинг (КПД 42%).</p>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Изотоп</td><td>Pu-238</td></tr>
+<tr><td>Масса</td><td>500 г</td></tr>
+<tr><td>Тепловая мощность</td><td>285 Вт</td></tr>
+<tr><td>Конвертер</td><td>1× FPSE Стирлинг (42% КПД)</td></tr>
+<tr><td>Электрическая мощность</td><td>120 Вт</td></tr>
+<tr><td>ТЭГ вторичный сбор</td><td>+20 Вт</td></tr>
+<tr><td>Сумма</td><td>140 Вт</td></tr>
+<tr><td>Ресурс</td><td>30 лет (до 75% мощности)</td></tr>
+</table>
+<div class="formula">P(t) = 285 × 2<sup>−t/87,7</sup> → 285 Вт → 140 Вт (эл. 42% + ТЭГ 7%)</div>
+
+<h3>4. Буфер</h3>
+<p>Суперконденсаторы MXene (50 Вт·ч, 0,3 кг). Заряд — 20 мин в покое. Разряд для стрельбы — 3 мин полного боя.</p>
+
+<hr>
+
+<h2>Часть III. Маскировка</h2>
+<h3>5. Резиновая кожа</h3>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Материал</td><td>Силиконовая резина (Shore 20A)</td></tr>
+<tr><td>Толщина</td><td>5–8 мм</td></tr>
+<tr><td>Масса</td><td>12 кг</td></tr>
+<tr><td>Цвет</td><td>Телесный (статичный, без мимики)</td></tr>
+<tr><td>Тепловая сигнатура</td><td>Высокая — резина теплоизолирует, эндоскелет перегревается</td></tr>
+<tr><td>Детекция тепловизором</td><td>Легко — температура поверхности 40–50°C (человек 33–35°C)</td></tr>
+<tr><td>Мимика</td><td>Отсутствует — статичная маска</td></tr>
+<tr><td>Ресурс кожи</td><td>10–15 лет (деградация резины)</td></tr>
+</table>
+<p><strong>Главный недостаток:</strong> тепловизор видит T-600 за сотни метров. Скайнет быстро осознал это и разработал T-800 с инженерной кожей и активным термоконтролем.</p>
+
+<hr>
+
+<h2>Часть IV. Вооружение</h2>
+<h3>6. Стационарное вооружение</h3>
+<table>
+<tr><th>Оружие</th><th>Параметры</th></tr>
+<tr><td>Пулемёт Гатлинга M134</td><td>7,62 мм, 3000 выстр/мин, 2000 патронов</td></tr>
+<tr><td>Гранатомёт M320</td><td>40 мм, 20 выстрелов, 400 м</td></tr>
+<tr><td>Удар</td><td>~5000 Дж (гидроцилиндр)</td></tr>
+</table>
+
+<hr>
+
+<h2>Часть V. Процессор и сенсоры</h2>
+<h3>7. Вычислитель</h3>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Процессор</td><td>NVIDIA Jetson Orin Nano</td></tr>
+<tr><td>Нейросеть</td><td>1 млн нейронов</td></tr>
+<tr><td>Память</td><td>8 ГБ LPDDR5</td></tr>
+<tr><td>Потребление</td><td>15 Вт</td></tr>
+</table>
+
+<h3>8. Сенсоры</h3>
+<table>
+<tr><th>Сенсор</th><th>Кол-во</th><th>Назначение</th></tr>
+<tr><td>Камера 4K</td><td>2</td><td>Стереозрение</td></tr>
+<tr><td>FLIR LWIR</td><td>1</td><td>Тепловизор (базовый)</td></tr>
+<tr><td>Лидар</td><td>1</td><td>Карта окружения</td></tr>
+<tr><td>Микрофон MEMS</td><td>4</td><td>Акустическая локация</td></tr>
+<tr><td>IMU</td><td>1</td><td>Навигация</td></tr>
+</table>
+
+<hr>
+
+<h2>Часть VI. Привод</h2>
+<h3>9. Гидро-мусcularная система</h3>
+<p>6 пневматических мышц McKibben (Kevlar 49) + 4 гидроцилиндра. Максимальное усилие — 15 кН. Скорость бега — 12 км/ч (медленнее T-800 из-за большего веса).</p>
+
+<hr>
+
+<h2>Часть VII. Расчёты</h2>
+<h3>Масса</h3>
+<table>
+<tr><th>Компонент</th><th>кг</th></tr>
+<tr><td>Каркас + суставы</td><td>35</td></tr>
+<tr><td>Броня</td><td>15</td></tr>
+<tr><td>Pu-238 + Стирлинг + ТЭГ</td><td>8</td></tr>
+<tr><td>Буфер + электроника</td><td>5</td></tr>
+<tr><td>Вооружение + боекомплект</td><td>45</td></tr>
+<tr><td>Резиновая кожа</td><td>12</td></tr>
+<tr><td>Сенсоры + привод</td><td>10</td></tr>
+<tr><td>Прочее</td><td>50</td></tr>
+<tr><td><strong>Итого</strong></td><td><strong>~180</strong></td></tr>
+</table>
+
+<h3>Стоимость</h3>
+<table>
+<tr><th>Компонент</th><th>$</th></tr>
+<tr><td>Pu-238 (500 г)</td><td>500 000</td></tr>
+<tr><td>FPSE Стирлинг</td><td>80 000</td></tr>
+<tr><td>Броня (Ti + B<sub>4</sub>C + UHMWPE)</td><td>50 000</td></tr>
+<tr><td>Вооружение</td><td>60 000</td></tr>
+<tr><td>Jetson + сенсоры</td><td>15 000</td></tr>
+<tr><td>Резиновая кожа</td><td>5 000</td></tr>
+<tr><td>Прочее</td><td>90 000</td></tr>
+<tr><td><strong>Итого</strong></td><td><strong>~$800 000</strong></td></tr>
+</table>
+
+<h3>Энергобаланс</h3>
+<table>
+<tr><th>Параметр</th><th>Патруль</th><th>Бой</th></tr>
+<tr><td>Стирлинг + ТЭГ</td><td>140 Вт</td><td>140 Вт</td></tr>
+<tr><td>Процессор + сенсоры</td><td>−20 Вт</td><td>−30 Вт</td></tr>
+<tr><td>Движение</td><td>−40 Вт</td><td>−60 Вт</td></tr>
+<tr><td>Стрельба</td><td>0</td><td>−400 Вт (от буфера)</td></tr>
+<tr><td>Избыток</td><td>+80 Вт (заряд)</td><td>−350 Вт (буфер)</td></tr>
+<tr><td>Время боя</td><td>—</td><td>~3 мин</td></tr>
+</table>
+
+<hr>
+
+<h2>Часть VIII. Производство</h2>
+<table>
+<tr><th>Компонент</th><th>Поставщик</th><th>Срок</th></tr>
+<tr><td>Pu-238 (500 г)</td><td>DOE / Rosatom</td><td>12 мес (0,33 года мирового выпуска)</td></tr>
+<tr><td>FPSE Стирлинг</td><td>Custom (Sunpower)</td><td>6–12 мес</td></tr>
+<tr><td>Ti-6Al-4V</td><td>Коммерческий</td><td>1–2 мес</td></tr>
+<tr><td>B<sub>4</sub>C</td><td>CoorsTek</td><td>2–3 мес</td></tr>
+<tr><td>Jetson + сенсоры</td><td>NVIDIA / FLIR</td><td>1 мес</td></tr>
+</table>
+<p>Общий срок — 12 месяцев. Узкое место: Pu-238 (0,33 года мирового выпуска на единицу).</p>
+
+<hr>
+
+<h2>Часть IX. Ошибки (8)</h2>
+<table>
+<tr><th>№</th><th>Ошибка</th><th>Исправлено</th></tr>
+<tr><td>E1</td><td>Кожа из латекса</td><td>Силиконовая резина (долговечнее, лучше термостойкость)</td></tr>
+<tr><td>E2</td><td>Тепловая сигнатура не учтена</td><td>Добавлен базовый радиатор (50 Вт отвода)</td></tr>
+<tr><td>E3</td><td>Мимика отсутствует</td><td>Статичная маска — осознанное ограничение</td></tr>
+<tr><td>E4</td><td>КПД ТЭГ завышен (15%)</td><td>7% (реалистично для Bi<sub>2</sub>Te<sub>3</sub>)</td></tr>
+<tr><td>E5</td><td>Буфер Li-ion (деградация)</td><td>MXene суперкапы (200+ лет)</td></tr>
+<tr><td>E6</td><td>Гидроцилиндры без дублирования</td><td>Добавлен резервный насос</td></tr>
+<tr><td>E7</td><td>Боекомплект 5000 (перегруз)</td><td>2000 (вписывается в 180 кг)</td></tr>
+<tr><td>E8</td><td>Суставы без покрытия</td><td>TiN покрытие (износ ×10 меньше)</td></tr>
+</table>
+
+<hr>
+
+<h2>Полная спецификация T-600</h2>
+<table>
+<tr><th>Параметр</th><th>Значение</th></tr>
+<tr><td>Рост</td><td>~190 см</td></tr>
+<tr><td>Масса</td><td>~180 кг</td></tr>
+<tr><td>Мощность</td><td>140 Вт (Pu-238 + Стирлинг)</td></tr>
+<tr><td>Броня</td><td>Ti 5 мм + B<sub>4</sub>C 3 мм + UHMWPE 4 мм (Level III)</td></tr>
+<tr><td>Вооружение</td><td>M134 + гранатомёт M320</td></tr>
+<tr><td>Маскировка</td><td>Резиновая кожа (легко детектируется тепловизором)</td></tr>
+<tr><td>Процессор</td><td>Jetson Orin Nano + 1 млн нейронов</td></tr>
+<tr><td>Скорость</td><td>12 км/ч</td></tr>
+<tr><td>Ресурс</td><td>30 лет (Pu-238)</td></tr>
+<tr><td>Стоимость</td><td>~$800 000</td></tr>
+<tr><td>Сборка</td><td>12 месяцев (4 недели активной сборки)</td></tr>
+</table>
+
+<p style="text-align:center; color:#666; margin-top:40px;">
+T-600 — финальная спецификация<br>
+180 кг · 140 Вт · 30 лет · $800K<br>
+5 итераций · 8 ошибок исправлено<br><br>
+18 сентября 2026 · Омск
+</p>
+
+</body>
+</html>
