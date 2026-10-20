@@ -1,5 +1,18 @@
 
 
+## 2026-10-20 — v1.58
+
+### Generated
+- article/vv1.58/article.md
+- article/vv1.58/article.html
+- article/current/article.md + article.html (обновлены)
+
+### alg_out исполнен для запроса
+```
+полностью перемести гитс в концепции
+```
+
+
 ## 2026-10-20 — v1.57
 
 ### Generated
