@@ -220195,9 +220195,9 @@
     }
   },
   "_meta": {
-    "generated": "2026-10-20T08:31:43.532623+00:00",
-    "previous_version": "v1.4",
-    "hypothesis_processed": 52,
+    "generated": "2026-10-20T08:37:46.307762+00:00",
+    "previous_version": "v1.5",
+    "hypothesis_processed": 53,
     "gits_moved_to_concepts": {
       "date": "2026-10-20",
       "user_request": "полностью перемести гитс в концепции",
@@ -220897,6 +220897,6 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v1.5",
+  "archive_version": "v1.6",
   "schema_version": "1.8.0"
 }
