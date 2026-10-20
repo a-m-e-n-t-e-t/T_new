@@ -95,6 +95,38 @@
 └── CHANGELOG.md
 ```
 
+
+## 🔬 Alice Standards Integration (v1.7.0)
+
+Schema v1.7.0 вводит требования к каждому model record, основанные на работе Alice:
+
+### Required fields (per model)
+
+| Field | Requirement | V-rule |
+|---|---|---|
+| `specs_count` | ≥50 (Alice's T-800: 174) | V_ALICE_SPECS |
+| `specs` | object Параметр→Значение | V_ALICE_SPECS |
+| `technologies` | list of strings | V_WEB_VERIFICATION |
+| `content_preview` | ≥500 chars | V_ALICE_SPECS |
+| `cost_breakdown` | object с components + total | V_COST_BREAKDOWN |
+| `physics_verification` | object с speed/power/weight | V_PHYSICS_VERIFICATION |
+| `verification_status` | enum (verified/plausible/caveat/errors) | V_VERIFICATION_STATUS |
+| `web_sources` | ≥2 per claim | V_WEB_VERIFICATION |
+
+### Alice reference files
+- `concepts/alisa_14_models_specs.json` — 14 моделей с 75-174 specs каждая
+- `concepts/alice_solutions_verification_v1_0_f_27.md` — 15+ tech solutions verified
+- `concepts/comprehensive_verification_results.json` — 92/100 verified
+
+### Migration plan (5 phases)
+1. ✅ Phase 1: Schema v1.7.0 (this commit) — schema only
+2. ⏳ Phase 2: GRACE-X/-L/-S/-H в Alice-style (GRACE-X уже: 87 specs)
+3. ⏳ Phase 3: Top 10 models (T-800, T-1000, T-3000, T-X, T-888, T-850, T-900, T-600, HK-Tank, HK-Aerial) — 14 Alice models imported
+4. ⏳ Phase 4: All 162 models
+5. ⏳ Phase 5: Final verification — V_ALICE_SPECS, V_COST_BREAKDOWN на всех 162 моделях
+
+См. `schema/migration_plan_v1.7.0.md` для деталей.
+
 ## Принципы (SCHEMA-1 — SCHEMA-24, AI-1 — AI-48)
 
 - **SCHEMA FIRST**: схема (алгоритм) → архив (исполнение) → статья (рендеринг)

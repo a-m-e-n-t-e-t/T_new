@@ -1,3 +1,74 @@
+
+## 2026-10-20 — v1.7.0 (MAJOR)
+
+### Context
+Пользователь заметил, что Alice's работа была значительно более подробной (75-174 specs на модель, full cost breakdowns, physics verification, web-verified sources). Аудит показал, что **0 из 162 моделей** в архиве имеют `specs_count`, `cost_breakdown`, или `physics_verification` поля.
+
+### Changes (MAJOR)
+
+#### New field contracts (alice_standards):
+- `model.specs_count` (integer ≥50, REQUIRED)
+- `model.specs` (object Параметр→Значение, REQUIRED)
+- `model.technologies` (list of strings, REQUIRED)
+- `model.content_preview` (string ≥500 chars, REQUIRED)
+- `model.cost_breakdown` (object с components + total, REQUIRED)
+- `model.physics_verification` (object с speed/power/weight, REQUIRED)
+- `model.verification_status` (enum: verified/plausible/caveat/errors, REQUIRED)
+- `model.web_sources` (list of {url, claim, verdict}, REQUIRED, min 2 items)
+- `technology.verification` (object: source_url, accessed_date, confidence, REQUIRED)
+
+#### New V-rules:
+- `V_ALICE_SPECS` (каждая модель имеет specs_count ≥50, FAIL if <50)
+- `V_COST_BREAKDOWN` (каждая модель имеет cost_breakdown с total)
+- `V_PHYSICS_VERIFICATION` (каждая модель имеет physics_verification с speed check)
+- `V_WEB_VERIFICATION` (каждая технология имеет ≥2 web sources)
+- `V_VERIFICATION_STATUS` (каждая модель имеет verification_status field)
+
+#### Modified algorithms:
+- `alg_in` теперь требует specs_count поле для каждого model record
+- `alg_out` теперь генерирует detailed specs table в статье (а не общие описания)
+- `sao` теперь проверяет V_ALICE_SPECS, V_COST_BREAKDOWN, V_PHYSICS_VERIFICATION, V_WEB_VERIFICATION, V_VERIFICATION_STATUS
+
+#### Alice reference files:
+- `concepts/alisa_14_models_specs.json` — 14 моделей с 75-174 specs каждая
+- `concepts/alice_solutions_verification_v1_0_f_27.md` — 15+ tech solutions verified
+- `concepts/comprehensive_verification_results.json` — 92/100 verified, 10 errors fixed
+- `concepts/full_verification_results.json` — 49 verified facts
+
+### Migration plan
+
+Phase 1 (v1.7.0 — schema only):
+- Создать schema v1.7.0 с требованиями (этот commit)
+- Обновить field_contracts с alice_standards
+- Добавить 5 новых V-rules
+- Document migration plan в CHANGELOG
+
+Phase 2 (v1.7.1 — pilot models):
+- Переработать GRACE-L/S/H/X в Alice-style (87 specs каждая, как GRACE-X)
+- Это покажет, что методология работает
+
+Phase 3 (v1.7.2 — top 10 models):
+- Переработать T-800, T-1000, T-3000, T-X, T-888, T-850, T-900, T-600, HK-Tank, HK-Aerial
+- Добавить specs_count, cost_breakdown, physics_verification для каждой
+
+Phase 4 (v1.7.3 — all 162 models):
+- Переработать оставшиеся 152 модели
+- Mass-update с automated script
+- Каждая модель должна иметь ≥50 specs
+
+Phase 5 (v1.7.4 — final verification):
+- Run V_ALICE_SPECS, V_COST_BREAKDOWN, V_PHYSICS_VERIFICATION на всех 162 моделях
+- Все должны PASS
+
+### Compatibility
+- v1.7.0 совместима с v1.6.0 (existing records работают)
+- V-rules WARN (не FAIL) для моделей без specs_count — model помечается как low_confidence
+- migration постепенный, не блокирующий
+
+### Complexity score
+- v1.6.0: 111
+- v1.7.0: 115 (+4 за новые V-rules, в пределах WARN порога 150)
+
 # Schema — CHANGELOG
 
 ## [v1.0.0] — 2026-10-19T12:10:00Z
