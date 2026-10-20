@@ -165,7 +165,12 @@ Pipeline v2 реализует полный цикл промта v5.0 разд�
 | Терминатор: Тёмная судьба (2019) | Grace Harper (Augment, thorium reactor) | GRACE-S ✓ прямой канон |
 | T2: Infiltrator (Stirling, 2001) | Serena Burns I-950 (cloned hybrid) | GRACE-X alt-канон |
 | TSCC (2008-2009) | Vick (T-888), Cameron (T-900) | NOT GRACE (фабричные T-серия) |
-| Ghost in the Shell (2002) | Motoko Kusanagi (cyberbrain) | Design influence (не канон) |
+| ~~Ghost in the Shell (2002)~~ | ~~Motoko Kusanagi (cyberbrain)~~ | ⚠️ КОНЦЕПЦИЯ, не канон-источник |
+
+**⚠️ ВАЖНОЕ РАЗЛИЧЕНИЕ:** Motoko Kusanagi (Ghost in the Shell) — это **концепция дизайна**, не канон-источник Terminator franchise. GRACE-X дизайн кибермозгового кокона вдохновлён концепцией кибермозга (cyberbrain), но:
+- Прямой канон для GRACE-X = Marcus Wright (Salvation 2009) + Serena Burns I-950 (Stirling 2001)
+- GitS НЕ входит в список источников канона
+- Motoko НЕ является канон-персонажем Skynet/Terminator universe
 
 ## Текущая итерация
 

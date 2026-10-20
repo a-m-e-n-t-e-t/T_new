@@ -1,3 +1,13 @@
+<!--
+⚠️ ВНИМАНИЕ: Motoko Kusanagi (Ghost in the Shell) — это КОНЦЕПЦИЯ дизайна (cyberbrain cocoon concept),
+НЕ канон-источник для GRACE-X. GRACE-X основан ТОЛЬКО на:
+  1. Marcus Wright (Salvation 2009) — прямой канон
+  2. Serena Burns I-950 (Stirling T2:Infiltrator 2001) — alt-канон
+GitS не входит в Terminator franchise canon.
+
+Обновлено: 2026-10-20 (2026-10-20T04:27:20.210586+00:00) по запросу пользователя "мотоко - концепция"
+-->
+
 # GRACE-спектр: Интеграция augmented human моделей в архив
 
 **Дата:** 2026-10-20
