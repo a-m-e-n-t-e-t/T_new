@@ -252,17 +252,18 @@ PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 
 
 
 
+
 ---
 
 ## 📊 Last Update (auto-generated)
 
 > Автоматически обновляется pipeline v2 при каждой итерации.
 
-**Дата:** 2026-10-20 (2026-10-20T05:47:08.698693+00:00)
-**Последний commit:** `c0c4f5bc`
-**Последняя итерация:** H34 (ACCEPTED)
-**Версия архива:** v1.66
-**Версия статьи:** v1.66
+**Дата:** 2026-10-20 (2026-10-20T05:55:45.898877+00:00)
+**Последний commit:** `b9417a2c`
+**Последняя итерация:** H35 (ACCEPTED)
+**Версия архива:** v1.67
+**Версия статьи:** v1.67
 
 ### Метрики
 
@@ -274,35 +275,35 @@ PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 
 | Materials | 28 |
 | Subsystems | 12 |
 | Model relations | 80 |
-| Hypotheses accepted | 32 |
-| V-rules | 5/6 PASS |
+| Hypotheses accepted | 33 |
+| V-rules | 4/6 PASS |
 | Coverage | 100.0% |
 | H7 verification | 0.9998 |
 
 ### Последние коммиты
 
 ```
+b9417a2 iteration H35: accepted — добавь что при обновлении архива значение полей должны быть
+abce159 fix(phase-13b): restore field keys to English (schema compliance)
+b9744ec feat(phase-13): перевод архива на русский язык
+1356981 docs(readme): auto-update for iteration H34
 c0c4f5b iteration H34: accepted — архив должен быть на русском
-cff0e18 feat(phase-12): uniqify cost_breakdown + physics_verification
-7376641 docs(readme): auto-update for iteration H33
-68e83a4 iteration H33: accepted — я имел ввиду что некоторые поля архива содержат одни и те же
-8aacfc6 feat(dedup): archive is clean — 0 duplicates found in 11 checks
 ```
 
 ### Текущий запрос
 
 ```
-архив должен быть на русском
+добавь что при обновлении архива значение полей должны быть на русском
 ```
 
 ### Файлы, затронутые в итерации
 
-- `dialog/2026-10-20/05-47-05_user_request.md`
-- `dialog/2026-10-20/05-47-05_ai_response.md`
-- `dialog/2026-10-20/05-47-05_summary.json`
-- `hypotheses/accepted/H34_*.md`
-- `archive/v1.66/archive.json` (если есть новая версия)
-- `article/v1.66/article.md` + `article.html` (если есть новая версия)
+- `dialog/2026-10-20/05-55-42_user_request.md`
+- `dialog/2026-10-20/05-55-42_ai_response.md`
+- `dialog/2026-10-20/05-55-42_summary.json`
+- `hypotheses/accepted/H35_*.md`
+- `archive/v1.67/archive.json` (если есть новая версия)
+- `article/v1.67/article.md` + `article.html` (если есть новая версия)
 - `dialog/CHANGELOG.md` (обновлён)
 - `dialog/current/latest_*.*` (обновлены)
 - `execution_trace.json` (V-rules добавлены)
