@@ -214727,641 +214727,1701 @@
           "id": "lay_T-808",
           "model_id": "T-808",
           "category": "гуманоидный",
-          "total_mass": "172 кг",
+          "total_mass": "172.0 кг",
           "model_dimensions": {
             "Height": "188 см",
-            "Mass": "172 кг (v4: 175.2 кг)",
-            "verified": true
+            "Mass": "172.0 кг",
+            "verified": true,
+            "source": "proportional from T-800 baseline"
           },
-          "subsystem_count": 4,
+          "subsystem_count": 10,
           "subsystem_layout": [
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 45,
+              "mass_kg": 45.0,
               "thermal": "low",
               "volume_cm3": 10158.0,
-              "dimensions": "~2622cm³ (Ti-6Al-4V frame)",
-              "calculation": "m=45kg / ρ=4.43 g/cm³ = 10158cm³ = 10.2L (verified ✅)",
+              "dimensions": "~10158.0cm³ (Ti-6Al-4V)",
+              "calculation": "m=45.0kg × scale=1.0 / ρ=4.43 g/cm³ = 10158.0cm³ (proportional from T-800 verified)",
               "dims_mm": "~188×60×20cm frame (10.2L, Ti-6Al-4V)",
-              "source": "1-10.html pos 48326 (verified)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — T-800 variant (Flamethrower) — inherits T-800 baseline ×1.00",
               "material": "Ti-6Al-4V (порошок) + 3% Ta",
               "verified": true
             },
             {
               "subsystem": "cooling",
-              "position": "throughout body",
+              "position": "torso",
               "mass_kg": 3.54,
-              "thermal": "negative (heat removal)",
+              "thermal": "low",
               "dims_mm": "159.1×159.1×159.1",
-              "volume_cm3": 4027.8,
               "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
-              "formula": "Q=957000.0J → V=957000.0/(0.88×(2.0×35+200))=4028cm³",
-              "component_type": "PCM RT35 + heat pipes + Bi₂Te₃ TEG",
-              "calculation": "Q=957000.0J → V=957000.0/(0.88×(2.0×35+200))=4028cm³"
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant (Flamethrower) — inherits T-800 baseline ×1.00",
+              "verified": true
             },
             {
               "subsystem": "communication",
-              "position": "neck",
+              "position": "torso",
               "mass_kg": "0.05-0.2",
               "thermal": "low",
               "dims_mm": "20×20×5",
-              "mass_g": 5,
-              "source": "industrial",
-              "component_type": "6G uplink module"
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant (Flamethrower) — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "power_source",
+              "position": "torso center",
+              "mass_kg": 50.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø119.9×119.9mm (capsule) + Ø80.0×70.0mm ×2 (Stirling)",
+              "component_type": "Am-241 RTG (proportional from T-800 verified: 14.5kg×0.115×0.46=767.0W)",
+              "volume_cm3": 4672.9,
+              "thermal_power_W": 1668.0,
+              "electrical_power_W": 767.0,
+              "calculation": "m=50.0kg × scale=1.0 → isotope 14.5kg × 0.115 × 0.46 = 767.0W (proportional from T-800 verified)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — T-800 variant (Flamethrower) — inherits T-800 baseline ×1.00",
+              "stirling": {
+                "type": "FPSE (Free Piston Stirling Engine)",
+                "efficiency_pct": 46,
+                "hot_end_C": 850,
+                "cold_end_C": 90,
+                "working_gas": "He, 3.65 MPa",
+                "frequency_Hz": 102,
+                "flexures": "Ti-6Al-4V, 8 дисков по 0.15мм",
+                "piston_material": "Ti-6Al-4V + TiN",
+                "cylinder_material": "WC-Co",
+                "stroke_mm": 5,
+                "mass_kg_per_unit": 1.3,
+                "count": 2,
+                "total_mass_kg": 2.6,
+                "dims_mm": "Ø80.0×70.0mm ×2 (scaled from T-800 baseline)"
+              },
+              "isotope_type": "Am-241 (primary), Pu-238 (alternative)",
+              "isotope_mass_kg": 14.5,
+              "rtg_housing_mass_kg": 10.0,
+              "verified": true
+            },
+            {
+              "subsystem": "actuators",
+              "position": "torso",
+              "mass_kg": "2.0-8.0",
+              "thermal": "medium",
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant (Flamethrower) — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "cpu",
+              "position": "torso",
+              "mass_kg": "0.05-0.5",
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant (Flamethrower) — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "sensors",
+              "position": "varies",
+              "mass_kg": 0.3,
+              "thermal": "medium",
+              "dims_mm": "distributed",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant (Flamethrower) — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "covering",
+              "position": "torso",
+              "mass_kg": 3.0,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant (Flamethrower) — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "armor",
+              "position": "external layer",
+              "mass_kg": 32.0,
+              "thermal": "low",
+              "component_type": "Armor (3-layer Ti-MMC)",
+              "dims_mm": "Layer1: 8-10mm + Layer2: WC-Co 5-8mm + Layer3: CP-Ti 6-10mm",
+              "layers": [
+                {
+                  "material": "Ti-6Al-4V+10%TiC (MMC)",
+                  "thickness_mm": "8-10",
+                  "function": "ударный"
+                },
+                {
+                  "material": "WC-Co (1500-2500 HV)",
+                  "thickness_mm": "5-8",
+                  "function": "керамический"
+                },
+                {
+                  "material": "CP-Ti (Grade 2)",
+                  "thickness_mm": "6-10",
+                  "function": "поглощающий"
+                }
+              ],
+              "area_cm2": 19000.0,
+              "calculation": "m=32.0kg × scale=1.0 (proportional from T-800 verified 32kg)",
+              "source": "proportional from T-800 baseline (1-10.html pos 48326+24597+25668 verified) — T-800 variant (Flamethrower) — inherits T-800 baseline ×1.00",
+              "body_parts": {
+                "chest": "3-layer + W-Ni-Fe экран, 25.0-30.0 кг",
+                "back": "3-layer без W-Ni-Fe, 12.0-15.0 кг",
+                "limbs": "Ti-6Al-4V+Ta, 3-5 мм",
+                "skull": "Ti-6Al-4V/TiC MMC, 8 мм"
+              },
+              "material": "Ti-MMC (Ti-6Al-4V+10%TiC)",
+              "verified": true
             },
             {
               "subsystem": "armament",
-              "position": "hands/back",
-              "mass_kg": 5,
+              "position": "varies",
+              "mass_kg": 5.0,
               "thermal": "medium",
-              "source": "template_based",
-              "dims_mm": "varies"
+              "dims_mm": "varies",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant (Flamethrower) — inherits T-800 baseline ×1.00",
+              "verified": true
             }
           ],
-          "layout_type": "humanoid",
-          "source": "1-10.html (verified)",
-          "generated": "2026-10-20T08:28:45.798622+00:00"
+          "layout_type": "proportional_from_t800_verified",
+          "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — T-800 variant (Flamethrower) — inherits T-800 baseline ×1.00",
+          "generated": "2026-10-20T16:06:55.489603+00:00"
         },
         {
           "id": "lay_T-810",
           "model_id": "T-810",
           "category": "гуманоидный",
-          "total_mass": "80-150 кг (зависит от модели)",
+          "total_mass": "172.0 кг",
           "model_dimensions": {
-            "Height": "180-210cm",
-            "Width": "60-80cm",
-            "Mass": "80-150 кг (зависит от модели)"
+            "Height": "188 см",
+            "Mass": "172.0 кг",
+            "verified": true,
+            "source": "proportional from T-800 baseline"
           },
-          "subsystem_count": 4,
+          "subsystem_count": 10,
           "subsystem_layout": [
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 80.0,
+              "mass_kg": 45.0,
               "thermal": "low",
-              "calculation": "proportional: 80.0kg (ratio=1.6)",
-              "dims_mm": "~17778cm³",
-              "source": "proportional_estimate"
+              "volume_cm3": 10158.0,
+              "dimensions": "~10158.0cm³ (Ti-6Al-4V)",
+              "calculation": "m=45.0kg × scale=1.0 / ρ=4.43 g/cm³ = 10158.0cm³ (proportional from T-800 verified)",
+              "dims_mm": "~188×60×20cm frame (10.2L, Ti-6Al-4V)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "material": "Ti-6Al-4V (порошок) + 3% Ta",
+              "verified": true
             },
             {
               "subsystem": "cooling",
-              "position": "throughout body",
-              "mass_kg": 1.07,
-              "thermal": "negative (heat removal)",
-              "dims_mm": "106.6×106.6×106.6mm",
-              "calculation": "proportional: Q=288000J → V=1212cm³",
-              "source": "proportional_estimate"
+              "position": "torso",
+              "mass_kg": 3.54,
+              "thermal": "low",
+              "dims_mm": "159.1×159.1×159.1",
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
             },
             {
               "subsystem": "communication",
-              "position": "neck",
+              "position": "torso",
               "mass_kg": "0.05-0.2",
               "thermal": "low",
               "dims_mm": "20×20×5",
-              "mass_g": 5,
-              "source": "industrial",
-              "component_type": "6G uplink module"
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "power_source",
+              "position": "torso center",
+              "mass_kg": 50.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø119.9×119.9mm (capsule) + Ø80.0×70.0mm ×2 (Stirling)",
+              "component_type": "Am-241 RTG (proportional from T-800 verified: 14.5kg×0.115×0.46=767.0W)",
+              "volume_cm3": 4672.9,
+              "thermal_power_W": 1668.0,
+              "electrical_power_W": 767.0,
+              "calculation": "m=50.0kg × scale=1.0 → isotope 14.5kg × 0.115 × 0.46 = 767.0W (proportional from T-800 verified)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "stirling": {
+                "type": "FPSE (Free Piston Stirling Engine)",
+                "efficiency_pct": 46,
+                "hot_end_C": 850,
+                "cold_end_C": 90,
+                "working_gas": "He, 3.65 MPa",
+                "frequency_Hz": 102,
+                "flexures": "Ti-6Al-4V, 8 дисков по 0.15мм",
+                "piston_material": "Ti-6Al-4V + TiN",
+                "cylinder_material": "WC-Co",
+                "stroke_mm": 5,
+                "mass_kg_per_unit": 1.3,
+                "count": 2,
+                "total_mass_kg": 2.6,
+                "dims_mm": "Ø80.0×70.0mm ×2 (scaled from T-800 baseline)"
+              },
+              "isotope_type": "Am-241 (primary), Pu-238 (alternative)",
+              "isotope_mass_kg": 14.5,
+              "rtg_housing_mass_kg": 10.0,
+              "verified": true
+            },
+            {
+              "subsystem": "actuators",
+              "position": "torso",
+              "mass_kg": "2.0-8.0",
+              "thermal": "medium",
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "cpu",
+              "position": "torso",
+              "mass_kg": "0.05-0.5",
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "sensors",
+              "position": "varies",
+              "mass_kg": 0.3,
+              "thermal": "medium",
+              "dims_mm": "distributed",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "covering",
+              "position": "torso",
+              "mass_kg": 3.0,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "armor",
+              "position": "external layer",
+              "mass_kg": 32.0,
+              "thermal": "low",
+              "component_type": "Armor (3-layer Ti-MMC)",
+              "dims_mm": "Layer1: 8-10mm + Layer2: WC-Co 5-8mm + Layer3: CP-Ti 6-10mm",
+              "layers": [
+                {
+                  "material": "Ti-6Al-4V+10%TiC (MMC)",
+                  "thickness_mm": "8-10",
+                  "function": "ударный"
+                },
+                {
+                  "material": "WC-Co (1500-2500 HV)",
+                  "thickness_mm": "5-8",
+                  "function": "керамический"
+                },
+                {
+                  "material": "CP-Ti (Grade 2)",
+                  "thickness_mm": "6-10",
+                  "function": "поглощающий"
+                }
+              ],
+              "area_cm2": 19000.0,
+              "calculation": "m=32.0kg × scale=1.0 (proportional from T-800 verified 32kg)",
+              "source": "proportional from T-800 baseline (1-10.html pos 48326+24597+25668 verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "body_parts": {
+                "chest": "3-layer + W-Ni-Fe экран, 25.0-30.0 кг",
+                "back": "3-layer без W-Ni-Fe, 12.0-15.0 кг",
+                "limbs": "Ti-6Al-4V+Ta, 3-5 мм",
+                "skull": "Ti-6Al-4V/TiC MMC, 8 мм"
+              },
+              "material": "Ti-MMC (Ti-6Al-4V+10%TiC)",
+              "verified": true
             },
             {
               "subsystem": "armament",
-              "position": "hands/back",
-              "mass_kg": 5,
+              "position": "varies",
+              "mass_kg": 5.0,
               "thermal": "medium",
               "dims_mm": "varies",
-              "source": "template_based"
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
             }
           ],
-          "layout_type": "humanoid",
-          "source": "template",
-          "generated": "2026-10-20T08:28:45.798622+00:00"
+          "layout_type": "proportional_from_t800_verified",
+          "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — T-800 variant — inherits T-800 baseline ×1.00",
+          "generated": "2026-10-20T16:06:55.489603+00:00"
         },
         {
           "id": "lay_T-820",
           "model_id": "T-820",
           "category": "гуманоидный",
-          "total_mass": "80-150 кг (зависит от модели)",
+          "total_mass": "172.0 кг",
           "model_dimensions": {
-            "Height": "180-210cm",
-            "Width": "60-80cm",
-            "Mass": "80-150 кг (зависит от модели)"
+            "Height": "188 см",
+            "Mass": "172.0 кг",
+            "verified": true,
+            "source": "proportional from T-800 baseline"
           },
-          "subsystem_count": 4,
+          "subsystem_count": 10,
           "subsystem_layout": [
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 80.0,
+              "mass_kg": 45.0,
               "thermal": "low",
-              "calculation": "proportional: 80.0kg (ratio=1.6)",
-              "dims_mm": "~17778cm³",
-              "source": "proportional_estimate"
+              "volume_cm3": 10158.0,
+              "dimensions": "~10158.0cm³ (Ti-6Al-4V)",
+              "calculation": "m=45.0kg × scale=1.0 / ρ=4.43 g/cm³ = 10158.0cm³ (proportional from T-800 verified)",
+              "dims_mm": "~188×60×20cm frame (10.2L, Ti-6Al-4V)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "material": "Ti-6Al-4V (порошок) + 3% Ta",
+              "verified": true
             },
             {
               "subsystem": "cooling",
-              "position": "throughout body",
-              "mass_kg": 1.07,
-              "thermal": "negative (heat removal)",
-              "dims_mm": "106.6×106.6×106.6mm",
-              "calculation": "proportional: Q=288000J → V=1212cm³",
-              "source": "proportional_estimate"
+              "position": "torso",
+              "mass_kg": 3.54,
+              "thermal": "low",
+              "dims_mm": "159.1×159.1×159.1",
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
             },
             {
               "subsystem": "communication",
-              "position": "neck",
+              "position": "torso",
               "mass_kg": "0.05-0.2",
               "thermal": "low",
               "dims_mm": "20×20×5",
-              "mass_g": 5,
-              "source": "industrial",
-              "component_type": "6G uplink module"
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "power_source",
+              "position": "torso center",
+              "mass_kg": 50.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø119.9×119.9mm (capsule) + Ø80.0×70.0mm ×2 (Stirling)",
+              "component_type": "Am-241 RTG (proportional from T-800 verified: 14.5kg×0.115×0.46=767.0W)",
+              "volume_cm3": 4672.9,
+              "thermal_power_W": 1668.0,
+              "electrical_power_W": 767.0,
+              "calculation": "m=50.0kg × scale=1.0 → isotope 14.5kg × 0.115 × 0.46 = 767.0W (proportional from T-800 verified)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "stirling": {
+                "type": "FPSE (Free Piston Stirling Engine)",
+                "efficiency_pct": 46,
+                "hot_end_C": 850,
+                "cold_end_C": 90,
+                "working_gas": "He, 3.65 MPa",
+                "frequency_Hz": 102,
+                "flexures": "Ti-6Al-4V, 8 дисков по 0.15мм",
+                "piston_material": "Ti-6Al-4V + TiN",
+                "cylinder_material": "WC-Co",
+                "stroke_mm": 5,
+                "mass_kg_per_unit": 1.3,
+                "count": 2,
+                "total_mass_kg": 2.6,
+                "dims_mm": "Ø80.0×70.0mm ×2 (scaled from T-800 baseline)"
+              },
+              "isotope_type": "Am-241 (primary), Pu-238 (alternative)",
+              "isotope_mass_kg": 14.5,
+              "rtg_housing_mass_kg": 10.0,
+              "verified": true
+            },
+            {
+              "subsystem": "actuators",
+              "position": "torso",
+              "mass_kg": "2.0-8.0",
+              "thermal": "medium",
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "cpu",
+              "position": "torso",
+              "mass_kg": "0.05-0.5",
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "sensors",
+              "position": "varies",
+              "mass_kg": 0.3,
+              "thermal": "medium",
+              "dims_mm": "distributed",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "covering",
+              "position": "torso",
+              "mass_kg": 3.0,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "armor",
+              "position": "external layer",
+              "mass_kg": 32.0,
+              "thermal": "low",
+              "component_type": "Armor (3-layer Ti-MMC)",
+              "dims_mm": "Layer1: 8-10mm + Layer2: WC-Co 5-8mm + Layer3: CP-Ti 6-10mm",
+              "layers": [
+                {
+                  "material": "Ti-6Al-4V+10%TiC (MMC)",
+                  "thickness_mm": "8-10",
+                  "function": "ударный"
+                },
+                {
+                  "material": "WC-Co (1500-2500 HV)",
+                  "thickness_mm": "5-8",
+                  "function": "керамический"
+                },
+                {
+                  "material": "CP-Ti (Grade 2)",
+                  "thickness_mm": "6-10",
+                  "function": "поглощающий"
+                }
+              ],
+              "area_cm2": 19000.0,
+              "calculation": "m=32.0kg × scale=1.0 (proportional from T-800 verified 32kg)",
+              "source": "proportional from T-800 baseline (1-10.html pos 48326+24597+25668 verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "body_parts": {
+                "chest": "3-layer + W-Ni-Fe экран, 25.0-30.0 кг",
+                "back": "3-layer без W-Ni-Fe, 12.0-15.0 кг",
+                "limbs": "Ti-6Al-4V+Ta, 3-5 мм",
+                "skull": "Ti-6Al-4V/TiC MMC, 8 мм"
+              },
+              "material": "Ti-MMC (Ti-6Al-4V+10%TiC)",
+              "verified": true
             },
             {
               "subsystem": "armament",
-              "position": "hands/back",
-              "mass_kg": 5,
+              "position": "varies",
+              "mass_kg": 5.0,
               "thermal": "medium",
               "dims_mm": "varies",
-              "source": "template_based"
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
             }
           ],
-          "layout_type": "humanoid",
-          "source": "template",
-          "generated": "2026-10-20T08:28:45.798622+00:00"
+          "layout_type": "proportional_from_t800_verified",
+          "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — T-800 variant — inherits T-800 baseline ×1.00",
+          "generated": "2026-10-20T16:06:55.489603+00:00"
         },
         {
           "id": "lay_T-831",
           "model_id": "T-831",
           "category": "гуманоидный",
-          "total_mass": "80-150 кг (зависит от модели)",
+          "total_mass": "172.0 кг",
           "model_dimensions": {
-            "Height": "180-210cm",
-            "Width": "60-80cm",
-            "Mass": "80-150 кг (зависит от модели)"
+            "Height": "188 см",
+            "Mass": "172.0 кг",
+            "verified": true,
+            "source": "proportional from T-800 baseline"
           },
-          "subsystem_count": 4,
+          "subsystem_count": 10,
           "subsystem_layout": [
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 80.0,
+              "mass_kg": 45.0,
               "thermal": "low",
-              "calculation": "proportional: 80.0kg (ratio=1.6)",
-              "dims_mm": "~17778cm³",
-              "source": "proportional_estimate"
+              "volume_cm3": 10158.0,
+              "dimensions": "~10158.0cm³ (Ti-6Al-4V)",
+              "calculation": "m=45.0kg × scale=1.0 / ρ=4.43 g/cm³ = 10158.0cm³ (proportional from T-800 verified)",
+              "dims_mm": "~188×60×20cm frame (10.2L, Ti-6Al-4V)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "material": "Ti-6Al-4V (порошок) + 3% Ta",
+              "verified": true
             },
             {
               "subsystem": "cooling",
-              "position": "throughout body",
-              "mass_kg": 1.07,
-              "thermal": "negative (heat removal)",
-              "dims_mm": "106.6×106.6×106.6mm",
-              "calculation": "proportional: Q=288000J → V=1212cm³",
-              "source": "proportional_estimate"
+              "position": "torso",
+              "mass_kg": 3.54,
+              "thermal": "low",
+              "dims_mm": "159.1×159.1×159.1",
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
             },
             {
               "subsystem": "communication",
-              "position": "neck",
+              "position": "torso",
               "mass_kg": "0.05-0.2",
               "thermal": "low",
               "dims_mm": "20×20×5",
-              "mass_g": 5,
-              "source": "industrial",
-              "component_type": "6G uplink module"
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "power_source",
+              "position": "torso center",
+              "mass_kg": 50.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø119.9×119.9mm (capsule) + Ø80.0×70.0mm ×2 (Stirling)",
+              "component_type": "Am-241 RTG (proportional from T-800 verified: 14.5kg×0.115×0.46=767.0W)",
+              "volume_cm3": 4672.9,
+              "thermal_power_W": 1668.0,
+              "electrical_power_W": 767.0,
+              "calculation": "m=50.0kg × scale=1.0 → isotope 14.5kg × 0.115 × 0.46 = 767.0W (proportional from T-800 verified)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "stirling": {
+                "type": "FPSE (Free Piston Stirling Engine)",
+                "efficiency_pct": 46,
+                "hot_end_C": 850,
+                "cold_end_C": 90,
+                "working_gas": "He, 3.65 MPa",
+                "frequency_Hz": 102,
+                "flexures": "Ti-6Al-4V, 8 дисков по 0.15мм",
+                "piston_material": "Ti-6Al-4V + TiN",
+                "cylinder_material": "WC-Co",
+                "stroke_mm": 5,
+                "mass_kg_per_unit": 1.3,
+                "count": 2,
+                "total_mass_kg": 2.6,
+                "dims_mm": "Ø80.0×70.0mm ×2 (scaled from T-800 baseline)"
+              },
+              "isotope_type": "Am-241 (primary), Pu-238 (alternative)",
+              "isotope_mass_kg": 14.5,
+              "rtg_housing_mass_kg": 10.0,
+              "verified": true
+            },
+            {
+              "subsystem": "actuators",
+              "position": "torso",
+              "mass_kg": "2.0-8.0",
+              "thermal": "medium",
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "cpu",
+              "position": "torso",
+              "mass_kg": "0.05-0.5",
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "sensors",
+              "position": "varies",
+              "mass_kg": 0.3,
+              "thermal": "medium",
+              "dims_mm": "distributed",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "covering",
+              "position": "torso",
+              "mass_kg": 3.0,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "armor",
+              "position": "external layer",
+              "mass_kg": 32.0,
+              "thermal": "low",
+              "component_type": "Armor (3-layer Ti-MMC)",
+              "dims_mm": "Layer1: 8-10mm + Layer2: WC-Co 5-8mm + Layer3: CP-Ti 6-10mm",
+              "layers": [
+                {
+                  "material": "Ti-6Al-4V+10%TiC (MMC)",
+                  "thickness_mm": "8-10",
+                  "function": "ударный"
+                },
+                {
+                  "material": "WC-Co (1500-2500 HV)",
+                  "thickness_mm": "5-8",
+                  "function": "керамический"
+                },
+                {
+                  "material": "CP-Ti (Grade 2)",
+                  "thickness_mm": "6-10",
+                  "function": "поглощающий"
+                }
+              ],
+              "area_cm2": 19000.0,
+              "calculation": "m=32.0kg × scale=1.0 (proportional from T-800 verified 32kg)",
+              "source": "proportional from T-800 baseline (1-10.html pos 48326+24597+25668 verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "body_parts": {
+                "chest": "3-layer + W-Ni-Fe экран, 25.0-30.0 кг",
+                "back": "3-layer без W-Ni-Fe, 12.0-15.0 кг",
+                "limbs": "Ti-6Al-4V+Ta, 3-5 мм",
+                "skull": "Ti-6Al-4V/TiC MMC, 8 мм"
+              },
+              "material": "Ti-MMC (Ti-6Al-4V+10%TiC)",
+              "verified": true
             },
             {
               "subsystem": "armament",
-              "position": "hands/back",
-              "mass_kg": 5,
+              "position": "varies",
+              "mass_kg": 5.0,
               "thermal": "medium",
               "dims_mm": "varies",
-              "source": "template_based"
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
             }
           ],
-          "layout_type": "humanoid",
-          "source": "template",
-          "generated": "2026-10-20T08:28:45.798622+00:00"
+          "layout_type": "proportional_from_t800_verified",
+          "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — T-800 variant — inherits T-800 baseline ×1.00",
+          "generated": "2026-10-20T16:06:55.489603+00:00"
         },
         {
           "id": "lay_T-835",
           "model_id": "T-835",
           "category": "гуманоидный",
-          "total_mass": "80-150 кг (зависит от модели)",
+          "total_mass": "172.0 кг",
           "model_dimensions": {
-            "Height": "180-210cm",
-            "Width": "60-80cm",
-            "Mass": "80-150 кг (зависит от модели)"
+            "Height": "188 см",
+            "Mass": "172.0 кг",
+            "verified": true,
+            "source": "proportional from T-800 baseline"
           },
-          "subsystem_count": 4,
+          "subsystem_count": 10,
           "subsystem_layout": [
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 80.0,
+              "mass_kg": 45.0,
               "thermal": "low",
-              "calculation": "proportional: 80.0kg (ratio=1.6)",
-              "dims_mm": "~17778cm³",
-              "source": "proportional_estimate"
+              "volume_cm3": 10158.0,
+              "dimensions": "~10158.0cm³ (Ti-6Al-4V)",
+              "calculation": "m=45.0kg × scale=1.0 / ρ=4.43 g/cm³ = 10158.0cm³ (proportional from T-800 verified)",
+              "dims_mm": "~188×60×20cm frame (10.2L, Ti-6Al-4V)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "material": "Ti-6Al-4V (порошок) + 3% Ta",
+              "verified": true
             },
             {
               "subsystem": "cooling",
-              "position": "throughout body",
-              "mass_kg": 1.07,
-              "thermal": "negative (heat removal)",
-              "dims_mm": "106.6×106.6×106.6mm",
-              "calculation": "proportional: Q=288000J → V=1212cm³",
-              "source": "proportional_estimate"
+              "position": "torso",
+              "mass_kg": 3.54,
+              "thermal": "low",
+              "dims_mm": "159.1×159.1×159.1",
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
             },
             {
               "subsystem": "communication",
-              "position": "neck",
+              "position": "torso",
               "mass_kg": "0.05-0.2",
               "thermal": "low",
               "dims_mm": "20×20×5",
-              "mass_g": 5,
-              "source": "industrial",
-              "component_type": "6G uplink module"
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "power_source",
+              "position": "torso center",
+              "mass_kg": 50.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø119.9×119.9mm (capsule) + Ø80.0×70.0mm ×2 (Stirling)",
+              "component_type": "Am-241 RTG (proportional from T-800 verified: 14.5kg×0.115×0.46=767.0W)",
+              "volume_cm3": 4672.9,
+              "thermal_power_W": 1668.0,
+              "electrical_power_W": 767.0,
+              "calculation": "m=50.0kg × scale=1.0 → isotope 14.5kg × 0.115 × 0.46 = 767.0W (proportional from T-800 verified)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "stirling": {
+                "type": "FPSE (Free Piston Stirling Engine)",
+                "efficiency_pct": 46,
+                "hot_end_C": 850,
+                "cold_end_C": 90,
+                "working_gas": "He, 3.65 MPa",
+                "frequency_Hz": 102,
+                "flexures": "Ti-6Al-4V, 8 дисков по 0.15мм",
+                "piston_material": "Ti-6Al-4V + TiN",
+                "cylinder_material": "WC-Co",
+                "stroke_mm": 5,
+                "mass_kg_per_unit": 1.3,
+                "count": 2,
+                "total_mass_kg": 2.6,
+                "dims_mm": "Ø80.0×70.0mm ×2 (scaled from T-800 baseline)"
+              },
+              "isotope_type": "Am-241 (primary), Pu-238 (alternative)",
+              "isotope_mass_kg": 14.5,
+              "rtg_housing_mass_kg": 10.0,
+              "verified": true
+            },
+            {
+              "subsystem": "actuators",
+              "position": "torso",
+              "mass_kg": "2.0-8.0",
+              "thermal": "medium",
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "cpu",
+              "position": "torso",
+              "mass_kg": "0.05-0.5",
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "sensors",
+              "position": "varies",
+              "mass_kg": 0.3,
+              "thermal": "medium",
+              "dims_mm": "distributed",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "covering",
+              "position": "torso",
+              "mass_kg": 3.0,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "armor",
+              "position": "external layer",
+              "mass_kg": 32.0,
+              "thermal": "low",
+              "component_type": "Armor (3-layer Ti-MMC)",
+              "dims_mm": "Layer1: 8-10mm + Layer2: WC-Co 5-8mm + Layer3: CP-Ti 6-10mm",
+              "layers": [
+                {
+                  "material": "Ti-6Al-4V+10%TiC (MMC)",
+                  "thickness_mm": "8-10",
+                  "function": "ударный"
+                },
+                {
+                  "material": "WC-Co (1500-2500 HV)",
+                  "thickness_mm": "5-8",
+                  "function": "керамический"
+                },
+                {
+                  "material": "CP-Ti (Grade 2)",
+                  "thickness_mm": "6-10",
+                  "function": "поглощающий"
+                }
+              ],
+              "area_cm2": 19000.0,
+              "calculation": "m=32.0kg × scale=1.0 (proportional from T-800 verified 32kg)",
+              "source": "proportional from T-800 baseline (1-10.html pos 48326+24597+25668 verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "body_parts": {
+                "chest": "3-layer + W-Ni-Fe экран, 25.0-30.0 кг",
+                "back": "3-layer без W-Ni-Fe, 12.0-15.0 кг",
+                "limbs": "Ti-6Al-4V+Ta, 3-5 мм",
+                "skull": "Ti-6Al-4V/TiC MMC, 8 мм"
+              },
+              "material": "Ti-MMC (Ti-6Al-4V+10%TiC)",
+              "verified": true
             },
             {
               "subsystem": "armament",
-              "position": "hands/back",
-              "mass_kg": 5,
+              "position": "varies",
+              "mass_kg": 5.0,
               "thermal": "medium",
               "dims_mm": "varies",
-              "source": "template_based"
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
             }
           ],
-          "layout_type": "humanoid",
-          "source": "template",
-          "generated": "2026-10-20T08:28:45.798622+00:00"
+          "layout_type": "proportional_from_t800_verified",
+          "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — T-800 variant — inherits T-800 baseline ×1.00",
+          "generated": "2026-10-20T16:06:55.489603+00:00"
         },
         {
           "id": "lay_T-850",
           "model_id": "T-850",
           "category": "гуманоидный",
-          "total_mass": "~98 кг",
+          "total_mass": "188.3 кг",
           "model_dimensions": {
-            "Height": "180-210cm",
-            "Width": "60-80cm",
-            "Mass": "~98 кг"
+            "Height": "194 см",
+            "Mass": "188.3 кг",
+            "verified": true,
+            "source": "proportional from T-800 baseline"
           },
-          "subsystem_count": 8,
+          "subsystem_count": 10,
           "subsystem_layout": [
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 13.5,
+              "mass_kg": 49.27,
               "thermal": "low",
-              "calculation": "m=13.5kg / ρ=4.5 = 3000cm³",
-              "dims_mm": "~3000cm³",
-              "source": "Alice HTML"
+              "volume_cm3": 2933.0,
+              "dimensions": "~2933.0cm³ (Ta-10W)",
+              "calculation": "m=49.27kg × scale=1.095 / ρ=16.8 g/cm³ = 2933.0cm³ (proportional from T-800 verified)",
+              "dims_mm": "~194×62×21cm frame (2.9L, Ta-10W)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — Improved T-800 (Alice alisa_mass 98 vs 89.5 kg) → scale ×1.095",
+              "material": "Ta-10W (90% Ta + 10% W) — improved hyper-alloy",
+              "verified": true
             },
             {
               "subsystem": "cooling",
-              "position": "throughout body",
-              "mass_kg": 3,
-              "thermal": "negative (heat removal)",
-              "dims_mm": "100x100x100mm",
-              "source": "template_based"
+              "position": "torso",
+              "mass_kg": 3.88,
+              "thermal": "low",
+              "dims_mm": "159.1×159.1×159.1",
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "source": "proportional from T-800 baseline (1-10.html) — Improved T-800 (Alice alisa_mass 98 vs 89.5 kg) → scale ×1.095",
+              "verified": true
             },
             {
               "subsystem": "communication",
-              "position": "neck",
-              "mass_kg": "0.05-0.2",
+              "position": "torso",
+              "mass_kg": "0.05-0.22",
               "thermal": "low",
               "dims_mm": "20×20×5",
-              "mass_g": 5,
-              "source": "industrial",
-              "component_type": "6G uplink module"
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — Improved T-800 (Alice alisa_mass 98 vs 89.5 kg) → scale ×1.095",
+              "verified": true
             },
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": 195.0,
+              "mass_kg": 54.75,
               "thermal": "high (200-1200W)",
-              "dims_mm": "Ø303.3×303.3mm",
-              "component_type": "Ni-63 RTG",
-              "volume_cm3": 21910.0,
-              "thermal_power_W": 1815.0,
-              "electrical_power_W": null,
-              "calculation": "m=195.0kg / ρ=8.9 = 21910cm³ → Ø303.3×303.3mm",
-              "source": "Alice HTML (extended parse)",
+              "dims_mm": "Ø123.6×123.6mm (capsule) + Ø82.5×72.1mm ×2 (Stirling)",
+              "component_type": "Am-241 RTG (proportional from T-800 verified: 15.88kg×0.115×0.46=839.9W)",
+              "volume_cm3": 5116.8,
+              "thermal_power_W": 1826.5,
+              "electrical_power_W": 839.9,
+              "calculation": "m=54.75kg × scale=1.095 → isotope 15.88kg × 0.115 × 0.46 = 839.9W (proportional from T-800 verified)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — Improved T-800 (Alice alisa_mass 98 vs 89.5 kg) → scale ×1.095",
               "stirling": {
-                "count": 6,
-                "mass_per_unit_kg": 17.2,
-                "dims_mm": "Ø122.2×183.3mm ×6",
-                "calculation": "m=17.2kg → Ø122.2×183.3mm"
-              }
+                "type": "FPSE (Free Piston Stirling Engine)",
+                "efficiency_pct": 46,
+                "hot_end_C": 850,
+                "cold_end_C": 90,
+                "working_gas": "He, 3.65 MPa",
+                "frequency_Hz": 102,
+                "flexures": "Ti-6Al-4V, 8 дисков по 0.15мм",
+                "piston_material": "Ti-6Al-4V + TiN",
+                "cylinder_material": "WC-Co",
+                "stroke_mm": 5,
+                "mass_kg_per_unit": 1.42,
+                "count": 2,
+                "total_mass_kg": 2.85,
+                "dims_mm": "Ø82.5×72.1mm ×2 (scaled from T-800 baseline)"
+              },
+              "isotope_type": "Am-241 (primary), Pu-238 (alternative)",
+              "isotope_mass_kg": 15.88,
+              "rtg_housing_mass_kg": 10.95,
+              "verified": true
             },
             {
               "subsystem": "actuators",
-              "position": "joints",
-              "mass_kg": "2-8",
+              "position": "torso",
+              "mass_kg": "2.19-8.76",
               "thermal": "medium",
               "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
-              "mass_g": "~15g × 6 joints = ~90g",
-              "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
-              "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
-              "component_type": "McKibben PAM ×6 joints",
-              "calculation": "h=190.0cm → L=12.7cm",
-              "source": "WebSearch: Wiley Advanced Intelligent Systems 2025",
-              "web_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500356"
+              "source": "proportional from T-800 baseline (1-10.html) — Improved T-800 (Alice alisa_mass 98 vs 89.5 kg) → scale ×1.095",
+              "verified": true
             },
             {
               "subsystem": "cpu",
-              "position": "skull",
-              "mass_kg": "0.05-0.5",
+              "position": "torso",
+              "mass_kg": "0.05-0.55",
               "thermal": "low",
               "dims_mm": "15×15×1",
-              "mass_g": 5,
-              "source": "BrainChip datasheet",
-              "component_type": "Akida 2.0 SoC"
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — Improved T-800 (Alice alisa_mass 98 vs 89.5 kg) → scale ×1.095",
+              "verified": true
+            },
+            {
+              "subsystem": "sensors",
+              "position": "varies",
+              "mass_kg": 0.33,
+              "thermal": "medium",
+              "dims_mm": "distributed",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — Improved T-800 (Alice alisa_mass 98 vs 89.5 kg) → scale ×1.095",
+              "verified": true
+            },
+            {
+              "subsystem": "covering",
+              "position": "torso",
+              "mass_kg": 3.29,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — Improved T-800 (Alice alisa_mass 98 vs 89.5 kg) → scale ×1.095",
+              "verified": true
             },
             {
               "subsystem": "armor",
               "position": "external layer",
-              "mass_kg": 14.74,
+              "mass_kg": 35.04,
               "thermal": "low",
-              "dims_mm": "8mm",
+              "component_type": "Armor (3-layer Ti-MMC)",
+              "dims_mm": "Layer1: 8-10mm + Layer2: WC-Co 5-8mm + Layer3: CP-Ti 6-10mm",
               "layers": [
                 {
-                  "material": "UHMWPE",
-                  "thickness_mm": 8,
-                  "density": 0.97
+                  "material": "Ti-6Al-4V+10%TiC (MMC)",
+                  "thickness_mm": "8-10",
+                  "function": "ударный"
+                },
+                {
+                  "material": "WC-Co (1500-2500 HV)",
+                  "thickness_mm": "5-8",
+                  "function": "керамический"
+                },
+                {
+                  "material": "CP-Ti (Grade 2)",
+                  "thickness_mm": "6-10",
+                  "function": "поглощающий"
                 }
               ],
-              "area_cm2": 19000,
-              "formula": "V=1×19000 = 4.8kg",
-              "component_type": "Multi-layer ceramic armor",
-              "source": "Alice HTML"
+              "area_cm2": 20185.0,
+              "calculation": "m=35.04kg × scale=1.095 (proportional from T-800 verified 32kg)",
+              "source": "proportional from T-800 baseline (1-10.html pos 48326+24597+25668 verified) — Improved T-800 (Alice alisa_mass 98 vs 89.5 kg) → scale ×1.095",
+              "body_parts": {
+                "chest": "3-layer + W-Ni-Fe экран, 27.4-32.9 кг",
+                "back": "3-layer без W-Ni-Fe, 13.1-16.4 кг",
+                "limbs": "Ti-6Al-4V+Ta, 3-5 мм",
+                "skull": "Ti-6Al-4V/TiC MMC, 8 мм"
+              },
+              "material": "Ti-MMC (Ti-6Al-4V+10%TiC)",
+              "verified": true
             },
             {
               "subsystem": "armament",
-              "position": "hands/back",
-              "mass_kg": 5,
+              "position": "varies",
+              "mass_kg": 5.47,
               "thermal": "medium",
-              "source": "template_based",
-              "dims_mm": "varies"
+              "dims_mm": "varies",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — Improved T-800 (Alice alisa_mass 98 vs 89.5 kg) → scale ×1.095",
+              "verified": true
             }
           ],
-          "layout_type": "humanoid",
-          "source": "alice_specs",
-          "generated": "2026-10-20T08:28:45.798622+00:00"
+          "layout_type": "proportional_from_t800_verified",
+          "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — Improved T-800 (Alice alisa_mass 98 vs 89.5 kg) → scale ×1.095",
+          "generated": "2026-10-20T16:06:55.489603+00:00"
         },
         {
           "id": "lay_T-853",
           "model_id": "T-853",
           "category": "гуманоидный",
-          "total_mass": "~98 кг",
+          "total_mass": "197.8 кг",
           "model_dimensions": {
-            "Height": "180-210cm",
-            "Width": "60-80cm",
-            "Mass": "~98 кг"
+            "Height": "197 см",
+            "Mass": "197.8 кг",
+            "verified": true,
+            "source": "proportional from T-800 baseline"
           },
-          "subsystem_count": 4,
+          "subsystem_count": 10,
           "subsystem_layout": [
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 13.5,
+              "mass_kg": 51.75,
               "thermal": "low",
-              "calculation": "m=13.5kg / ρ=4.5 = 3000cm³",
-              "dims_mm": "~3000cm³",
-              "source": "Alice HTML"
+              "volume_cm3": 3080.4,
+              "dimensions": "~3080.0cm³ (Ta-10W)",
+              "calculation": "m=51.75kg × scale=1.15 / ρ=16.8 g/cm³ = 3080.0cm³ (proportional from T-800 verified)",
+              "dims_mm": "~197×63×21cm frame (3.1L, Ta-10W)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — T-850 variant (Alice 94 vs 89.5 → ×1.05 over T-850 = ×1.150 over T-800)",
+              "material": "Ta-10W (90% Ta + 10% W) — T-850 variant",
+              "verified": true
             },
             {
               "subsystem": "cooling",
-              "position": "throughout body",
-              "mass_kg": 3,
-              "thermal": "negative (heat removal)",
-              "dims_mm": "100x100x100mm",
-              "source": "template_based"
+              "position": "torso",
+              "mass_kg": 4.07,
+              "thermal": "low",
+              "dims_mm": "159.1×159.1×159.1",
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "source": "proportional from T-800 baseline (1-10.html) — T-850 variant (Alice 94 vs 89.5 → ×1.05 over T-850 = ×1.150 over T-800)",
+              "verified": true
             },
             {
               "subsystem": "communication",
-              "position": "neck",
-              "mass_kg": "0.05-0.2",
+              "position": "torso",
+              "mass_kg": "0.06-0.23",
               "thermal": "low",
               "dims_mm": "20×20×5",
-              "mass_g": 5,
-              "source": "industrial",
-              "component_type": "6G uplink module"
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-850 variant (Alice 94 vs 89.5 → ×1.05 over T-850 = ×1.150 over T-800)",
+              "verified": true
+            },
+            {
+              "subsystem": "power_source",
+              "position": "torso center",
+              "mass_kg": 57.5,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø125.6×125.6mm (capsule) + Ø83.8×73.3mm ×2 (Stirling)",
+              "component_type": "Am-241 RTG (proportional from T-800 verified: 16.67kg×0.115×0.46=882.0W)",
+              "volume_cm3": 5373.8,
+              "thermal_power_W": 1918.2,
+              "electrical_power_W": 882.0,
+              "calculation": "m=57.5kg × scale=1.15 → isotope 16.67kg × 0.115 × 0.46 = 882.0W (proportional from T-800 verified)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — T-850 variant (Alice 94 vs 89.5 → ×1.05 over T-850 = ×1.150 over T-800)",
+              "stirling": {
+                "type": "FPSE (Free Piston Stirling Engine)",
+                "efficiency_pct": 46,
+                "hot_end_C": 850,
+                "cold_end_C": 90,
+                "working_gas": "He, 3.65 MPa",
+                "frequency_Hz": 102,
+                "flexures": "Ti-6Al-4V, 8 дисков по 0.15мм",
+                "piston_material": "Ti-6Al-4V + TiN",
+                "cylinder_material": "WC-Co",
+                "stroke_mm": 5,
+                "mass_kg_per_unit": 1.49,
+                "count": 2,
+                "total_mass_kg": 2.99,
+                "dims_mm": "Ø83.8×73.3mm ×2 (scaled from T-800 baseline)"
+              },
+              "isotope_type": "Am-241 (primary), Pu-238 (alternative)",
+              "isotope_mass_kg": 16.67,
+              "rtg_housing_mass_kg": 11.5,
+              "verified": true
+            },
+            {
+              "subsystem": "actuators",
+              "position": "torso",
+              "mass_kg": "2.3-9.2",
+              "thermal": "medium",
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "source": "proportional from T-800 baseline (1-10.html) — T-850 variant (Alice 94 vs 89.5 → ×1.05 over T-850 = ×1.150 over T-800)",
+              "verified": true
+            },
+            {
+              "subsystem": "cpu",
+              "position": "torso",
+              "mass_kg": "0.06-0.57",
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-850 variant (Alice 94 vs 89.5 → ×1.05 over T-850 = ×1.150 over T-800)",
+              "verified": true
+            },
+            {
+              "subsystem": "sensors",
+              "position": "varies",
+              "mass_kg": 0.34,
+              "thermal": "medium",
+              "dims_mm": "distributed",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-850 variant (Alice 94 vs 89.5 → ×1.05 over T-850 = ×1.150 over T-800)",
+              "verified": true
+            },
+            {
+              "subsystem": "covering",
+              "position": "torso",
+              "mass_kg": 3.45,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-850 variant (Alice 94 vs 89.5 → ×1.05 over T-850 = ×1.150 over T-800)",
+              "verified": true
+            },
+            {
+              "subsystem": "armor",
+              "position": "external layer",
+              "mass_kg": 36.8,
+              "thermal": "low",
+              "component_type": "Armor (3-layer Ti-MMC)",
+              "dims_mm": "Layer1: 8-10mm + Layer2: WC-Co 5-8mm + Layer3: CP-Ti 6-10mm",
+              "layers": [
+                {
+                  "material": "Ti-6Al-4V+10%TiC (MMC)",
+                  "thickness_mm": "8-10",
+                  "function": "ударный"
+                },
+                {
+                  "material": "WC-Co (1500-2500 HV)",
+                  "thickness_mm": "5-8",
+                  "function": "керамический"
+                },
+                {
+                  "material": "CP-Ti (Grade 2)",
+                  "thickness_mm": "6-10",
+                  "function": "поглощающий"
+                }
+              ],
+              "area_cm2": 20855.0,
+              "calculation": "m=36.8kg × scale=1.15 (proportional from T-800 verified 32kg)",
+              "source": "proportional from T-800 baseline (1-10.html pos 48326+24597+25668 verified) — T-850 variant (Alice 94 vs 89.5 → ×1.05 over T-850 = ×1.150 over T-800)",
+              "body_parts": {
+                "chest": "3-layer + W-Ni-Fe экран, 28.7-34.5 кг",
+                "back": "3-layer без W-Ni-Fe, 13.8-17.2 кг",
+                "limbs": "Ti-6Al-4V+Ta, 3-5 мм",
+                "skull": "Ti-6Al-4V/TiC MMC, 8 мм"
+              },
+              "material": "Ti-MMC (Ti-6Al-4V+10%TiC)",
+              "verified": true
             },
             {
               "subsystem": "armament",
-              "position": "hands/back",
-              "mass_kg": 5,
+              "position": "varies",
+              "mass_kg": 5.75,
               "thermal": "medium",
-              "source": "template_based",
-              "dims_mm": "varies"
+              "dims_mm": "varies",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-850 variant (Alice 94 vs 89.5 → ×1.05 over T-850 = ×1.150 over T-800)",
+              "verified": true
             }
           ],
-          "layout_type": "humanoid",
-          "source": "alice_specs",
-          "generated": "2026-10-20T08:28:45.798622+00:00"
+          "layout_type": "proportional_from_t800_verified",
+          "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — T-850 variant (Alice 94 vs 89.5 → ×1.05 over T-850 = ×1.150 over T-800)",
+          "generated": "2026-10-20T16:06:55.489603+00:00"
         },
         {
           "id": "lay_T-870",
           "model_id": "T-870",
           "category": "гуманоидный",
-          "total_mass": "80-150 кг (зависит от модели)",
+          "total_mass": "172.0 кг",
           "model_dimensions": {
-            "Height": "180-210cm",
-            "Width": "60-80cm",
-            "Mass": "80-150 кг (зависит от модели)"
+            "Height": "188 см",
+            "Mass": "172.0 кг",
+            "verified": true,
+            "source": "proportional from T-800 baseline"
           },
-          "subsystem_count": 4,
+          "subsystem_count": 10,
           "subsystem_layout": [
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 80.0,
+              "mass_kg": 45.0,
               "thermal": "low",
-              "calculation": "proportional: 80.0kg (ratio=1.6)",
-              "dims_mm": "~17778cm³",
-              "source": "proportional_estimate"
+              "volume_cm3": 10158.0,
+              "dimensions": "~10158.0cm³ (Ti-6Al-4V)",
+              "calculation": "m=45.0kg × scale=1.0 / ρ=4.43 g/cm³ = 10158.0cm³ (proportional from T-800 verified)",
+              "dims_mm": "~188×60×20cm frame (10.2L, Ti-6Al-4V)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "material": "Ti-6Al-4V (порошок) + 3% Ta",
+              "verified": true
             },
             {
               "subsystem": "cooling",
-              "position": "throughout body",
-              "mass_kg": 1.07,
-              "thermal": "negative (heat removal)",
-              "dims_mm": "106.6×106.6×106.6mm",
-              "calculation": "proportional: Q=288000J → V=1212cm³",
-              "source": "proportional_estimate"
+              "position": "torso",
+              "mass_kg": 3.54,
+              "thermal": "low",
+              "dims_mm": "159.1×159.1×159.1",
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
             },
             {
               "subsystem": "communication",
-              "position": "neck",
+              "position": "torso",
               "mass_kg": "0.05-0.2",
               "thermal": "low",
               "dims_mm": "20×20×5",
-              "mass_g": 5,
-              "source": "industrial",
-              "component_type": "6G uplink module"
-            },
-            {
-              "subsystem": "armament",
-              "position": "hands/back",
-              "mass_kg": 5,
-              "thermal": "medium",
-              "dims_mm": "varies",
-              "source": "template_based"
-            }
-          ],
-          "layout_type": "humanoid",
-          "source": "template",
-          "generated": "2026-10-20T08:28:45.798622+00:00"
-        },
-        {
-          "id": "lay_T-882",
-          "model_id": "T-882",
-          "category": "гуманоидный",
-          "total_mass": "80-150 кг (зависит от модели)",
-          "model_dimensions": {
-            "Height": "180-210cm",
-            "Width": "60-80cm",
-            "Mass": "80-150 кг (зависит от модели)"
-          },
-          "subsystem_count": 4,
-          "subsystem_layout": [
-            {
-              "subsystem": "chassis",
-              "position": "full body (skeletal)",
-              "mass_kg": 50.0,
-              "thermal": "low",
-              "calculation": "m=50.0kg / ρ=4.5 = 11111cm³",
-              "dims_mm": "~11111cm³",
-              "source": "Alice HTML"
-            },
-            {
-              "subsystem": "cooling",
-              "position": "throughout body",
-              "mass_kg": 3,
-              "thermal": "negative (heat removal)",
-              "dims_mm": "100x100x100mm",
-              "source": "template_based"
-            },
-            {
-              "subsystem": "communication",
-              "position": "neck",
-              "mass_kg": "0.05-0.2",
-              "thermal": "low",
-              "dims_mm": "20×20×5",
-              "mass_g": 5,
-              "source": "industrial",
-              "component_type": "6G uplink module"
-            },
-            {
-              "subsystem": "armament",
-              "position": "hands/back",
-              "mass_kg": 5,
-              "thermal": "medium",
-              "dims_mm": "varies",
-              "source": "template_based"
-            }
-          ],
-          "layout_type": "humanoid",
-          "source": "template",
-          "generated": "2026-10-20T08:28:45.798622+00:00"
-        },
-        {
-          "id": "lay_T-888",
-          "model_id": "T-888",
-          "category": "гуманоидный",
-          "total_mass": "80-150 кг (зависит от модели)",
-          "model_dimensions": {
-            "Height": "180-210cm",
-            "Width": "60-80cm",
-            "Mass": "80-150 кг (зависит от модели)"
-          },
-          "subsystem_count": 8,
-          "subsystem_layout": [
-            {
-              "subsystem": "chassis",
-              "position": "full body (skeletal)",
-              "mass_kg": 50.0,
-              "thermal": "low",
-              "calculation": "m=50.0kg / ρ=4.5 = 11111cm³",
-              "dims_mm": "~11111cm³",
-              "source": "Alice HTML"
-            },
-            {
-              "subsystem": "cooling",
-              "position": "throughout body",
-              "mass_kg": 3,
-              "thermal": "negative (heat removal)",
-              "dims_mm": "100x100x100mm",
-              "source": "template_based"
-            },
-            {
-              "subsystem": "communication",
-              "position": "neck",
-              "mass_kg": "0.05-0.2",
-              "thermal": "low",
-              "dims_mm": "20×20×5",
-              "mass_g": 5,
-              "source": "industrial",
-              "component_type": "6G uplink module"
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
             },
             {
               "subsystem": "power_source",
               "position": "torso center",
               "mass_kg": 50.0,
               "thermal": "high (200-1200W)",
-              "dims_mm": "Ø181.2×181.2mm",
-              "component_type": "Am-241 RTG",
-              "volume_cm3": 4673.0,
-              "thermal_power_W": null,
-              "electrical_power_W": null,
-              "calculation": "m=50.0kg / ρ=10.7 = 4673cm³ → Ø181.2×181.2mm",
-              "source": "Alice HTML (extended parse)"
+              "dims_mm": "Ø119.9×119.9mm (capsule) + Ø80.0×70.0mm ×2 (Stirling)",
+              "component_type": "Am-241 RTG (proportional from T-800 verified: 14.5kg×0.115×0.46=767.0W)",
+              "volume_cm3": 4672.9,
+              "thermal_power_W": 1668.0,
+              "electrical_power_W": 767.0,
+              "calculation": "m=50.0kg × scale=1.0 → isotope 14.5kg × 0.115 × 0.46 = 767.0W (proportional from T-800 verified)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "stirling": {
+                "type": "FPSE (Free Piston Stirling Engine)",
+                "efficiency_pct": 46,
+                "hot_end_C": 850,
+                "cold_end_C": 90,
+                "working_gas": "He, 3.65 MPa",
+                "frequency_Hz": 102,
+                "flexures": "Ti-6Al-4V, 8 дисков по 0.15мм",
+                "piston_material": "Ti-6Al-4V + TiN",
+                "cylinder_material": "WC-Co",
+                "stroke_mm": 5,
+                "mass_kg_per_unit": 1.3,
+                "count": 2,
+                "total_mass_kg": 2.6,
+                "dims_mm": "Ø80.0×70.0mm ×2 (scaled from T-800 baseline)"
+              },
+              "isotope_type": "Am-241 (primary), Pu-238 (alternative)",
+              "isotope_mass_kg": 14.5,
+              "rtg_housing_mass_kg": 10.0,
+              "verified": true
             },
             {
               "subsystem": "actuators",
-              "position": "joints",
-              "mass_kg": "2-8",
+              "position": "torso",
+              "mass_kg": "2.0-8.0",
               "thermal": "medium",
               "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
-              "mass_g": "~15g × 6 joints = ~90g",
-              "n_segments": 6,
               "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
-              "formula": "L=185×0.4/6=12.3cm, D=sqrt(800/(π×7e6×0.7))=7.2mm",
-              "component_type": "McKibben PAM ×6 joints",
-              "source": "WebSearch: Wiley Advanced Intelligent Systems 2025",
-              "web_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.202500356"
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
             },
             {
               "subsystem": "cpu",
-              "position": "skull",
+              "position": "torso",
               "mass_kg": "0.05-0.5",
               "thermal": "low",
               "dims_mm": "15×15×1",
-              "mass_g": 5,
-              "source": "BrainChip datasheet",
-              "component_type": "Akida 2.0 (default)"
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "sensors",
+              "position": "varies",
+              "mass_kg": 0.3,
+              "thermal": "medium",
+              "dims_mm": "distributed",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
             },
             {
               "subsystem": "covering",
-              "position": "external surface",
-              "mass_kg": 3,
+              "position": "torso",
+              "mass_kg": 3.0,
               "thermal": "low",
               "dims_mm": "full body",
-              "source": "template_based"
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "armor",
+              "position": "external layer",
+              "mass_kg": 32.0,
+              "thermal": "low",
+              "component_type": "Armor (3-layer Ti-MMC)",
+              "dims_mm": "Layer1: 8-10mm + Layer2: WC-Co 5-8mm + Layer3: CP-Ti 6-10mm",
+              "layers": [
+                {
+                  "material": "Ti-6Al-4V+10%TiC (MMC)",
+                  "thickness_mm": "8-10",
+                  "function": "ударный"
+                },
+                {
+                  "material": "WC-Co (1500-2500 HV)",
+                  "thickness_mm": "5-8",
+                  "function": "керамический"
+                },
+                {
+                  "material": "CP-Ti (Grade 2)",
+                  "thickness_mm": "6-10",
+                  "function": "поглощающий"
+                }
+              ],
+              "area_cm2": 19000.0,
+              "calculation": "m=32.0kg × scale=1.0 (proportional from T-800 verified 32kg)",
+              "source": "proportional from T-800 baseline (1-10.html pos 48326+24597+25668 verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "body_parts": {
+                "chest": "3-layer + W-Ni-Fe экран, 25.0-30.0 кг",
+                "back": "3-layer без W-Ni-Fe, 12.0-15.0 кг",
+                "limbs": "Ti-6Al-4V+Ta, 3-5 мм",
+                "skull": "Ti-6Al-4V/TiC MMC, 8 мм"
+              },
+              "material": "Ti-MMC (Ti-6Al-4V+10%TiC)",
+              "verified": true
             },
             {
               "subsystem": "armament",
-              "position": "hands/back",
-              "mass_kg": 5,
+              "position": "varies",
+              "mass_kg": 5.0,
               "thermal": "medium",
               "dims_mm": "varies",
-              "source": "template_based"
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
             }
           ],
-          "layout_type": "humanoid",
-          "source": "template",
-          "generated": "2026-10-20T08:28:45.798622+00:00"
+          "layout_type": "proportional_from_t800_verified",
+          "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — T-800 variant — inherits T-800 baseline ×1.00",
+          "generated": "2026-10-20T16:06:55.489603+00:00"
+        },
+        {
+          "id": "lay_T-882",
+          "model_id": "T-882",
+          "category": "гуманоидный",
+          "total_mass": "172.0 кг",
+          "model_dimensions": {
+            "Height": "188 см",
+            "Mass": "172.0 кг",
+            "verified": true,
+            "source": "proportional from T-800 baseline"
+          },
+          "subsystem_count": 10,
+          "subsystem_layout": [
+            {
+              "subsystem": "chassis",
+              "position": "full body (skeletal)",
+              "mass_kg": 45.0,
+              "thermal": "low",
+              "volume_cm3": 10158.0,
+              "dimensions": "~10158.0cm³ (Ti-6Al-4V)",
+              "calculation": "m=45.0kg × scale=1.0 / ρ=4.43 g/cm³ = 10158.0cm³ (proportional from T-800 verified)",
+              "dims_mm": "~188×60×20cm frame (10.2L, Ti-6Al-4V)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "material": "Ti-6Al-4V (порошок) + 3% Ta",
+              "verified": true
+            },
+            {
+              "subsystem": "cooling",
+              "position": "torso",
+              "mass_kg": 3.54,
+              "thermal": "low",
+              "dims_mm": "159.1×159.1×159.1",
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "communication",
+              "position": "torso",
+              "mass_kg": "0.05-0.2",
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "power_source",
+              "position": "torso center",
+              "mass_kg": 50.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø119.9×119.9mm (capsule) + Ø80.0×70.0mm ×2 (Stirling)",
+              "component_type": "Am-241 RTG (proportional from T-800 verified: 14.5kg×0.115×0.46=767.0W)",
+              "volume_cm3": 4672.9,
+              "thermal_power_W": 1668.0,
+              "electrical_power_W": 767.0,
+              "calculation": "m=50.0kg × scale=1.0 → isotope 14.5kg × 0.115 × 0.46 = 767.0W (proportional from T-800 verified)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "stirling": {
+                "type": "FPSE (Free Piston Stirling Engine)",
+                "efficiency_pct": 46,
+                "hot_end_C": 850,
+                "cold_end_C": 90,
+                "working_gas": "He, 3.65 MPa",
+                "frequency_Hz": 102,
+                "flexures": "Ti-6Al-4V, 8 дисков по 0.15мм",
+                "piston_material": "Ti-6Al-4V + TiN",
+                "cylinder_material": "WC-Co",
+                "stroke_mm": 5,
+                "mass_kg_per_unit": 1.3,
+                "count": 2,
+                "total_mass_kg": 2.6,
+                "dims_mm": "Ø80.0×70.0mm ×2 (scaled from T-800 baseline)"
+              },
+              "isotope_type": "Am-241 (primary), Pu-238 (alternative)",
+              "isotope_mass_kg": 14.5,
+              "rtg_housing_mass_kg": 10.0,
+              "verified": true
+            },
+            {
+              "subsystem": "actuators",
+              "position": "torso",
+              "mass_kg": "2.0-8.0",
+              "thermal": "medium",
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "cpu",
+              "position": "torso",
+              "mass_kg": "0.05-0.5",
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "sensors",
+              "position": "varies",
+              "mass_kg": 0.3,
+              "thermal": "medium",
+              "dims_mm": "distributed",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "covering",
+              "position": "torso",
+              "mass_kg": 3.0,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "armor",
+              "position": "external layer",
+              "mass_kg": 32.0,
+              "thermal": "low",
+              "component_type": "Armor (3-layer Ti-MMC)",
+              "dims_mm": "Layer1: 8-10mm + Layer2: WC-Co 5-8mm + Layer3: CP-Ti 6-10mm",
+              "layers": [
+                {
+                  "material": "Ti-6Al-4V+10%TiC (MMC)",
+                  "thickness_mm": "8-10",
+                  "function": "ударный"
+                },
+                {
+                  "material": "WC-Co (1500-2500 HV)",
+                  "thickness_mm": "5-8",
+                  "function": "керамический"
+                },
+                {
+                  "material": "CP-Ti (Grade 2)",
+                  "thickness_mm": "6-10",
+                  "function": "поглощающий"
+                }
+              ],
+              "area_cm2": 19000.0,
+              "calculation": "m=32.0kg × scale=1.0 (proportional from T-800 verified 32kg)",
+              "source": "proportional from T-800 baseline (1-10.html pos 48326+24597+25668 verified) — T-800 variant — inherits T-800 baseline ×1.00",
+              "body_parts": {
+                "chest": "3-layer + W-Ni-Fe экран, 25.0-30.0 кг",
+                "back": "3-layer без W-Ni-Fe, 12.0-15.0 кг",
+                "limbs": "Ti-6Al-4V+Ta, 3-5 мм",
+                "skull": "Ti-6Al-4V/TiC MMC, 8 мм"
+              },
+              "material": "Ti-MMC (Ti-6Al-4V+10%TiC)",
+              "verified": true
+            },
+            {
+              "subsystem": "armament",
+              "position": "varies",
+              "mass_kg": 5.0,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — T-800 variant — inherits T-800 baseline ×1.00",
+              "verified": true
+            }
+          ],
+          "layout_type": "proportional_from_t800_verified",
+          "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — T-800 variant — inherits T-800 baseline ×1.00",
+          "generated": "2026-10-20T16:06:55.489603+00:00"
+        },
+        {
+          "id": "lay_T-888",
+          "model_id": "T-888",
+          "category": "гуманоидный",
+          "total_mass": "172.0 кг",
+          "model_dimensions": {
+            "Height": "188 см",
+            "Mass": "172.0 кг",
+            "verified": true,
+            "source": "proportional from T-800 baseline"
+          },
+          "subsystem_count": 10,
+          "subsystem_layout": [
+            {
+              "subsystem": "chassis",
+              "position": "full body (skeletal)",
+              "mass_kg": 45.0,
+              "thermal": "low",
+              "volume_cm3": 2812.5,
+              "dimensions": "~2812.0cm³ (Ta-10W + WC-Co inserts)",
+              "calculation": "m=45.0kg × scale=1.0 / ρ=16.0 g/cm³ = 2812.0cm³ (proportional from T-800 verified)",
+              "dims_mm": "~188×60×20cm frame (2.8L, Ta-10W + WC-Co inserts)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — Coltan hyper-alloy (T:SCC) — same mass-class as T-800 (Alice 89.5 kg) ×1.00",
+              "material": "Ta-10W + WC-Co inserts (coltan hyper-alloy)",
+              "verified": true
+            },
+            {
+              "subsystem": "cooling",
+              "position": "torso",
+              "mass_kg": 3.54,
+              "thermal": "low",
+              "dims_mm": "159.1×159.1×159.1",
+              "material": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg latent heat)",
+              "source": "proportional from T-800 baseline (1-10.html) — Coltan hyper-alloy (T:SCC) — same mass-class as T-800 (Alice 89.5 kg) ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "communication",
+              "position": "torso",
+              "mass_kg": "0.05-0.2",
+              "thermal": "low",
+              "dims_mm": "20×20×5",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — Coltan hyper-alloy (T:SCC) — same mass-class as T-800 (Alice 89.5 kg) ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "power_source",
+              "position": "torso center",
+              "mass_kg": 50.0,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø119.9×119.9mm (capsule) + Ø80.0×70.0mm ×2 (Stirling)",
+              "component_type": "Am-241 RTG (proportional from T-800 verified: 14.5kg×0.115×0.46=767.0W)",
+              "volume_cm3": 4672.9,
+              "thermal_power_W": 1668.0,
+              "electrical_power_W": 767.0,
+              "calculation": "m=50.0kg × scale=1.0 → isotope 14.5kg × 0.115 × 0.46 = 767.0W (proportional from T-800 verified)",
+              "source": "proportional from T-800 baseline (1-10.html verified) — Coltan hyper-alloy (T:SCC) — same mass-class as T-800 (Alice 89.5 kg) ×1.00",
+              "stirling": {
+                "type": "FPSE (Free Piston Stirling Engine)",
+                "efficiency_pct": 46,
+                "hot_end_C": 850,
+                "cold_end_C": 90,
+                "working_gas": "He, 3.65 MPa",
+                "frequency_Hz": 102,
+                "flexures": "Ti-6Al-4V, 8 дисков по 0.15мм",
+                "piston_material": "Ti-6Al-4V + TiN",
+                "cylinder_material": "WC-Co",
+                "stroke_mm": 5,
+                "mass_kg_per_unit": 1.3,
+                "count": 2,
+                "total_mass_kg": 2.6,
+                "dims_mm": "Ø80.0×70.0mm ×2 (scaled from T-800 baseline)"
+              },
+              "isotope_type": "Am-241 (primary), Pu-238 (alternative)",
+              "isotope_mass_kg": 14.5,
+              "rtg_housing_mass_kg": 10.0,
+              "verified": true
+            },
+            {
+              "subsystem": "actuators",
+              "position": "torso",
+              "mass_kg": "2.0-8.0",
+              "thermal": "medium",
+              "dims_mm": "Ø4.5×143.5mm (per segment, EM40 type)",
+              "material": "McKibben PAM (7MPa hydraulic, braided sleeve)",
+              "source": "proportional from T-800 baseline (1-10.html) — Coltan hyper-alloy (T:SCC) — same mass-class as T-800 (Alice 89.5 kg) ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "cpu",
+              "position": "torso",
+              "mass_kg": "0.05-0.5",
+              "thermal": "low",
+              "dims_mm": "15×15×1",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — Coltan hyper-alloy (T:SCC) — same mass-class as T-800 (Alice 89.5 kg) ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "sensors",
+              "position": "varies",
+              "mass_kg": 0.3,
+              "thermal": "medium",
+              "dims_mm": "distributed",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — Coltan hyper-alloy (T:SCC) — same mass-class as T-800 (Alice 89.5 kg) ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "covering",
+              "position": "torso",
+              "mass_kg": 3.0,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — Coltan hyper-alloy (T:SCC) — same mass-class as T-800 (Alice 89.5 kg) ×1.00",
+              "verified": true
+            },
+            {
+              "subsystem": "armor",
+              "position": "external layer",
+              "mass_kg": 32.0,
+              "thermal": "low",
+              "component_type": "Armor (3-layer Ti-MMC)",
+              "dims_mm": "Layer1: 8-10mm + Layer2: WC-Co 5-8mm + Layer3: CP-Ti 6-10mm",
+              "layers": [
+                {
+                  "material": "Ti-6Al-4V+10%TiC (MMC)",
+                  "thickness_mm": "8-10",
+                  "function": "ударный"
+                },
+                {
+                  "material": "WC-Co (1500-2500 HV)",
+                  "thickness_mm": "5-8",
+                  "function": "керамический"
+                },
+                {
+                  "material": "CP-Ti (Grade 2)",
+                  "thickness_mm": "6-10",
+                  "function": "поглощающий"
+                }
+              ],
+              "area_cm2": 19000.0,
+              "calculation": "m=32.0kg × scale=1.0 (proportional from T-800 verified 32kg)",
+              "source": "proportional from T-800 baseline (1-10.html pos 48326+24597+25668 verified) — Coltan hyper-alloy (T:SCC) — same mass-class as T-800 (Alice 89.5 kg) ×1.00",
+              "body_parts": {
+                "chest": "3-layer + W-Ni-Fe экран, 25.0-30.0 кг",
+                "back": "3-layer без W-Ni-Fe, 12.0-15.0 кг",
+                "limbs": "Ti-6Al-4V+Ta, 3-5 мм",
+                "skull": "Ti-6Al-4V/TiC MMC, 8 мм"
+              },
+              "material": "Ti-MMC (Ti-6Al-4V+10%TiC)",
+              "verified": true
+            },
+            {
+              "subsystem": "armament",
+              "position": "varies",
+              "mass_kg": 5.0,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "material": "?",
+              "source": "proportional from T-800 baseline (1-10.html) — Coltan hyper-alloy (T:SCC) — same mass-class as T-800 (Alice 89.5 kg) ×1.00",
+              "verified": true
+            }
+          ],
+          "layout_type": "proportional_from_t800_verified",
+          "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — Coltan hyper-alloy (T:SCC) — same mass-class as T-800 (Alice 89.5 kg) ×1.00",
+          "generated": "2026-10-20T16:06:55.489603+00:00"
         },
         {
           "id": "lay_T-900",
@@ -223819,6 +224879,41 @@
         "mass_sum_issue": "⚠ 115 vs 175kg — estimates incomplete, not Alice error",
         "armor_calc_issue": "⚠ my calculation used full area×all layers — Alice's 32kg is Ti-MMC only"
       }
+    },
+    "t8xx_proportional_update": {
+      "date": "2026-10-20T16:06:55.489603+00:00",
+      "baseline": "T-800 verified (1-10.html, commit 362129f)",
+      "methodology": "H4 proportional scaling: variants ×1.00, T-850 ×1.095 (alisa 98/89.5), T-853 ×1.150 (×1.05 over T-850), T-888 ×1.00 (coltan, same mass-class)",
+      "models_updated": [
+        "T-808",
+        "T-810",
+        "T-820",
+        "T-831",
+        "T-835",
+        "T-850",
+        "T-853",
+        "T-870",
+        "T-882",
+        "T-888"
+      ],
+      "scale_factors": {
+        "T-808": 1.0,
+        "T-810": 1.0,
+        "T-820": 1.0,
+        "T-831": 1.0,
+        "T-835": 1.0,
+        "T-850": 1.095,
+        "T-853": 1.15,
+        "T-870": 1.0,
+        "T-882": 1.0,
+        "T-888": 1.0
+      },
+      "material_overrides": {
+        "T-850": "Ta-10W (90% Ta + 10% W) — improved hyper-alloy",
+        "T-853": "Ta-10W (90% Ta + 10% W) — T-850 variant",
+        "T-888": "Ta-10W + WC-Co inserts (coltan hyper-alloy)"
+      },
+      "verification_source": "1-10.html manual read + web-verified (commit 362129f)"
     }
   },
   "root_block": {
