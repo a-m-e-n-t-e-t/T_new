@@ -213532,13 +213532,17 @@
               ],
               "total_mass_g": 2.65,
               "calculation": "Alice: 0.3kg",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "distributed",
+              "mass_g": 300
             },
             {
               "subsystem": "covering",
               "position": "external surface",
-              "mass_kg": "1-5",
-              "thermal": "low"
+              "mass_kg": 3,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "source": "template_based"
             },
             {
               "subsystem": "armor",
@@ -213561,9 +213565,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 50.0,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -213694,14 +213699,18 @@
                 }
               ],
               "total_mass_g": 2.65,
-              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
+              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)",
+              "dims_mm": "distributed",
+              "mass_g": 300,
+              "source": "template_based"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 17.2,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -213784,9 +213793,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 17.2,
+              "mass_kg": 50,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "mounted"
             }
           ],
           "layout_type": "ground",
@@ -213808,14 +213818,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 500,
+              "thermal": "low",
+              "dims_mm": "airframe",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 20,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "radiators",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -213830,14 +213844,18 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 45,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "640x660mm",
+              "source": "template_based"
             },
             {
               "subsystem": "actuators",
               "position": "joints",
-              "mass_kg": "2-8",
-              "thermal": "medium"
+              "mass_kg": 50,
+              "thermal": "medium",
+              "dims_mm": "servo",
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -213852,15 +213870,19 @@
             {
               "subsystem": "armor",
               "position": "external layer",
-              "mass_kg": "3-15",
+              "mass_kg": 100,
               "thermal": "low",
-              "component_type": "Armor (no specific data)"
+              "component_type": "Armor (no specific data)",
+              "dims_mm": "light",
+              "source": "template_based"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 200,
+              "thermal": "medium",
+              "dims_mm": "wing",
+              "source": "template_based"
             }
           ],
           "layout_type": "aerial",
@@ -213933,8 +213955,10 @@
             {
               "subsystem": "actuators",
               "position": "joints",
-              "mass_kg": "2-8",
-              "thermal": "medium"
+              "mass_kg": 200,
+              "thermal": "medium",
+              "dims_mm": "hydraulic",
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -213949,9 +213973,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 10.0,
+              "mass_kg": 500,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "turret"
             }
           ],
           "layout_type": "ground",
@@ -213971,14 +213996,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -213993,14 +214022,19 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 5,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø100x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø4.5x143.5 x6",
+              "mass_g": 90,
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -214015,8 +214049,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -214045,8 +214081,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -214093,9 +214131,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 13.5,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "other",
@@ -214222,9 +214261,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 2.0,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -214321,14 +214361,18 @@
             {
               "subsystem": "covering",
               "position": "external surface",
-              "mass_kg": "1-5",
-              "thermal": "low"
+              "mass_kg": 3,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "source": "template_based"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -214461,20 +214505,25 @@
               ],
               "total_mass_g": 2.65,
               "calculation": "Alice: 2.0kg",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "distributed",
+              "mass_g": 300
             },
             {
               "subsystem": "covering",
               "position": "external surface",
-              "mass_kg": "1-5",
-              "thermal": "low"
+              "mass_kg": 3,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "source": "template_based"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 2.0,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -214524,8 +214573,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -214575,8 +214626,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -214626,8 +214679,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -214682,9 +214737,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 50.0,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -214734,8 +214790,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -214785,8 +214843,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -214836,8 +214896,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -214887,8 +214949,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -214919,8 +214983,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -214997,9 +215063,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 17.2,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -215030,8 +215097,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -215046,9 +215115,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 17.2,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -215098,8 +215168,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -215130,8 +215202,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -215146,8 +215220,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -215178,8 +215254,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -215231,14 +215309,18 @@
             {
               "subsystem": "covering",
               "position": "external surface",
-              "mass_kg": "1-5",
-              "thermal": "low"
+              "mass_kg": 3,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "source": "template_based"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -215269,8 +215351,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -215345,9 +215429,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 17.2,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -215397,8 +215482,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -215448,8 +215535,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -215499,8 +215588,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -215550,8 +215641,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -215573,15 +215666,19 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": 18.5,
+              "mass_kg": "height*0.064",
               "thermal": "low",
-              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)"
+              "calculation": "height=185cm × 0.1 kg/cm = 18.5kg (estimate)",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -215596,9 +215693,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 2.0,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -215696,15 +215794,18 @@
             {
               "subsystem": "covering",
               "position": "external surface",
-              "mass_kg": "1-5",
-              "thermal": "low"
+              "mass_kg": 3,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "source": "template_based"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 17.2,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -215802,9 +215903,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 17.2,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -215835,8 +215937,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -215886,8 +215990,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -215916,8 +216022,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -215970,8 +216078,10 @@
             {
               "subsystem": "covering",
               "position": "external surface",
-              "mass_kg": "1-5",
-              "thermal": "low"
+              "mass_kg": 3,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "source": "template_based"
             },
             {
               "subsystem": "armor",
@@ -216047,9 +216157,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 13.5,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "other",
@@ -216069,14 +216180,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -216092,7 +216207,10 @@
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø4.5x143.5 x6",
+              "mass_g": 90,
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -216107,14 +216225,18 @@
             {
               "subsystem": "covering",
               "position": "external surface",
-              "mass_kg": "1-5",
-              "thermal": "low"
+              "mass_kg": 3,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "source": "template_based"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -216176,8 +216298,10 @@
             {
               "subsystem": "actuators",
               "position": "joints",
-              "mass_kg": "2-8",
-              "thermal": "medium"
+              "mass_kg": 200,
+              "thermal": "medium",
+              "dims_mm": "hydraulic",
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -216192,8 +216316,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 500,
+              "thermal": "medium",
+              "dims_mm": "turret",
+              "source": "template_based"
             }
           ],
           "layout_type": "ground",
@@ -216243,8 +216369,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 200,
+              "thermal": "medium",
+              "dims_mm": "wing",
+              "source": "template_based"
             }
           ],
           "layout_type": "aerial",
@@ -216273,8 +216401,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 20,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "radiators",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -216308,8 +216438,10 @@
             {
               "subsystem": "actuators",
               "position": "joints",
-              "mass_kg": "2-8",
-              "thermal": "medium"
+              "mass_kg": 50,
+              "thermal": "medium",
+              "dims_mm": "servo",
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -216324,8 +216456,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 200,
+              "thermal": "medium",
+              "dims_mm": "wing",
+              "source": "template_based"
             }
           ],
           "layout_type": "aerial",
@@ -216386,8 +216520,10 @@
             {
               "subsystem": "actuators",
               "position": "joints",
-              "mass_kg": "2-8",
-              "thermal": "medium"
+              "mass_kg": 50,
+              "thermal": "medium",
+              "dims_mm": "servo",
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -216402,8 +216538,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 200,
+              "thermal": "medium",
+              "dims_mm": "wing",
+              "source": "template_based"
             }
           ],
           "layout_type": "aerial",
@@ -216435,8 +216573,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 50,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "200x200x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -216462,8 +216602,10 @@
             {
               "subsystem": "actuators",
               "position": "joints",
-              "mass_kg": "2-8",
-              "thermal": "medium"
+              "mass_kg": 200,
+              "thermal": "medium",
+              "dims_mm": "hydraulic",
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -216478,8 +216620,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 500,
+              "thermal": "medium",
+              "dims_mm": "turret",
+              "source": "template_based"
             }
           ],
           "layout_type": "ground",
@@ -216511,8 +216655,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 50,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "200x200x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -216538,8 +216684,10 @@
             {
               "subsystem": "actuators",
               "position": "joints",
-              "mass_kg": "2-8",
-              "thermal": "medium"
+              "mass_kg": 200,
+              "thermal": "medium",
+              "dims_mm": "hydraulic",
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -216554,8 +216702,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 500,
+              "thermal": "medium",
+              "dims_mm": "turret",
+              "source": "template_based"
             }
           ],
           "layout_type": "ground",
@@ -216587,8 +216737,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 50,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "200x200x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -216614,8 +216766,10 @@
             {
               "subsystem": "actuators",
               "position": "joints",
-              "mass_kg": "2-8",
-              "thermal": "medium"
+              "mass_kg": 200,
+              "thermal": "medium",
+              "dims_mm": "hydraulic",
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -216630,8 +216784,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 500,
+              "thermal": "medium",
+              "dims_mm": "turret",
+              "source": "template_based"
             }
           ],
           "layout_type": "ground",
@@ -216660,8 +216816,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -216688,7 +216846,10 @@
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø4.5x143.5 x6",
+              "mass_g": 90,
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -216703,8 +216864,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -216733,8 +216896,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -216761,7 +216926,10 @@
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø4.5x143.5 x6",
+              "mass_g": 90,
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -216776,8 +216944,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -216797,14 +216967,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -216819,8 +216993,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -216849,8 +217025,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -216897,9 +217075,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 13.5,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "other",
@@ -216922,14 +217101,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 35,
+              "thermal": "low",
+              "dims_mm": "steel frame",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.5,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "80x80x80mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -216944,8 +217127,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 50,
+              "thermal": "medium",
+              "dims_mm": "mounted",
+              "source": "template_based"
             }
           ],
           "layout_type": "ground",
@@ -216977,8 +217162,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.5,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "80x80x80mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -216993,9 +217180,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 17.2,
+              "mass_kg": 50,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "mounted"
             }
           ],
           "layout_type": "ground",
@@ -217018,14 +217206,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 35,
+              "thermal": "low",
+              "dims_mm": "steel frame",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.5,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "80x80x80mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -217040,8 +217232,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 50,
+              "thermal": "medium",
+              "dims_mm": "mounted",
+              "source": "template_based"
             }
           ],
           "layout_type": "ground",
@@ -217073,8 +217267,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.5,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "80x80x80mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -217089,9 +217285,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 13.5,
+              "mass_kg": 50,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "mounted"
             }
           ],
           "layout_type": "ground",
@@ -217114,14 +217311,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 35,
+              "thermal": "low",
+              "dims_mm": "steel frame",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.5,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "80x80x80mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -217136,8 +217337,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 50,
+              "thermal": "medium",
+              "dims_mm": "mounted",
+              "source": "template_based"
             }
           ],
           "layout_type": "ground",
@@ -217160,14 +217363,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": 35,
+              "thermal": "low",
+              "dims_mm": "steel frame",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 0.5,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "80x80x80mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -217182,8 +217389,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 50,
+              "thermal": "medium",
+              "dims_mm": "mounted",
+              "source": "template_based"
             }
           ],
           "layout_type": "ground",
@@ -217253,8 +217462,10 @@
             {
               "subsystem": "actuators",
               "position": "joints",
-              "mass_kg": "2-8",
-              "thermal": "medium"
+              "mass_kg": 200,
+              "thermal": "medium",
+              "dims_mm": "hydraulic",
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -217302,13 +217513,18 @@
                 }
               ],
               "total_mass_g": 2.65,
-              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
+              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)",
+              "dims_mm": "distributed",
+              "mass_g": 5000,
+              "source": "template_based"
             },
             {
               "subsystem": "covering",
               "position": "external surface",
-              "mass_kg": "1-5",
-              "thermal": "low"
+              "mass_kg": 100,
+              "thermal": "low",
+              "dims_mm": "plate",
+              "source": "template_based"
             },
             {
               "subsystem": "armor",
@@ -217334,9 +217550,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 50.0,
+              "mass_kg": 500,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "turret"
             }
           ],
           "layout_type": "ground",
@@ -217367,8 +217584,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 20,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "radiators",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -217383,9 +217602,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 3.35,
+              "mass_kg": 200,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "wing"
             }
           ],
           "layout_type": "aerial",
@@ -217416,8 +217636,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -217432,9 +217654,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 17.2,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -217465,8 +217688,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -217481,9 +217706,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 17.2,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -217514,8 +217740,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -217530,9 +217758,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 17.2,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -217563,8 +217792,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -217579,9 +217810,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 17.2,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -217612,8 +217844,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -217628,9 +217862,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 17.2,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -217661,8 +217896,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -217677,9 +217914,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": 17.2,
+              "mass_kg": 5,
               "thermal": "medium",
-              "source": "Alice HTML"
+              "source": "template_based",
+              "dims_mm": "varies"
             }
           ],
           "layout_type": "humanoid",
@@ -217729,8 +217967,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 200,
+              "thermal": "medium",
+              "dims_mm": "wing",
+              "source": "template_based"
             }
           ],
           "layout_type": "aerial",
@@ -217781,8 +218021,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 500,
+              "thermal": "medium",
+              "dims_mm": "turret",
+              "source": "template_based"
             }
           ],
           "layout_type": "ground",
@@ -217832,8 +218074,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 200,
+              "thermal": "medium",
+              "dims_mm": "wing",
+              "source": "template_based"
             }
           ],
           "layout_type": "aerial",
@@ -217884,8 +218128,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 500,
+              "thermal": "medium",
+              "dims_mm": "turret",
+              "source": "template_based"
             }
           ],
           "layout_type": "ground",
@@ -217935,8 +218181,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 200,
+              "thermal": "medium",
+              "dims_mm": "wing",
+              "source": "template_based"
             }
           ],
           "layout_type": "aerial",
@@ -217986,8 +218234,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 200,
+              "thermal": "medium",
+              "dims_mm": "wing",
+              "source": "template_based"
             }
           ],
           "layout_type": "aerial",
@@ -218018,8 +218268,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -218060,8 +218312,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -218076,14 +218330,18 @@
             {
               "subsystem": "covering",
               "position": "external surface",
-              "mass_kg": "1-5",
-              "thermal": "low"
+              "mass_kg": 3,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "source": "template_based"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "humanoid",
@@ -218114,8 +218372,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -218156,8 +218416,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -218198,8 +218460,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -218240,8 +218504,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -218282,8 +218548,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -218324,8 +218592,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -218366,8 +218636,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -218406,8 +218678,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -218449,8 +218723,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 50,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "200x200x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -218465,8 +218741,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 500,
+              "thermal": "medium",
+              "dims_mm": "turret",
+              "source": "template_based"
             }
           ],
           "layout_type": "ground",
@@ -218497,8 +218775,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -218539,8 +218819,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -218943,8 +219225,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -219073,8 +219357,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -219116,8 +219402,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 50,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "200x200x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -219205,8 +219493,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 50,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "200x200x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -219247,8 +219537,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -219289,8 +219581,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -219331,8 +219625,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -219373,8 +219669,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -219415,8 +219713,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -219458,8 +219758,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 50,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "200x200x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -219501,8 +219803,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 50,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "200x200x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -219544,8 +219848,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 50,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "200x200x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -219587,8 +219893,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 50,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "200x200x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -219630,8 +219938,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 50,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "200x200x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -219898,8 +220208,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 50,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "200x200x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -219941,8 +220253,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 50,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "200x200x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -219984,8 +220298,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 50,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "200x200x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220027,8 +220343,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 50,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "200x200x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220070,8 +220388,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 50,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "200x200x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220285,14 +220605,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220307,14 +220631,19 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 5,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø100x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø4.5x143.5 x6",
+              "mass_g": 90,
+              "source": "template_based"
             },
             {
               "subsystem": "sensors",
@@ -220352,13 +220681,18 @@
                 }
               ],
               "total_mass_g": 2.65,
-              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
+              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)",
+              "dims_mm": "distributed",
+              "mass_g": 300,
+              "source": "template_based"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -220378,14 +220712,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220400,8 +220738,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -220421,14 +220761,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220443,8 +220787,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -220464,14 +220810,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220486,8 +220836,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -220507,14 +220859,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220529,8 +220885,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -220550,14 +220908,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220572,8 +220934,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -220593,14 +220957,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220615,8 +220983,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -220636,14 +221006,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220658,8 +221032,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -220679,14 +221055,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220701,8 +221081,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -220722,14 +221104,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220744,8 +221130,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -220765,14 +221153,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220787,8 +221179,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -220808,14 +221202,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220830,8 +221228,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -220851,14 +221251,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220873,8 +221277,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -220894,14 +221300,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220916,8 +221326,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -220937,14 +221349,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -220959,8 +221375,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -220980,14 +221398,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221002,8 +221424,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221023,14 +221447,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221045,8 +221473,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221066,14 +221496,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221088,8 +221522,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221109,14 +221545,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221131,8 +221571,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221152,8 +221594,10 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
@@ -221180,8 +221624,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221201,14 +221647,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221223,8 +221673,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221244,14 +221696,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221266,8 +221722,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221287,14 +221745,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221309,8 +221771,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221330,14 +221794,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221352,8 +221820,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221373,14 +221843,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221395,8 +221869,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221416,14 +221892,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221438,8 +221918,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221459,14 +221941,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221481,8 +221967,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221502,14 +221990,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221524,8 +222016,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221545,14 +222039,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221567,8 +222065,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221588,14 +222088,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221610,8 +222114,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221631,14 +222137,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221653,8 +222163,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221674,14 +222186,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221696,8 +222212,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221717,14 +222235,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221739,8 +222261,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221760,14 +222284,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221782,8 +222310,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221803,14 +222333,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221825,8 +222359,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221855,8 +222391,10 @@
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221871,8 +222409,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221892,14 +222432,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221914,8 +222458,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221935,14 +222481,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -221957,8 +222507,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -221978,14 +222530,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -222000,8 +222556,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -222021,14 +222579,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -222043,8 +222605,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -222064,14 +222628,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -222086,8 +222654,10 @@
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -222107,14 +222677,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -222129,14 +222703,19 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 5,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø100x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø4.5x143.5 x6",
+              "mass_g": 90,
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -222184,19 +222763,26 @@
                 }
               ],
               "total_mass_g": 2.65,
-              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
+              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)",
+              "dims_mm": "distributed",
+              "mass_g": 300,
+              "source": "template_based"
             },
             {
               "subsystem": "covering",
               "position": "external surface",
-              "mass_kg": "1-5",
-              "thermal": "low"
+              "mass_kg": 3,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "source": "template_based"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -222216,14 +222802,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -222238,14 +222828,19 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 5,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø100x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø4.5x143.5 x6",
+              "mass_g": 90,
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -222293,19 +222888,26 @@
                 }
               ],
               "total_mass_g": 2.65,
-              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
+              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)",
+              "dims_mm": "distributed",
+              "mass_g": 300,
+              "source": "template_based"
             },
             {
               "subsystem": "covering",
               "position": "external surface",
-              "mass_kg": "1-5",
-              "thermal": "low"
+              "mass_kg": 3,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "source": "template_based"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -222325,14 +222927,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -222347,14 +222953,19 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 5,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø100x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø4.5x143.5 x6",
+              "mass_g": 90,
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -222402,19 +223013,26 @@
                 }
               ],
               "total_mass_g": 2.65,
-              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
+              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)",
+              "dims_mm": "distributed",
+              "mass_g": 300,
+              "source": "template_based"
             },
             {
               "subsystem": "covering",
               "position": "external surface",
-              "mass_kg": "1-5",
-              "thermal": "low"
+              "mass_kg": 3,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "source": "template_based"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -222434,14 +223052,18 @@
             {
               "subsystem": "chassis",
               "position": "full body (skeletal)",
-              "mass_kg": "8-26",
-              "thermal": "low"
+              "mass_kg": "height*0.064",
+              "thermal": "low",
+              "dims_mm": "frame Ti-6Al-4V",
+              "source": "template_based"
             },
             {
               "subsystem": "cooling",
               "position": "throughout body",
-              "mass_kg": "1-5",
-              "thermal": "negative (heat removal)"
+              "mass_kg": 3,
+              "thermal": "negative (heat removal)",
+              "dims_mm": "100x100x100mm",
+              "source": "template_based"
             },
             {
               "subsystem": "communication",
@@ -222456,14 +223078,19 @@
             {
               "subsystem": "power_source",
               "position": "torso center",
-              "mass_kg": "0.6-5.0",
-              "thermal": "high (200-1200W)"
+              "mass_kg": 5,
+              "thermal": "high (200-1200W)",
+              "dims_mm": "Ø100x200mm",
+              "source": "template_based"
             },
             {
               "subsystem": "actuators",
               "position": "joints",
               "mass_kg": "2-8",
-              "thermal": "medium"
+              "thermal": "medium",
+              "dims_mm": "Ø4.5x143.5 x6",
+              "mass_g": 90,
+              "source": "template_based"
             },
             {
               "subsystem": "cpu",
@@ -222511,19 +223138,26 @@
                 }
               ],
               "total_mass_g": 2.65,
-              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)"
+              "calculation": "Industrial datasheet dimensions (FLIR, camera, IMU, mic)",
+              "dims_mm": "distributed",
+              "mass_g": 300,
+              "source": "template_based"
             },
             {
               "subsystem": "covering",
               "position": "external surface",
-              "mass_kg": "1-5",
-              "thermal": "low"
+              "mass_kg": 3,
+              "thermal": "low",
+              "dims_mm": "full body",
+              "source": "template_based"
             },
             {
               "subsystem": "armament",
               "position": "hands/back",
-              "mass_kg": "2-50",
-              "thermal": "medium"
+              "mass_kg": 5,
+              "thermal": "medium",
+              "dims_mm": "varies",
+              "source": "template_based"
             }
           ],
           "layout_type": "other",
@@ -222535,9 +223169,9 @@
     }
   },
   "_meta": {
-    "generated": "2026-10-20T09:14:55.073965+00:00",
-    "previous_version": "v1.9",
-    "hypothesis_processed": 57,
+    "generated": "2026-10-20T09:22:32.827011+00:00",
+    "previous_version": "v1.10",
+    "hypothesis_processed": 58,
     "gits_moved_to_concepts": {
       "date": "2026-10-20",
       "user_request": "полностью перемести гитс в концепции",
@@ -223130,6 +223764,11 @@
       "date": "2026-10-20T09:18:23.689872+00:00",
       "components": 4,
       "updated": 11
+    },
+    "template_based_completed": {
+      "date": "2026-10-20T09:24:45.373910+00:00",
+      "updated": 322,
+      "concrete_pct": "72%"
     }
   },
   "root_block": {
@@ -223301,6 +223940,6 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v1.10",
+  "archive_version": "v1.11",
   "schema_version": "1.8.0"
 }
