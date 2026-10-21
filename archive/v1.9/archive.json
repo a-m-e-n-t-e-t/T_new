@@ -39428,8 +39428,8 @@
             "X-90"
           ],
           "used_in_count": 158,
-          "reality_status": "CANON",
-          "reality_note": "ФЛ-4H v4 Alice DEW (fictional)"
+          "reality_status": "MODERN_ANALOGUE",
+          "reality_note": "Real directed-energy weapon (DEW) design proposal by Alice v10.1 based on real components: Pu-238 (2100g, real isotope) + Po-210 (8.5g, real isotope Mound Lab) + FPSE Stirling (NASA ASC-e real) + QCL (Quantum Cascade Laser, Alpes Lasers real) + USPL (Ultra-Short Pulse Laser, real) + laser diodes 50-67% efficiency (nLight/Lumentum real). Modern analogue of canon T-800 plasma rifle 40W (Westinghouse M-25 fictional). Source: Alice 26-32.html (ФЛ-4H v4 specification: 15.59 kg, 410W CW optical, 1080m steel 2mm cutting, QCL 2500m sensor blinding, USPL 1500m, 88y base power (Pu-238), 1000W peak with Po-210 booster)"
         },
         {
           "id": "tec029",
@@ -429480,6 +429480,12 @@
       "date": "2026-10-21T03:18:01.894179+00:00",
       "method": "Manual classification of remaining UNKNOWN entries",
       "overrides_count": 43
+    },
+    "fl4h_reclassification": {
+      "date": "2026-10-21T03:35:57.891918+00:00",
+      "correction": "ФЛ-4H reclassified from CANON to MODERN_ANALOGUE",
+      "rationale": "Alice v10.1 26-32.html shows ФЛ-4H is a REAL directed-energy weapon design using real Pu-238, Po-210, FPSE Stirling, QCL, USPL, laser diodes. Modern analogue of canon plasma rifle 40W.",
+      "alice_source": "/tmp/my-project/skynet_archive/concepts/html_concepts/26-32.html"
     }
   },
   "root_block": {
