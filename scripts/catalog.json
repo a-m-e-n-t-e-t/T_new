@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 70,
+    "total_scripts": 74,
     "categories": [
       "analysis",
       "audit",
@@ -762,6 +762,42 @@
       "depends_on": [
         "apply_deep_hierarchy_mckibben_joints.py"
       ]
+    },
+    {
+      "filename": "audit_all_components_hierarchy.py",
+      "version": "v3.2.0",
+      "category": "audit",
+      "description": "Audit all 182 components for layered_design needs",
+      "lines": 130,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "apply_layered_design_all_remaining.py",
+      "version": "v3.2.0",
+      "category": "schema_upgrade",
+      "description": "Apply layered_design to all 30 remaining multi-layer components (armor, Stirling, TEG, SMA, TCP, TSA, HALVE, subdermal)",
+      "lines": 500,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "add_grace_specific_group_and_comp111_tree.py",
+      "version": "v3.2.0",
+      "category": "schema_upgrade",
+      "description": "Add grace_specific group + comp111 deep tree",
+      "lines": 80,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "apply_layered_design_heavy_actuators_grace.py",
+      "version": "v3.3.0",
+      "category": "schema_upgrade",
+      "description": "Apply layered_design to 24 remaining components — heavy actuators + GRACE bio",
+      "lines": 400,
+      "status": "active",
+      "depends_on": []
     }
   ]
 }
