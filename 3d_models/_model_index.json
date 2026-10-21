@@ -1,0 +1,2289 @@
+{
+  "generation_date": "2026-10-21T08:49:52.757028+00:00",
+  "archive_version": "v1.21",
+  "total_models": 162,
+  "total_files": 1944,
+  "templates_used": [
+    "гуманоидный",
+    "воздушный_HK",
+    "наземный_HK",
+    "водный_HK",
+    "ранняя_наземная_единица",
+    "трансформированный",
+    "альтернативный_производитель",
+    "гибрид",
+    "прочее",
+    "GRACE",
+    "orphan"
+  ],
+  "models": {
+    "T-800": {
+      "category": "гуманоидный",
+      "scale_factor": 1.0,
+      "mass_kg": 176.0,
+      "files": [
+        "T-800_1_skin.glb",
+        "T-800_2_armor.glb",
+        "T-800_3_chassis.glb",
+        "T-800_4_internals.glb",
+        "T-800_5_subsystems.glb",
+        "T-800_combined.glb"
+      ],
+      "combined_file": "T-800_combined.glb"
+    },
+    "T-1000": {
+      "category": "гуманоидный",
+      "scale_factor": 0.75,
+      "mass_kg": 71.6,
+      "files": [
+        "T-1000_1_skin.glb",
+        "T-1000_2_armor.glb",
+        "T-1000_3_chassis.glb",
+        "T-1000_4_internals.glb",
+        "T-1000_5_subsystems.glb",
+        "T-1000_combined.glb"
+      ],
+      "combined_file": "T-1000_combined.glb"
+    },
+    "T-1": {
+      "category": "ранняя_наземная_единица",
+      "scale_factor": 1.0,
+      "mass_kg": 180.0,
+      "files": [
+        "T-1_1_skin.glb",
+        "T-1_2_armor.glb",
+        "T-1_3_chassis.glb",
+        "T-1_4_internals.glb",
+        "T-1_5_subsystems.glb",
+        "T-1_combined.glb"
+      ],
+      "combined_file": "T-1_combined.glb"
+    },
+    "HK-Воздушный": {
+      "category": "воздушный_HK",
+      "scale_factor": 2.0,
+      "mass_kg": 3000.0,
+      "files": [
+        "HK-Воздушный_1_skin.glb",
+        "HK-Воздушный_2_armor.glb",
+        "HK-Воздушный_3_chassis.glb",
+        "HK-Воздушный_4_internals.glb",
+        "HK-Воздушный_5_subsystems.glb",
+        "HK-Воздушный_combined.glb"
+      ],
+      "combined_file": "HK-Воздушный_combined.glb"
+    },
+    "HK-Tank": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "HK-Tank_1_skin.glb",
+        "HK-Tank_2_armor.glb",
+        "HK-Tank_3_chassis.glb",
+        "HK-Tank_4_internals.glb",
+        "HK-Tank_5_subsystems.glb",
+        "HK-Tank_combined.glb"
+      ],
+      "combined_file": "HK-Tank_combined.glb"
+    },
+    "T-X": {
+      "category": "гибрид",
+      "scale_factor": 1.0,
+      "mass_kg": 180.0,
+      "files": [
+        "T-X_1_skin.glb",
+        "T-X_2_armor.glb",
+        "T-X_3_chassis.glb",
+        "T-X_4_internals.glb",
+        "T-X_5_subsystems.glb",
+        "T-X_combined.glb"
+      ],
+      "combined_file": "T-X_combined.glb"
+    },
+    "Rev-9": {
+      "category": "альтернативный_производитель",
+      "scale_factor": 1.0,
+      "mass_kg": 200.0,
+      "files": [
+        "Rev-9_1_skin.glb",
+        "Rev-9_2_armor.glb",
+        "Rev-9_3_chassis.glb",
+        "Rev-9_4_internals.glb",
+        "Rev-9_5_subsystems.glb",
+        "Rev-9_combined.glb"
+      ],
+      "combined_file": "Rev-9_combined.glb"
+    },
+    "T-70": {
+      "category": "гуманоидный",
+      "scale_factor": 0.8,
+      "mass_kg": 222.0,
+      "files": [
+        "T-70_1_skin.glb",
+        "T-70_2_armor.glb",
+        "T-70_3_chassis.glb",
+        "T-70_4_internals.glb",
+        "T-70_5_subsystems.glb",
+        "T-70_combined.glb"
+      ],
+      "combined_file": "T-70_combined.glb"
+    },
+    "T-600": {
+      "category": "гуманоидный",
+      "scale_factor": 1.025,
+      "mass_kg": 367.2,
+      "files": [
+        "T-600_1_skin.glb",
+        "T-600_2_armor.glb",
+        "T-600_3_chassis.glb",
+        "T-600_4_internals.glb",
+        "T-600_5_subsystems.glb",
+        "T-600_combined.glb"
+      ],
+      "combined_file": "T-600_combined.glb"
+    },
+    "T-700": {
+      "category": "гуманоидный",
+      "scale_factor": 0.8,
+      "mass_kg": 222.0,
+      "files": [
+        "T-700_1_skin.glb",
+        "T-700_2_armor.glb",
+        "T-700_3_chassis.glb",
+        "T-700_4_internals.glb",
+        "T-700_5_subsystems.glb",
+        "T-700_combined.glb"
+      ],
+      "combined_file": "T-700_combined.glb"
+    },
+    "T-710": {
+      "category": "гуманоидный",
+      "scale_factor": 0.8,
+      "mass_kg": 222.0,
+      "files": [
+        "T-710_1_skin.glb",
+        "T-710_2_armor.glb",
+        "T-710_3_chassis.glb",
+        "T-710_4_internals.glb",
+        "T-710_5_subsystems.glb",
+        "T-710_combined.glb"
+      ],
+      "combined_file": "T-710_combined.glb"
+    },
+    "T-720": {
+      "category": "гуманоидный",
+      "scale_factor": 0.8,
+      "mass_kg": 222.0,
+      "files": [
+        "T-720_1_skin.glb",
+        "T-720_2_armor.glb",
+        "T-720_3_chassis.glb",
+        "T-720_4_internals.glb",
+        "T-720_5_subsystems.glb",
+        "T-720_combined.glb"
+      ],
+      "combined_file": "T-720_combined.glb"
+    },
+    "T-799": {
+      "category": "гуманоидный",
+      "scale_factor": 0.8,
+      "mass_kg": 222.0,
+      "files": [
+        "T-799_1_skin.glb",
+        "T-799_2_armor.glb",
+        "T-799_3_chassis.glb",
+        "T-799_4_internals.glb",
+        "T-799_5_subsystems.glb",
+        "T-799_combined.glb"
+      ],
+      "combined_file": "T-799_combined.glb"
+    },
+    "T-808": {
+      "category": "гуманоидный",
+      "scale_factor": 1.0,
+      "mass_kg": 176.0,
+      "files": [
+        "T-808_1_skin.glb",
+        "T-808_2_armor.glb",
+        "T-808_3_chassis.glb",
+        "T-808_4_internals.glb",
+        "T-808_5_subsystems.glb",
+        "T-808_combined.glb"
+      ],
+      "combined_file": "T-808_combined.glb"
+    },
+    "T-810": {
+      "category": "гуманоидный",
+      "scale_factor": 1.0,
+      "mass_kg": 176.0,
+      "files": [
+        "T-810_1_skin.glb",
+        "T-810_2_armor.glb",
+        "T-810_3_chassis.glb",
+        "T-810_4_internals.glb",
+        "T-810_5_subsystems.glb",
+        "T-810_combined.glb"
+      ],
+      "combined_file": "T-810_combined.glb"
+    },
+    "T-820": {
+      "category": "гуманоидный",
+      "scale_factor": 1.0,
+      "mass_kg": 176.0,
+      "files": [
+        "T-820_1_skin.glb",
+        "T-820_2_armor.glb",
+        "T-820_3_chassis.glb",
+        "T-820_4_internals.glb",
+        "T-820_5_subsystems.glb",
+        "T-820_combined.glb"
+      ],
+      "combined_file": "T-820_combined.glb"
+    },
+    "T-831": {
+      "category": "гуманоидный",
+      "scale_factor": 1.0,
+      "mass_kg": 176.0,
+      "files": [
+        "T-831_1_skin.glb",
+        "T-831_2_armor.glb",
+        "T-831_3_chassis.glb",
+        "T-831_4_internals.glb",
+        "T-831_5_subsystems.glb",
+        "T-831_combined.glb"
+      ],
+      "combined_file": "T-831_combined.glb"
+    },
+    "T-835": {
+      "category": "гуманоидный",
+      "scale_factor": 1.0,
+      "mass_kg": 176.0,
+      "files": [
+        "T-835_1_skin.glb",
+        "T-835_2_armor.glb",
+        "T-835_3_chassis.glb",
+        "T-835_4_internals.glb",
+        "T-835_5_subsystems.glb",
+        "T-835_combined.glb"
+      ],
+      "combined_file": "T-835_combined.glb"
+    },
+    "T-850": {
+      "category": "гуманоидный",
+      "scale_factor": 1.025,
+      "mass_kg": 114.4,
+      "files": [
+        "T-850_1_skin.glb",
+        "T-850_2_armor.glb",
+        "T-850_3_chassis.glb",
+        "T-850_4_internals.glb",
+        "T-850_5_subsystems.glb",
+        "T-850_combined.glb"
+      ],
+      "combined_file": "T-850_combined.glb"
+    },
+    "T-853": {
+      "category": "гуманоидный",
+      "scale_factor": 1.05,
+      "mass_kg": 114.6,
+      "files": [
+        "T-853_1_skin.glb",
+        "T-853_2_armor.glb",
+        "T-853_3_chassis.glb",
+        "T-853_4_internals.glb",
+        "T-853_5_subsystems.glb",
+        "T-853_combined.glb"
+      ],
+      "combined_file": "T-853_combined.glb"
+    },
+    "T-870": {
+      "category": "гуманоидный",
+      "scale_factor": 1.0,
+      "mass_kg": 176.0,
+      "files": [
+        "T-870_1_skin.glb",
+        "T-870_2_armor.glb",
+        "T-870_3_chassis.glb",
+        "T-870_4_internals.glb",
+        "T-870_5_subsystems.glb",
+        "T-870_combined.glb"
+      ],
+      "combined_file": "T-870_combined.glb"
+    },
+    "T-882": {
+      "category": "гуманоидный",
+      "scale_factor": 1.0,
+      "mass_kg": 176.0,
+      "files": [
+        "T-882_1_skin.glb",
+        "T-882_2_armor.glb",
+        "T-882_3_chassis.glb",
+        "T-882_4_internals.glb",
+        "T-882_5_subsystems.glb",
+        "T-882_combined.glb"
+      ],
+      "combined_file": "T-882_combined.glb"
+    },
+    "T-888": {
+      "category": "гуманоидный",
+      "scale_factor": 1.0,
+      "mass_kg": 114.0,
+      "files": [
+        "T-888_1_skin.glb",
+        "T-888_2_armor.glb",
+        "T-888_3_chassis.glb",
+        "T-888_4_internals.glb",
+        "T-888_5_subsystems.glb",
+        "T-888_combined.glb"
+      ],
+      "combined_file": "T-888_combined.glb"
+    },
+    "T-900": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 107.5,
+      "files": [
+        "T-900_1_skin.glb",
+        "T-900_2_armor.glb",
+        "T-900_3_chassis.glb",
+        "T-900_4_internals.glb",
+        "T-900_5_subsystems.glb",
+        "T-900_combined.glb"
+      ],
+      "combined_file": "T-900_combined.glb"
+    },
+    "T-910": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 107.5,
+      "files": [
+        "T-910_1_skin.glb",
+        "T-910_2_armor.glb",
+        "T-910_3_chassis.glb",
+        "T-910_4_internals.glb",
+        "T-910_5_subsystems.glb",
+        "T-910_combined.glb"
+      ],
+      "combined_file": "T-910_combined.glb"
+    },
+    "T-920": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 107.5,
+      "files": [
+        "T-920_1_skin.glb",
+        "T-920_2_armor.glb",
+        "T-920_3_chassis.glb",
+        "T-920_4_internals.glb",
+        "T-920_5_subsystems.glb",
+        "T-920_combined.glb"
+      ],
+      "combined_file": "T-920_combined.glb"
+    },
+    "T-930": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 107.5,
+      "files": [
+        "T-930_1_skin.glb",
+        "T-930_2_armor.glb",
+        "T-930_3_chassis.glb",
+        "T-930_4_internals.glb",
+        "T-930_5_subsystems.glb",
+        "T-930_combined.glb"
+      ],
+      "combined_file": "T-930_combined.glb"
+    },
+    "T-940": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 107.5,
+      "files": [
+        "T-940_1_skin.glb",
+        "T-940_2_armor.glb",
+        "T-940_3_chassis.glb",
+        "T-940_4_internals.glb",
+        "T-940_5_subsystems.glb",
+        "T-940_combined.glb"
+      ],
+      "combined_file": "T-940_combined.glb"
+    },
+    "T-950": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 107.5,
+      "files": [
+        "T-950_1_skin.glb",
+        "T-950_2_armor.glb",
+        "T-950_3_chassis.glb",
+        "T-950_4_internals.glb",
+        "T-950_5_subsystems.glb",
+        "T-950_combined.glb"
+      ],
+      "combined_file": "T-950_combined.glb"
+    },
+    "T-1001": {
+      "category": "гуманоидный",
+      "scale_factor": 0.75,
+      "mass_kg": 71.6,
+      "files": [
+        "T-1001_1_skin.glb",
+        "T-1001_2_armor.glb",
+        "T-1001_3_chassis.glb",
+        "T-1001_4_internals.glb",
+        "T-1001_5_subsystems.glb",
+        "T-1001_combined.glb"
+      ],
+      "combined_file": "T-1001_combined.glb"
+    },
+    "T-1000000": {
+      "category": "гуманоидный",
+      "scale_factor": 1.8,
+      "mass_kg": 1004.0,
+      "files": [
+        "T-1000000_1_skin.glb",
+        "T-1000000_2_armor.glb",
+        "T-1000000_3_chassis.glb",
+        "T-1000000_4_internals.glb",
+        "T-1000000_5_subsystems.glb",
+        "T-1000000_combined.glb"
+      ],
+      "combined_file": "T-1000000_combined.glb"
+    },
+    "I-950": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 112.6,
+      "files": [
+        "I-950_1_skin.glb",
+        "I-950_2_armor.glb",
+        "I-950_3_chassis.glb",
+        "I-950_4_internals.glb",
+        "I-950_5_subsystems.glb",
+        "I-950_combined.glb"
+      ],
+      "combined_file": "I-950_combined.glb"
+    },
+    "T-3000": {
+      "category": "трансформированный",
+      "scale_factor": 1.0,
+      "mass_kg": 200.0,
+      "files": [
+        "T-3000_1_skin.glb",
+        "T-3000_2_armor.glb",
+        "T-3000_3_chassis.glb",
+        "T-3000_4_internals.glb",
+        "T-3000_5_subsystems.glb",
+        "T-3000_combined.glb"
+      ],
+      "combined_file": "T-3000_combined.glb"
+    },
+    "T-5000": {
+      "category": "трансформированный",
+      "scale_factor": 1.0,
+      "mass_kg": 200.0,
+      "files": [
+        "T-5000_1_skin.glb",
+        "T-5000_2_armor.glb",
+        "T-5000_3_chassis.glb",
+        "T-5000_4_internals.glb",
+        "T-5000_5_subsystems.glb",
+        "T-5000_combined.glb"
+      ],
+      "combined_file": "T-5000_combined.glb"
+    },
+    "T-7T": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 220.0,
+      "files": [
+        "T-7T_1_skin.glb",
+        "T-7T_2_armor.glb",
+        "T-7T_3_chassis.glb",
+        "T-7T_4_internals.glb",
+        "T-7T_5_subsystems.glb",
+        "T-7T_combined.glb"
+      ],
+      "combined_file": "T-7T_combined.glb"
+    },
+    "HK-Drone": {
+      "category": "воздушный_HK",
+      "scale_factor": 2.0,
+      "mass_kg": 3000.0,
+      "files": [
+        "HK-Drone_1_skin.glb",
+        "HK-Drone_2_armor.glb",
+        "HK-Drone_3_chassis.glb",
+        "HK-Drone_4_internals.glb",
+        "HK-Drone_5_subsystems.glb",
+        "HK-Drone_combined.glb"
+      ],
+      "combined_file": "HK-Drone_combined.glb"
+    },
+    "Aerostat": {
+      "category": "воздушный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 3000.0,
+      "files": [
+        "Aerostat_1_skin.glb",
+        "Aerostat_2_armor.glb",
+        "Aerostat_3_chassis.glb",
+        "Aerostat_4_internals.glb",
+        "Aerostat_5_subsystems.glb",
+        "Aerostat_combined.glb"
+      ],
+      "combined_file": "Aerostat_combined.glb"
+    },
+    "Mini-Hunter": {
+      "category": "воздушный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 3000.0,
+      "files": [
+        "Mini-Hunter_1_skin.glb",
+        "Mini-Hunter_2_armor.glb",
+        "Mini-Hunter_3_chassis.glb",
+        "Mini-Hunter_4_internals.glb",
+        "Mini-Hunter_5_subsystems.glb",
+        "Mini-Hunter_combined.glb"
+      ],
+      "combined_file": "Mini-Hunter_combined.glb"
+    },
+    "Mototerminator": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "Mototerminator_1_skin.glb",
+        "Mototerminator_2_armor.glb",
+        "Mototerminator_3_chassis.glb",
+        "Mototerminator_4_internals.glb",
+        "Mototerminator_5_subsystems.glb",
+        "Mototerminator_combined.glb"
+      ],
+      "combined_file": "Mototerminator_combined.glb"
+    },
+    "Harvester": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "Harvester_1_skin.glb",
+        "Harvester_2_armor.glb",
+        "Harvester_3_chassis.glb",
+        "Harvester_4_internals.glb",
+        "Harvester_5_subsystems.glb",
+        "Harvester_combined.glb"
+      ],
+      "combined_file": "Harvester_combined.glb"
+    },
+    "Spider_tank": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "Spider_tank_1_skin.glb",
+        "Spider_tank_2_armor.glb",
+        "Spider_tank_3_chassis.glb",
+        "Spider_tank_4_internals.glb",
+        "Spider_tank_5_subsystems.glb",
+        "Spider_tank_combined.glb"
+      ],
+      "combined_file": "Spider_tank_combined.glb"
+    },
+    "Hydrobot": {
+      "category": "водный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 500.0,
+      "files": [
+        "Hydrobot_1_skin.glb",
+        "Hydrobot_2_armor.glb",
+        "Hydrobot_3_chassis.glb",
+        "Hydrobot_4_internals.glb",
+        "Hydrobot_5_subsystems.glb",
+        "Hydrobot_combined.glb"
+      ],
+      "combined_file": "Hydrobot_combined.glb"
+    },
+    "Serpent": {
+      "category": "водный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 500.0,
+      "files": [
+        "Serpent_1_skin.glb",
+        "Serpent_2_armor.glb",
+        "Serpent_3_chassis.glb",
+        "Serpent_4_internals.glb",
+        "Serpent_5_subsystems.glb",
+        "Serpent_combined.glb"
+      ],
+      "combined_file": "Serpent_combined.glb"
+    },
+    "Rimbot": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "Rimbot_1_skin.glb",
+        "Rimbot_2_armor.glb",
+        "Rimbot_3_chassis.glb",
+        "Rimbot_4_internals.glb",
+        "Rimbot_5_subsystems.glb",
+        "Rimbot_combined.glb"
+      ],
+      "combined_file": "Rimbot_combined.glb"
+    },
+    "Rev-7": {
+      "category": "альтернативный_производитель",
+      "scale_factor": 1.0,
+      "mass_kg": 200.0,
+      "files": [
+        "Rev-7_1_skin.glb",
+        "Rev-7_2_armor.glb",
+        "Rev-7_3_chassis.glb",
+        "Rev-7_4_internals.glb",
+        "Rev-7_5_subsystems.glb",
+        "Rev-7_combined.glb"
+      ],
+      "combined_file": "Rev-7_combined.glb"
+    },
+    "T-20": {
+      "category": "ранняя_наземная_единица",
+      "scale_factor": 1.0,
+      "mass_kg": 180.0,
+      "files": [
+        "T-20_1_skin.glb",
+        "T-20_2_armor.glb",
+        "T-20_3_chassis.glb",
+        "T-20_4_internals.glb",
+        "T-20_5_subsystems.glb",
+        "T-20_combined.glb"
+      ],
+      "combined_file": "T-20_combined.glb"
+    },
+    "T-90": {
+      "category": "ранняя_наземная_единица",
+      "scale_factor": 1.0,
+      "mass_kg": 105.0,
+      "files": [
+        "T-90_1_skin.glb",
+        "T-90_2_armor.glb",
+        "T-90_3_chassis.glb",
+        "T-90_4_internals.glb",
+        "T-90_5_subsystems.glb",
+        "T-90_combined.glb"
+      ],
+      "combined_file": "T-90_combined.glb"
+    },
+    "T-200": {
+      "category": "ранняя_наземная_единица",
+      "scale_factor": 1.0,
+      "mass_kg": 180.0,
+      "files": [
+        "T-200_1_skin.glb",
+        "T-200_2_armor.glb",
+        "T-200_3_chassis.glb",
+        "T-200_4_internals.glb",
+        "T-200_5_subsystems.glb",
+        "T-200_combined.glb"
+      ],
+      "combined_file": "T-200_combined.glb"
+    },
+    "T-300": {
+      "category": "ранняя_наземная_единица",
+      "scale_factor": 1.0,
+      "mass_kg": 180.0,
+      "files": [
+        "T-300_1_skin.glb",
+        "T-300_2_armor.glb",
+        "T-300_3_chassis.glb",
+        "T-300_4_internals.glb",
+        "T-300_5_subsystems.glb",
+        "T-300_combined.glb"
+      ],
+      "combined_file": "T-300_combined.glb"
+    },
+    "T-400": {
+      "category": "ранняя_наземная_единица",
+      "scale_factor": 1.0,
+      "mass_kg": 180.0,
+      "files": [
+        "T-400_1_skin.glb",
+        "T-400_2_armor.glb",
+        "T-400_3_chassis.glb",
+        "T-400_4_internals.glb",
+        "T-400_5_subsystems.glb",
+        "T-400_combined.glb"
+      ],
+      "combined_file": "T-400_combined.glb"
+    },
+    "T-500": {
+      "category": "ранняя_наземная_единица",
+      "scale_factor": 1.0,
+      "mass_kg": 180.0,
+      "files": [
+        "T-500_1_skin.glb",
+        "T-500_2_armor.glb",
+        "T-500_3_chassis.glb",
+        "T-500_4_internals.glb",
+        "T-500_5_subsystems.glb",
+        "T-500_combined.glb"
+      ],
+      "combined_file": "T-500_combined.glb"
+    },
+    "NHA-10": {
+      "category": "наземный_HK",
+      "scale_factor": 4.881,
+      "mass_kg": 20004.0,
+      "files": [
+        "NHA-10_1_skin.glb",
+        "NHA-10_2_armor.glb",
+        "NHA-10_3_chassis.glb",
+        "NHA-10_4_internals.glb",
+        "NHA-10_5_subsystems.glb",
+        "NHA-10_combined.glb"
+      ],
+      "combined_file": "NHA-10_combined.glb"
+    },
+    "FK": {
+      "category": "воздушный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 3000.0,
+      "files": [
+        "FK_1_skin.glb",
+        "FK_2_armor.glb",
+        "FK_3_chassis.glb",
+        "FK_4_internals.glb",
+        "FK_5_subsystems.glb",
+        "FK_combined.glb"
+      ],
+      "combined_file": "FK_combined.glb"
+    },
+    "T-900_Green": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 109.0,
+      "files": [
+        "T-900_Green_1_skin.glb",
+        "T-900_Green_2_armor.glb",
+        "T-900_Green_3_chassis.glb",
+        "T-900_Green_4_internals.glb",
+        "T-900_Green_5_subsystems.glb",
+        "T-900_Green_combined.glb"
+      ],
+      "combined_file": "T-900_Green_combined.glb"
+    },
+    "T-900_Yellow": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 109.0,
+      "files": [
+        "T-900_Yellow_1_skin.glb",
+        "T-900_Yellow_2_armor.glb",
+        "T-900_Yellow_3_chassis.glb",
+        "T-900_Yellow_4_internals.glb",
+        "T-900_Yellow_5_subsystems.glb",
+        "T-900_Yellow_combined.glb"
+      ],
+      "combined_file": "T-900_Yellow_combined.glb"
+    },
+    "T-900_Red": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 109.0,
+      "files": [
+        "T-900_Red_1_skin.glb",
+        "T-900_Red_2_armor.glb",
+        "T-900_Red_3_chassis.glb",
+        "T-900_Red_4_internals.glb",
+        "T-900_Red_5_subsystems.glb",
+        "T-900_Red_combined.glb"
+      ],
+      "combined_file": "T-900_Red_combined.glb"
+    },
+    "T-900_Supply": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 109.0,
+      "files": [
+        "T-900_Supply_1_skin.glb",
+        "T-900_Supply_2_armor.glb",
+        "T-900_Supply_3_chassis.glb",
+        "T-900_Supply_4_internals.glb",
+        "T-900_Supply_5_subsystems.glb",
+        "T-900_Supply_combined.glb"
+      ],
+      "combined_file": "T-900_Supply_combined.glb"
+    },
+    "T-900_Тяжёлый": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 109.0,
+      "files": [
+        "T-900_Тяжёлый_1_skin.glb",
+        "T-900_Тяжёлый_2_armor.glb",
+        "T-900_Тяжёлый_3_chassis.glb",
+        "T-900_Тяжёлый_4_internals.glb",
+        "T-900_Тяжёлый_5_subsystems.glb",
+        "T-900_Тяжёлый_combined.glb"
+      ],
+      "combined_file": "T-900_Тяжёлый_combined.glb"
+    },
+    "T-900_Инфильтратор": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 109.0,
+      "files": [
+        "T-900_Инфильтратор_1_skin.glb",
+        "T-900_Инфильтратор_2_armor.glb",
+        "T-900_Инфильтратор_3_chassis.glb",
+        "T-900_Инфильтратор_4_internals.glb",
+        "T-900_Инфильтратор_5_subsystems.glb",
+        "T-900_Инфильтратор_combined.glb"
+      ],
+      "combined_file": "T-900_Инфильтратор_combined.glb"
+    },
+    "FK_Hover": {
+      "category": "воздушный_HK",
+      "scale_factor": 1.5,
+      "mass_kg": 3000.0,
+      "files": [
+        "FK_Hover_1_skin.glb",
+        "FK_Hover_2_armor.glb",
+        "FK_Hover_3_chassis.glb",
+        "FK_Hover_4_internals.glb",
+        "FK_Hover_5_subsystems.glb",
+        "FK_Hover_combined.glb"
+      ],
+      "combined_file": "FK_Hover_combined.glb"
+    },
+    "FK_Tank": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "FK_Tank_1_skin.glb",
+        "FK_Tank_2_armor.glb",
+        "FK_Tank_3_chassis.glb",
+        "FK_Tank_4_internals.glb",
+        "FK_Tank_5_subsystems.glb",
+        "FK_Tank_combined.glb"
+      ],
+      "combined_file": "FK_Tank_combined.glb"
+    },
+    "FK_Venom": {
+      "category": "воздушный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 3000.0,
+      "files": [
+        "FK_Venom_1_skin.glb",
+        "FK_Venom_2_armor.glb",
+        "FK_Venom_3_chassis.glb",
+        "FK_Venom_4_internals.glb",
+        "FK_Venom_5_subsystems.glb",
+        "FK_Venom_combined.glb"
+      ],
+      "combined_file": "FK_Venom_combined.glb"
+    },
+    "FK_Titan": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "FK_Titan_1_skin.glb",
+        "FK_Titan_2_armor.glb",
+        "FK_Titan_3_chassis.glb",
+        "FK_Titan_4_internals.glb",
+        "FK_Titan_5_subsystems.glb",
+        "FK_Titan_combined.glb"
+      ],
+      "combined_file": "FK_Titan_combined.glb"
+    },
+    "FK_Carrier": {
+      "category": "воздушный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 3000.0,
+      "files": [
+        "FK_Carrier_1_skin.glb",
+        "FK_Carrier_2_armor.glb",
+        "FK_Carrier_3_chassis.glb",
+        "FK_Carrier_4_internals.glb",
+        "FK_Carrier_5_subsystems.glb",
+        "FK_Carrier_combined.glb"
+      ],
+      "combined_file": "FK_Carrier_combined.glb"
+    },
+    "FK_Bomber": {
+      "category": "воздушный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 3000.0,
+      "files": [
+        "FK_Bomber_1_skin.glb",
+        "FK_Bomber_2_armor.glb",
+        "FK_Bomber_3_chassis.glb",
+        "FK_Bomber_4_internals.glb",
+        "FK_Bomber_5_subsystems.glb",
+        "FK_Bomber_combined.glb"
+      ],
+      "combined_file": "FK_Bomber_combined.glb"
+    },
+    "T-90_Stirling": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 109.0,
+      "files": [
+        "T-90_Stirling_1_skin.glb",
+        "T-90_Stirling_2_armor.glb",
+        "T-90_Stirling_3_chassis.glb",
+        "T-90_Stirling_4_internals.glb",
+        "T-90_Stirling_5_subsystems.glb",
+        "T-90_Stirling_combined.glb"
+      ],
+      "combined_file": "T-90_Stirling_combined.glb"
+    },
+    "I-950_Serena": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 114.0,
+      "files": [
+        "I-950_Serena_1_skin.glb",
+        "I-950_Serena_2_armor.glb",
+        "I-950_Serena_3_chassis.glb",
+        "I-950_Serena_4_internals.glb",
+        "I-950_Serena_5_subsystems.glb",
+        "I-950_Serena_combined.glb"
+      ],
+      "combined_file": "I-950_Serena_combined.glb"
+    },
+    "Clea_Bennet": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 114.0,
+      "files": [
+        "Clea_Bennet_1_skin.glb",
+        "Clea_Bennet_2_armor.glb",
+        "Clea_Bennet_3_chassis.glb",
+        "Clea_Bennet_4_internals.glb",
+        "Clea_Bennet_5_subsystems.glb",
+        "Clea_Bennet_combined.glb"
+      ],
+      "combined_file": "Clea_Bennet_combined.glb"
+    },
+    "Alissa_clone": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 114.0,
+      "files": [
+        "Alissa_clone_1_skin.glb",
+        "Alissa_clone_2_armor.glb",
+        "Alissa_clone_3_chassis.glb",
+        "Alissa_clone_4_internals.glb",
+        "Alissa_clone_5_subsystems.glb",
+        "Alissa_clone_combined.glb"
+      ],
+      "combined_file": "Alissa_clone_combined.glb"
+    },
+    "Кэмерон": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 114.0,
+      "files": [
+        "Кэмерон_1_skin.glb",
+        "Кэмерон_2_armor.glb",
+        "Кэмерон_3_chassis.glb",
+        "Кэмерон_4_internals.glb",
+        "Кэмерон_5_subsystems.glb",
+        "Кэмерон_combined.glb"
+      ],
+      "combined_file": "Кэмерон_combined.glb"
+    },
+    "Кромарти": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 114.0,
+      "files": [
+        "Кромарти_1_skin.glb",
+        "Кромарти_2_armor.glb",
+        "Кромарти_3_chassis.glb",
+        "Кромарти_4_internals.glb",
+        "Кромарти_5_subsystems.glb",
+        "Кромарти_combined.glb"
+      ],
+      "combined_file": "Кромарти_combined.glb"
+    },
+    "Vick_Chamberlain": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 114.0,
+      "files": [
+        "Vick_Chamberlain_1_skin.glb",
+        "Vick_Chamberlain_2_armor.glb",
+        "Vick_Chamberlain_3_chassis.glb",
+        "Vick_Chamberlain_4_internals.glb",
+        "Vick_Chamberlain_5_subsystems.glb",
+        "Vick_Chamberlain_combined.glb"
+      ],
+      "combined_file": "Vick_Chamberlain_combined.glb"
+    },
+    "Myron_Stark": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 114.0,
+      "files": [
+        "Myron_Stark_1_skin.glb",
+        "Myron_Stark_2_armor.glb",
+        "Myron_Stark_3_chassis.glb",
+        "Myron_Stark_4_internals.glb",
+        "Myron_Stark_5_subsystems.glb",
+        "Myron_Stark_combined.glb"
+      ],
+      "combined_file": "Myron_Stark_combined.glb"
+    },
+    "Queeg": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 114.0,
+      "files": [
+        "Queeg_1_skin.glb",
+        "Queeg_2_armor.glb",
+        "Queeg_3_chassis.glb",
+        "Queeg_4_internals.glb",
+        "Queeg_5_subsystems.glb",
+        "Queeg_combined.glb"
+      ],
+      "combined_file": "Queeg_combined.glb"
+    },
+    "John_Henry": {
+      "category": "альтернативный_производитель",
+      "scale_factor": 1.0,
+      "mass_kg": 200.0,
+      "files": [
+        "John_Henry_1_skin.glb",
+        "John_Henry_2_armor.glb",
+        "John_Henry_3_chassis.glb",
+        "John_Henry_4_internals.glb",
+        "John_Henry_5_subsystems.glb",
+        "John_Henry_combined.glb"
+      ],
+      "combined_file": "John_Henry_combined.glb"
+    },
+    "Goliath_FutureShock": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "Goliath_FutureShock_1_skin.glb",
+        "Goliath_FutureShock_2_armor.glb",
+        "Goliath_FutureShock_3_chassis.glb",
+        "Goliath_FutureShock_4_internals.glb",
+        "Goliath_FutureShock_5_subsystems.glb",
+        "Goliath_FutureShock_combined.glb"
+      ],
+      "combined_file": "Goliath_FutureShock_combined.glb"
+    },
+    "Rev-6": {
+      "category": "гуманоидный",
+      "scale_factor": 1.05,
+      "mass_kg": 204.7,
+      "files": [
+        "Rev-6_1_skin.glb",
+        "Rev-6_2_armor.glb",
+        "Rev-6_3_chassis.glb",
+        "Rev-6_4_internals.glb",
+        "Rev-6_5_subsystems.glb",
+        "Rev-6_combined.glb"
+      ],
+      "combined_file": "Rev-6_combined.glb"
+    },
+    "T-000": {
+      "category": "гуманоидный",
+      "scale_factor": 0.85,
+      "mass_kg": 114.0,
+      "files": [
+        "T-000_1_skin.glb",
+        "T-000_2_armor.glb",
+        "T-000_3_chassis.glb",
+        "T-000_4_internals.glb",
+        "T-000_5_subsystems.glb",
+        "T-000_combined.glb"
+      ],
+      "combined_file": "T-000_combined.glb"
+    },
+    "HK-Ball": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "HK-Ball_1_skin.glb",
+        "HK-Ball_2_armor.glb",
+        "HK-Ball_3_chassis.glb",
+        "HK-Ball_4_internals.glb",
+        "HK-Ball_5_subsystems.glb",
+        "HK-Ball_combined.glb"
+      ],
+      "combined_file": "HK-Ball_combined.glb"
+    },
+    "HK-Crawler": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "HK-Crawler_1_skin.glb",
+        "HK-Crawler_2_armor.glb",
+        "HK-Crawler_3_chassis.glb",
+        "HK-Crawler_4_internals.glb",
+        "HK-Crawler_5_subsystems.glb",
+        "HK-Crawler_combined.glb"
+      ],
+      "combined_file": "HK-Crawler_combined.glb"
+    },
+    "HK-Heat_Ray": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "HK-Heat_Ray_1_skin.glb",
+        "HK-Heat_Ray_2_armor.glb",
+        "HK-Heat_Ray_3_chassis.glb",
+        "HK-Heat_Ray_4_internals.glb",
+        "HK-Heat_Ray_5_subsystems.glb",
+        "HK-Heat_Ray_combined.glb"
+      ],
+      "combined_file": "HK-Heat_Ray_combined.glb"
+    },
+    "HK-Hovercraft": {
+      "category": "наземный_HK",
+      "scale_factor": 1.5,
+      "mass_kg": 20000.0,
+      "files": [
+        "HK-Hovercraft_1_skin.glb",
+        "HK-Hovercraft_2_armor.glb",
+        "HK-Hovercraft_3_chassis.glb",
+        "HK-Hovercraft_4_internals.glb",
+        "HK-Hovercraft_5_subsystems.glb",
+        "HK-Hovercraft_combined.glb"
+      ],
+      "combined_file": "HK-Hovercraft_combined.glb"
+    },
+    "HK-Hydrofoil": {
+      "category": "водный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 500.0,
+      "files": [
+        "HK-Hydrofoil_1_skin.glb",
+        "HK-Hydrofoil_2_armor.glb",
+        "HK-Hydrofoil_3_chassis.glb",
+        "HK-Hydrofoil_4_internals.glb",
+        "HK-Hydrofoil_5_subsystems.glb",
+        "HK-Hydrofoil_combined.glb"
+      ],
+      "combined_file": "HK-Hydrofoil_combined.glb"
+    },
+    "HK-Jet": {
+      "category": "воздушный_HK",
+      "scale_factor": 2.0,
+      "mass_kg": 3000.0,
+      "files": [
+        "HK-Jet_1_skin.glb",
+        "HK-Jet_2_armor.glb",
+        "HK-Jet_3_chassis.glb",
+        "HK-Jet_4_internals.glb",
+        "HK-Jet_5_subsystems.glb",
+        "HK-Jet_combined.glb"
+      ],
+      "combined_file": "HK-Jet_combined.glb"
+    },
+    "HK-Ходок": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "HK-Ходок_1_skin.glb",
+        "HK-Ходок_2_armor.glb",
+        "HK-Ходок_3_chassis.glb",
+        "HK-Ходок_4_internals.glb",
+        "HK-Ходок_5_subsystems.glb",
+        "HK-Ходок_combined.glb"
+      ],
+      "combined_file": "HK-Ходок_combined.glb"
+    },
+    "HK-Mini_Ходок": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "HK-Mini_Ходок_1_skin.glb",
+        "HK-Mini_Ходок_2_armor.glb",
+        "HK-Mini_Ходок_3_chassis.glb",
+        "HK-Mini_Ходок_4_internals.glb",
+        "HK-Mini_Ходок_5_subsystems.glb",
+        "HK-Mini_Ходок_combined.glb"
+      ],
+      "combined_file": "HK-Mini_Ходок_combined.glb"
+    },
+    "HK-Satellite": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "HK-Satellite_1_skin.glb",
+        "HK-Satellite_2_armor.glb",
+        "HK-Satellite_3_chassis.glb",
+        "HK-Satellite_4_internals.glb",
+        "HK-Satellite_5_subsystems.glb",
+        "HK-Satellite_combined.glb"
+      ],
+      "combined_file": "HK-Satellite_combined.glb"
+    },
+    "MHK-Drone": {
+      "category": "воздушный_HK",
+      "scale_factor": 2.0,
+      "mass_kg": 3000.0,
+      "files": [
+        "MHK-Drone_1_skin.glb",
+        "MHK-Drone_2_armor.glb",
+        "MHK-Drone_3_chassis.glb",
+        "MHK-Drone_4_internals.glb",
+        "MHK-Drone_5_subsystems.glb",
+        "MHK-Drone_combined.glb"
+      ],
+      "combined_file": "MHK-Drone_combined.glb"
+    },
+    "RV-12_Dart": {
+      "category": "воздушный_HK",
+      "scale_factor": 2.0,
+      "mass_kg": 3000.0,
+      "files": [
+        "RV-12_Dart_1_skin.glb",
+        "RV-12_Dart_2_armor.glb",
+        "RV-12_Dart_3_chassis.glb",
+        "RV-12_Dart_4_internals.glb",
+        "RV-12_Dart_5_subsystems.glb",
+        "RV-12_Dart_combined.glb"
+      ],
+      "combined_file": "RV-12_Dart_combined.glb"
+    },
+    "Sea_Scorpion": {
+      "category": "водный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 500.0,
+      "files": [
+        "Sea_Scorpion_1_skin.glb",
+        "Sea_Scorpion_2_armor.glb",
+        "Sea_Scorpion_3_chassis.glb",
+        "Sea_Scorpion_4_internals.glb",
+        "Sea_Scorpion_5_subsystems.glb",
+        "Sea_Scorpion_combined.glb"
+      ],
+      "combined_file": "Sea_Scorpion_combined.glb"
+    },
+    "TQ-7": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "TQ-7_1_skin.glb",
+        "TQ-7_2_armor.glb",
+        "TQ-7_3_chassis.glb",
+        "TQ-7_4_internals.glb",
+        "TQ-7_5_subsystems.glb",
+        "TQ-7_combined.glb"
+      ],
+      "combined_file": "TQ-7_combined.glb"
+    },
+    "HK-003": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "HK-003_1_skin.glb",
+        "HK-003_2_armor.glb",
+        "HK-003_3_chassis.glb",
+        "HK-003_4_internals.glb",
+        "HK-003_5_subsystems.glb",
+        "HK-003_combined.glb"
+      ],
+      "combined_file": "HK-003_combined.glb"
+    },
+    "G-22": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "G-22_1_skin.glb",
+        "G-22_2_armor.glb",
+        "G-22_3_chassis.glb",
+        "G-22_4_internals.glb",
+        "G-22_5_subsystems.glb",
+        "G-22_combined.glb"
+      ],
+      "combined_file": "G-22_combined.glb"
+    },
+    "NH-101": {
+      "category": "гуманоидный",
+      "scale_factor": 0.875,
+      "mass_kg": 119.0,
+      "files": [
+        "NH-101_1_skin.glb",
+        "NH-101_2_armor.glb",
+        "NH-101_3_chassis.glb",
+        "NH-101_4_internals.glb",
+        "NH-101_5_subsystems.glb",
+        "NH-101_combined.glb"
+      ],
+      "combined_file": "NH-101_combined.glb"
+    },
+    "NH-107": {
+      "category": "гуманоидный",
+      "scale_factor": 0.875,
+      "mass_kg": 119.0,
+      "files": [
+        "NH-107_1_skin.glb",
+        "NH-107_2_armor.glb",
+        "NH-107_3_chassis.glb",
+        "NH-107_4_internals.glb",
+        "NH-107_5_subsystems.glb",
+        "NH-107_combined.glb"
+      ],
+      "combined_file": "NH-107_combined.glb"
+    },
+    "NH-201": {
+      "category": "гуманоидный",
+      "scale_factor": 0.875,
+      "mass_kg": 119.0,
+      "files": [
+        "NH-201_1_skin.glb",
+        "NH-201_2_armor.glb",
+        "NH-201_3_chassis.glb",
+        "NH-201_4_internals.glb",
+        "NH-201_5_subsystems.glb",
+        "NH-201_combined.glb"
+      ],
+      "combined_file": "NH-201_combined.glb"
+    },
+    "NH-207": {
+      "category": "гуманоидный",
+      "scale_factor": 0.875,
+      "mass_kg": 119.0,
+      "files": [
+        "NH-207_1_skin.glb",
+        "NH-207_2_armor.glb",
+        "NH-207_3_chassis.glb",
+        "NH-207_4_internals.glb",
+        "NH-207_5_subsystems.glb",
+        "NH-207_combined.glb"
+      ],
+      "combined_file": "NH-207_combined.glb"
+    },
+    "NH-301": {
+      "category": "гуманоидный",
+      "scale_factor": 0.875,
+      "mass_kg": 119.0,
+      "files": [
+        "NH-301_1_skin.glb",
+        "NH-301_2_armor.glb",
+        "NH-301_3_chassis.glb",
+        "NH-301_4_internals.glb",
+        "NH-301_5_subsystems.glb",
+        "NH-301_combined.glb"
+      ],
+      "combined_file": "NH-301_combined.glb"
+    },
+    "LAV-11": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "LAV-11_1_skin.glb",
+        "LAV-11_2_armor.glb",
+        "LAV-11_3_chassis.glb",
+        "LAV-11_4_internals.glb",
+        "LAV-11_5_subsystems.glb",
+        "LAV-11_combined.glb"
+      ],
+      "combined_file": "LAV-11_combined.glb"
+    },
+    "LAV-21": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "LAV-21_1_skin.glb",
+        "LAV-21_2_armor.glb",
+        "LAV-21_3_chassis.glb",
+        "LAV-21_4_internals.glb",
+        "LAV-21_5_subsystems.glb",
+        "LAV-21_combined.glb"
+      ],
+      "combined_file": "LAV-21_combined.glb"
+    },
+    "LAV-31": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "LAV-31_1_skin.glb",
+        "LAV-31_2_armor.glb",
+        "LAV-31_3_chassis.glb",
+        "LAV-31_4_internals.glb",
+        "LAV-31_5_subsystems.glb",
+        "LAV-31_combined.glb"
+      ],
+      "combined_file": "LAV-31_combined.glb"
+    },
+    "LAV-41": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "LAV-41_1_skin.glb",
+        "LAV-41_2_armor.glb",
+        "LAV-41_3_chassis.glb",
+        "LAV-41_4_internals.glb",
+        "LAV-41_5_subsystems.glb",
+        "LAV-41_combined.glb"
+      ],
+      "combined_file": "LAV-41_combined.glb"
+    },
+    "LAV-51": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "LAV-51_1_skin.glb",
+        "LAV-51_2_armor.glb",
+        "LAV-51_3_chassis.glb",
+        "LAV-51_4_internals.glb",
+        "LAV-51_5_subsystems.glb",
+        "LAV-51_combined.glb"
+      ],
+      "combined_file": "LAV-51_combined.glb"
+    },
+    "AFJ-60": {
+      "category": "воздушный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 3000.0,
+      "files": [
+        "AFJ-60_1_skin.glb",
+        "AFJ-60_2_armor.glb",
+        "AFJ-60_3_chassis.glb",
+        "AFJ-60_4_internals.glb",
+        "AFJ-60_5_subsystems.glb",
+        "AFJ-60_combined.glb"
+      ],
+      "combined_file": "AFJ-60_combined.glb"
+    },
+    "AFJ-70": {
+      "category": "воздушный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 3000.0,
+      "files": [
+        "AFJ-70_1_skin.glb",
+        "AFJ-70_2_armor.glb",
+        "AFJ-70_3_chassis.glb",
+        "AFJ-70_4_internals.glb",
+        "AFJ-70_5_subsystems.glb",
+        "AFJ-70_combined.glb"
+      ],
+      "combined_file": "AFJ-70_combined.glb"
+    },
+    "AFJ-80": {
+      "category": "воздушный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 3000.0,
+      "files": [
+        "AFJ-80_1_skin.glb",
+        "AFJ-80_2_armor.glb",
+        "AFJ-80_3_chassis.glb",
+        "AFJ-80_4_internals.glb",
+        "AFJ-80_5_subsystems.glb",
+        "AFJ-80_combined.glb"
+      ],
+      "combined_file": "AFJ-80_combined.glb"
+    },
+    "AFJ-90": {
+      "category": "воздушный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 3000.0,
+      "files": [
+        "AFJ-90_1_skin.glb",
+        "AFJ-90_2_armor.glb",
+        "AFJ-90_3_chassis.glb",
+        "AFJ-90_4_internals.glb",
+        "AFJ-90_5_subsystems.glb",
+        "AFJ-90_combined.glb"
+      ],
+      "combined_file": "AFJ-90_combined.glb"
+    },
+    "AFJ-100": {
+      "category": "воздушный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 3000.0,
+      "files": [
+        "AFJ-100_1_skin.glb",
+        "AFJ-100_2_armor.glb",
+        "AFJ-100_3_chassis.glb",
+        "AFJ-100_4_internals.glb",
+        "AFJ-100_5_subsystems.glb",
+        "AFJ-100_combined.glb"
+      ],
+      "combined_file": "AFJ-100_combined.glb"
+    },
+    "SD-50": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "SD-50_1_skin.glb",
+        "SD-50_2_armor.glb",
+        "SD-50_3_chassis.glb",
+        "SD-50_4_internals.glb",
+        "SD-50_5_subsystems.glb",
+        "SD-50_combined.glb"
+      ],
+      "combined_file": "SD-50_combined.glb"
+    },
+    "SD-60": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "SD-60_1_skin.glb",
+        "SD-60_2_armor.glb",
+        "SD-60_3_chassis.glb",
+        "SD-60_4_internals.glb",
+        "SD-60_5_subsystems.glb",
+        "SD-60_combined.glb"
+      ],
+      "combined_file": "SD-60_combined.glb"
+    },
+    "SD-70": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "SD-70_1_skin.glb",
+        "SD-70_2_armor.glb",
+        "SD-70_3_chassis.glb",
+        "SD-70_4_internals.glb",
+        "SD-70_5_subsystems.glb",
+        "SD-70_combined.glb"
+      ],
+      "combined_file": "SD-70_combined.glb"
+    },
+    "SD-80": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "SD-80_1_skin.glb",
+        "SD-80_2_armor.glb",
+        "SD-80_3_chassis.glb",
+        "SD-80_4_internals.glb",
+        "SD-80_5_subsystems.glb",
+        "SD-80_combined.glb"
+      ],
+      "combined_file": "SD-80_combined.glb"
+    },
+    "SD-90": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20000.0,
+      "files": [
+        "SD-90_1_skin.glb",
+        "SD-90_2_armor.glb",
+        "SD-90_3_chassis.glb",
+        "SD-90_4_internals.glb",
+        "SD-90_5_subsystems.glb",
+        "SD-90_combined.glb"
+      ],
+      "combined_file": "SD-90_combined.glb"
+    },
+    "NHA-17": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20004.0,
+      "files": [
+        "NHA-17_1_skin.glb",
+        "NHA-17_2_armor.glb",
+        "NHA-17_3_chassis.glb",
+        "NHA-17_4_internals.glb",
+        "NHA-17_5_subsystems.glb",
+        "NHA-17_combined.glb"
+      ],
+      "combined_file": "NHA-17_combined.glb"
+    },
+    "NHA-20": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20004.0,
+      "files": [
+        "NHA-20_1_skin.glb",
+        "NHA-20_2_armor.glb",
+        "NHA-20_3_chassis.glb",
+        "NHA-20_4_internals.glb",
+        "NHA-20_5_subsystems.glb",
+        "NHA-20_combined.glb"
+      ],
+      "combined_file": "NHA-20_combined.glb"
+    },
+    "NHA-27": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20004.0,
+      "files": [
+        "NHA-27_1_skin.glb",
+        "NHA-27_2_armor.glb",
+        "NHA-27_3_chassis.glb",
+        "NHA-27_4_internals.glb",
+        "NHA-27_5_subsystems.glb",
+        "NHA-27_combined.glb"
+      ],
+      "combined_file": "NHA-27_combined.glb"
+    },
+    "NHA-30": {
+      "category": "наземный_HK",
+      "scale_factor": 1.0,
+      "mass_kg": 20004.0,
+      "files": [
+        "NHA-30_1_skin.glb",
+        "NHA-30_2_armor.glb",
+        "NHA-30_3_chassis.glb",
+        "NHA-30_4_internals.glb",
+        "NHA-30_5_subsystems.glb",
+        "NHA-30_combined.glb"
+      ],
+      "combined_file": "NHA-30_combined.glb"
+    },
+    "M-25": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "M-25_1_skin.glb",
+        "M-25_2_armor.glb",
+        "M-25_3_chassis.glb",
+        "M-25_4_internals.glb",
+        "M-25_5_subsystems.glb",
+        "M-25_combined.glb"
+      ],
+      "combined_file": "M-25_combined.glb"
+    },
+    "M-27": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "M-27_1_skin.glb",
+        "M-27_2_armor.glb",
+        "M-27_3_chassis.glb",
+        "M-27_4_internals.glb",
+        "M-27_5_subsystems.glb",
+        "M-27_combined.glb"
+      ],
+      "combined_file": "M-27_combined.glb"
+    },
+    "R95": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "R95_1_skin.glb",
+        "R95_2_armor.glb",
+        "R95_3_chassis.glb",
+        "R95_4_internals.glb",
+        "R95_5_subsystems.glb",
+        "R95_combined.glb"
+      ],
+      "combined_file": "R95_combined.glb"
+    },
+    "V96": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "V96_1_skin.glb",
+        "V96_2_armor.glb",
+        "V96_3_chassis.glb",
+        "V96_4_internals.glb",
+        "V96_5_subsystems.glb",
+        "V96_combined.glb"
+      ],
+      "combined_file": "V96_combined.glb"
+    },
+    "PLM40": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "PLM40_1_skin.glb",
+        "PLM40_2_armor.glb",
+        "PLM40_3_chassis.glb",
+        "PLM40_4_internals.glb",
+        "PLM40_5_subsystems.glb",
+        "PLM40_combined.glb"
+      ],
+      "combined_file": "PLM40_combined.glb"
+    },
+    "X-90": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "X-90_1_skin.glb",
+        "X-90_2_armor.glb",
+        "X-90_3_chassis.glb",
+        "X-90_4_internals.glb",
+        "X-90_5_subsystems.glb",
+        "X-90_combined.glb"
+      ],
+      "combined_file": "X-90_combined.glb"
+    },
+    "RBS-80": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "RBS-80_1_skin.glb",
+        "RBS-80_2_armor.glb",
+        "RBS-80_3_chassis.glb",
+        "RBS-80_4_internals.glb",
+        "RBS-80_5_subsystems.glb",
+        "RBS-80_combined.glb"
+      ],
+      "combined_file": "RBS-80_combined.glb"
+    },
+    "RSB-80": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "RSB-80_1_skin.glb",
+        "RSB-80_2_armor.glb",
+        "RSB-80_3_chassis.glb",
+        "RSB-80_4_internals.glb",
+        "RSB-80_5_subsystems.glb",
+        "RSB-80_combined.glb"
+      ],
+      "combined_file": "RSB-80_combined.glb"
+    },
+    "VSB-90": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "VSB-90_1_skin.glb",
+        "VSB-90_2_armor.glb",
+        "VSB-90_3_chassis.glb",
+        "VSB-90_4_internals.glb",
+        "VSB-90_5_subsystems.glb",
+        "VSB-90_combined.glb"
+      ],
+      "combined_file": "VSB-90_combined.glb"
+    },
+    "VSB-95": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "VSB-95_1_skin.glb",
+        "VSB-95_2_armor.glb",
+        "VSB-95_3_chassis.glb",
+        "VSB-95_4_internals.glb",
+        "VSB-95_5_subsystems.glb",
+        "VSB-95_combined.glb"
+      ],
+      "combined_file": "VSB-95_combined.glb"
+    },
+    "Скайнет_Штурм_Cannon": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "Скайнет_Штурм_Cannon_1_skin.glb",
+        "Скайнет_Штурм_Cannon_2_armor.glb",
+        "Скайнет_Штурм_Cannon_3_chassis.glb",
+        "Скайнет_Штурм_Cannon_4_internals.glb",
+        "Скайнет_Штурм_Cannon_5_subsystems.glb",
+        "Скайнет_Штурм_Cannon_combined.glb"
+      ],
+      "combined_file": "Скайнет_Штурм_Cannon_combined.glb"
+    },
+    "M-95": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "M-95_1_skin.glb",
+        "M-95_2_armor.glb",
+        "M-95_3_chassis.glb",
+        "M-95_4_internals.glb",
+        "M-95_5_subsystems.glb",
+        "M-95_combined.glb"
+      ],
+      "combined_file": "M-95_combined.glb"
+    },
+    "TX_Plasma_Cannon": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "TX_Plasma_Cannon_1_skin.glb",
+        "TX_Plasma_Cannon_2_armor.glb",
+        "TX_Plasma_Cannon_3_chassis.glb",
+        "TX_Plasma_Cannon_4_internals.glb",
+        "TX_Plasma_Cannon_5_subsystems.glb",
+        "TX_Plasma_Cannon_combined.glb"
+      ],
+      "combined_file": "TX_Plasma_Cannon_combined.glb"
+    },
+    "TX_Flamethrower": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "TX_Flamethrower_1_skin.glb",
+        "TX_Flamethrower_2_armor.glb",
+        "TX_Flamethrower_3_chassis.glb",
+        "TX_Flamethrower_4_internals.glb",
+        "TX_Flamethrower_5_subsystems.glb",
+        "TX_Flamethrower_combined.glb"
+      ],
+      "combined_file": "TX_Flamethrower_combined.glb"
+    },
+    "TX_Grenade_Launcher": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "TX_Grenade_Launcher_1_skin.glb",
+        "TX_Grenade_Launcher_2_armor.glb",
+        "TX_Grenade_Launcher_3_chassis.glb",
+        "TX_Grenade_Launcher_4_internals.glb",
+        "TX_Grenade_Launcher_5_subsystems.glb",
+        "TX_Grenade_Launcher_combined.glb"
+      ],
+      "combined_file": "TX_Grenade_Launcher_combined.glb"
+    },
+    "TX_Circular_Saw": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "TX_Circular_Saw_1_skin.glb",
+        "TX_Circular_Saw_2_armor.glb",
+        "TX_Circular_Saw_3_chassis.glb",
+        "TX_Circular_Saw_4_internals.glb",
+        "TX_Circular_Saw_5_subsystems.glb",
+        "TX_Circular_Saw_combined.glb"
+      ],
+      "combined_file": "TX_Circular_Saw_combined.glb"
+    },
+    "TX_Nanotech_Injectors": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "TX_Nanotech_Injectors_1_skin.glb",
+        "TX_Nanotech_Injectors_2_armor.glb",
+        "TX_Nanotech_Injectors_3_chassis.glb",
+        "TX_Nanotech_Injectors_4_internals.glb",
+        "TX_Nanotech_Injectors_5_subsystems.glb",
+        "TX_Nanotech_Injectors_combined.glb"
+      ],
+      "combined_file": "TX_Nanotech_Injectors_combined.glb"
+    },
+    "TX_Retractable_Claw": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "TX_Retractable_Claw_1_skin.glb",
+        "TX_Retractable_Claw_2_armor.glb",
+        "TX_Retractable_Claw_3_chassis.glb",
+        "TX_Retractable_Claw_4_internals.glb",
+        "TX_Retractable_Claw_5_subsystems.glb",
+        "TX_Retractable_Claw_combined.glb"
+      ],
+      "combined_file": "TX_Retractable_Claw_combined.glb"
+    },
+    "HK_Plasma_Cannon_100kW": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "HK_Plasma_Cannon_100kW_1_skin.glb",
+        "HK_Plasma_Cannon_100kW_2_armor.glb",
+        "HK_Plasma_Cannon_100kW_3_chassis.glb",
+        "HK_Plasma_Cannon_100kW_4_internals.glb",
+        "HK_Plasma_Cannon_100kW_5_subsystems.glb",
+        "HK_Plasma_Cannon_100kW_combined.glb"
+      ],
+      "combined_file": "HK_Plasma_Cannon_100kW_combined.glb"
+    },
+    "NHA_Plasma_Cannon_50kW": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 154.0,
+      "files": [
+        "NHA_Plasma_Cannon_50kW_1_skin.glb",
+        "NHA_Plasma_Cannon_50kW_2_armor.glb",
+        "NHA_Plasma_Cannon_50kW_3_chassis.glb",
+        "NHA_Plasma_Cannon_50kW_4_internals.glb",
+        "NHA_Plasma_Cannon_50kW_5_subsystems.glb",
+        "NHA_Plasma_Cannon_50kW_combined.glb"
+      ],
+      "combined_file": "NHA_Plasma_Cannon_50kW_combined.glb"
+    },
+    "Harvester_Plasma_Cannon": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "Harvester_Plasma_Cannon_1_skin.glb",
+        "Harvester_Plasma_Cannon_2_armor.glb",
+        "Harvester_Plasma_Cannon_3_chassis.glb",
+        "Harvester_Plasma_Cannon_4_internals.glb",
+        "Harvester_Plasma_Cannon_5_subsystems.glb",
+        "Harvester_Plasma_Cannon_combined.glb"
+      ],
+      "combined_file": "Harvester_Plasma_Cannon_combined.glb"
+    },
+    "FLK_Cannon": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "FLK_Cannon_1_skin.glb",
+        "FLK_Cannon_2_armor.glb",
+        "FLK_Cannon_3_chassis.glb",
+        "FLK_Cannon_4_internals.glb",
+        "FLK_Cannon_5_subsystems.glb",
+        "FLK_Cannon_combined.glb"
+      ],
+      "combined_file": "FLK_Cannon_combined.glb"
+    },
+    "LSA_Machine_Gun": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "LSA_Machine_Gun_1_skin.glb",
+        "LSA_Machine_Gun_2_armor.glb",
+        "LSA_Machine_Gun_3_chassis.glb",
+        "LSA_Machine_Gun_4_internals.glb",
+        "LSA_Machine_Gun_5_subsystems.glb",
+        "LSA_Machine_Gun_combined.glb"
+      ],
+      "combined_file": "LSA_Machine_Gun_combined.glb"
+    },
+    "Mimetic_Polyalloy_Оружиеs": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "Mimetic_Polyalloy_Оружиеs_1_skin.glb",
+        "Mimetic_Polyalloy_Оружиеs_2_armor.glb",
+        "Mimetic_Polyalloy_Оружиеs_3_chassis.glb",
+        "Mimetic_Polyalloy_Оружиеs_4_internals.glb",
+        "Mimetic_Polyalloy_Оружиеs_5_subsystems.glb",
+        "Mimetic_Polyalloy_Оружиеs_combined.glb"
+      ],
+      "combined_file": "Mimetic_Polyalloy_Оружиеs_combined.glb"
+    },
+    "Spider_Bomb": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "Spider_Bomb_1_skin.glb",
+        "Spider_Bomb_2_armor.glb",
+        "Spider_Bomb_3_chassis.glb",
+        "Spider_Bomb_4_internals.glb",
+        "Spider_Bomb_5_subsystems.glb",
+        "Spider_Bomb_combined.glb"
+      ],
+      "combined_file": "Spider_Bomb_combined.glb"
+    },
+    "Spider_Мина": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "Spider_Мина_1_skin.glb",
+        "Spider_Мина_2_armor.glb",
+        "Spider_Мина_3_chassis.glb",
+        "Spider_Мина_4_internals.glb",
+        "Spider_Мина_5_subsystems.glb",
+        "Spider_Мина_combined.glb"
+      ],
+      "combined_file": "Spider_Мина_combined.glb"
+    },
+    "Seeker": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "Seeker_1_skin.glb",
+        "Seeker_2_armor.glb",
+        "Seeker_3_chassis.glb",
+        "Seeker_4_internals.glb",
+        "Seeker_5_subsystems.glb",
+        "Seeker_combined.glb"
+      ],
+      "combined_file": "Seeker_combined.glb"
+    },
+    "ARTIE": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "ARTIE_1_skin.glb",
+        "ARTIE_2_armor.glb",
+        "ARTIE_3_chassis.glb",
+        "ARTIE_4_internals.glb",
+        "ARTIE_5_subsystems.glb",
+        "ARTIE_combined.glb"
+      ],
+      "combined_file": "ARTIE_combined.glb"
+    },
+    "IAD-ChemTech": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "IAD-ChemTech_1_skin.glb",
+        "IAD-ChemTech_2_armor.glb",
+        "IAD-ChemTech_3_chassis.glb",
+        "IAD-ChemTech_4_internals.glb",
+        "IAD-ChemTech_5_subsystems.glb",
+        "IAD-ChemTech_combined.glb"
+      ],
+      "combined_file": "IAD-ChemTech_combined.glb"
+    },
+    "Toxin_Coated_Spike": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "Toxin_Coated_Spike_1_skin.glb",
+        "Toxin_Coated_Spike_2_armor.glb",
+        "Toxin_Coated_Spike_3_chassis.glb",
+        "Toxin_Coated_Spike_4_internals.glb",
+        "Toxin_Coated_Spike_5_subsystems.glb",
+        "Toxin_Coated_Spike_combined.glb"
+      ],
+      "combined_file": "Toxin_Coated_Spike_combined.glb"
+    },
+    "Nurse_Hobson": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "Nurse_Hobson_1_skin.glb",
+        "Nurse_Hobson_2_armor.glb",
+        "Nurse_Hobson_3_chassis.glb",
+        "Nurse_Hobson_4_internals.glb",
+        "Nurse_Hobson_5_subsystems.glb",
+        "Nurse_Hobson_combined.glb"
+      ],
+      "combined_file": "Nurse_Hobson_combined.glb"
+    },
+    "Скайнет_Turret": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "Скайнет_Turret_1_skin.glb",
+        "Скайнет_Turret_2_armor.glb",
+        "Скайнет_Turret_3_chassis.glb",
+        "Скайнет_Turret_4_internals.glb",
+        "Скайнет_Turret_5_subsystems.glb",
+        "Скайнет_Turret_combined.glb"
+      ],
+      "combined_file": "Скайнет_Turret_combined.glb"
+    },
+    "Arm_Mounted_Gatling_Gun": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "Arm_Mounted_Gatling_Gun_1_skin.glb",
+        "Arm_Mounted_Gatling_Gun_2_armor.glb",
+        "Arm_Mounted_Gatling_Gun_3_chassis.glb",
+        "Arm_Mounted_Gatling_Gun_4_internals.glb",
+        "Arm_Mounted_Gatling_Gun_5_subsystems.glb",
+        "Arm_Mounted_Gatling_Gun_combined.glb"
+      ],
+      "combined_file": "Arm_Mounted_Gatling_Gun_combined.glb"
+    },
+    "FN_F2000": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "FN_F2000_1_skin.glb",
+        "FN_F2000_2_armor.glb",
+        "FN_F2000_3_chassis.glb",
+        "FN_F2000_4_internals.glb",
+        "FN_F2000_5_subsystems.glb",
+        "FN_F2000_combined.glb"
+      ],
+      "combined_file": "FN_F2000_combined.glb"
+    },
+    "Миниган_Скайнет": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "Миниган_Скайнет_1_skin.glb",
+        "Миниган_Скайнет_2_armor.glb",
+        "Миниган_Скайнет_3_chassis.glb",
+        "Миниган_Скайнет_4_internals.glb",
+        "Миниган_Скайнет_5_subsystems.glb",
+        "Миниган_Скайнет_combined.glb"
+      ],
+      "combined_file": "Миниган_Скайнет_combined.glb"
+    },
+    "FL-4H_v4": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "FL-4H_v4_1_skin.glb",
+        "FL-4H_v4_2_armor.glb",
+        "FL-4H_v4_3_chassis.glb",
+        "FL-4H_v4_4_internals.glb",
+        "FL-4H_v4_5_subsystems.glb",
+        "FL-4H_v4_combined.glb"
+      ],
+      "combined_file": "FL-4H_v4_combined.glb"
+    },
+    "M134_Миниган_Скайнет": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "M134_Миниган_Скайнет_1_skin.glb",
+        "M134_Миниган_Скайнет_2_armor.glb",
+        "M134_Миниган_Скайнет_3_chassis.glb",
+        "M134_Миниган_Скайнет_4_internals.glb",
+        "M134_Миниган_Скайнет_5_subsystems.glb",
+        "M134_Миниган_Скайнет_combined.glb"
+      ],
+      "combined_file": "M134_Миниган_Скайнет_combined.glb"
+    },
+    "Gatling_600rpm_T70": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "Gatling_600rpm_T70_1_skin.glb",
+        "Gatling_600rpm_T70_2_armor.glb",
+        "Gatling_600rpm_T70_3_chassis.glb",
+        "Gatling_600rpm_T70_4_internals.glb",
+        "Gatling_600rpm_T70_5_subsystems.glb",
+        "Gatling_600rpm_T70_combined.glb"
+      ],
+      "combined_file": "Gatling_600rpm_T70_combined.glb"
+    },
+    "Rev9_Polyalloy_Оружиеs": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "Rev9_Polyalloy_Оружиеs_1_skin.glb",
+        "Rev9_Polyalloy_Оружиеs_2_armor.glb",
+        "Rev9_Polyalloy_Оружиеs_3_chassis.glb",
+        "Rev9_Polyalloy_Оружиеs_4_internals.glb",
+        "Rev9_Polyalloy_Оружиеs_5_subsystems.glb",
+        "Rev9_Polyalloy_Оружиеs_combined.glb"
+      ],
+      "combined_file": "Rev9_Polyalloy_Оружиеs_combined.glb"
+    },
+    "EMP_emitter_NHA10": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "EMP_emitter_NHA10_1_skin.glb",
+        "EMP_emitter_NHA10_2_armor.glb",
+        "EMP_emitter_NHA10_3_chassis.glb",
+        "EMP_emitter_NHA10_4_internals.glb",
+        "EMP_emitter_NHA10_5_subsystems.glb",
+        "EMP_emitter_NHA10_combined.glb"
+      ],
+      "combined_file": "EMP_emitter_NHA10_combined.glb"
+    },
+    "APKWS_Rockets": {
+      "category": "прочее",
+      "scale_factor": 1.0,
+      "mass_kg": 150.0,
+      "files": [
+        "APKWS_Rockets_1_skin.glb",
+        "APKWS_Rockets_2_armor.glb",
+        "APKWS_Rockets_3_chassis.glb",
+        "APKWS_Rockets_4_internals.glb",
+        "APKWS_Rockets_5_subsystems.glb",
+        "APKWS_Rockets_combined.glb"
+      ],
+      "combined_file": "APKWS_Rockets_combined.glb"
+    },
+    "GRACE-L": {
+      "category": "трансформированный",
+      "scale_factor": 1.051,
+      "mass_kg": 82.0,
+      "files": [
+        "GRACE-L_1_skin.glb",
+        "GRACE-L_2_armor.glb",
+        "GRACE-L_3_chassis.glb",
+        "GRACE-L_4_internals.glb",
+        "GRACE-L_5_subsystems.glb",
+        "GRACE-L_combined.glb"
+      ],
+      "combined_file": "GRACE-L_combined.glb"
+    },
+    "GRACE-S": {
+      "category": "трансформированный",
+      "scale_factor": 1.051,
+      "mass_kg": 96.0,
+      "files": [
+        "GRACE-S_1_skin.glb",
+        "GRACE-S_2_armor.glb",
+        "GRACE-S_3_chassis.glb",
+        "GRACE-S_4_internals.glb",
+        "GRACE-S_5_subsystems.glb",
+        "GRACE-S_combined.glb"
+      ],
+      "combined_file": "GRACE-S_combined.glb"
+    },
+    "GRACE-H": {
+      "category": "трансформированный",
+      "scale_factor": 1.051,
+      "mass_kg": 119.0,
+      "files": [
+        "GRACE-H_1_skin.glb",
+        "GRACE-H_2_armor.glb",
+        "GRACE-H_3_chassis.glb",
+        "GRACE-H_4_internals.glb",
+        "GRACE-H_5_subsystems.glb",
+        "GRACE-H_combined.glb"
+      ],
+      "combined_file": "GRACE-H_combined.glb"
+    },
+    "GRACE-X": {
+      "category": "трансформированный",
+      "scale_factor": 1.051,
+      "mass_kg": 139.0,
+      "files": [
+        "GRACE-X_1_skin.glb",
+        "GRACE-X_2_armor.glb",
+        "GRACE-X_3_chassis.glb",
+        "GRACE-X_4_internals.glb",
+        "GRACE-X_5_subsystems.glb",
+        "GRACE-X_combined.glb"
+      ],
+      "combined_file": "GRACE-X_combined.glb"
+    }
+  }
+}

@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skynet Archive — 3D Model Viewer</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', system-ui, sans-serif; 
+            background: #0a0a0f; 
+            color: #c9d1d9; 
+            overflow: hidden;
+            height: 100vh;
+        }
+        
+        #app {
+            display: flex;
+            height: 100vh;
+        }
+        
+        /* Sidebar */
+        #sidebar {
+            width: 320px;
+            background: #161b22;
+            border-right: 1px solid #30363d;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        
+        #sidebar-header {
+            padding: 16px;
+            border-bottom: 1px solid #30363d;
+            background: #0d1117;
+        }
+        
+        #sidebar-header h1 {
+            font-size: 16px;
+            color: #58a6ff;
+            margin-bottom: 4px;
+        }
+        
+        #sidebar-header p {
+            font-size: 11px;
+            color: #8b949e;
+        }
+        
+        #model-search {
+            padding: 12px 16px;
+            border-bottom: 1px solid #30363d;
+        }
+        
+        #model-search input {
+            width: 100%;
+            padding: 8px 12px;
+            background: #0d1117;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            color: #c9d1d9;
+            font-size: 13px;
+        }
+        
+        #model-search input:focus {
+            outline: none;
+            border-color: #58a6ff;
+        }
+        
+        #model-list {
+            flex: 1;
+            overflow-y: auto;
+            padding: 8px;
+        }
+        
+        .model-item {
+            padding: 8px 12px;
+            margin: 2px 0;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 13px;
+            transition: background 0.15s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .model-item:hover {
+            background: #21262d;
+        }
+        
+        .model-item.active {
+            background: #1f6feb;
+            color: white;
+        }
+        
+        .model-item .category-badge {
+            font-size: 10px;
+            padding: 2px 6px;
+            border-radius: 3px;
+            background: #30363d;
+            color: #8b949e;
+        }
+        
+        .model-item.active .category-badge {
+            background: rgba(255,255,255,0.2);
+            color: white;
+        }
+        
+        /* Layer controls */
+        #layer-controls {
+            padding: 16px;
+            border-top: 1px solid #30363d;
+            background: #0d1117;
+        }
+        
+        #layer-controls h3 {
+            font-size: 12px;
+            color: #8b949e;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .layer-toggle {
+            display: flex;
+            align-items: center;
+            padding: 6px 0;
+            cursor: pointer;
+            font-size: 13px;
+        }
+        
+        .layer-toggle input {
+            margin-right: 10px;
+            width: 16px;
+            height: 16px;
+            accent-color: #58a6ff;
+        }
+        
+        .layer-toggle .color-dot {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+        
+        /* Viewer */
+        #viewer {
+            flex: 1;
+            position: relative;
+            background: #0d1117;
+        }
+        
+        #canvas-container {
+            width: 100%;
+            height: 100%;
+        }
+        
+        #viewer-header {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            right: 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 10;
+        }
+        
+        #model-info {
+            background: rgba(22, 27, 34, 0.9);
+            padding: 12px 20px;
+            border-radius: 8px;
+            border: 1px solid #30363d;
+            backdrop-filter: blur(8px);
+        }
+        
+        #model-info h2 {
+            font-size: 18px;
+            color: #58a6ff;
+            margin-bottom: 4px;
+        }
+        
+        #model-info .info-row {
+            display: flex;
+            gap: 16px;
+            font-size: 12px;
+            color: #8b949e;
+        }
+        
+        #model-info .info-row span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        
+        #viewer-controls {
+            display: flex;
+            gap: 8px;
+        }
+        
+        #viewer-controls button {
+            padding: 8px 14px;
+            background: rgba(22, 27, 34, 0.9);
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            color: #c9d1d9;
+            cursor: pointer;
+            font-size: 12px;
+            backdrop-filter: blur(8px);
+            transition: all 0.15s;
+        }
+        
+        #viewer-controls button:hover {
+            background: #21262d;
+            border-color: #58a6ff;
+        }
+        
+        #viewer-controls button.active {
+            background: #1f6feb;
+            color: white;
+        }
+        
+        #loading {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(22, 27, 34, 0.95);
+            padding: 20px 40px;
+            border-radius: 8px;
+            border: 1px solid #30363d;
+            font-size: 14px;
+            color: #8b949e;
+            display: none;
+        }
+        
+        #loading.active {
+            display: block;
+        }
+        
+        #loading .spinner {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            border: 2px solid #30363d;
+            border-top-color: #58a6ff;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+            margin-right: 10px;
+        }
+        
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        
+        /* Stats bar */
+        #stats-bar {
+            position: absolute;
+            bottom: 16px;
+            left: 16px;
+            right: 16px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            color: #8b949e;
+            background: rgba(22, 27, 34, 0.7);
+            padding: 8px 16px;
+            border-radius: 6px;
+            border: 1px solid #30363d;
+            backdrop-filter: blur(8px);
+        }
+        
+        /* Scrollbar */
+        #model-list::-webkit-scrollbar { width: 6px; }
+        #model-list::-webkit-scrollbar-track { background: #0d1117; }
+        #model-list::-webkit-scrollbar-thumb { background: #30363d; border-radius: 3px; }
+        #model-list::-webkit-scrollbar-thumb:hover { background: #484f58; }
+    </style>
+</head>
+<body>
+    <div id="app">
+        <!-- Sidebar -->
+        <div id="sidebar">
+            <div id="sidebar-header">
+                <h1>SKYNET ARCHIVE</h1>
+                <p>3D Model Viewer v1.21 — 162 models</p>
+            </div>
+            
+            <div id="model-search">
+                <input type="text" id="search-input" placeholder="Search models..." oninput="filterModels()">
+            </div>
+            
+            <div id="model-list">
+                <!-- Populated by JS -->
+            </div>
+            
+            <div id="layer-controls">
+                <h3>Layers</h3>
+                <label class="layer-toggle">
+                    <input type="checkbox" id="layer-skin" checked onchange="toggleLayer('1_skin', this.checked)">
+                    <span class="color-dot" style="background: rgb(218, 179, 153);"></span>
+                    1. Skin (External)
+                </label>
+                <label class="layer-toggle">
+                    <input type="checkbox" id="layer-armor" checked onchange="toggleLayer('2_armor', this.checked)">
+                    <span class="color-dot" style="background: rgb(100, 100, 110);"></span>
+                    2. Armor (Ti-MMC+B4C)
+                </label>
+                <label class="layer-toggle">
+                    <input type="checkbox" id="layer-chassis" checked onchange="toggleLayer('3_chassis', this.checked)">
+                    <span class="color-dot" style="background: rgb(180, 180, 190);"></span>
+                    3. Chassis (Endoskeleton)
+                </label>
+                <label class="layer-toggle">
+                    <input type="checkbox" id="layer-internals" checked onchange="toggleLayer('4_internals', this.checked)">
+                    <span class="color-dot" style="background: rgb(80, 130, 200);"></span>
+                    4. Internals (Power+CPU)
+                </label>
+                <label class="layer-toggle">
+                    <input type="checkbox" id="layer-subsystems" checked onchange="toggleLayer('5_subsystems', this.checked)">
+                    <span class="color-dot" style="background: rgb(50, 180, 80);"></span>
+                    5. Subsystems (Sensors)
+                </label>
+            </div>
+        </div>
+        
+        <!-- Viewer -->
+        <div id="viewer">
+            <div id="viewer-header">
+                <div id="model-info">
+                    <h2 id="info-name">Select a model</h2>
+                    <div class="info-row">
+                        <span id="info-category">Category: —</span>
+                        <span id="info-mass">Mass: —</span>
+                        <span id="info-scale">Scale: —</span>
+                    </div>
+                </div>
+                <div id="viewer-controls">
+                    <button id="btn-wireframe" onclick="toggleWireframe()">Wireframe</button>
+                    <button id="btn-reset" onclick="resetCamera()">Reset View</button>
+                    <button id="btn-screenshot" onclick="takeScreenshot()">Screenshot</button>
+                </div>
+            </div>
+            
+            <div id="canvas-container"></div>
+            
+            <div id="loading">
+                <span class="spinner"></span>
+                Loading model...
+            </div>
+            
+            <div id="stats-bar">
+                <span id="stats-fps">FPS: —</span>
+                <span id="stats-tris">Triangles: —</span>
+                <span id="stats-layers">Layers: 5/5</span>
+                <span>Archive v1.21 · 162 models · 972 GLB files</span>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Three.js import map -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+    
+    <script type="module">
+        import * as THREE from 'three';
+        import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+        import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+        
+        // ============================================================
+        // Load model index
+        // ============================================================
+        let modelIndex = {};
+        let currentModel = null;
+        let currentGltf = null;
+        let wireframe = false;
+        const layerVisibility = {
+            '1_skin': true,
+            '2_armor': true,
+            '3_chassis': true,
+            '4_internals': true,
+            '5_subsystems': true,
+        };
+        
+        // Load model index from JSON
+        async function loadModelIndex() {
+            try {
+                const response = await fetch('./_model_index.json');
+                modelIndex = await response.json();
+                populateModelList();
+            } catch (e) {
+                console.error('Failed to load model index:', e);
+                // Fallback: show hardcoded T-800
+                document.getElementById('model-list').innerHTML = 
+                    '<div style="padding:16px;color:#f85149;">Failed to load model index. Run generate_all_3d_models.py first.</div>';
+            }
+        }
+        
+        function populateModelList() {
+            const list = document.getElementById('model-list');
+            list.innerHTML = '';
+            
+            const models = modelIndex.models || {};
+            const sorted = Object.entries(models).sort((a, b) => a[0].localeCompare(b[0]));
+            
+            for (const [modelId, info] of sorted) {
+                const item = document.createElement('div');
+                item.className = 'model-item';
+                item.dataset.modelId = modelId;
+                item.dataset.searchText = modelId.toLowerCase() + ' ' + (info.category || '').toLowerCase();
+                item.innerHTML = `
+                    <span>${modelId}</span>
+                    <span class="category-badge">${info.category || 'other'}</span>
+                `;
+                item.onclick = () => loadModel(modelId);
+                list.appendChild(item);
+            }
+            
+            // Auto-load first model (T-800)
+            if (sorted.length > 0) {
+                loadModel('T-800');
+            }
+        }
+        
+        window.filterModels = function() {
+            const query = document.getElementById('search-input').value.toLowerCase();
+            const items = document.querySelectorAll('.model-item');
+            let visible = 0;
+            items.forEach(item => {
+                const text = item.dataset.searchText;
+                if (text.includes(query)) {
+                    item.style.display = '';
+                    visible++;
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        };
+        
+        // ============================================================
+        // Three.js scene setup
+        // ============================================================
+        const container = document.getElementById('canvas-container');
+        const scene = new THREE.Scene();
+        scene.background = new THREE.Color(0x0d1117);
+        scene.fog = new THREE.Fog(0x0d1117, 5000, 15000);
+        
+        const camera = new THREE.PerspectiveCamera(
+            45,
+            container.clientWidth / container.clientHeight,
+            1,
+            50000
+        );
+        camera.position.set(2000, 1500, 3000);
+        
+        const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.setPixelRatio(window.devicePixelRatio);
+        renderer.shadowMap.enabled = true;
+        renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 1.0;
+        container.appendChild(renderer.domElement);
+        
+        // Controls
+        const controls = new OrbitControls(camera, renderer.domElement);
+        controls.enableDamping = true;
+        controls.dampingFactor = 0.05;
+        controls.minDistance = 100;
+        controls.maxDistance = 10000;
+        
+        // Lighting
+        const ambientLight = new THREE.AmbientLight(0x404060, 0.5);
+        scene.add(ambientLight);
+        
+        const dirLight = new THREE.DirectionalLight(0xffffff, 0.8);
+        dirLight.position.set(2000, 3000, 2000);
+        dirLight.castShadow = true;
+        dirLight.shadow.mapSize.width = 2048;
+        dirLight.shadow.mapSize.height = 2048;
+        dirLight.shadow.camera.near = 100;
+        dirLight.shadow.camera.far = 15000;
+        dirLight.shadow.camera.left = -5000;
+        dirLight.shadow.camera.right = 5000;
+        dirLight.shadow.camera.top = 5000;
+        dirLight.shadow.camera.bottom = -5000;
+        scene.add(dirLight);
+        
+        const fillLight = new THREE.DirectionalLight(0x58a6ff, 0.3);
+        fillLight.position.set(-2000, 1000, -2000);
+        scene.add(fillLight);
+        
+        // Ground grid
+        const gridHelper = new THREE.GridHelper(10000, 50, 0x30363d, 0x21262d);
+        gridHelper.position.y = 0;
+        scene.add(gridHelper);
+        
+        // GLTF Loader
+        const loader = new GLTFLoader();
+        
+        // ============================================================
+        // Load model
+        // ============================================================
+        async function loadModel(modelId) {
+            if (currentModel === modelId) return;
+            
+            // Show loading
+            document.getElementById('loading').classList.add('active');
+            
+            // Update active item
+            document.querySelectorAll('.model-item').forEach(item => {
+                item.classList.toggle('active', item.dataset.modelId === modelId);
+            });
+            
+            // Update info
+            const info = modelIndex.models?.[modelId];
+            if (info) {
+                document.getElementById('info-name').textContent = modelId;
+                document.getElementById('info-category').textContent = `Category: ${info.category || '—'}`;
+                document.getElementById('info-mass').textContent = `Mass: ${info.mass_kg || '—'} kg`;
+                document.getElementById('info-scale').textContent = `Scale: ${info.scale_factor || 1.0}`;
+            }
+            
+            // Remove old model
+            if (currentGltf) {
+                scene.remove(currentGltf.scene);
+                currentGltf = null;
+            }
+            
+            // Load combined GLB
+            const safeId = modelId.replace(/ /g, '_').replace(/\//g, '_');
+            const url = `./${safeId}_combined.glb`;
+            
+            try {
+                const gltf = await loader.loadAsync(url);
+                currentGltf = gltf;
+                currentModel = modelId;
+                
+                // Apply layer visibility
+                gltf.scene.traverse((child) => {
+                    if (child.isMesh) {
+                        // Try to match node name to layer
+                        const name = child.name || child.parent?.name || '';
+                        for (const layer in layerVisibility) {
+                            if (name.includes(layer) || name.includes(layer.replace('_', ''))) {
+                                child.visible = layerVisibility[layer];
+                                break;
+                            }
+                        }
+                        
+                        // Enable shadows
+                        child.castShadow = true;
+                        child.receiveShadow = true;
+                        
+                        // Apply wireframe if needed
+                        if (wireframe && child.material) {
+                            child.material.wireframe = true;
+                        }
+                    }
+                });
+                
+                // Center and scale model
+                const box = new THREE.Box3().setFromObject(gltf.scene);
+                const center = box.getCenter(new THREE.Vector3());
+                const size = box.getSize(new THREE.Vector3());
+                const maxDim = Math.max(size.x, size.y, size.z);
+                const scale = 2000 / maxDim;
+                
+                gltf.scene.position.sub(center.multiplyScalar(scale));
+                gltf.scene.scale.multiplyScalar(scale);
+                gltf.scene.position.y -= box.min.y * scale - 500; // Place on grid
+                
+                scene.add(gltf.scene);
+                
+                // Update camera to frame the model
+                const frameSize = maxDim * scale;
+                camera.position.set(frameSize * 1.5, frameSize, frameSize * 2);
+                controls.target.set(0, frameSize * 0.3, 0);
+                controls.update();
+                
+                // Update stats
+                let triCount = 0;
+                gltf.scene.traverse((child) => {
+                    if (child.isMesh) {
+                        triCount += child.geometry.attributes.position.count / 3;
+                    }
+                });
+                document.getElementById('stats-tris').textContent = `Triangles: ${Math.round(triCount).toLocaleString()}`;
+                
+            } catch (e) {
+                console.error('Failed to load model:', e);
+                document.getElementById('loading').textContent = 'Error: ' + e.message;
+            } finally {
+                document.getElementById('loading').classList.remove('active');
+            }
+        }
+        
+        window.loadModel = loadModel;
+        
+        // ============================================================
+        // Layer toggle
+        // ============================================================
+        window.toggleLayer = function(layerName, visible) {
+            layerVisibility[layerName] = visible;
+            
+            if (currentGltf) {
+                currentGltf.scene.traverse((child) => {
+                    if (child.isMesh) {
+                        const name = child.name || child.parent?.name || '';
+                        if (name.includes(layerName) || name.includes(layerName.replace('_', ''))) {
+                            child.visible = visible;
+                        }
+                    }
+                });
+            }
+            
+            // Update layer count
+            const active = Object.values(layerVisibility).filter(v => v).length;
+            document.getElementById('stats-layers').textContent = `Layers: ${active}/5`;
+        };
+        
+        // ============================================================
+        // Wireframe toggle
+        // ============================================================
+        window.toggleWireframe = function() {
+            wireframe = !wireframe;
+            document.getElementById('btn-wireframe').classList.toggle('active', wireframe);
+            
+            if (currentGltf) {
+                currentGltf.scene.traverse((child) => {
+                    if (child.isMesh && child.material) {
+                        child.material.wireframe = wireframe;
+                    }
+                });
+            }
+        };
+        
+        // ============================================================
+        // Reset camera
+        // ============================================================
+        window.resetCamera = function() {
+            if (currentGltf) {
+                const box = new THREE.Box3().setFromObject(currentGltf.scene);
+                const size = box.getSize(new THREE.Vector3());
+                const maxDim = Math.max(size.x, size.y, size.z);
+                camera.position.set(maxDim * 1.5, maxDim, maxDim * 2);
+                controls.target.set(0, maxDim * 0.3, 0);
+                controls.update();
+            }
+        };
+        
+        // ============================================================
+        // Screenshot
+        // ============================================================
+        window.takeScreenshot = function() {
+            renderer.render(scene, camera);
+            const dataURL = renderer.domElement.toDataURL('image/png');
+            const link = document.createElement('a');
+            link.download = `${currentModel || 'model'}_screenshot.png`;
+            link.href = dataURL;
+            link.click();
+        };
+        
+        // ============================================================
+        // Animation loop
+        // ============================================================
+        let lastTime = performance.now();
+        let frameCount = 0;
+        let fps = 0;
+        
+        function animate() {
+            requestAnimationFrame(animate);
+            controls.update();
+            renderer.render(scene, camera);
+            
+            // FPS counter
+            frameCount++;
+            const now = performance.now();
+            if (now - lastTime >= 1000) {
+                fps = Math.round(frameCount * 1000 / (now - lastTime));
+                document.getElementById('stats-fps').textContent = `FPS: ${fps}`;
+                frameCount = 0;
+                lastTime = now;
+            }
+        }
+        
+        // ============================================================
+        // Handle resize
+        // ============================================================
+        window.addEventListener('resize', () => {
+            camera.aspect = container.clientWidth / container.clientHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(container.clientWidth, container.clientHeight);
+        });
+        
+        // Start
+        loadModelIndex();
+        animate();
+    </script>
+</body>
+</html>
