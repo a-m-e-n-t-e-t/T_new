@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 77,
+    "total_scripts": 76,
     "categories": [
       "analysis",
       "audit",
@@ -814,15 +814,6 @@
       "category": "schema_upgrade",
       "description": "Apply 9 evolution directions to all 167 models (v3 Stirling + tech replacements + thermal + optical + cross-model + assembly)",
       "lines": 420,
-      "status": "active",
-      "depends_on": []
-    },
-    {
-      "filename": "apply_improvements_to_complex_components.py",
-      "version": "v3.5.0",
-      "category": "schema_upgrade",
-      "description": "Apply 25 improvement patterns to 94 complex components (TPV, Ni-63, TMR CPU, DLC/Nikasil, VO2, MXene, etc.)",
-      "lines": 500,
       "status": "active",
       "depends_on": []
     }
