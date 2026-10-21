@@ -40814,8 +40814,8 @@
           "verification_type": "web_verified_from_grace_html",
           "source": "Wikipedia LVAD + continuous-flow artificial heart",
           "verification_date": "2026-10-21T02:35:59.681088+00:00",
-          "reality_status": "CANON",
-          "reality_note": "Fictional Terminator universe technology"
+          "reality_status": "MODERN_ANALOGUE",
+          "reality_note": "Real continuous-flow LVAD (Left Ventricular Assist Device) industrial technology (HeartMate 3 by Abbott, MVAD by Medtronic) used as modern analogue for canon T-800 artificial heart pump (Marcus Wright canon: 'human heart, very powerful'). Real specs: 60g, 8 cm³, 200 L/min peak, 100+ year MTBF, composite valves LLZO+ZTA, FD-SOI pacemaker control. Source: Wikipedia LVAD + Abbott HeartMate 3 + Medtronic MVAD"
         },
         {
           "id": "tec108",
@@ -429486,6 +429486,14 @@
       "correction": "ФЛ-4H reclassified from CANON to MODERN_ANALOGUE",
       "rationale": "Alice v10.1 26-32.html shows ФЛ-4H is a REAL directed-energy weapon design using real Pu-238, Po-210, FPSE Stirling, QCL, USPL, laser diodes. Modern analogue of canon plasma rifle 40W.",
       "alice_source": "/tmp/my-project/skynet_archive/concepts/html_concepts/26-32.html"
+    },
+    "reality_classification_final_fix": {
+      "date": "2026-10-21T03:44:18.730505+00:00",
+      "corrections": [
+        "ФЛ-4H v4 (tec028): CANON → MODERN_ANALOGUE (already done in previous commit)",
+        "T-800-class artificial heart pump (tec107): CANON → MODERN_ANALOGUE (LVAD is real industrial)"
+      ],
+      "rationale": "Both entries are real engineering proposals using real industrial components as modern analogues for canon Terminator universe elements"
     }
   },
   "root_block": {
