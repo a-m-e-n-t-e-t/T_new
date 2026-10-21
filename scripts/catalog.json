@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-20T06:03:52.990123+00:00",
-    "total_scripts": 65,
+    "total_scripts": 67,
     "categories": [
       "analysis",
       "audit",
@@ -21,7 +21,7 @@
       "v2",
       "v1.7.1"
     ],
-    "last_updated": "2026-10-21T05:24:26.718807+00:00",
+    "last_updated": "2026-10-21T05:31:12.769105+00:00",
     "catalog_version": "v1.9.0"
   },
   "scripts": [
@@ -705,6 +705,28 @@
       "category": "misc",
       "description": "Download Token.docx from Yandex Disk public link and extract GitHub PAT.",
       "lines": 148,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "auto_regenerate_article.py",
+      "version": "v2",
+      "category": "docs",
+      "description": "Auto-regenerate article from current archive state. Run this script AFTER any archive change to keep article.md / article.html in sync.  Usage: python3 /home/z/my-project/scripts/auto_regenerate_artic",
+      "lines": 111,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "pre_commit_sync_check.py",
+      "version": "v2",
+      "category": "audit",
+      "description": "Pre-commit hook for schema-archive-article synchronization. Runs audit_synchronization.py and BLOCKS commit if issues found.  Setup (one-time): ln -sf /home/z/my-project/scripts/pre_commit_sync_check.",
+      "lines": 95,
       "status": "active",
       "depends_on": [],
       "added_in": "catalog_v1.9.0",
