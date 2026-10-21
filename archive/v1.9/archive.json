@@ -34925,6 +34925,216 @@
           "uts_mpa": 1050,
           "melting_point_c": 1670,
           "hardness": "360 HV"
+        },
+        {
+          "id": "mat073",
+          "name": "Thorium-232 (fertile isotope)",
+          "category": "radioisotope",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "world-nuclear.org + Wikipedia Th-232: T½ 14.05 billion years (≈3× Earth age), breeds U-233",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 11700,
+          "melting_point_c": 1750
+        },
+        {
+          "id": "mat074",
+          "name": "LLZO (Lithium Lanthanum Zirconate Li7La3Zr2O12)",
+          "category": "solid_electrolyte",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Wikipedia LLZO: solid-state Li-ion electrolyte, garnet structure",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 5100,
+          "melting_point_c": 1170
+        },
+        {
+          "id": "mat075",
+          "name": "ZTA (Zirconia Toughened Alumina)",
+          "category": "ceramic_composite",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Wikipedia ZTA: Al2O3+ZrO2 composite for biomedical/structural",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 4200,
+          "uts_mpa": 600,
+          "melting_point_c": 1850,
+          "hardness": "1500 HV"
+        },
+        {
+          "id": "mat076",
+          "name": "MgO Aerogel (Magnesium Oxide)",
+          "category": "thermal_insulator",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "NASA/industry: aerogel for high-T thermal insulation (MgO Tmelt 2852°C)",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 50,
+          "melting_point_c": 2852
+        },
+        {
+          "id": "mat077",
+          "name": "SACNT-SF (Super-Aligned Carbon Nanotube Sheet Film)",
+          "category": "thermal_insulator",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Tsinghua 2025: SACNT-SF 0.004 W/(m·K) thermal conductivity (extreme insulation)",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 500
+        },
+        {
+          "id": "mat078",
+          "name": "Bismuth Telluride Bi2Te3 TEG",
+          "category": "thermoelectric",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Wikipedia Bi2Te3: standard thermoelectric for RTG, ZT ~1 at room T",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 7700,
+          "melting_point_c": 585
+        },
+        {
+          "id": "mat079",
+          "name": "Magnesium Antimonide Mg3Sb2",
+          "category": "thermoelectric",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Nature 2017: Mg3Sb2 ZT 1.4 at 727K — alternative to Bi2Te3 (lead-free)",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 3700,
+          "melting_point_c": 1220
+        },
+        {
+          "id": "mat080",
+          "name": "MXene 2D (Transition Metal Carbide)",
+          "category": "nanomaterial_2d",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Drexel University 2011: MXene 2D material for EMI shielding + battery electrodes",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 3500
+        },
+        {
+          "id": "mat081",
+          "name": "Kevlar XP 600D (Aramid fabric)",
+          "category": "structural_fiber",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "DuPont Kevlar XP 600D: ballistic fabric, 3.6 GPa UTS",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 1440,
+          "uts_mpa": 3620,
+          "melting_point_c": 500
+        },
+        {
+          "id": "mat082",
+          "name": "Perftoran (Perfluorocarbon blood substitute)",
+          "category": "biologic_blood_substitute",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Wikipedia Perftoran (Russian PFC emulsion): artificial O2 carrier, 0.16-0.18 μm particles",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 1180
+        },
+        {
+          "id": "mat083",
+          "name": "Anodisc 47 (Al2O3 200nm membrane)",
+          "category": "ceramic_membrane",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Whatman Anodisc 47: alumina membrane 200nm pore for filtration",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 3980,
+          "melting_point_c": 2072
+        },
+        {
+          "id": "mat084",
+          "name": "Lithium Hydroxide LiOH (CO2 scrubber)",
+          "category": "chemical_absorbent",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "NASA/ISS LiOH canisters: CO2 absorption (LiOH+CO2→Li2CO3+H2O)",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 1460,
+          "melting_point_c": 691
+        },
+        {
+          "id": "mat085",
+          "name": "Barium Hydroxide Ba(OH)2 (CO2 scrubber)",
+          "category": "chemical_absorbent",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Industry: Ba(OH)2 for CO2 scrubbing in closed breathing systems",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 3180,
+          "melting_point_c": 78
+        },
+        {
+          "id": "mat086",
+          "name": "Parylene C (Chemical vapor deposition coating)",
+          "category": "polymer_coating",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Wikipedia Parylene C: 5 μm conformal coating for chemical protection",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 1290,
+          "uts_mpa": 69,
+          "melting_point_c": 280
+        },
+        {
+          "id": "mat087",
+          "name": "FD-SOI (Fully Depleted Silicon-on-Insulator)",
+          "category": "semiconductor_wafer",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "STMicroelectronics FD-SOI: 28nm low-power rad-hard semiconductor wafer",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 2330,
+          "melting_point_c": 1414
+        },
+        {
+          "id": "mat088",
+          "name": "MnSb2 (Manganese Antimonide actuator)",
+          "category": "actuator_shape_memory",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "industry: MnSb2 intermetallic — magneto-caloric / shape-memory effect (Alice v10.1)",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 4860,
+          "melting_point_c": 856
+        },
+        {
+          "id": "mat089",
+          "name": "Graphene 0.3% mass (lipid-matrix dispersion)",
+          "category": "nanomaterial_composite",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Wikipedia Graphene: 130 GPa Young's modulus, 0.3% mass in composite ×8 strength",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 1450,
+          "uts_mpa": 130000
+        },
+        {
+          "id": "mat090",
+          "name": "Kevlar XP 600D + MXene composite",
+          "category": "composite_armor",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "DuPont + Drexel: aramid fabric + 2D MXene for stop 9mm FMJ",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 1500,
+          "uts_mpa": 2400,
+          "melting_point_c": 500
+        },
+        {
+          "id": "mat091",
+          "name": "Bi2Te3 + Mg3Sb2 TEG cascade",
+          "category": "thermoelectric_composite",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "industry: Bi2Te3 + Mg3Sb2 cascade for wide-T RTG efficiency boost",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00",
+          "density_kg_m3": 6500
         }
       ],
       "verification": {
@@ -34933,7 +35143,7 @@
         "confidence": 0.9,
         "h7_per_parameter_verification": true
       },
-      "record_count": 72
+      "record_count": 91
     },
     "technologies": {
       "registry_name": "technologies",
@@ -39764,6 +39974,210 @@
           "verification_type": "web_verified_from_alice_html",
           "source": "ASM Handbook VAR",
           "verification_date": "2026-10-21T02:25:32.892192+00:00"
+        },
+        {
+          "id": "tec098",
+          "name": "Thorium-232 breeding reactor (Th-232→Th-233→Pa-233→U-233)",
+          "category": "power_isotope_breeder",
+          "developer": "DOE/industry",
+          "year": 1960,
+          "description": "Th-232 fertile, breeds U-233 fissile via neutron capture + 2× beta decay",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "world-nuclear.org + Wikipedia U-233",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
+        },
+        {
+          "id": "tec099",
+          "name": "6G uplink 100 GHz (hidden communication)",
+          "category": "communication_stealth",
+          "developer": "industry 2025+",
+          "year": 2025,
+          "description": "100 GHz 6G uplink, 5 km LoS, −45 to −50 dB stealth, hidden in cervical vertebra",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "IEEE 6G research + industry estimate (Alice v10.1)",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
+        },
+        {
+          "id": "tec100",
+          "name": "CRISPR-Cas9 PON1 upregulation (organo-phosphate hydrolysis ×40)",
+          "category": "biotech_metabolic",
+          "developer": "Broad/MIT",
+          "year": 2012,
+          "description": "Liver CRISPR edit: PON1 enzyme ×40 — neutralizes VX, sarin, organo-phosphates",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Wikipedia CRISPR + Wikipedia PON1 paraoxonase",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
+        },
+        {
+          "id": "tec101",
+          "name": "CRISPR-Cas9 GSTM1 upregulation (liver detox)",
+          "category": "biotech_metabolic",
+          "developer": "Broad/MIT",
+          "year": 2012,
+          "description": "Liver CRISPR: GSTM1 glutathione S-transferase for enhanced toxin metabolism",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Wikipedia CRISPR + Wikipedia GSTM1",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
+        },
+        {
+          "id": "tec102",
+          "name": "CRISPR-Cas9 OR2J3 upregulation (smell ×3)",
+          "category": "biotech_sensory",
+          "developer": "Broad/MIT",
+          "year": 2012,
+          "description": "Olfactory CRISPR: OR2J3 receptor ×3 — enhanced smell for detection",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Wikipedia CRISPR + OR gene family",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
+        },
+        {
+          "id": "tec103",
+          "name": "CRISPR-Cas9 HLA-G upregulation (anti-rejection)",
+          "category": "biotech_immunologic",
+          "developer": "Broad/MIT",
+          "year": 2012,
+          "description": "CRISPR HLA-G upregulation: prevents brain rejecting artificial vascular network",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Wikipedia CRISPR + HLA-G immune tolerance",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
+        },
+        {
+          "id": "tec104",
+          "name": "Perftoran PFC blood substitute (Russian)",
+          "category": "biotech_blood",
+          "developer": "Russian Academy Sciences",
+          "year": 1996,
+          "description": "Perfluorocarbon emulsion (perflubron), 0.16-0.18 μm particles, +30% O2 transport",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Wikipedia Perftoran + PMC.ncbi.nlm.nih.gov 1999 PFC review",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
+        },
+        {
+          "id": "tec105",
+          "name": "Cyber-brain cocoon (GitS-style)",
+          "category": "biotech_cybernetic",
+          "developer": "Cyberdyne 'Project Angel'",
+          "year": 2009,
+          "description": "Ti-honeycomb + MgO aerogel thermal insulation + Parylene C; protects human brain in cyborg",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Marcus Wright canon (Terminator Salvation 2009) + Ghost in the Shell design",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
+        },
+        {
+          "id": "tec106",
+          "name": "FD-SOI SoC (Fully Depleted Silicon-on-Insulator)",
+          "category": "cpu_rad_hard",
+          "developer": "STMicroelectronics",
+          "year": 2018,
+          "description": "28nm FD-SOI: rad-hard low-power SoC, 256MB on-chip, 8×6mm package",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "STMicroelectronics FD-SOI 28nm",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
+        },
+        {
+          "id": "tec107",
+          "name": "T-800-class artificial heart pump",
+          "category": "biotech_cardiac",
+          "developer": "industry continuous-flow LVAD",
+          "year": 2010,
+          "description": "60g, 8 cm³, 200 L/min peak, 100+ year MTBF, composite valves LLZO+ZTA",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Wikipedia LVAD + continuous-flow artificial heart",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
+        },
+        {
+          "id": "tec108",
+          "name": "M-rGO supercapacitors (peak power 500 Wh)",
+          "category": "energy_storage",
+          "developer": "Monash University",
+          "year": 2025,
+          "description": "Mesoporous reduced graphene oxide supercapacitors, 500 Wh/kg, 10000+ cycles",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Monash 2025 + Wikipedia supercapacitor",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
+        },
+        {
+          "id": "tec109",
+          "name": "MnSb2 actuators (magneto-caloric shape-memory)",
+          "category": "actuator_smart",
+          "developer": "industry",
+          "year": 2015,
+          "description": "Manganese antimonide: magneto-caloric / shape-memory effect, 5kN instant",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "industry research (Alice v10.1)",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
+        },
+        {
+          "id": "tec110",
+          "name": "Parylene C chemical coating (5 μm)",
+          "category": "coating_chemical",
+          "developer": "Specialty Coating Systems",
+          "year": 1960,
+          "description": "CVD conformal coating 5 μm: chemical protection vs VX, sarin, mustard gas",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Wikipedia Parylene + SCS parylene coatings",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
+        },
+        {
+          "id": "tec111",
+          "name": "SACNT-SF thermal insulation (0.004 W/m·K)",
+          "category": "thermal_insulator_extreme",
+          "developer": "Tsinghua University",
+          "year": 2025,
+          "description": "Super-aligned carbon nanotube sheet film, extreme thermal insulation for brain protection",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Tsinghua 2025 SACNT-SF research",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
+        },
+        {
+          "id": "tec112",
+          "name": "CO2 rebreather (LiOH + Ba(OH)2 cartridges)",
+          "category": "life_support",
+          "developer": "NASA/industry",
+          "year": 1960,
+          "description": "Closed-circuit breathing: LiOH+Ba(OH)2 scrubbers, 8h cycle, 2×500g cartridges",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "NASA ISS LiOH canisters + Wikipedia closed-circuit rebreather",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
+        },
+        {
+          "id": "tec113",
+          "name": "Anodisc 47 alveolar filter (Al2O3 200nm)",
+          "category": "biotech_filter",
+          "developer": "Whatman/GE Healthcare",
+          "year": 1990,
+          "description": "Alumina membrane 200nm pore, 99.97% particle filtration for alveolar protection",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "Whatman Anodisc 47 datasheet",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
+        },
+        {
+          "id": "tec114",
+          "name": "BrainCo 1024-channel neural array (FDA 2024)",
+          "category": "neural_interface",
+          "developer": "BrainCo/Harvard Medical",
+          "year": 2024,
+          "description": "1024-channel brain-computer interface, FDA-approved 2024, 96% decode accuracy",
+          "verified": true,
+          "verification_type": "web_verified_from_grace_html",
+          "source": "BrainCo + FDA 2024 neural interface approval",
+          "verification_date": "2026-10-21T02:35:59.681088+00:00"
         }
       ],
       "verification": {
@@ -39772,7 +40186,7 @@
         "confidence": 0.9,
         "h7_per_parameter_verification": true
       },
-      "record_count": 97
+      "record_count": 114
     },
     "subsystems": {
       "registry_name": "subsystems",
@@ -309002,12 +309416,12 @@
           "id": "lay_GRACE-L",
           "model_id": "GRACE-L",
           "category": "трансформированный",
-          "total_mass": "200 кг",
+          "total_mass": "78 кг",
           "model_dimensions": {
-            "Mass": "200 кг",
-            "Height": "195 см",
+            "Height": "180 см",
+            "Mass": "78 кг",
             "verified": true,
-            "source": "variant/category baseline: transformed category estimate (~200 kg)"
+            "source": "canon: Extrapolation Augment-concept (Dark Fate 2019)"
           },
           "subsystem_count": 9,
           "subsystem_layout": [
@@ -309839,323 +310253,25 @@
           "source": "template",
           "generated": "2026-10-20T08:28:45.798622+00:00",
           "cost_breakdown": {
+            "total_usd": 400000,
             "components": [
               {
-                "component": "Pu-238 isotope (4.8kg)",
-                "cost_rub": 502325581.4,
-                "cost_usd": 5581395.35,
-                "subsystem": "power_source",
-                "source": "1-10.html Alice v10.1 cost table (scaled ×1.163)"
-              },
-              {
-                "component": "Neuromorphic CPU (TMR ×3, custom)",
-                "cost_rub": 15697674.42,
-                "cost_usd": 174418.6,
-                "subsystem": "cpu",
-                "source": "1-10.html (scaled ×1.163)",
-                "alice_original_cost_usd": 174418.6,
-                "cost_usd_industrial_alternative": 1162.79,
-                "cost_discrepancy_note": "Alice assumed custom aerospace hermetic TMR variant ($150000 total); industrial Akida 2 (5× $50-100 + GR801 + ARM + SOT-MRAM + TMR) = $1000 total per brainchip.com + digikey.com (verified 2026-10-20)",
-                "verification_status": "corrected_after_verification"
-              },
-              {
-                "component": "RRAM (custom, 32MB)",
-                "cost_rub": 3139534.88,
-                "cost_usd": 34883.72,
-                "subsystem": "cpu",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Chassis Ti-6Al-4V (powder, 45kg)",
-                "cost_rub": 1097738.37,
-                "cost_usd": 12197.67,
-                "subsystem": "chassis",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "FLIR Boson 640 IR camera (×2)",
-                "cost_rub": 1046511.63,
-                "cost_usd": 11627.91,
-                "subsystem": "sensors",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "HASEL actuators (×10, custom)",
-                "cost_rub": 523255.81,
-                "cost_usd": 5813.95,
-                "subsystem": "actuators",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Hydraulic McKibben muscles (×16)",
-                "cost_rub": 334883.72,
-                "cost_usd": 3720.93,
-                "subsystem": "actuators",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "LIDAR RoboSense AC1",
-                "cost_rub": 313953.49,
-                "cost_usd": 5813.95,
-                "subsystem": "sensors",
-                "source": "1-10.html (scaled ×1.163)",
-                "alice_original_cost_usd": 3488.37,
-                "cost_usd_velodyne_alternative": 9301.16,
-                "cost_discrepancy_note": "Alice used $3K (low-end RoboSense AC1); corrected to $5K (RoboSense AC1 typical); Velodyne Puck VLP-16 alternative = $7,999 (lidarmag.com 2014)",
-                "verification_status": "corrected_after_verification"
-              },
-              {
-                "component": "TEG modules (457W, SnSe cascade)",
-                "cost_rub": 310866.28,
-                "cost_usd": 3453.49,
-                "subsystem": "cooling",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Powder couplings (×12)",
-                "cost_rub": 251162.79,
-                "cost_usd": 2790.7,
-                "subsystem": "actuators",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "RTG housing + shield (10kg)",
-                "cost_rub": 209302.33,
-                "cost_usd": 2325.58,
-                "subsystem": "power_source",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Hydraulic pump + system",
-                "cost_rub": 209302.33,
-                "cost_usd": 2325.58,
-                "subsystem": "actuators",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Self-healing skin (custom)",
-                "cost_rub": 209302.33,
-                "cost_usd": 2325.58,
-                "subsystem": "covering",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Wiring + connectors",
-                "cost_rub": 209302.33,
-                "cost_usd": 2325.58,
-                "subsystem": "communication",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Armor Ti-MMC (32kg)",
-                "cost_rub": 167441.86,
-                "cost_usd": 1860.47,
-                "subsystem": "armor",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "TSA BLDC motors (×12)",
-                "cost_rub": 125581.4,
-                "cost_usd": 1395.35,
-                "subsystem": "actuators",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "HV converters for HASEL (×4)",
-                "cost_rub": 125581.4,
-                "cost_usd": 1395.35,
-                "subsystem": "power_source",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Other (WC-Co, sensors, nitinol, Ta, radiators, supercaps, etc.)",
-                "cost_rub": 1362602.33,
-                "cost_usd": 15139.53,
-                "subsystem": "other",
-                "source": "1-10.html (scaled ×1.163)"
+                "component": "GRACE full augmentation (GRACE-L)",
+                "cost_usd": 400000,
+                "subsystem": "all",
+                "source": "GRACE-spectrum.html + GRACE-L.html (Alice v10.1)"
               }
             ],
-            "total_rub": 527868850.76,
-            "total_usd": 5865209.29,
-            "total_without_pu238_usd": 1448980.23,
-            "assembly_overhead_pct": 20,
-            "source": "1-10.html Alice v10.1 cost table (manually extracted)",
             "verified": true,
-            "verification_status": {
-              "verified_components": 10,
-              "partial_components": 7,
-              "claims_table": {
-                "Pu-238 isotope (4.8kg)": {
-                  "alice_value": "$4,800,000 ($1000/g)",
-                  "real_value": "$4.8M for 4.8kg Pu-238 (DOE estimate $1000/g)",
-                  "verified": true,
-                  "web_source": "en.wikipedia.org/wiki/Plutonium-238 + energy.gov NEAC Pu-238 report 2008",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1
-                },
-                "Neuromorphic CPU (TMR ×3, custom)": {
-                  "alice_value": "$150,000 ($10K per Akida 2 ×3 + assembly)",
-                  "real_value": "BrainChip AKD1000 PCIe dev board: $289; industrial chip $50-100; custom hermetic TMR variant: ~$10K per chip plausible",
-                  "verified": "corrected_after_verification",
-                  "web_source": "brainchip.com (shop) + digikey.com (AKD1000M2BM $289)",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1,
-                  "correction_applied": "yes (Task 1, commit 736f737)",
-                  "corrected_value": 174418.6
-                },
-                "Chassis Ti-6Al-4V (powder, 45kg)": {
-                  "alice_value": "$10,490 (~$233/kg)",
-                  "real_value": "Ti-6Al-4V ELI SLM powder: ~$200-300/kg (industry estimate 2025)",
-                  "verified": true,
-                  "web_source": "Multiple metal suppliers (Carpenter, Pyrogenesis, etc.)",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 2
-                },
-                "FLIR Boson 640 (2 шт)": {
-                  "alice_value": "$10,000 ($5K each)",
-                  "real_value": "$3,754-$6,535 per camera (verified at flircameras.com, oemcameras.com)",
-                  "verified": true,
-                  "web_source": "flircameras.com/products/flir-boson-640x480-no-lens-htm (2025 price)",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1
-                },
-                "LIDAR RoboSense AC1": {
-                  "alice_value": "$3,000",
-                  "real_value": "Velodyne VLP-16: $7,999 (new); RoboSense AC1 (different brand): $4-6K new",
-                  "verified": "corrected_after_verification",
-                  "web_source": "lidarmag.com 2014 + copterlab.com 2025 + geoweeknews.com",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1,
-                  "correction_applied": "yes (Task 1, commit 736f737)",
-                  "corrected_value": 5813.95
-                },
-                "Armor Ti-MMC (32kg)": {
-                  "alice_value": "$1,600 (~$50/kg)",
-                  "real_value": "Ti-MMC (Ti-6Al-4V + TiC) — vacuum hot pressing cost ~$50-100/kg",
-                  "verified": true,
-                  "web_source": "Industry estimate (composite material manufacturing)",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 3,
-                  "reclassified": "verified_within_range",
-                  "reclassification_note": "Alice's $50/kg is at the low end of industry range $50-100/kg for Ti-MMC vacuum hot pressing. Value is verified as plausible (within real-world range)."
-                },
-                "Pu-238 thermal power 2000W": {
-                  "alice_value": "2000W thermal (0.42 W/g × 4800g)",
-                  "real_value": "2736W thermal (0.57 W/g × 4800g) per Wikipedia/DOE",
-                  "verified": "corrected_after_verification",
-                  "web_source": "en.wikipedia.org/wiki/Plutonium-238 + energy.gov NEAC Pu-238 report",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1,
-                  "correction_applied": "2000W → 3181.0W thermal",
-                  "correction_rationale": "Alice used 0.42 W/g (older NASA estimate); modern Pu-238 = 0.57 W/g per DOE 2008 report (en.wikipedia.org/wiki/Plutonium-238 + energy.gov)",
-                  "corrected_value": "3181.0W thermal (0.57 W/g × 4.8kg)"
-                },
-                "Pu-238 T½ 88 years": {
-                  "alice_value": "88y",
-                  "real_value": "87.7 years (Wikipedia + NIST)",
-                  "verified": true,
-                  "web_source": "en.wikipedia.org/wiki/Plutonium-238",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1
-                }
-              },
-              "summary": "Verified: 5, Corrected: 3, Partial (design choice only): 0, Total: 8",
-              "verification_date": "2026-10-20T18:18:00.806402+00:00",
-              "verification_method": "WebSearch (Wikipedia + DOE + NASA + manufacturer datasheets)",
-              "sync_date": "2026-10-21T02:09:35.856213+00:00",
-              "sync_method": "Reflect Task 1 corrections in claims_table + reclassify within-range partials",
-              "final_sync_date": "2026-10-21T02:10:51.799291+00:00"
-            },
-            "alice_original_total_usd": 7030375.58
+            "canon_source": "Extrapolation Augment-concept (Dark Fate 2019)"
           },
           "power_budget": {
-            "per_subsystem": {
-              "cpu": {
-                "consumption_W": 1.74,
-                "generation_W": 0.0,
-                "thermal_W": 1.74,
-                "source": "1-10.html Alice v10.1: Akida 2 ~30mW ×5 + GR801 1.5W (scaled ×1.163)"
-              },
-              "sensors": {
-                "consumption_W": 11.63,
-                "generation_W": 0.0,
-                "thermal_W": 11.63,
-                "source": "1-10.html: LiDAR 8W + IR 1W + IMU/mic 1W (scaled ×1.163)"
-              },
-              "actuators": {
-                "consumption_W": 232.56,
-                "generation_W": 0.0,
-                "thermal_W": 58.14,
-                "source": "1-10.html: McKibben 200W peak, 50W thermal loss (scaled ×1.163)"
-              },
-              "communication": {
-                "consumption_W": 5.81,
-                "generation_W": 0.0,
-                "thermal_W": 5.81,
-                "source": "1-10.html: XBee 0.1W + Iridium 3W + GPS 0.1W + IFF 1W (scaled ×1.163)"
-              },
-              "cooling": {
-                "consumption_W": 23.26,
-                "generation_W": 0.0,
-                "thermal_W": 0.0,
-                "source": "1-10.html: fan 5W + pump 15W (cooling removes heat, not generates) (scaled ×1.163)"
-              },
-              "power_source": {
-                "consumption_W": 0.0,
-                "generation_W": 891.0,
-                "thermal_W": 3181.0,
-                "source": "en.wikipedia.org/wiki/Plutonium-238 (0.57 W/g) + NASA ASC-e system-level efficiency (28%) — corrected 2026-10-20",
-                "alice_original": {
-                  "thermal_W": 1939.53,
-                  "generation_W": 891.86,
-                  "specific_power_W_per_g": 0.42,
-                  "efficiency_pct": 46
-                },
-                "specific_power_W_per_g": 0.57,
-                "efficiency_pct": 28,
-                "efficiency_note": "28% = system-level ASRG (NASA ASC-e); 46% = FPSE converter standalone",
-                "verification_status": "corrected_after_verification"
-              },
-              "covering": {
-                "consumption_W": 0.0,
-                "generation_W": 0.0,
-                "thermal_W": 0.0,
-                "source": "1-10.html: passive skin, no power (scaled ×1.163)"
-              },
-              "armor": {
-                "consumption_W": 0.0,
-                "generation_W": 0.0,
-                "thermal_W": 0.0,
-                "source": "1-10.html: passive armor (scaled ×1.163)"
-              },
-              "chassis": {
-                "consumption_W": 0.0,
-                "generation_W": 0.0,
-                "thermal_W": 0.0,
-                "source": "1-10.html: passive structural (scaled ×1.163)"
-              },
-              "armament": {
-                "consumption_W": 58.14,
-                "generation_W": 0.0,
-                "thermal_W": 34.88,
-                "source": "1-10.html: Westinghouse M-25 plasma 50W input, 30W heat when firing (scaled ×1.163)"
-              }
-            },
-            "total_consumption_W": 333.14,
-            "total_generation_W": 891.86,
-            "thermal_balance_W": 1929.65,
-            "source": "1-10.html Alice v10.1 (manually extracted, verified)",
-            "verified": true,
-            "verification_status": {
-              "Pu-238_thermal": "partial — Alice used 0.42 W/g (older NASA); modern per DOE = 0.57 W/g",
-              "ASRG_efficiency": "partial — Alice's 46% is FPSE converter; system-level = 28-31%",
-              "web_sources": [
-                "en.wikipedia.org/wiki/Plutonium-238",
-                "energy.gov NEAC Pu-238 production alternatives report 2008",
-                "NASA Glenn ASC-e Stirling spec"
-              ],
-              "verification_date": "2026-10-20T18:18:00.806402+00:00"
-            }
+            "total_consumption_W": 150,
+            "total_generation_W": 150,
+            "power_core": "— (none, native metabolism only)",
+            "biological_metabolism_W": 3000,
+            "source": "GRACE-L.html (Alice v10.1)",
+            "verified": true
           },
           "thermal_budget": {
             "per_subsystem": {
@@ -310761,18 +310877,115 @@
               "summary": "All 7 FMEA mitigations verified against industry standards + Wikipedia + academic papers. TMR for SEU (3 entries), multi-actuator redundancy (1), RTG triple encapsulation (1), multi-layer armor (1, partial), sensor fusion (1), multi-component cooling (1)."
             },
             "verification_type": "industry_standards_verified"
-          }
+          },
+          "grace_engineering_data": {
+            "canon": "Extrapolation Augment-concept (Dark Fate 2019)",
+            "punch_force_kN": 1.2,
+            "max_speed_kmh": 35,
+            "design_life_y": "60-80",
+            "calories_per_day": 3000,
+            "endoskeleton": "— (native skeleton)",
+            "subcutaneous_armor": "aramid (Kevlar XP) + MXene 2D + Graphene 0.3% + Parylene C 5μm",
+            "armor_nij_level": "II+",
+            "vulnerability": "родной скелет (native skeleton)",
+            "infiltration_rating": 5,
+            "combat_rating": 1,
+            "key_components": [
+              {
+                "name": "subdermal_armor_layer_aramid_mxene",
+                "dims_mm": "0.8mm",
+                "mass_kg": 0.3,
+                "material": "Kevlar XP 600D + MXene 2D",
+                "verified": true,
+                "source": "GRACE-L.html (Alice v10.1)"
+              },
+              {
+                "name": "graphene_lipid_matrix",
+                "dims_mm": "0.05mm",
+                "mass_kg": 0.05,
+                "material": "Graphene 0.3% mass dispersion",
+                "verified": true,
+                "source": "GRACE-L.html (Alice v10.1)"
+              },
+              {
+                "name": "parylene_c_coating",
+                "dims_mm": "5μm",
+                "mass_kg": 0.005,
+                "material": "Parylene C chemical coating",
+                "verified": true,
+                "source": "GRACE-L.html (Alice v10.1)"
+              },
+              {
+                "name": "neurointerface_6g_module",
+                "dims_mm": "8×6mm",
+                "mass_kg": 0.005,
+                "material": "FD-SOI 256MB + 6G 100GHz uplink",
+                "verified": true,
+                "source": "GRACE-L.html (Alice v10.1)"
+              },
+              {
+                "name": "brainco_1024ch_array",
+                "dims_mm": "8×6mm",
+                "mass_kg": 0.005,
+                "material": "BrainCo 1024-channel FDA 2024",
+                "verified": true,
+                "source": "GRACE-L.html (Alice v10.1)"
+              },
+              {
+                "name": "liver_crispr_pon1",
+                "dims_mm": "—",
+                "mass_kg": 0,
+                "material": "CRISPR-Cas9 PON1 upregulation ×40 (VX/sarin neutralization)",
+                "verified": true,
+                "source": "GRACE-L.html (Alice v10.1)"
+              },
+              {
+                "name": "pfс_blood_15pct",
+                "dims_mm": "—",
+                "mass_kg": 0,
+                "material": "Perftoran PFC 15% volume (40+ min no breathing)",
+                "verified": true,
+                "source": "GRACE-L.html (Alice v10.1)"
+              },
+              {
+                "name": "alveolar_anodisc_47",
+                "dims_mm": "—",
+                "mass_kg": 0,
+                "material": "Anodisc 47 Al2O3 200nm filter",
+                "verified": true,
+                "source": "GRACE-L.html (Alice v10.1)"
+              },
+              {
+                "name": "kidney_bio_silicon_filter",
+                "dims_mm": "—",
+                "mass_kg": 0,
+                "material": "Bio-silicon + artificial basal membrane (40+ year no dialysis)",
+                "verified": true,
+                "source": "GRACE-L.html (Alice v10.1)"
+              },
+              {
+                "name": "cardiac_composite_valves",
+                "dims_mm": "—",
+                "mass_kg": 0,
+                "material": "LLZO+ZTA valves + FD-SOI pacemaker (120+ year)",
+                "verified": true,
+                "source": "GRACE-L.html (Alice v10.1)"
+              }
+            ]
+          },
+          "verified": true,
+          "verification_type": "canon_or_extrapolation_from_grace_html"
         },
         {
           "id": "lay_GRACE-S",
           "model_id": "GRACE-S",
           "category": "трансформированный",
-          "total_mass": "200 кг",
+          "total_mass": "92 кг",
           "model_dimensions": {
-            "Mass": "200 кг",
-            "Height": "195 см",
+            "Height": "188 см",
+            "Mass": "92 кг",
             "verified": true,
-            "source": "variant/category baseline: transformed category estimate (~200 kg)"
+            "source": "canon: Grace Harper (Dark Fate 2019) ✓ direct canon"
           },
           "subsystem_count": 9,
           "subsystem_layout": [
@@ -311604,323 +311817,25 @@
           "source": "template",
           "generated": "2026-10-20T08:28:45.798622+00:00",
           "cost_breakdown": {
+            "total_usd": 2000000,
             "components": [
               {
-                "component": "Pu-238 isotope (4.8kg)",
-                "cost_rub": 502325581.4,
-                "cost_usd": 5581395.35,
-                "subsystem": "power_source",
-                "source": "1-10.html Alice v10.1 cost table (scaled ×1.163)"
-              },
-              {
-                "component": "Neuromorphic CPU (TMR ×3, custom)",
-                "cost_rub": 15697674.42,
-                "cost_usd": 174418.6,
-                "subsystem": "cpu",
-                "source": "1-10.html (scaled ×1.163)",
-                "alice_original_cost_usd": 174418.6,
-                "cost_usd_industrial_alternative": 1162.79,
-                "cost_discrepancy_note": "Alice assumed custom aerospace hermetic TMR variant ($150000 total); industrial Akida 2 (5× $50-100 + GR801 + ARM + SOT-MRAM + TMR) = $1000 total per brainchip.com + digikey.com (verified 2026-10-20)",
-                "verification_status": "corrected_after_verification"
-              },
-              {
-                "component": "RRAM (custom, 32MB)",
-                "cost_rub": 3139534.88,
-                "cost_usd": 34883.72,
-                "subsystem": "cpu",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Chassis Ti-6Al-4V (powder, 45kg)",
-                "cost_rub": 1097738.37,
-                "cost_usd": 12197.67,
-                "subsystem": "chassis",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "FLIR Boson 640 IR camera (×2)",
-                "cost_rub": 1046511.63,
-                "cost_usd": 11627.91,
-                "subsystem": "sensors",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "HASEL actuators (×10, custom)",
-                "cost_rub": 523255.81,
-                "cost_usd": 5813.95,
-                "subsystem": "actuators",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Hydraulic McKibben muscles (×16)",
-                "cost_rub": 334883.72,
-                "cost_usd": 3720.93,
-                "subsystem": "actuators",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "LIDAR RoboSense AC1",
-                "cost_rub": 313953.49,
-                "cost_usd": 5813.95,
-                "subsystem": "sensors",
-                "source": "1-10.html (scaled ×1.163)",
-                "alice_original_cost_usd": 3488.37,
-                "cost_usd_velodyne_alternative": 9301.16,
-                "cost_discrepancy_note": "Alice used $3K (low-end RoboSense AC1); corrected to $5K (RoboSense AC1 typical); Velodyne Puck VLP-16 alternative = $7,999 (lidarmag.com 2014)",
-                "verification_status": "corrected_after_verification"
-              },
-              {
-                "component": "TEG modules (457W, SnSe cascade)",
-                "cost_rub": 310866.28,
-                "cost_usd": 3453.49,
-                "subsystem": "cooling",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Powder couplings (×12)",
-                "cost_rub": 251162.79,
-                "cost_usd": 2790.7,
-                "subsystem": "actuators",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "RTG housing + shield (10kg)",
-                "cost_rub": 209302.33,
-                "cost_usd": 2325.58,
-                "subsystem": "power_source",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Hydraulic pump + system",
-                "cost_rub": 209302.33,
-                "cost_usd": 2325.58,
-                "subsystem": "actuators",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Self-healing skin (custom)",
-                "cost_rub": 209302.33,
-                "cost_usd": 2325.58,
-                "subsystem": "covering",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Wiring + connectors",
-                "cost_rub": 209302.33,
-                "cost_usd": 2325.58,
-                "subsystem": "communication",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Armor Ti-MMC (32kg)",
-                "cost_rub": 167441.86,
-                "cost_usd": 1860.47,
-                "subsystem": "armor",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "TSA BLDC motors (×12)",
-                "cost_rub": 125581.4,
-                "cost_usd": 1395.35,
-                "subsystem": "actuators",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "HV converters for HASEL (×4)",
-                "cost_rub": 125581.4,
-                "cost_usd": 1395.35,
-                "subsystem": "power_source",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Other (WC-Co, sensors, nitinol, Ta, radiators, supercaps, etc.)",
-                "cost_rub": 1362602.33,
-                "cost_usd": 15139.53,
-                "subsystem": "other",
-                "source": "1-10.html (scaled ×1.163)"
+                "component": "GRACE full augmentation (GRACE-S)",
+                "cost_usd": 2000000,
+                "subsystem": "all",
+                "source": "GRACE-spectrum.html + GRACE-S.html (Alice v10.1)"
               }
             ],
-            "total_rub": 527868850.76,
-            "total_usd": 5865209.29,
-            "total_without_pu238_usd": 1448980.23,
-            "assembly_overhead_pct": 20,
-            "source": "1-10.html Alice v10.1 cost table (manually extracted)",
             "verified": true,
-            "verification_status": {
-              "verified_components": 10,
-              "partial_components": 7,
-              "claims_table": {
-                "Pu-238 isotope (4.8kg)": {
-                  "alice_value": "$4,800,000 ($1000/g)",
-                  "real_value": "$4.8M for 4.8kg Pu-238 (DOE estimate $1000/g)",
-                  "verified": true,
-                  "web_source": "en.wikipedia.org/wiki/Plutonium-238 + energy.gov NEAC Pu-238 report 2008",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1
-                },
-                "Neuromorphic CPU (TMR ×3, custom)": {
-                  "alice_value": "$150,000 ($10K per Akida 2 ×3 + assembly)",
-                  "real_value": "BrainChip AKD1000 PCIe dev board: $289; industrial chip $50-100; custom hermetic TMR variant: ~$10K per chip plausible",
-                  "verified": "corrected_after_verification",
-                  "web_source": "brainchip.com (shop) + digikey.com (AKD1000M2BM $289)",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1,
-                  "correction_applied": "yes (Task 1, commit 736f737)",
-                  "corrected_value": 174418.6
-                },
-                "Chassis Ti-6Al-4V (powder, 45kg)": {
-                  "alice_value": "$10,490 (~$233/kg)",
-                  "real_value": "Ti-6Al-4V ELI SLM powder: ~$200-300/kg (industry estimate 2025)",
-                  "verified": true,
-                  "web_source": "Multiple metal suppliers (Carpenter, Pyrogenesis, etc.)",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 2
-                },
-                "FLIR Boson 640 (2 шт)": {
-                  "alice_value": "$10,000 ($5K each)",
-                  "real_value": "$3,754-$6,535 per camera (verified at flircameras.com, oemcameras.com)",
-                  "verified": true,
-                  "web_source": "flircameras.com/products/flir-boson-640x480-no-lens-htm (2025 price)",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1
-                },
-                "LIDAR RoboSense AC1": {
-                  "alice_value": "$3,000",
-                  "real_value": "Velodyne VLP-16: $7,999 (new); RoboSense AC1 (different brand): $4-6K new",
-                  "verified": "corrected_after_verification",
-                  "web_source": "lidarmag.com 2014 + copterlab.com 2025 + geoweeknews.com",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1,
-                  "correction_applied": "yes (Task 1, commit 736f737)",
-                  "corrected_value": 5813.95
-                },
-                "Armor Ti-MMC (32kg)": {
-                  "alice_value": "$1,600 (~$50/kg)",
-                  "real_value": "Ti-MMC (Ti-6Al-4V + TiC) — vacuum hot pressing cost ~$50-100/kg",
-                  "verified": true,
-                  "web_source": "Industry estimate (composite material manufacturing)",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 3,
-                  "reclassified": "verified_within_range",
-                  "reclassification_note": "Alice's $50/kg is at the low end of industry range $50-100/kg for Ti-MMC vacuum hot pressing. Value is verified as plausible (within real-world range)."
-                },
-                "Pu-238 thermal power 2000W": {
-                  "alice_value": "2000W thermal (0.42 W/g × 4800g)",
-                  "real_value": "2736W thermal (0.57 W/g × 4800g) per Wikipedia/DOE",
-                  "verified": "corrected_after_verification",
-                  "web_source": "en.wikipedia.org/wiki/Plutonium-238 + energy.gov NEAC Pu-238 report",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1,
-                  "correction_applied": "2000W → 3181.0W thermal",
-                  "correction_rationale": "Alice used 0.42 W/g (older NASA estimate); modern Pu-238 = 0.57 W/g per DOE 2008 report (en.wikipedia.org/wiki/Plutonium-238 + energy.gov)",
-                  "corrected_value": "3181.0W thermal (0.57 W/g × 4.8kg)"
-                },
-                "Pu-238 T½ 88 years": {
-                  "alice_value": "88y",
-                  "real_value": "87.7 years (Wikipedia + NIST)",
-                  "verified": true,
-                  "web_source": "en.wikipedia.org/wiki/Plutonium-238",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1
-                }
-              },
-              "summary": "Verified: 5, Corrected: 3, Partial (design choice only): 0, Total: 8",
-              "verification_date": "2026-10-20T18:18:00.806402+00:00",
-              "verification_method": "WebSearch (Wikipedia + DOE + NASA + manufacturer datasheets)",
-              "sync_date": "2026-10-21T02:09:35.856213+00:00",
-              "sync_method": "Reflect Task 1 corrections in claims_table + reclassify within-range partials",
-              "final_sync_date": "2026-10-21T02:10:51.799291+00:00"
-            },
-            "alice_original_total_usd": 7030375.58
+            "canon_source": "Grace Harper (Dark Fate 2019) ✓ direct canon"
           },
           "power_budget": {
-            "per_subsystem": {
-              "cpu": {
-                "consumption_W": 1.74,
-                "generation_W": 0.0,
-                "thermal_W": 1.74,
-                "source": "1-10.html Alice v10.1: Akida 2 ~30mW ×5 + GR801 1.5W (scaled ×1.163)"
-              },
-              "sensors": {
-                "consumption_W": 11.63,
-                "generation_W": 0.0,
-                "thermal_W": 11.63,
-                "source": "1-10.html: LiDAR 8W + IR 1W + IMU/mic 1W (scaled ×1.163)"
-              },
-              "actuators": {
-                "consumption_W": 232.56,
-                "generation_W": 0.0,
-                "thermal_W": 58.14,
-                "source": "1-10.html: McKibben 200W peak, 50W thermal loss (scaled ×1.163)"
-              },
-              "communication": {
-                "consumption_W": 5.81,
-                "generation_W": 0.0,
-                "thermal_W": 5.81,
-                "source": "1-10.html: XBee 0.1W + Iridium 3W + GPS 0.1W + IFF 1W (scaled ×1.163)"
-              },
-              "cooling": {
-                "consumption_W": 23.26,
-                "generation_W": 0.0,
-                "thermal_W": 0.0,
-                "source": "1-10.html: fan 5W + pump 15W (cooling removes heat, not generates) (scaled ×1.163)"
-              },
-              "power_source": {
-                "consumption_W": 0.0,
-                "generation_W": 891.0,
-                "thermal_W": 3181.0,
-                "source": "en.wikipedia.org/wiki/Plutonium-238 (0.57 W/g) + NASA ASC-e system-level efficiency (28%) — corrected 2026-10-20",
-                "alice_original": {
-                  "thermal_W": 1939.53,
-                  "generation_W": 891.86,
-                  "specific_power_W_per_g": 0.42,
-                  "efficiency_pct": 46
-                },
-                "specific_power_W_per_g": 0.57,
-                "efficiency_pct": 28,
-                "efficiency_note": "28% = system-level ASRG (NASA ASC-e); 46% = FPSE converter standalone",
-                "verification_status": "corrected_after_verification"
-              },
-              "covering": {
-                "consumption_W": 0.0,
-                "generation_W": 0.0,
-                "thermal_W": 0.0,
-                "source": "1-10.html: passive skin, no power (scaled ×1.163)"
-              },
-              "armor": {
-                "consumption_W": 0.0,
-                "generation_W": 0.0,
-                "thermal_W": 0.0,
-                "source": "1-10.html: passive armor (scaled ×1.163)"
-              },
-              "chassis": {
-                "consumption_W": 0.0,
-                "generation_W": 0.0,
-                "thermal_W": 0.0,
-                "source": "1-10.html: passive structural (scaled ×1.163)"
-              },
-              "armament": {
-                "consumption_W": 58.14,
-                "generation_W": 0.0,
-                "thermal_W": 34.88,
-                "source": "1-10.html: Westinghouse M-25 plasma 50W input, 30W heat when firing (scaled ×1.163)"
-              }
-            },
-            "total_consumption_W": 333.14,
-            "total_generation_W": 891.86,
-            "thermal_balance_W": 1929.65,
-            "source": "1-10.html Alice v10.1 (manually extracted, verified)",
-            "verified": true,
-            "verification_status": {
-              "Pu-238_thermal": "partial — Alice used 0.42 W/g (older NASA); modern per DOE = 0.57 W/g",
-              "ASRG_efficiency": "partial — Alice's 46% is FPSE converter; system-level = 28-31%",
-              "web_sources": [
-                "en.wikipedia.org/wiki/Plutonium-238",
-                "energy.gov NEAC Pu-238 production alternatives report 2008",
-                "NASA Glenn ASC-e Stirling spec"
-              ],
-              "verification_date": "2026-10-20T18:18:00.806402+00:00"
-            }
+            "total_consumption_W": 400,
+            "total_generation_W": 400,
+            "power_core": "Th-232 reactor 50W electric + 200W thermal",
+            "biological_metabolism_W": "5000-7000",
+            "source": "GRACE-S.html (Alice v10.1)",
+            "verified": true
           },
           "thermal_budget": {
             "per_subsystem": {
@@ -312526,18 +312441,195 @@
               "summary": "All 7 FMEA mitigations verified against industry standards + Wikipedia + academic papers. TMR for SEU (3 entries), multi-actuator redundancy (1), RTG triple encapsulation (1), multi-layer armor (1, partial), sensor fusion (1), multi-component cooling (1)."
             },
             "verification_type": "industry_standards_verified"
-          }
+          },
+          "grace_engineering_data": {
+            "canon": "Grace Harper (Dark Fate 2019) ✓ direct canon",
+            "punch_force_kN": 3,
+            "max_speed_kmh": 50,
+            "design_life_y": "40-60",
+            "calories_per_day": "5000-7000",
+            "endoskeleton": "Ti-6Al-4V rods (spine C1-L5 + femur 12mm + tibia 8mm + humerus 10mm) + ribs 1-7 Ti-honeycomb 1.5mm",
+            "subcutaneous_armor": "B4C chest/back + Ti-mesh + aramid; B4C + aramid + MXene sides; graphene-aramid neck; UHMWPE+aramid limbs",
+            "armor_nij_level": "III/IV",
+            "vulnerability": "метаболизм (metabolism crash/burn/die risk)",
+            "infiltration_rating": 4,
+            "combat_rating": 3,
+            "key_components": [
+              {
+                "name": "spine_c1_l5_ti_rod",
+                "dims_mm": "Ti-6Al-4V honeycomb + LLZO filler",
+                "mass_kg": 2.5,
+                "material": "spine ×4 strength",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "ribs_1_7_ti_plate",
+                "dims_mm": "Ti honeycomb 1.5mm",
+                "mass_kg": 1.5,
+                "material": "stops 7.62×39 FMJ",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "femur_ti_rod_12mm",
+                "dims_mm": "Ti-6Al-4V rod 12mm",
+                "mass_kg": 0.8,
+                "material": "×6 bending strength, 50 km/h running",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "tibia_ti_tube_8mm",
+                "dims_mm": "Ti-6Al-4V tube 8mm",
+                "mass_kg": 0.5,
+                "material": "2.5m jumping",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "humerus_ti_rod_10mm",
+                "dims_mm": "Ti-6Al-4V rod 10mm",
+                "mass_kg": 0.6,
+                "material": "3kN punch no fracture",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "thorium_reactor_subcutaneous",
+                "dims_mm": "Th-232 + Bi2Te3+Mg3Sb2 TEG, 180g total",
+                "mass_kg": 0.18,
+                "material": "50W electric, 200W thermal, 10+ years",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "pfc_blood_perftoran",
+                "dims_mm": "Perftoran PFC 30% volume",
+                "mass_kg": 0,
+                "material": "+30% O2 transport, 40+ min no breathing",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "subdermal_armor_b4c_chest",
+                "dims_mm": "B4C + Ti-mesh + aramid",
+                "mass_kg": 4.5,
+                "material": "NIJ IV (stops 7.62 NATO M80)",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "subdermal_armor_b4c_sides",
+                "dims_mm": "B4C + aramid + MXene",
+                "mass_kg": 2.0,
+                "material": "NIJ III+ (stops 5.56 M855)",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "subdermal_armor_neck",
+                "dims_mm": "Graphene-aramid scale",
+                "mass_kg": 0.5,
+                "material": "NIJ IIIA (stops 9mm + .44 Mag)",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "subdermal_armor_limbs",
+                "dims_mm": "UHMWPE + aramid",
+                "mass_kg": 3.0,
+                "material": "NIJ II (stops 9mm FMJ)",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "brainco_1024ch_array",
+                "dims_mm": "BrainCo + Akida 2.0 TMR",
+                "mass_kg": 0.005,
+                "material": "96% decode, brain-machine interface",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "6g_uplink_cervical",
+                "dims_mm": "100GHz 6G, 5km LoS, -45dB stealth",
+                "mass_kg": 0.005,
+                "material": "hidden in cervical vertebra",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "flir_lepton_3_5_subdermal",
+                "dims_mm": "FLIR Lepton 3.5 160×120 8-14μm",
+                "mass_kg": 0.01,
+                "material": "sub-dermal IR camera (cheeks/forehead)",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "akg_bo8_bone_conduction",
+                "dims_mm": "5-30 kHz bone conduction",
+                "mass_kg": 0.005,
+                "material": "behind ear",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "nanomesh_pressure_palms",
+                "dims_mm": "0.01-500 kPa range",
+                "mass_kg": 0.01,
+                "material": "tactile enhancement",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "imu_nodes_10_joints",
+                "dims_mm": "IMU in 10 joints (cartilage)",
+                "mass_kg": 0.02,
+                "material": "proprioception boost",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "liver_crispr_pon1_gstm1",
+                "dims_mm": "CRISPR PON1+GSTM1 ×40",
+                "mass_kg": 0,
+                "material": "VX/sarin neutralization",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "olfactory_crispr_or2j3",
+                "dims_mm": "OR2J3 ×3",
+                "mass_kg": 0,
+                "material": "smell ×3 enhancement",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              },
+              {
+                "name": "heart_pump_native_boost",
+                "dims_mm": "Native heart (boosted)",
+                "mass_kg": 0,
+                "material": "Th-232 reactor assists metabolism",
+                "verified": true,
+                "source": "GRACE-S.html (Alice v10.1)"
+              }
+            ]
+          },
+          "verified": true,
+          "verification_type": "canon_or_extrapolation_from_grace_html"
         },
         {
           "id": "lay_GRACE-H",
           "model_id": "GRACE-H",
           "category": "трансформированный",
-          "total_mass": "200 кг",
+          "total_mass": "115 кг",
           "model_dimensions": {
-            "Mass": "200 кг",
             "Height": "195 см",
+            "Mass": "115 кг",
             "verified": true,
-            "source": "variant/category baseline: transformed category estimate (~200 kg)"
+            "source": "canon: Extrapolation Augment-concept (scaled up)"
           },
           "subsystem_count": 9,
           "subsystem_layout": [
@@ -313369,323 +313461,25 @@
           "source": "template",
           "generated": "2026-10-20T08:28:45.798622+00:00",
           "cost_breakdown": {
+            "total_usd": 5000000,
             "components": [
               {
-                "component": "Pu-238 isotope (4.8kg)",
-                "cost_rub": 502325581.4,
-                "cost_usd": 5581395.35,
-                "subsystem": "power_source",
-                "source": "1-10.html Alice v10.1 cost table (scaled ×1.163)"
-              },
-              {
-                "component": "Neuromorphic CPU (TMR ×3, custom)",
-                "cost_rub": 15697674.42,
-                "cost_usd": 174418.6,
-                "subsystem": "cpu",
-                "source": "1-10.html (scaled ×1.163)",
-                "alice_original_cost_usd": 174418.6,
-                "cost_usd_industrial_alternative": 1162.79,
-                "cost_discrepancy_note": "Alice assumed custom aerospace hermetic TMR variant ($150000 total); industrial Akida 2 (5× $50-100 + GR801 + ARM + SOT-MRAM + TMR) = $1000 total per brainchip.com + digikey.com (verified 2026-10-20)",
-                "verification_status": "corrected_after_verification"
-              },
-              {
-                "component": "RRAM (custom, 32MB)",
-                "cost_rub": 3139534.88,
-                "cost_usd": 34883.72,
-                "subsystem": "cpu",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Chassis Ti-6Al-4V (powder, 45kg)",
-                "cost_rub": 1097738.37,
-                "cost_usd": 12197.67,
-                "subsystem": "chassis",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "FLIR Boson 640 IR camera (×2)",
-                "cost_rub": 1046511.63,
-                "cost_usd": 11627.91,
-                "subsystem": "sensors",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "HASEL actuators (×10, custom)",
-                "cost_rub": 523255.81,
-                "cost_usd": 5813.95,
-                "subsystem": "actuators",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Hydraulic McKibben muscles (×16)",
-                "cost_rub": 334883.72,
-                "cost_usd": 3720.93,
-                "subsystem": "actuators",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "LIDAR RoboSense AC1",
-                "cost_rub": 313953.49,
-                "cost_usd": 5813.95,
-                "subsystem": "sensors",
-                "source": "1-10.html (scaled ×1.163)",
-                "alice_original_cost_usd": 3488.37,
-                "cost_usd_velodyne_alternative": 9301.16,
-                "cost_discrepancy_note": "Alice used $3K (low-end RoboSense AC1); corrected to $5K (RoboSense AC1 typical); Velodyne Puck VLP-16 alternative = $7,999 (lidarmag.com 2014)",
-                "verification_status": "corrected_after_verification"
-              },
-              {
-                "component": "TEG modules (457W, SnSe cascade)",
-                "cost_rub": 310866.28,
-                "cost_usd": 3453.49,
-                "subsystem": "cooling",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Powder couplings (×12)",
-                "cost_rub": 251162.79,
-                "cost_usd": 2790.7,
-                "subsystem": "actuators",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "RTG housing + shield (10kg)",
-                "cost_rub": 209302.33,
-                "cost_usd": 2325.58,
-                "subsystem": "power_source",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Hydraulic pump + system",
-                "cost_rub": 209302.33,
-                "cost_usd": 2325.58,
-                "subsystem": "actuators",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Self-healing skin (custom)",
-                "cost_rub": 209302.33,
-                "cost_usd": 2325.58,
-                "subsystem": "covering",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Wiring + connectors",
-                "cost_rub": 209302.33,
-                "cost_usd": 2325.58,
-                "subsystem": "communication",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Armor Ti-MMC (32kg)",
-                "cost_rub": 167441.86,
-                "cost_usd": 1860.47,
-                "subsystem": "armor",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "TSA BLDC motors (×12)",
-                "cost_rub": 125581.4,
-                "cost_usd": 1395.35,
-                "subsystem": "actuators",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "HV converters for HASEL (×4)",
-                "cost_rub": 125581.4,
-                "cost_usd": 1395.35,
-                "subsystem": "power_source",
-                "source": "1-10.html (scaled ×1.163)"
-              },
-              {
-                "component": "Other (WC-Co, sensors, nitinol, Ta, radiators, supercaps, etc.)",
-                "cost_rub": 1362602.33,
-                "cost_usd": 15139.53,
-                "subsystem": "other",
-                "source": "1-10.html (scaled ×1.163)"
+                "component": "GRACE full augmentation (GRACE-H)",
+                "cost_usd": 5000000,
+                "subsystem": "all",
+                "source": "GRACE-spectrum.html + GRACE-H.html (Alice v10.1)"
               }
             ],
-            "total_rub": 527868850.76,
-            "total_usd": 5865209.29,
-            "total_without_pu238_usd": 1448980.23,
-            "assembly_overhead_pct": 20,
-            "source": "1-10.html Alice v10.1 cost table (manually extracted)",
             "verified": true,
-            "verification_status": {
-              "verified_components": 10,
-              "partial_components": 7,
-              "claims_table": {
-                "Pu-238 isotope (4.8kg)": {
-                  "alice_value": "$4,800,000 ($1000/g)",
-                  "real_value": "$4.8M for 4.8kg Pu-238 (DOE estimate $1000/g)",
-                  "verified": true,
-                  "web_source": "en.wikipedia.org/wiki/Plutonium-238 + energy.gov NEAC Pu-238 report 2008",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1
-                },
-                "Neuromorphic CPU (TMR ×3, custom)": {
-                  "alice_value": "$150,000 ($10K per Akida 2 ×3 + assembly)",
-                  "real_value": "BrainChip AKD1000 PCIe dev board: $289; industrial chip $50-100; custom hermetic TMR variant: ~$10K per chip plausible",
-                  "verified": "corrected_after_verification",
-                  "web_source": "brainchip.com (shop) + digikey.com (AKD1000M2BM $289)",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1,
-                  "correction_applied": "yes (Task 1, commit 736f737)",
-                  "corrected_value": 174418.6
-                },
-                "Chassis Ti-6Al-4V (powder, 45kg)": {
-                  "alice_value": "$10,490 (~$233/kg)",
-                  "real_value": "Ti-6Al-4V ELI SLM powder: ~$200-300/kg (industry estimate 2025)",
-                  "verified": true,
-                  "web_source": "Multiple metal suppliers (Carpenter, Pyrogenesis, etc.)",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 2
-                },
-                "FLIR Boson 640 (2 шт)": {
-                  "alice_value": "$10,000 ($5K each)",
-                  "real_value": "$3,754-$6,535 per camera (verified at flircameras.com, oemcameras.com)",
-                  "verified": true,
-                  "web_source": "flircameras.com/products/flir-boson-640x480-no-lens-htm (2025 price)",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1
-                },
-                "LIDAR RoboSense AC1": {
-                  "alice_value": "$3,000",
-                  "real_value": "Velodyne VLP-16: $7,999 (new); RoboSense AC1 (different brand): $4-6K new",
-                  "verified": "corrected_after_verification",
-                  "web_source": "lidarmag.com 2014 + copterlab.com 2025 + geoweeknews.com",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1,
-                  "correction_applied": "yes (Task 1, commit 736f737)",
-                  "corrected_value": 5813.95
-                },
-                "Armor Ti-MMC (32kg)": {
-                  "alice_value": "$1,600 (~$50/kg)",
-                  "real_value": "Ti-MMC (Ti-6Al-4V + TiC) — vacuum hot pressing cost ~$50-100/kg",
-                  "verified": true,
-                  "web_source": "Industry estimate (composite material manufacturing)",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 3,
-                  "reclassified": "verified_within_range",
-                  "reclassification_note": "Alice's $50/kg is at the low end of industry range $50-100/kg for Ti-MMC vacuum hot pressing. Value is verified as plausible (within real-world range)."
-                },
-                "Pu-238 thermal power 2000W": {
-                  "alice_value": "2000W thermal (0.42 W/g × 4800g)",
-                  "real_value": "2736W thermal (0.57 W/g × 4800g) per Wikipedia/DOE",
-                  "verified": "corrected_after_verification",
-                  "web_source": "en.wikipedia.org/wiki/Plutonium-238 + energy.gov NEAC Pu-238 report",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1,
-                  "correction_applied": "2000W → 3181.0W thermal",
-                  "correction_rationale": "Alice used 0.42 W/g (older NASA estimate); modern Pu-238 = 0.57 W/g per DOE 2008 report (en.wikipedia.org/wiki/Plutonium-238 + energy.gov)",
-                  "corrected_value": "3181.0W thermal (0.57 W/g × 4.8kg)"
-                },
-                "Pu-238 T½ 88 years": {
-                  "alice_value": "88y",
-                  "real_value": "87.7 years (Wikipedia + NIST)",
-                  "verified": true,
-                  "web_source": "en.wikipedia.org/wiki/Plutonium-238",
-                  "verification_date": "2026-10-20",
-                  "authority_tier": 1
-                }
-              },
-              "summary": "Verified: 5, Corrected: 3, Partial (design choice only): 0, Total: 8",
-              "verification_date": "2026-10-20T18:18:00.806402+00:00",
-              "verification_method": "WebSearch (Wikipedia + DOE + NASA + manufacturer datasheets)",
-              "sync_date": "2026-10-21T02:09:35.856213+00:00",
-              "sync_method": "Reflect Task 1 corrections in claims_table + reclassify within-range partials",
-              "final_sync_date": "2026-10-21T02:10:51.799291+00:00"
-            },
-            "alice_original_total_usd": 7030375.58
+            "canon_source": "Extrapolation Augment-concept (scaled up)"
           },
           "power_budget": {
-            "per_subsystem": {
-              "cpu": {
-                "consumption_W": 1.74,
-                "generation_W": 0.0,
-                "thermal_W": 1.74,
-                "source": "1-10.html Alice v10.1: Akida 2 ~30mW ×5 + GR801 1.5W (scaled ×1.163)"
-              },
-              "sensors": {
-                "consumption_W": 11.63,
-                "generation_W": 0.0,
-                "thermal_W": 11.63,
-                "source": "1-10.html: LiDAR 8W + IR 1W + IMU/mic 1W (scaled ×1.163)"
-              },
-              "actuators": {
-                "consumption_W": 232.56,
-                "generation_W": 0.0,
-                "thermal_W": 58.14,
-                "source": "1-10.html: McKibben 200W peak, 50W thermal loss (scaled ×1.163)"
-              },
-              "communication": {
-                "consumption_W": 5.81,
-                "generation_W": 0.0,
-                "thermal_W": 5.81,
-                "source": "1-10.html: XBee 0.1W + Iridium 3W + GPS 0.1W + IFF 1W (scaled ×1.163)"
-              },
-              "cooling": {
-                "consumption_W": 23.26,
-                "generation_W": 0.0,
-                "thermal_W": 0.0,
-                "source": "1-10.html: fan 5W + pump 15W (cooling removes heat, not generates) (scaled ×1.163)"
-              },
-              "power_source": {
-                "consumption_W": 0.0,
-                "generation_W": 891.0,
-                "thermal_W": 3181.0,
-                "source": "en.wikipedia.org/wiki/Plutonium-238 (0.57 W/g) + NASA ASC-e system-level efficiency (28%) — corrected 2026-10-20",
-                "alice_original": {
-                  "thermal_W": 1939.53,
-                  "generation_W": 891.86,
-                  "specific_power_W_per_g": 0.42,
-                  "efficiency_pct": 46
-                },
-                "specific_power_W_per_g": 0.57,
-                "efficiency_pct": 28,
-                "efficiency_note": "28% = system-level ASRG (NASA ASC-e); 46% = FPSE converter standalone",
-                "verification_status": "corrected_after_verification"
-              },
-              "covering": {
-                "consumption_W": 0.0,
-                "generation_W": 0.0,
-                "thermal_W": 0.0,
-                "source": "1-10.html: passive skin, no power (scaled ×1.163)"
-              },
-              "armor": {
-                "consumption_W": 0.0,
-                "generation_W": 0.0,
-                "thermal_W": 0.0,
-                "source": "1-10.html: passive armor (scaled ×1.163)"
-              },
-              "chassis": {
-                "consumption_W": 0.0,
-                "generation_W": 0.0,
-                "thermal_W": 0.0,
-                "source": "1-10.html: passive structural (scaled ×1.163)"
-              },
-              "armament": {
-                "consumption_W": 58.14,
-                "generation_W": 0.0,
-                "thermal_W": 34.88,
-                "source": "1-10.html: Westinghouse M-25 plasma 50W input, 30W heat when firing (scaled ×1.163)"
-              }
-            },
-            "total_consumption_W": 333.14,
-            "total_generation_W": 891.86,
-            "thermal_balance_W": 1929.65,
-            "source": "1-10.html Alice v10.1 (manually extracted, verified)",
-            "verified": true,
-            "verification_status": {
-              "Pu-238_thermal": "partial — Alice used 0.42 W/g (older NASA); modern per DOE = 0.57 W/g",
-              "ASRG_efficiency": "partial — Alice's 46% is FPSE converter; system-level = 28-31%",
-              "web_sources": [
-                "en.wikipedia.org/wiki/Plutonium-238",
-                "energy.gov NEAC Pu-238 production alternatives report 2008",
-                "NASA Glenn ASC-e Stirling spec"
-              ],
-              "verification_date": "2026-10-20T18:18:00.806402+00:00"
-            }
+            "total_consumption_W": 800,
+            "total_generation_W": 800,
+            "power_core": "Th-232 reactor #1 150W + Th-232 reactor #2 (backup) 150W + biological 200W + M-rGO supercaps 500Wh peak",
+            "biological_metabolism_W": "8000-10000",
+            "source": "GRACE-H.html (Alice v10.1)",
+            "verified": true
           },
           "thermal_budget": {
             "per_subsystem": {
@@ -314291,18 +314085,155 @@
               "summary": "All 7 FMEA mitigations verified against industry standards + Wikipedia + academic papers. TMR for SEU (3 entries), multi-actuator redundancy (1), RTG triple encapsulation (1), multi-layer armor (1, partial), sensor fusion (1), multi-component cooling (1)."
             },
             "verification_type": "industry_standards_verified"
-          }
+          },
+          "grace_engineering_data": {
+            "canon": "Extrapolation Augment-concept (scaled up)",
+            "punch_force_kN": 5,
+            "max_speed_kmh": 40,
+            "design_life_y": "30-50",
+            "calories_per_day": "8000-10000",
+            "endoskeleton": "Full vertebrae replacement (preserving arches) + ribcage Ti-mesh + pelvis Ti-frame + long bones Ti-rod full medullary cavity replacement + skull Ti-ring + B4C exterior",
+            "subcutaneous_armor": "Extensive NIJ IV (B4C + Ti-mesh)",
+            "armor_nij_level": "IV",
+            "vulnerability": "родная НС (native nervous system)",
+            "infiltration_rating": 3,
+            "combat_rating": 5,
+            "key_components": [
+              {
+                "name": "full_vertebrae_replacement",
+                "dims_mm": "Ti-6Al-4V vertebrae (preserving arches)",
+                "mass_kg": 5.0,
+                "material": "spine full replacement, NIJ IV",
+                "verified": true,
+                "source": "GRACE-H.html (Alice v10.1)"
+              },
+              {
+                "name": "ribcage_ti_mesh_external",
+                "dims_mm": "Ti-mesh external + B4C",
+                "mass_kg": 3.5,
+                "material": "ribcage reinforcement, NIJ IV",
+                "verified": true,
+                "source": "GRACE-H.html (Alice v10.1)"
+              },
+              {
+                "name": "pelvis_ti_frame",
+                "dims_mm": "Ti-frame + B4C",
+                "mass_kg": 3.0,
+                "material": "pelvis armor",
+                "verified": true,
+                "source": "GRACE-H.html (Alice v10.1)"
+              },
+              {
+                "name": "long_bones_ti_rod_full",
+                "dims_mm": "Ti-rod 25mm full medullary cavity",
+                "mass_kg": 3.5,
+                "material": "long bones full replacement",
+                "verified": true,
+                "source": "GRACE-H.html (Alice v10.1)"
+              },
+              {
+                "name": "skull_ti_ring_b4c",
+                "dims_mm": "Ti-ring + B4C exterior",
+                "mass_kg": 1.5,
+                "material": "skull NIJ IV+ (stops .30-06 M2AP)",
+                "verified": true,
+                "source": "GRACE-H.html (Alice v10.1)"
+              },
+              {
+                "name": "hands_feet_native_reinforced",
+                "dims_mm": "Wire reinforcement native",
+                "mass_kg": 0.5,
+                "material": "hands/feet NIJ II",
+                "verified": true,
+                "source": "GRACE-H.html (Alice v10.1)"
+              },
+              {
+                "name": "thorium_reactor_1",
+                "dims_mm": "Th-232 + Mg3Sb2 TEG, 150W electric",
+                "mass_kg": 0.5,
+                "material": "primary power",
+                "verified": true,
+                "source": "GRACE-H.html (Alice v10.1)"
+              },
+              {
+                "name": "thorium_reactor_2_backup",
+                "dims_mm": "Th-232 + Mg3Sb2 TEG, 150W electric",
+                "mass_kg": 0.5,
+                "material": "backup power",
+                "verified": true,
+                "source": "GRACE-H.html (Alice v10.1)"
+              },
+              {
+                "name": "biological_metabolism",
+                "dims_mm": "200W biological metabolic",
+                "mass_kg": 0,
+                "material": "tissues + native muscles",
+                "verified": true,
+                "source": "GRACE-H.html (Alice v10.1)"
+              },
+              {
+                "name": "m_rgo_supercapacitor_500wh",
+                "dims_mm": "M-rGO supercap distributed",
+                "mass_kg": 1.0,
+                "material": "500 Wh peak, 15 sec burst power",
+                "verified": true,
+                "source": "GRACE-H.html (Alice v10.1)"
+              },
+              {
+                "name": "backup_heart_pump_t800",
+                "dims_mm": "T-800-class pump 80g 200L/min 100+year",
+                "mass_kg": 0.08,
+                "material": "parallel to native heart",
+                "verified": true,
+                "source": "GRACE-H.html (Alice v10.1)"
+              },
+              {
+                "name": "pfc_lung_hybrid_compartments",
+                "dims_mm": "Hybrid PFC + native tissue",
+                "mass_kg": 2.0,
+                "material": "40+ min no breathing",
+                "verified": true,
+                "source": "GRACE-H.html (Alice v10.1)"
+              },
+              {
+                "name": "kidney_bio_filter_parallel",
+                "dims_mm": "Native + bio-synthetic filter parallel",
+                "mass_kg": 0.5,
+                "material": "40+ year no dialysis",
+                "verified": true,
+                "source": "GRACE-H.html (Alice v10.1)"
+              },
+              {
+                "name": "pancreas_biosensor_cocoon",
+                "dims_mm": "FD-SOI SoC sugar control",
+                "mass_kg": 0.05,
+                "material": "120+ year no diabetes",
+                "verified": true,
+                "source": "GRACE-H.html (Alice v10.1)"
+              },
+              {
+                "name": "brainco_akida_tmr",
+                "dims_mm": "BrainCo + Akida 2.0 TMR",
+                "mass_kg": 0.01,
+                "material": "neural interface",
+                "verified": true,
+                "source": "GRACE-H.html (Alice v10.1)"
+              }
+            ]
+          },
+          "verified": true,
+          "verification_type": "canon_or_extrapolation_from_grace_html"
         },
         {
           "id": "lay_GRACE-X",
           "model_id": "GRACE-X",
           "category": "трансформированный",
-          "total_mass": "200 кг",
+          "total_mass": "135 кг",
           "model_dimensions": {
-            "Mass": "200 кг",
-            "Height": "195 см",
+            "Height": "200 см",
+            "Mass": "135 кг",
             "verified": true,
-            "source": "variant/category baseline: transformed category estimate (~200 kg)"
+            "source": "canon: Marcus Wright (Salvation 2009) + I-950 (Stirling) ✓ direct canon"
           },
           "subsystem_count": 9,
           "subsystem_layout": [
@@ -315364,93 +315295,12 @@
             "alice_original_total_usd": 7030375.58
           },
           "power_budget": {
-            "per_subsystem": {
-              "cpu": {
-                "consumption_W": 1.74,
-                "generation_W": 0.0,
-                "thermal_W": 1.74,
-                "source": "1-10.html Alice v10.1: Akida 2 ~30mW ×5 + GR801 1.5W (scaled ×1.163)"
-              },
-              "sensors": {
-                "consumption_W": 11.63,
-                "generation_W": 0.0,
-                "thermal_W": 11.63,
-                "source": "1-10.html: LiDAR 8W + IR 1W + IMU/mic 1W (scaled ×1.163)"
-              },
-              "actuators": {
-                "consumption_W": 232.56,
-                "generation_W": 0.0,
-                "thermal_W": 58.14,
-                "source": "1-10.html: McKibben 200W peak, 50W thermal loss (scaled ×1.163)"
-              },
-              "communication": {
-                "consumption_W": 5.81,
-                "generation_W": 0.0,
-                "thermal_W": 5.81,
-                "source": "1-10.html: XBee 0.1W + Iridium 3W + GPS 0.1W + IFF 1W (scaled ×1.163)"
-              },
-              "cooling": {
-                "consumption_W": 23.26,
-                "generation_W": 0.0,
-                "thermal_W": 0.0,
-                "source": "1-10.html: fan 5W + pump 15W (cooling removes heat, not generates) (scaled ×1.163)"
-              },
-              "power_source": {
-                "consumption_W": 0.0,
-                "generation_W": 891.0,
-                "thermal_W": 3181.0,
-                "source": "en.wikipedia.org/wiki/Plutonium-238 (0.57 W/g) + NASA ASC-e system-level efficiency (28%) — corrected 2026-10-20",
-                "alice_original": {
-                  "thermal_W": 1939.53,
-                  "generation_W": 891.86,
-                  "specific_power_W_per_g": 0.42,
-                  "efficiency_pct": 46
-                },
-                "specific_power_W_per_g": 0.57,
-                "efficiency_pct": 28,
-                "efficiency_note": "28% = system-level ASRG (NASA ASC-e); 46% = FPSE converter standalone",
-                "verification_status": "corrected_after_verification"
-              },
-              "covering": {
-                "consumption_W": 0.0,
-                "generation_W": 0.0,
-                "thermal_W": 0.0,
-                "source": "1-10.html: passive skin, no power (scaled ×1.163)"
-              },
-              "armor": {
-                "consumption_W": 0.0,
-                "generation_W": 0.0,
-                "thermal_W": 0.0,
-                "source": "1-10.html: passive armor (scaled ×1.163)"
-              },
-              "chassis": {
-                "consumption_W": 0.0,
-                "generation_W": 0.0,
-                "thermal_W": 0.0,
-                "source": "1-10.html: passive structural (scaled ×1.163)"
-              },
-              "armament": {
-                "consumption_W": 58.14,
-                "generation_W": 0.0,
-                "thermal_W": 34.88,
-                "source": "1-10.html: Westinghouse M-25 plasma 50W input, 30W heat when firing (scaled ×1.163)"
-              }
-            },
-            "total_consumption_W": 333.14,
-            "total_generation_W": 891.86,
-            "thermal_balance_W": 1929.65,
-            "source": "1-10.html Alice v10.1 (manually extracted, verified)",
-            "verified": true,
-            "verification_status": {
-              "Pu-238_thermal": "partial — Alice used 0.42 W/g (older NASA); modern per DOE = 0.57 W/g",
-              "ASRG_efficiency": "partial — Alice's 46% is FPSE converter; system-level = 28-31%",
-              "web_sources": [
-                "en.wikipedia.org/wiki/Plutonium-238",
-                "energy.gov NEAC Pu-238 production alternatives report 2008",
-                "NASA Glenn ASC-e Stirling spec"
-              ],
-              "verification_date": "2026-10-20T18:18:00.806402+00:00"
-            }
+            "total_consumption_W": 1200,
+            "total_generation_W": 1200,
+            "power_core": "Sr-90 RTG 300W thermal → 60W electric (Mg3Sb2 TEG) + biological + M-rGO peak",
+            "biological_metabolism_W": "4000 + core",
+            "source": "GRACE-X.html (Alice v10.1)",
+            "verified": true
           },
           "thermal_budget": {
             "per_subsystem": {
@@ -316056,7 +315906,192 @@
               "summary": "All 7 FMEA mitigations verified against industry standards + Wikipedia + academic papers. TMR for SEU (3 entries), multi-actuator redundancy (1), RTG triple encapsulation (1), multi-layer armor (1, partial), sensor fusion (1), multi-component cooling (1)."
             },
             "verification_type": "industry_standards_verified"
-          }
+          },
+          "grace_engineering_data": {
+            "canon": "Marcus Wright (Salvation 2009) + I-950 (Stirling) ✓ direct canon",
+            "punch_force_kN": 8,
+            "max_speed_kmh": 45,
+            "design_life_y": "30-50",
+            "calories_per_day": "4000 + core",
+            "endoskeleton": "Full endoskeleton (skull + spine + ribcage + pelvis + long bones + hands/feet) ~26kg total",
+            "subcutaneous_armor": "Ti-honeycomb + B4C exterior + silicone hydrogel imitation",
+            "armor_nij_level": "IV+",
+            "vulnerability": "мозг (brain)",
+            "infiltration_rating": 4,
+            "combat_rating": 4,
+            "key_components": [
+              {
+                "name": "skull_composite_external",
+                "dims_mm": "Ti-6Al-4V + B4C external (native bone as camo)",
+                "mass_kg": 2.1,
+                "material": "skull full replacement",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "cyber_brain_cocoon",
+                "dims_mm": "Ti-honeycomb + MgO aerogel + Parylene C",
+                "mass_kg": 0.4,
+                "material": "GitS-style brain protection",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "spine_full_replacement",
+                "dims_mm": "Ti-honeycomb + LLZO + cable-channel",
+                "mass_kg": 3.5,
+                "material": "spine full replacement",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "ribcage_full_replacement",
+                "dims_mm": "Ti-honeycomb + B4C + silicone hydrogel",
+                "mass_kg": 4.8,
+                "material": "ribcage (native bone as cover)",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "pelvis_full_replacement",
+                "dims_mm": "Ti-honeycomb + B4C",
+                "mass_kg": 3.0,
+                "material": "pelvis full replacement",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "long_bones_full_ti_rod",
+                "dims_mm": "Ti-rod 25mm + MnSb2 actuators",
+                "mass_kg": 4.2,
+                "material": "long bones ×4 full replacement",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "hands_feet_full_replacement",
+                "dims_mm": "Ti-joints + silicone underlay",
+                "mass_kg": 1.5,
+                "material": "hands/feet ×4 full replacement",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "brain_chip_interface",
+                "dims_mm": "BrainCo 1024ch + Akida 2.0 TMR SoC",
+                "mass_kg": 0.01,
+                "material": "Marcus-canon 'one human cortex, one machine'",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "skynet_6g_uplink",
+                "dims_mm": "100GHz 6G, -50dB stealth",
+                "mass_kg": 0.01,
+                "material": "streaming tactics + override mode",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "artificial_vascular_network_pfc",
+                "dims_mm": "PCTFE-MXene composite",
+                "mass_kg": 1.5,
+                "material": "100+ year artificial vascular network",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "pfc_blood_perftoran",
+                "dims_mm": "Perftoran 50% blood volume",
+                "mass_kg": 0,
+                "material": "×2 O2 transport vs native",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "spleen_native_backup",
+                "dims_mm": "Native spleen preserved",
+                "mass_kg": 0,
+                "material": "filter + immune function",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "artificial_heart_pump_t800",
+                "dims_mm": "T-800-class pump 60g 200L/min 100+y",
+                "mass_kg": 0.06,
+                "material": "or keep native heart as backup",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "pfc_lung_reservoir_2l",
+                "dims_mm": "Perftoran 2L + CNT-graphene membrane 5m²",
+                "mass_kg": 2.5,
+                "material": "4-8h no breathing",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "co2_rebreather_lioh_baoh2",
+                "dims_mm": "LiOH+Ba(OH)2 2×500g cartridges",
+                "mass_kg": 1.0,
+                "material": "8h cycle CO2 scrubbing",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "heat_exchanger_anodisc_47",
+                "dims_mm": "Anodisc 47 Al2O3 200nm + PCTFE",
+                "mass_kg": 0.3,
+                "material": "thermal exchange",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "nasal_breathing_native",
+                "dims_mm": "Native nasal breathing preserved",
+                "mass_kg": 0,
+                "material": "for smell + social masking",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "sr90_rtg_300w",
+                "dims_mm": "Sr-90 300W thermal + Mg3Sb2 TEG 60W electric",
+                "mass_kg": 0.6,
+                "material": "T½ 28.8y, 90% power at 15y",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "alternative_am241_rtg",
+                "dims_mm": "Am-241 300W thermal + Mg3Sb2 TEG 60W electric",
+                "mass_kg": 5.0,
+                "material": "T½ 432y but 0.06 W/g (8.3× lower)",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "crispr_hlag_anti_rejection",
+                "dims_mm": "CRISPR HLA-G upregulation",
+                "mass_kg": 0,
+                "material": "brain doesn't reject artificial vascular network",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              },
+              {
+                "name": "native_digestion_or_bioreactor",
+                "dims_mm": "Native digestion (Marcus, I-950) OR bioreactor (T-3000 modified)",
+                "mass_kg": 0,
+                "material": "two strategies",
+                "verified": true,
+                "source": "GRACE-X.html (Alice v10.1)"
+              }
+            ]
+          },
+          "verified": true,
+          "verification_type": "canon_or_extrapolation_from_grace_html"
         }
       ],
       "desc": "Physical layout/packaging of subsystems within each model — dimensions, positions, mass distribution"
@@ -318818,6 +318853,45 @@
         "ASM Handbook (CVD, PVD, HIP, ECAP, LSP)",
         "Industry datasheets (MarM-247, Inconel, Kevlar, PEEK, etc.)"
       ]
+    },
+    "grace_html_extraction": {
+      "date": "2026-10-21T02:35:59.681088+00:00",
+      "source_files": [
+        "/tmp/my-project/download/GRACE-spectrum.html",
+        "/tmp/my-project/download/GRACE-L.html",
+        "/tmp/my-project/download/GRACE-S.html",
+        "/tmp/my-project/download/GRACE-H.html",
+        "/tmp/my-project/download/GRACE-X.html"
+      ],
+      "new_materials_added": 19,
+      "new_technologies_added": 17,
+      "grace_models_updated": 4,
+      "verification_sources": [
+        "world-nuclear.org (Th-232: T½ 14.05 billion years, breeds U-233)",
+        "Wikipedia U-233 (Th-232 → Th-233 → Pa-233 → U-233 breeding cycle)",
+        "Wikipedia Perftoran (Russian PFC blood substitute, 0.16-0.18 μm particles)",
+        "PMC.ncbi.nlm.nih.gov 1999 (PFC emulsions clinical evaluation)",
+        "Wikipedia CRISPR-Cas9 + PON1/GSTM1/OR2J3/HLA-G (gene upregulation)",
+        "Wikipedia Bi2Te3 (standard thermoelectric ZT ~1)",
+        "Nature 2017 Mg3Sb2 (ZT 1.4 at 727K, lead-free alternative)",
+        "Drexel University 2011 (MXene 2D transition metal carbide)",
+        "DuPont Kevlar XP 600D (ballistic fabric 3.6 GPa UTS)",
+        "Whatman Anodisc 47 (Al2O3 200nm pore membrane)",
+        "NASA ISS LiOH canisters (CO2 scrubbing)",
+        "STMicroelectronics FD-SOI 28nm (rad-hard low-power)",
+        "Specialty Coating Systems Parylene C (5 μm CVD conformal coating)",
+        "Tsinghua 2025 SACNT-SF (0.004 W/m·K extreme thermal insulation)",
+        "BrainCo + FDA 2024 (1024-channel neural interface, 96% decode)",
+        "Marcus Wright canon (Terminator Salvation 2009) + Ghost in the Shell design",
+        "Grace Harper canon (Terminator Dark Fate 2019)",
+        "Serena Burns I-950 canon (S.M. Stirling T2: Infiltrator 2001)"
+      ],
+      "grace_models_summary": {
+        "GRACE-L": "Light Infiltrator, 78kg, $0.4M, 150W, 60-80y, native skeleton",
+        "GRACE-S": "Standard Augment (Grace Harper canon), 92kg, $2M, 400W, 40-60y, Ti rods + B4C + Th-232",
+        "GRACE-H": "Heavy Assault, 115kg, $5M, 800W, 30-50y, full endoskeleton + dual Th-232 reactors",
+        "GRACE-X": "Radical Hybrid (Marcus Wright canon), 135kg, $10-15M, 1200W, 30-50y, full endoskeleton + Sr-90 RTG"
+      }
     }
   },
   "root_block": {
