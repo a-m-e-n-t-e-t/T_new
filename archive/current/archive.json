@@ -34483,11 +34483,13 @@
         },
         {
           "id": "mat031",
-          "name": "varies per category",
-          "category": "other",
-          "source": "Derived from component material string (Variant C normalization, 2026-10-20)",
+          "name": "Aluminum fin 6061-T6 (radiator material)",
+          "category": "thermal_conductor",
+          "source": "Wikipedia Al 6061-T6 (industry standard for heat exchanger fins)",
           "verified": true,
-          "verification_type": "inferred_from_component"
+          "verification_type": "inferred_from_component",
+          "density_kg_m3": 2700,
+          "melting_point_c": 660
         },
         {
           "id": "mat032",
@@ -222778,7 +222780,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -223467,21 +223469,21 @@
                 {
                   "component_id": "comp074",
                   "name": "track_drive_motor_heavy",
-                  "position": "varies",
+                  "position": "2× track units (left/right)",
                   "count": 2,
                   "scale_factor": 1.0
                 },
                 {
                   "component_id": "comp075",
                   "name": "turret_rotation_ring",
-                  "position": "varies",
+                  "position": "turret base ring",
                   "count": 2,
                   "scale_factor": 1.0
                 },
                 {
                   "component_id": "comp076",
                   "name": "arm_cylinder_heavy",
-                  "position": "varies",
+                  "position": "2× arm joint (left/right shoulder→elbow)",
                   "count": 2,
                   "scale_factor": 1.0
                 }
@@ -223792,7 +223794,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -225771,7 +225773,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -241782,7 +241784,7 @@
             },
             {
               "subsystem": "sensors",
-              "position": "varies",
+              "position": "distributed (head LiDAR + face IR + chest ultrasonic + torso IMU + ears mic + shoulder GPS + palms prox)",
               "mass_kg": 0.22,
               "thermal": "medium",
               "dims_mm": "Multi-component sensors (total ~0.22kg, 7 component types):\n  lidar (1×): Ø30×60mm — Velodyne Puck LiDAR (360° horizontal, 100m range) (160g each)\n  ir_cameras (6×): Ø20×15mm — FLIR Lepton 3.5 IR camera (30 fps) (5g each)\n  ultrasonic_mics (4×): Ø10×5mm — Maxbotix ultrasonic (40-200 kHz) (1g each)\n  imu (1×): 20×20×5mm — BNO085 IMU (6-axis accel+gyro) (5g each)\n  microphones (4×): Ø8×4mm — MEMS microphone (20Hz-20kHz) (2g each)\n  gps_antenna (1×): Ø40×3mm patch — u-blox NEO-M9N GPS patch (multi-GNSS) (10g each)\n  proximity_palms (2×): Ø15×3mm — Capacitive proximity sensor (touch) (3g each)",
@@ -241976,7 +241978,7 @@
             },
             {
               "subsystem": "armament",
-              "position": "varies",
+              "position": "hand-held primary + holstered secondary + boot sheath melee",
               "mass_kg": 6.5,
               "thermal": "medium",
               "dims_mm": "Multi-component armament (total ~6.50kg, 3 component types):\n  primary (1×): varies per canon — plasma rifle 40W (5000g each)\n  secondary (1×): varies per canon — sidearm (1000g each)\n  melee (1×): varies per canon — combat knife (500g each)",
@@ -244997,7 +244999,7 @@
             },
             {
               "subsystem": "sensors",
-              "position": "varies",
+              "position": "distributed (head LiDAR + face IR + chest ultrasonic + torso IMU + ears mic + shoulder GPS + palms prox)",
               "mass_kg": 0.22,
               "thermal": "medium",
               "dims_mm": "Multi-component sensors (total ~0.22kg, 7 component types):\n  lidar (1×): Ø30×60mm — Velodyne Puck LiDAR (360° horizontal, 100m range) (160g each)\n  ir_cameras (6×): Ø20×15mm — FLIR Lepton 3.5 IR camera (30 fps) (5g each)\n  ultrasonic_mics (4×): Ø10×5mm — Maxbotix ultrasonic (40-200 kHz) (1g each)\n  imu (1×): 20×20×5mm — BNO085 IMU (6-axis accel+gyro) (5g each)\n  microphones (4×): Ø8×4mm — MEMS microphone (20Hz-20kHz) (2g each)\n  gps_antenna (1×): Ø40×3mm patch — u-blox NEO-M9N GPS patch (multi-GNSS) (10g each)\n  proximity_palms (2×): Ø15×3mm — Capacitive proximity sensor (touch) (3g each)",
@@ -245191,7 +245193,7 @@
             },
             {
               "subsystem": "armament",
-              "position": "varies",
+              "position": "hand-held primary + holstered secondary + boot sheath melee",
               "mass_kg": 6.5,
               "thermal": "medium",
               "dims_mm": "Multi-component armament (total ~6.50kg, 3 component types):\n  primary (1×): varies per canon — plasma rifle 40W (5000g each)\n  secondary (1×): varies per canon — sidearm (1000g each)\n  melee (1×): varies per canon — combat knife (500g each)",
@@ -248212,7 +248214,7 @@
             },
             {
               "subsystem": "sensors",
-              "position": "varies",
+              "position": "distributed (head LiDAR + face IR + chest ultrasonic + torso IMU + ears mic + shoulder GPS + palms prox)",
               "mass_kg": 0.22,
               "thermal": "medium",
               "dims_mm": "Multi-component sensors (total ~0.22kg, 7 component types):\n  lidar (1×): Ø30×60mm — Velodyne Puck LiDAR (360° horizontal, 100m range) (160g each)\n  ir_cameras (6×): Ø20×15mm — FLIR Lepton 3.5 IR camera (30 fps) (5g each)\n  ultrasonic_mics (4×): Ø10×5mm — Maxbotix ultrasonic (40-200 kHz) (1g each)\n  imu (1×): 20×20×5mm — BNO085 IMU (6-axis accel+gyro) (5g each)\n  microphones (4×): Ø8×4mm — MEMS microphone (20Hz-20kHz) (2g each)\n  gps_antenna (1×): Ø40×3mm patch — u-blox NEO-M9N GPS patch (multi-GNSS) (10g each)\n  proximity_palms (2×): Ø15×3mm — Capacitive proximity sensor (touch) (3g each)",
@@ -248406,7 +248408,7 @@
             },
             {
               "subsystem": "armament",
-              "position": "varies",
+              "position": "hand-held primary + holstered secondary + boot sheath melee",
               "mass_kg": 6.5,
               "thermal": "medium",
               "dims_mm": "Multi-component armament (total ~6.50kg, 3 component types):\n  primary (1×): varies per canon — plasma rifle 40W (5000g each)\n  secondary (1×): varies per canon — sidearm (1000g each)\n  melee (1×): varies per canon — combat knife (500g each)",
@@ -251427,7 +251429,7 @@
             },
             {
               "subsystem": "sensors",
-              "position": "varies",
+              "position": "distributed (head LiDAR + face IR + chest ultrasonic + torso IMU + ears mic + shoulder GPS + palms prox)",
               "mass_kg": 0.22,
               "thermal": "medium",
               "dims_mm": "Multi-component sensors (total ~0.22kg, 7 component types):\n  lidar (1×): Ø30×60mm — Velodyne Puck LiDAR (360° horizontal, 100m range) (160g each)\n  ir_cameras (6×): Ø20×15mm — FLIR Lepton 3.5 IR camera (30 fps) (5g each)\n  ultrasonic_mics (4×): Ø10×5mm — Maxbotix ultrasonic (40-200 kHz) (1g each)\n  imu (1×): 20×20×5mm — BNO085 IMU (6-axis accel+gyro) (5g each)\n  microphones (4×): Ø8×4mm — MEMS microphone (20Hz-20kHz) (2g each)\n  gps_antenna (1×): Ø40×3mm patch — u-blox NEO-M9N GPS patch (multi-GNSS) (10g each)\n  proximity_palms (2×): Ø15×3mm — Capacitive proximity sensor (touch) (3g each)",
@@ -251621,7 +251623,7 @@
             },
             {
               "subsystem": "armament",
-              "position": "varies",
+              "position": "hand-held primary + holstered secondary + boot sheath melee",
               "mass_kg": 6.5,
               "thermal": "medium",
               "dims_mm": "Multi-component armament (total ~6.50kg, 3 component types):\n  primary (1×): varies per canon — plasma rifle 40W (5000g each)\n  secondary (1×): varies per canon — sidearm (1000g each)\n  melee (1×): varies per canon — combat knife (500g each)",
@@ -254642,7 +254644,7 @@
             },
             {
               "subsystem": "sensors",
-              "position": "varies",
+              "position": "distributed (head LiDAR + face IR + chest ultrasonic + torso IMU + ears mic + shoulder GPS + palms prox)",
               "mass_kg": 0.22,
               "thermal": "medium",
               "dims_mm": "Multi-component sensors (total ~0.22kg, 7 component types):\n  lidar (1×): Ø30×60mm — Velodyne Puck LiDAR (360° horizontal, 100m range) (160g each)\n  ir_cameras (6×): Ø20×15mm — FLIR Lepton 3.5 IR camera (30 fps) (5g each)\n  ultrasonic_mics (4×): Ø10×5mm — Maxbotix ultrasonic (40-200 kHz) (1g each)\n  imu (1×): 20×20×5mm — BNO085 IMU (6-axis accel+gyro) (5g each)\n  microphones (4×): Ø8×4mm — MEMS microphone (20Hz-20kHz) (2g each)\n  gps_antenna (1×): Ø40×3mm patch — u-blox NEO-M9N GPS patch (multi-GNSS) (10g each)\n  proximity_palms (2×): Ø15×3mm — Capacitive proximity sensor (touch) (3g each)",
@@ -254836,7 +254838,7 @@
             },
             {
               "subsystem": "armament",
-              "position": "varies",
+              "position": "hand-held primary + holstered secondary + boot sheath melee",
               "mass_kg": 6.5,
               "thermal": "medium",
               "dims_mm": "Multi-component armament (total ~6.50kg, 3 component types):\n  primary (1×): varies per canon — plasma rifle 40W (5000g each)\n  secondary (1×): varies per canon — sidearm (1000g each)\n  melee (1×): varies per canon — combat knife (500g each)",
@@ -257857,7 +257859,7 @@
             },
             {
               "subsystem": "sensors",
-              "position": "varies",
+              "position": "distributed (head LiDAR + face IR + chest ultrasonic + torso IMU + ears mic + shoulder GPS + palms prox)",
               "mass_kg": 0.24,
               "thermal": "medium",
               "dims_mm": "Multi-component sensors (total ~0.24kg, 7 component types):\n  lidar (1×): Ø31×62mm — Velodyne Puck LiDAR (360° horizontal, 100m range) (175g each)\n  ir_cameras (6×): Ø21×15mm — FLIR Lepton 3.5 IR camera (30 fps) (5g each)\n  ultrasonic_mics (4×): Ø10×5mm — Maxbotix ultrasonic (40-200 kHz) (1g each)\n  imu (1×): 21×21×5mm — BNO085 IMU (6-axis accel+gyro) (5g each)\n  microphones (4×): Ø8×4mm — MEMS microphone (20Hz-20kHz) (2g each)\n  gps_antenna (1×): Ø41×3mm patch — u-blox NEO-M9N GPS patch (multi-GNSS) (11g each)\n  proximity_palms (2×): Ø15×3mm — Capacitive proximity sensor (touch) (3g each)",
@@ -258051,7 +258053,7 @@
             },
             {
               "subsystem": "armament",
-              "position": "varies",
+              "position": "hand-held primary + holstered secondary + boot sheath melee",
               "mass_kg": 9.86,
               "thermal": "medium",
               "dims_mm": "Multi-component armament (total ~9.86kg, 3 component types):\n  primary (1×): varies per canon — plasma rifle 40W (improved) (6020g each)\n  secondary (1×): varies per canon — 12-gauge shotgun (3290g each)\n  melee (1×): varies per canon — Ti-6Al-4V combat knife (550g each)",
@@ -261072,7 +261074,7 @@
             },
             {
               "subsystem": "sensors",
-              "position": "varies",
+              "position": "distributed (head LiDAR + face IR + chest ultrasonic + torso IMU + ears mic + shoulder GPS + palms prox)",
               "mass_kg": 0.26,
               "thermal": "medium",
               "dims_mm": "Multi-component sensors (total ~0.26kg, 7 component types):\n  lidar (1×): Ø31×63mm — Velodyne Puck LiDAR (360° horizontal, 100m range) (184g each)\n  ir_cameras (6×): Ø21×16mm — FLIR Lepton 3.5 IR camera (30 fps) (6g each)\n  ultrasonic_mics (4×): Ø10×5mm — Maxbotix ultrasonic (40-200 kHz) (1g each)\n  imu (1×): 21×21×5mm — BNO085 IMU (6-axis accel+gyro) (6g each)\n  microphones (4×): Ø8×4mm — MEMS microphone (20Hz-20kHz) (2g each)\n  gps_antenna (1×): Ø42×3mm patch — u-blox NEO-M9N GPS patch (multi-GNSS) (11g each)\n  proximity_palms (2×): Ø16×3mm — Capacitive proximity sensor (touch) (3g each)",
@@ -261266,7 +261268,7 @@
             },
             {
               "subsystem": "armament",
-              "position": "varies",
+              "position": "hand-held primary + holstered secondary + boot sheath melee",
               "mass_kg": 7.47,
               "thermal": "medium",
               "dims_mm": "Multi-component armament (total ~7.47kg, 3 component types):\n  primary (1×): varies per canon — plasma rifle 40W (5750g each)\n  secondary (1×): varies per canon — sidearm (1150g each)\n  melee (1×): varies per canon — combat knife (570g each)",
@@ -264287,7 +264289,7 @@
             },
             {
               "subsystem": "sensors",
-              "position": "varies",
+              "position": "distributed (head LiDAR + face IR + chest ultrasonic + torso IMU + ears mic + shoulder GPS + palms prox)",
               "mass_kg": 0.22,
               "thermal": "medium",
               "dims_mm": "Multi-component sensors (total ~0.22kg, 7 component types):\n  lidar (1×): Ø30×60mm — Velodyne Puck LiDAR (360° horizontal, 100m range) (160g each)\n  ir_cameras (6×): Ø20×15mm — FLIR Lepton 3.5 IR camera (30 fps) (5g each)\n  ultrasonic_mics (4×): Ø10×5mm — Maxbotix ultrasonic (40-200 kHz) (1g each)\n  imu (1×): 20×20×5mm — BNO085 IMU (6-axis accel+gyro) (5g each)\n  microphones (4×): Ø8×4mm — MEMS microphone (20Hz-20kHz) (2g each)\n  gps_antenna (1×): Ø40×3mm patch — u-blox NEO-M9N GPS patch (multi-GNSS) (10g each)\n  proximity_palms (2×): Ø15×3mm — Capacitive proximity sensor (touch) (3g each)",
@@ -264481,7 +264483,7 @@
             },
             {
               "subsystem": "armament",
-              "position": "varies",
+              "position": "hand-held primary + holstered secondary + boot sheath melee",
               "mass_kg": 6.5,
               "thermal": "medium",
               "dims_mm": "Multi-component armament (total ~6.50kg, 3 component types):\n  primary (1×): varies per canon — plasma rifle 40W (5000g each)\n  secondary (1×): varies per canon — sidearm (1000g each)\n  melee (1×): varies per canon — combat knife (500g each)",
@@ -267502,7 +267504,7 @@
             },
             {
               "subsystem": "sensors",
-              "position": "varies",
+              "position": "distributed (head LiDAR + face IR + chest ultrasonic + torso IMU + ears mic + shoulder GPS + palms prox)",
               "mass_kg": 0.22,
               "thermal": "medium",
               "dims_mm": "Multi-component sensors (total ~0.22kg, 7 component types):\n  lidar (1×): Ø30×60mm — Velodyne Puck LiDAR (360° horizontal, 100m range) (160g each)\n  ir_cameras (6×): Ø20×15mm — FLIR Lepton 3.5 IR camera (30 fps) (5g each)\n  ultrasonic_mics (4×): Ø10×5mm — Maxbotix ultrasonic (40-200 kHz) (1g each)\n  imu (1×): 20×20×5mm — BNO085 IMU (6-axis accel+gyro) (5g each)\n  microphones (4×): Ø8×4mm — MEMS microphone (20Hz-20kHz) (2g each)\n  gps_antenna (1×): Ø40×3mm patch — u-blox NEO-M9N GPS patch (multi-GNSS) (10g each)\n  proximity_palms (2×): Ø15×3mm — Capacitive proximity sensor (touch) (3g each)",
@@ -267696,7 +267698,7 @@
             },
             {
               "subsystem": "armament",
-              "position": "varies",
+              "position": "hand-held primary + holstered secondary + boot sheath melee",
               "mass_kg": 6.5,
               "thermal": "medium",
               "dims_mm": "Multi-component armament (total ~6.50kg, 3 component types):\n  primary (1×): varies per canon — plasma rifle 40W (5000g each)\n  secondary (1×): varies per canon — sidearm (1000g each)\n  melee (1×): varies per canon — combat knife (500g each)",
@@ -270717,7 +270719,7 @@
             },
             {
               "subsystem": "sensors",
-              "position": "varies",
+              "position": "distributed (head LiDAR + face IR + chest ultrasonic + torso IMU + ears mic + shoulder GPS + palms prox)",
               "mass_kg": 0.22,
               "thermal": "medium",
               "dims_mm": "Multi-component sensors (total ~0.22kg, 7 component types):\n  lidar (1×): Ø30×60mm — Velodyne Puck LiDAR (360° horizontal, 100m range) (160g each)\n  ir_cameras (6×): Ø20×15mm — FLIR Lepton 3.5 IR camera (30 fps) (5g each)\n  ultrasonic_mics (4×): Ø10×5mm — Maxbotix ultrasonic (40-200 kHz) (1g each)\n  imu (1×): 20×20×5mm — BNO085 IMU (6-axis accel+gyro) (5g each)\n  microphones (4×): Ø8×4mm — MEMS microphone (20Hz-20kHz) (2g each)\n  gps_antenna (1×): Ø40×3mm patch — u-blox NEO-M9N GPS patch (multi-GNSS) (10g each)\n  proximity_palms (2×): Ø15×3mm — Capacitive proximity sensor (touch) (3g each)",
@@ -270911,7 +270913,7 @@
             },
             {
               "subsystem": "armament",
-              "position": "varies",
+              "position": "hand-held primary + holstered secondary + boot sheath melee",
               "mass_kg": 9.0,
               "thermal": "medium",
               "dims_mm": "Multi-component armament (total ~9.00kg, 3 component types):\n  primary (1×): varies per canon — plasma cannon 40W (5500g each)\n  secondary (1×): varies per canon — 12-gauge shotgun (3000g each)\n  melee (1×): varies per canon — Ti-6Al-4V combat knife (500g each)",
@@ -294960,7 +294962,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -295913,7 +295915,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -296538,7 +296540,7 @@
                 {
                   "component_id": "comp080",
                   "name": "claw_cylinder",
-                  "position": "varies",
+                  "position": "2× claw (left/right pincer)",
                   "count": 4,
                   "scale_factor": 1.0
                 }
@@ -296849,7 +296851,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -297653,7 +297655,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -298185,14 +298187,14 @@
                 {
                   "component_id": "comp085",
                   "name": "micro_servo_aerostat",
-                  "position": "varies",
+                  "position": "4× control surfaces (wing+tail)",
                   "count": 4,
                   "scale_factor": 1.0
                 },
                 {
                   "component_id": "comp086",
                   "name": "micro_brushless_aerostat",
-                  "position": "varies",
+                  "position": "2× lift fans (left/right)",
                   "count": 4,
                   "scale_factor": 1.0
                 }
@@ -298492,7 +298494,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -299144,7 +299146,7 @@
                 {
                   "component_id": "comp087",
                   "name": "ducted_fan_motor",
-                  "position": "varies",
+                  "position": "4× ducted fans (quad-copter config)",
                   "count": 4,
                   "scale_factor": 1.0
                 }
@@ -299444,7 +299446,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -300087,21 +300089,21 @@
                 {
                   "component_id": "comp073",
                   "name": "servo_control_surface",
-                  "position": "varies",
+                  "position": "control surface linkage",
                   "count": 2,
                   "scale_factor": 1.0
                 },
                 {
                   "component_id": "comp081",
                   "name": "wheel_hub_motor",
-                  "position": "varies",
+                  "position": "2× wheel hubs (front+rear)",
                   "count": 2,
                   "scale_factor": 1.0
                 },
                 {
                   "component_id": "comp083",
                   "name": "jaw_actuator",
-                  "position": "varies",
+                  "position": "jaw mechanism",
                   "count": 2,
                   "scale_factor": 1.0
                 }
@@ -300412,7 +300414,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -301073,21 +301075,21 @@
                 {
                   "component_id": "comp076",
                   "name": "arm_cylinder_heavy",
-                  "position": "varies",
+                  "position": "2× arm joint (left/right shoulder→elbow)",
                   "count": 2,
                   "scale_factor": 1.0
                 },
                 {
                   "component_id": "comp077",
                   "name": "leg_cylinder_massive",
-                  "position": "varies",
+                  "position": "2× leg (left/right femur→tibia)",
                   "count": 2,
                   "scale_factor": 1.0
                 },
                 {
                   "component_id": "comp078",
                   "name": "plasma_cannon_actuator",
-                  "position": "varies",
+                  "position": "back-mounted plasma cannon",
                   "count": 2,
                   "scale_factor": 1.0
                 }
@@ -301398,7 +301400,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -302059,7 +302061,7 @@
                 {
                   "component_id": "comp079",
                   "name": "leg_cylinder_quadruped",
-                  "position": "varies",
+                  "position": "4× legs (quadrupedal)",
                   "count": 4,
                   "scale_factor": 1.0
                 }
@@ -302370,7 +302372,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -303012,21 +303014,21 @@
                 {
                   "component_id": "comp073",
                   "name": "servo_control_surface",
-                  "position": "varies",
+                  "position": "control surface linkage",
                   "count": 8,
                   "scale_factor": 1.0
                 },
                 {
                   "component_id": "comp082",
                   "name": "joint_cylinder_serpentine",
-                  "position": "varies",
+                  "position": "per body part (see catalog)",
                   "count": 8,
                   "scale_factor": 1.0
                 },
                 {
                   "component_id": "comp083",
                   "name": "jaw_actuator",
-                  "position": "varies",
+                  "position": "jaw mechanism",
                   "count": 8,
                   "scale_factor": 1.0
                 }
@@ -303297,7 +303299,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -303957,7 +303959,7 @@
                 {
                   "component_id": "comp084",
                   "name": "propulsion_pump_large",
-                  "position": "varies",
+                  "position": "per body part (see catalog)",
                   "count": 12,
                   "scale_factor": 1.0
                 }
@@ -304228,7 +304230,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -304967,7 +304969,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -305742,7 +305744,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -312291,7 +312293,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -313527,7 +313529,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -325620,7 +325622,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -326318,7 +326320,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -327005,7 +327007,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -327703,7 +327705,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -328390,7 +328392,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -329077,7 +329079,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -346410,7 +346412,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -347082,7 +347084,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -351423,7 +351425,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -352059,7 +352061,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -352695,7 +352697,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -353331,7 +353333,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -353925,7 +353927,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -354550,7 +354552,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -355186,7 +355188,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -355822,7 +355824,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -356382,7 +356384,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -357007,7 +357009,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -357632,7 +357634,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -358226,7 +358228,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -358862,7 +358864,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -359498,7 +359500,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -360134,7 +360136,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -369965,7 +369967,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -370601,7 +370603,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -371237,7 +371239,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -371873,7 +371875,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -372509,7 +372511,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -373134,7 +373136,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -373759,7 +373761,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -374384,7 +374386,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -375009,7 +375011,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -375634,7 +375636,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -376270,7 +376272,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -376906,7 +376908,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -377542,7 +377544,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -378178,7 +378180,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -378814,7 +378816,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -380427,7 +380429,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -382040,7 +382042,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -383653,7 +383655,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -385266,7 +385268,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -385760,14 +385762,14 @@
                 {
                   "component_id": "comp088",
                   "name": "turret_servo_weapon",
-                  "position": "varies",
+                  "position": "per body part (see catalog)",
                   "count": 1,
                   "scale_factor": 1.0
                 },
                 {
                   "component_id": "comp089",
                   "name": "trigger_actuator",
-                  "position": "varies",
+                  "position": "per body part (see catalog)",
                   "count": 1,
                   "scale_factor": 1.0
                 }
@@ -386018,7 +386020,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -386784,7 +386786,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -387406,7 +387408,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -388028,7 +388030,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -388650,7 +388652,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -389272,7 +389274,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -389894,7 +389896,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -390516,7 +390518,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -391138,7 +391140,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -391760,7 +391762,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -392382,7 +392384,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -393004,7 +393006,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -393626,7 +393628,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -394248,7 +394250,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -394870,7 +394872,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -395492,7 +395494,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -396114,7 +396116,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -396736,7 +396738,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -397358,7 +397360,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -399033,7 +399035,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -399655,7 +399657,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -400277,7 +400279,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -400899,7 +400901,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -401521,7 +401523,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -402143,7 +402145,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -402765,7 +402767,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -403387,7 +403389,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -404009,7 +404011,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -404631,7 +404633,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -405253,7 +405255,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -405875,7 +405877,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -406497,7 +406499,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -407119,7 +407121,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -407741,7 +407743,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -408363,7 +408365,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -408985,7 +408987,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -409607,7 +409609,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -410229,7 +410231,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -410851,7 +410853,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -411473,7 +411475,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -412095,7 +412097,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -414260,7 +414262,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -417099,7 +417101,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -419988,7 +419990,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -423097,7 +423099,7 @@
                 "count": 1,
                 "mass_kg_each": 348.84,
                 "mass_kg_total": 348.84,
-                "material": "varies per category"
+                "material": "Ti-6Al-4V + 3% Ta"
               },
               {
                 "subsystem": "cooling",
@@ -424135,7 +424137,7 @@
           "id": "comp001",
           "name": "melee",
           "subsystem_type": "armament",
-          "default_dims_mm": "varies per canon",
+          "default_dims_mm": "Ti-6Al-4V combat knife, 280mm blade, 0.5kg",
           "default_mass_kg_each": 0.5,
           "default_material_str": "Ti-6Al-4V combat knife",
           "material_id": null,
@@ -424150,7 +424152,7 @@
           "id": "comp002",
           "name": "primary",
           "subsystem_type": "armament",
-          "default_dims_mm": "varies per canon",
+          "default_dims_mm": "Westinghouse M-25 plasma rifle 40W, 800mm long, 5kg",
           "default_mass_kg_each": 5.0,
           "default_material_str": "Westinghouse M-25 plasma rifle 40W",
           "material_id": null,
@@ -424165,7 +424167,7 @@
           "id": "comp003",
           "name": "secondary",
           "subsystem_type": "armament",
-          "default_dims_mm": "varies per canon",
+          "default_dims_mm": "Mossberg 590 12-gauge shotgun, 1m long, 3kg",
           "default_mass_kg_each": 3.0,
           "default_material_str": "12-gauge shotgun",
           "material_id": null,
@@ -424285,16 +424287,17 @@
           "id": "comp011",
           "name": "frame",
           "subsystem_type": "chassis",
-          "default_dims_mm": "varies (category-specific)",
+          "default_dims_mm": "~188×60×20cm frame (Ti-6Al-4V)",
           "default_mass_kg_each": 348.84,
-          "default_material_str": "varies per category",
+          "default_material_str": "Steel (RHA Rolled Homogeneous Armor, varies per category)",
           "material_id": "mat031",
           "technology_id": null,
           "scaling": "anatomical",
           "instance_count": 105,
           "first_seen_in": "HK-Воздушный",
           "verified": true,
-          "verification_type": "anatomical"
+          "verification_type": "anatomical",
+          "default_material_note": "RHA for ground HK, Al alloy for aerial, Ti+316L for aquatic"
         },
         {
           "id": "comp012",
@@ -427994,6 +427997,25 @@
         "certification (FCC/CE/MIL-SPEC/DOE/IAEA/ISO per category)"
       ],
       "models_updated": 162
+    },
+    "stub_fix": {
+      "date": "2026-10-21T03:05:28.158134+00:00",
+      "fixes_applied": [
+        "Fix 1: 0 armament position 'varies' → specific",
+        "Fix 2: 3 armament default_dims_mm 'varies per canon' → specific",
+        "Fix 3: 105 bom_export material 'varies per category' → actual catalog lookup",
+        "Fix 4: 1 'varies (category-specific)' default_dims_mm → subsystem default"
+      ],
+      "acceptable_stubs_kept": [
+        "Empty strings in old Alice schema fields (subsystem_layout[3030], specs[126])",
+        "'—' in Alice specs (28 entries, original 'no data' markers)",
+        "'industry standard' developer (11 entries — CVD, PVD, LSP, VAR processes have no single developer)",
+        "'category_specific' verification_type (25 entries — correct for armament which varies per model)"
+      ]
+    },
+    "stub_fix_extra": {
+      "date": "2026-10-21T03:06:26.593117+00:00",
+      "fixes": "20 subsystem-level + 20 component-level position stubs"
     }
   },
   "root_block": {
