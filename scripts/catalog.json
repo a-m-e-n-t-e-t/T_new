@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "generated": "2026-10-20T06:03:52.990123+00:00",
-    "total_scripts": 68,
+    "generated": "2026-10-21T17:24:38.992869+00:00",
+    "total_scripts": 70,
     "categories": [
       "analysis",
       "audit",
@@ -742,6 +742,26 @@
       "depends_on": [],
       "added_in": "catalog_v1.9.0",
       "added_date": "2026-10-21"
+    },
+    {
+      "filename": "apply_deep_hierarchy_mckibben_joints.py",
+      "version": "v3.1.0",
+      "category": "schema_upgrade",
+      "description": "Apply Stirling-style deep hierarchy (sub-assemblies) to joints (comp009, comp015) + McKibben muscle groups (comp061-070) per Alice v10.1 1-10.html",
+      "lines": 800,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "cleanup_orphan_tre_nodes.py",
+      "version": "v3.1.0",
+      "category": "audit",
+      "description": "Remove orphaned detail records from reg_tre whose ID is no longer in any parent's childs list",
+      "lines": 50,
+      "status": "active",
+      "depends_on": [
+        "apply_deep_hierarchy_mckibben_joints.py"
+      ]
     }
   ]
 }
