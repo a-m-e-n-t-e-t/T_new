@@ -1,0 +1,2287 @@
+{
+  "schema_version": "1.9.0",
+  "previous_version": "1.8.0",
+  "created_at": "2026-10-21T05:23:00.377649+00:00",
+  "created_from": "v1.8.0 + 6 new registries + 3 new fields (usage_status, parameters_complete, fk_complete)",
+  "inspiration_source": "web_verified_only + Hypothesis H1 (accepted 2026-10-19T15:50:00Z)",
+  "author": "Skynet Archive Manager v5.0",
+  "change_type": "MAJOR",
+  "change_rationale": "Formalize the 6 registries that were created in archive v1.14 but not defined in schema v1.8.0: reg_ali (orphan model aliases), reg_components (component catalog), reg_dgp (degradation profiles), reg_err (errors), reg_sub_layout (per-model subsystem layouts), reg_vrf (verification summary). Also add 3 new fields added during tan_to_fk migration: usage_status (lifecycle tracking), parameters_complete (intrinsic completeness bool), fk_complete (FK reference completeness bool).",
+  "meta": {
+    "complexity_score": 128,
+    "complexity_delta_from_v1.0.0": 0,
+    "principles_count": 14,
+    "v_rules_count": 18,
+    "u_rules_count": 12,
+    "registries_count": 15,
+    "field_contracts_count": 8,
+    "algorithms_count": 3,
+    "reference_to_hypothesis": "H1 (accepted 2026-10-19T15:50:00Z, file: hypotheses/accepted/H1_automatic_pending_improvements.md)",
+    "schema_version": "1.9.0",
+    "enum_map_count": 6,
+    "phase_1_applied": true,
+    "verification_execution_map_count": 11,
+    "phase_2_applied": true,
+    "compression_contract_rules": 6,
+    "provenance_chain_fields": 12,
+    "sao_single_entry_point": true,
+    "execution_modes_skipped": true,
+    "execution_modes_skipped_reason": "Alice limitation (context window); we don't have it",
+    "phase_3_applied": true,
+    "git_hash_binding_applied": true,
+    "phase_4_applied": true,
+    "git_commit_hash": "feedf59aba5d",
+    "complexity_overflow_note": "v1.6.0 complexity 111 > target 100. SAO cleanup at v1.10.0 will MERGE/SIMPLIFY. Acceptable per session experience — rules needed for real-world issues.",
+    "phase_5_applied": true,
+    "generated": "2026-10-21T05:23:00.377670+00:00",
+    "parent_schema": "1.8.0",
+    "suggestions_implemented": 21,
+    "migration_phase": "tan_to_fk_v1.9.0",
+    "new_fields_added": [
+      "usage_status",
+      "parameters_complete",
+      "fk_complete"
+    ],
+    "new_registries_added": [
+      "reg_ali",
+      "reg_components",
+      "reg_dgp",
+      "reg_err",
+      "reg_sub_layout",
+      "reg_vrf"
+    ]
+  },
+  "registries": {
+    "models_registry": {
+      "name": "models_registry",
+      "defined": true,
+      "min_records": 51,
+      "current_records": 51,
+      "categories": [
+        "humanoid",
+        "early_ground_unit",
+        "aerial_hk",
+        "ground_hk",
+        "aquatic_hk",
+        "hybrid",
+        "transformed",
+        "alternative_manufacturer",
+        "other"
+      ]
+    },
+    "model_relations": {
+      "name": "model_relations",
+      "defined": true,
+      "relation_types": [
+        "successor_of",
+        "variation_of",
+        "paradigm_shift_from",
+        "hybrid_of",
+        "transformed_from",
+        "alternative_manufacturer"
+      ]
+    },
+    "sources_registry": {
+      "name": "sources_registry",
+      "defined": true,
+      "fields": [
+        "url",
+        "type",
+        "authority_tier",
+        "accessed_date",
+        "archive_path"
+      ]
+    },
+    "tech_analogues": {
+      "name": "tech_analogues",
+      "defined": true,
+      "fields": [
+        "canon_component",
+        "modern_equivalent",
+        "manufacturer",
+        "spec_url",
+        "verification"
+      ]
+    },
+    "subsystems_registry": {
+      "name": "subsystems_registry",
+      "defined": true,
+      "added_in": "v1.3.0",
+      "description": "Subsystem components of models (endoskeleton, armor, actuators, power_source, cpu, sensors, weapons)",
+      "prefix": "sub",
+      "fields": [
+        "id",
+        "model_id_ref",
+        "subsystem_type",
+        "material",
+        "mass_kg",
+        "cost_usd",
+        "specifications",
+        "confidence"
+      ],
+      "current_records": "estimated ~7 sub-systems × 117 models = ~819 records potential",
+      "iterable": true
+    },
+    "materials_registry": {
+      "name": "materials_registry",
+      "defined": true,
+      "added_in": "v1.3.0",
+      "description": "Materials used in models (B4C, Ti-6Al-4V, Ta-10W, UHMWPE, W-Ni-Fe, CFRP T1100G, Gallinstan, hyperalloy, etc.)",
+      "prefix": "mat",
+      "fields": [
+        "id",
+        "name",
+        "category",
+        "density_kg_m3",
+        "uts_mpa",
+        "vickers_gpa",
+        "melting_point_c",
+        "verified_via_physics",
+        "sources"
+      ],
+      "current_records": 28,
+      "iterable": false
+    },
+    "technologies_registry": {
+      "name": "technologies_registry",
+      "defined": true,
+      "added_in": "v1.3.0",
+      "description": "Technologies used in models (Akida 2.0, GR801, HALVE, FPSE, McKibben, ASRG, LiftSystem, etc.)",
+      "prefix": "tec",
+      "fields": [
+        "id",
+        "name",
+        "category",
+        "developer",
+        "year",
+        "specification",
+        "spec_url",
+        "verification_status"
+      ],
+      "current_records": 32,
+      "iterable": false
+    },
+    "errors_registry": {
+      "name": "errors_registry",
+      "defined": true,
+      "added_in": "v1.3.0",
+      "description": "Documented errors in Alice's specs and our verification findings (E1-E16 + historical)",
+      "prefix": "err",
+      "fields": [
+        "id",
+        "error_code",
+        "description",
+        "discovered_in_version",
+        "fixed_in_version",
+        "status",
+        "impact"
+      ],
+      "current_records": 16,
+      "examples": [
+        "E1 ТЭГ 1500Вт",
+        "E2 Am-241 8.5kg→771W (fixed v10.1)",
+        "E10 T-1 weight 120→150kg",
+        "E11 Akida neurons 10M→1.2M",
+        "E12 CFRP T1100G tensile/modulus",
+        "E13 LiftSystem 24kN→89kN",
+        "E14 T-3000 no isotope",
+        "E15 T-5000 ionized air",
+        "E16 NHA-10 misclassification (my error)"
+      ],
+      "iterable": false
+    },
+    "sao_iterations_registry": {
+      "name": "sao_iterations_registry",
+      "defined": true,
+      "added_in": "v1.3.0",
+      "description": "SAO iteration history — v1.0-a through v1.0-f.19 + schema v1.0 through v1.3.0",
+      "prefix": "its",
+      "fields": [
+        "id",
+        "iteration_version",
+        "date",
+        "summary",
+        "files_changed",
+        "commit_hash",
+        "verification_status"
+      ],
+      "current_records": 26,
+      "examples": [
+        "v1.0-f.19 (15 canonical sources analyzed)",
+        "v1.0-f.18 (NHA-10 canonical correction)",
+        "v1.0-f.15 (cost verification + E10-E13 fixed)"
+      ],
+      "iterable": true
+    },
+    "reg_rti": {
+      "name": "riss",
+      "prefix": "rti",
+      "desc": "Reality Issues — расхождения файл↔web",
+      "fields": [
+        "id",
+        "source_file",
+        "source_url",
+        "claim",
+        "discrepancy",
+        "decision",
+        "decision_rationale",
+        "status"
+      ],
+      "note": "Был файл riss.json, теперь registry"
+    },
+    "reg_mta": {
+      "name": "_meta",
+      "prefix": "mta",
+      "desc": "Метаданные архива (версия, дата, итерация)",
+      "fields": [
+        "archive_version",
+        "schema_version",
+        "generated",
+        "iteration",
+        "previous_iterations",
+        "iteration_note"
+      ],
+      "note": "Формализованный _meta блок"
+    },
+    "reg_ver": {
+      "name": "versions",
+      "prefix": "ver",
+      "desc": "Версии архива для tracking",
+      "fields": [
+        "version",
+        "date",
+        "schema_version",
+        "changes",
+        "commit_hash"
+      ],
+      "note": "Tracking всех версий"
+    },
+    "reg_vrd": {
+      "name": "verdicts",
+      "prefix": "vrd",
+      "desc": "Verdicts — результаты верификации",
+      "fields": [
+        "id",
+        "model_id",
+        "verification_type",
+        "verdict",
+        "evidence",
+        "confidence",
+        "timestamp"
+      ],
+      "note": "Формализованные verdicts из comprehensive_verification_results"
+    },
+    "reg_mlg": {
+      "name": "maintenance_log",
+      "prefix": "mlg",
+      "desc": "Журнал обслуживания (cleanup, periodic SAO)",
+      "fields": [
+        "id",
+        "date",
+        "action",
+        "target",
+        "result",
+        "agent"
+      ],
+      "note": "Tracking cleanup operations"
+    },
+    "reg_ext": {
+      "name": "external_sources",
+      "prefix": "ext",
+      "desc": "Внешние web-источники для verification",
+      "fields": [
+        "id",
+        "url",
+        "title",
+        "type",
+        "authority_tier",
+        "accessed_date",
+        "confidence",
+        "claim"
+      ],
+      "note": "Формализованные web sources"
+    },
+    "reg_num": {
+      "name": "numeric_parameters",
+      "prefix": "num",
+      "desc": "Числовые параметры для physics verification",
+      "fields": [
+        "id",
+        "model_id",
+        "parameter",
+        "value",
+        "unit",
+        "source",
+        "confidence"
+      ],
+      "note": "Для physics_verification checks"
+    },
+    "reg_typ": {
+      "name": "subsystem_types",
+      "prefix": "typ",
+      "desc": "Типы подсистем (эндоскелет, броня, энергетика, etc.)",
+      "fields": [
+        "id",
+        "name",
+        "description",
+        "applicable_categories"
+      ],
+      "note": "Категоризация подсистем"
+    },
+    "reg_cfb": {
+      "name": "common_field_blocks",
+      "prefix": "cfb",
+      "desc": "Общие блоки полей для DRY (Don't Repeat Yourself)",
+      "fields": [
+        "id",
+        "name",
+        "fields",
+        "applicable_to",
+        "nature"
+      ],
+      "note": "DRY для повторяющихся field blocks"
+    },
+    "reg_components": {
+      "name": "reg_components",
+      "defined": true,
+      "added_in": "v1.9.0",
+      "description": "Catalog of unique component types across all models. Each component has FK to reg_materials (material_id) and reg_technologies (technology_id). Created during Variant C normalization.",
+      "prefix": "comp",
+      "fields": [
+        "id",
+        "name",
+        "subsystem_type",
+        "default_dims_mm",
+        "default_mass_kg_each",
+        "default_material_str",
+        "material_id",
+        "technology_id",
+        "scaling",
+        "instance_count",
+        "first_seen_in",
+        "verified",
+        "verification_type",
+        "reality_status",
+        "reality_note",
+        "confidence_score",
+        "source",
+        "usage_status",
+        "parameters_complete",
+        "fk_complete",
+        "usage_status_computed_date"
+      ],
+      "required_intrinsic_fields": [
+        "default_dims_mm",
+        "default_mass_kg_each",
+        "default_material_str",
+        "reality_status",
+        "source"
+      ],
+      "required_fk_fields": [
+        "material_id",
+        "technology_id"
+      ],
+      "current_records": 181,
+      "iterable": true,
+      "usage_status_values": [
+        "in_use",
+        "not_integrated",
+        "deprecated"
+      ],
+      "normalization_principle": "Variant C — full normalization with FK references from sub_layout → reg_components → reg_materials/reg_technologies"
+    },
+    "reg_sub_layout": {
+      "name": "reg_sub_layout",
+      "defined": true,
+      "added_in": "v1.9.0",
+      "description": "One record per model containing subsystem_layout[] array with components[] FK references to reg_components. Also contains top-level engineering fields (cost_breakdown, power_budget, etc.)",
+      "prefix": "lay",
+      "fields": [
+        "id",
+        "model_id",
+        "category",
+        "total_mass",
+        "model_dimensions",
+        "subsystem_count",
+        "subsystem_layout",
+        "layout_type",
+        "source",
+        "generated",
+        "cost_breakdown",
+        "power_budget",
+        "thermal_budget",
+        "manufacturing_process",
+        "assembly_steps",
+        "test_procedures",
+        "maintenance_schedule",
+        "safety_analysis",
+        "wiring_diagram",
+        "tolerances",
+        "standards_compliance",
+        "bom_export",
+        "environmental_specs",
+        "software_firmware",
+        "supply_chain",
+        "certification",
+        "reality_status",
+        "reality_note",
+        "mass_scale",
+        "size_scale",
+        "physics_validation",
+        "duty_cycle_modes",
+        "version_history",
+        "cross_model_references",
+        "matched_technologies_from_tan",
+        "matched_materials_from_tan"
+      ],
+      "current_records": 167,
+      "iterable": true,
+      "subsystem_types_supported": [
+        "chassis",
+        "armor",
+        "cooling",
+        "communication",
+        "armament",
+        "power_source",
+        "actuators",
+        "cpu",
+        "covering",
+        "sensors",
+        "grace_specific"
+      ]
+    },
+    "reg_ali": {
+      "name": "reg_ali",
+      "defined": true,
+      "added_in": "v1.9.0",
+      "description": "Registry of orphan model entries (originally in tech_analogues but not in reg_sub_layout). Each entry documents the resolution: english_alias, variant, character_instance, weapon_system, or canonical_standalone.",
+      "prefix": "ali",
+      "fields": [
+        "id",
+        "orphan_model_id",
+        "alias_type",
+        "canonical_model_id",
+        "weapon_tech_id",
+        "notes",
+        "resolution_action",
+        "original_tan_data_preserved",
+        "original_tan_data_location",
+        "resolution_date",
+        "resolution_phase"
+      ],
+      "current_records": 14,
+      "iterable": true,
+      "alias_types": [
+        "english_alias",
+        "variant",
+        "character_instance",
+        "weapon_system",
+        "canonical_standalone"
+      ]
+    },
+    "reg_dgp": {
+      "name": "reg_dgp",
+      "defined": true,
+      "added_in": "v1.9.0",
+      "description": "Per-model degradation profiles — tracks electronics degradation (~30 years typical), material fatigue, radiation damage, etc. One record per model.",
+      "prefix": "dgp",
+      "fields": [
+        "id",
+        "model_id",
+        "data",
+        "moved_date"
+      ],
+      "current_records": 174,
+      "iterable": true
+    },
+    "reg_err": {
+      "name": "reg_err",
+      "defined": true,
+      "added_in": "v1.9.0",
+      "description": "Documented errors in Alice specs and verification findings (E1-E16 + historical). Tracks error_code, description, status (historical/fixed/active), discovered_in version, fixed_in version.",
+      "prefix": "err",
+      "fields": [
+        "id",
+        "error_code",
+        "description",
+        "status",
+        "discovered_in",
+        "fixed_in"
+      ],
+      "current_records": 12,
+      "iterable": true,
+      "status_values": [
+        "historical",
+        "fixed",
+        "active"
+      ]
+    },
+    "reg_vrf": {
+      "name": "reg_vrf",
+      "defined": true,
+      "added_in": "v1.9.0",
+      "description": "Verification summary entries — aggregated verification results (total_checks, verified, errors, fixed_in_archive, pending, verification_period).",
+      "prefix": "vrf",
+      "fields": [
+        "id",
+        "type",
+        "data"
+      ],
+      "current_records": 3,
+      "iterable": true
+    }
+  },
+  "id_format": {
+    "model_id_pattern": "T-{series}-{variant}",
+    "hk_id_pattern": "HK-{type}",
+    "rev_id_pattern": "Rev-{series}",
+    "examples": [
+      "T-800-101",
+      "HK-Aerial",
+      "Rev-9",
+      "T-1",
+      "T-1000"
+    ]
+  },
+  "field_contracts": [
+    {
+      "name": "model_record",
+      "required_fields": [
+        "id",
+        "name",
+        "category",
+        "manufacturer",
+        "first_appearance",
+        "endoskeleton",
+        "power_source",
+        "actuators",
+        "sensors",
+        "armament",
+        "relations",
+        "modern_analogues",
+        "confidence",
+        "sources",
+        "identity_preservation_check"
+      ],
+      "fields_iterable": {
+        "modern_analogues": true,
+        "sources": true,
+        "relations": true,
+        "endoskeleton.subsystems": true,
+        "armament": false,
+        "sensors": false
+      }
+    },
+    {
+      "name": "fact",
+      "required_fields": [
+        "claim",
+        "source_url",
+        "accessed_date",
+        "confidence",
+        "authority_tier"
+      ],
+      "fields_iterable": {
+        "citations": true,
+        "tags": true
+      }
+    },
+    {
+      "name": "modern_analogue",
+      "required_fields": [
+        "canon_component",
+        "modern_tech",
+        "manufacturer",
+        "specification",
+        "spec_url",
+        "accessed_date"
+      ]
+    },
+    {
+      "name": "relation",
+      "required_fields": [
+        "from_model",
+        "to_model",
+        "type",
+        "rationale"
+      ],
+      "type_enum": [
+        "successor_of",
+        "variation_of",
+        "paradigm_shift_from",
+        "hybrid_of",
+        "transformed_from",
+        "alternative_manufacturer"
+      ]
+    },
+    {
+      "name": "v_rule_result",
+      "required_fields": [
+        "rule_id",
+        "status",
+        "details",
+        "timestamp"
+      ]
+    },
+    {
+      "name": "alice_standards",
+      "description": "Alice's standards for model records — каждый record должен соответствовать",
+      "applies_to": "models.records[]",
+      "required_fields": [
+        "specs_count",
+        "specs",
+        "technologies",
+        "content_preview",
+        "cost_breakdown",
+        "physics_verification",
+        "verification_status",
+        "web_sources"
+      ],
+      "fields_detail": {
+        "specs_count": {
+          "type": "integer",
+          "min_value": 50,
+          "rationale": "Alice's T-800 имеет 174 specs; минимум 50 для соответствия стандарту",
+          "v_rule": "V_ALICE_SPECS"
+        },
+        "specs": {
+          "type": "object",
+          "format": "Параметр→Значение (как alisa_14_models_specs.json)",
+          "rationale": "Структурированная таблица спецификаций",
+          "v_rule": "V_ALICE_SPECS"
+        },
+        "technologies": {
+          "type": "list[string]",
+          "rationale": "Список технологий, использованных в модели",
+          "v_rule": "V_WEB_VERIFICATION"
+        },
+        "content_preview": {
+          "type": "string",
+          "min_length": 500,
+          "rationale": "Краткое summary модели (как content_preview у Alice)",
+          "v_rule": "V_ALICE_SPECS"
+        },
+        "cost_breakdown": {
+          "type": "object",
+          "required_keys": [
+            "components",
+            "total"
+          ],
+          "rationale": "Полный breakdown стоимости: isotope_mass × price + components = total (как Alice)",
+          "v_rule": "V_COST_BREAKDOWN"
+        },
+        "physics_verification": {
+          "type": "object",
+          "required_keys": [
+            "speed",
+            "power",
+            "weight"
+          ],
+          "rationale": "Проверка физических параметров (как Alice: '12 km/h requires 654W vs 285W available — BURST via buffer')",
+          "v_rule": "V_PHYSICS_VERIFICATION"
+        },
+        "verification_status": {
+          "type": "enum",
+          "values": [
+            "verified",
+            "plausible",
+            "caveat",
+            "errors"
+          ],
+          "rationale": "Статус верификации модели (как comprehensive_verification_results.json)",
+          "v_rule": "V_VERIFICATION_STATUS"
+        },
+        "web_sources": {
+          "type": "list[object]",
+          "min_items": 2,
+          "rationale": "Минимум 2 web-источника для каждого утверждения (AI-27)",
+          "v_rule": "V_WEB_VERIFICATION"
+        }
+      }
+    },
+    {
+      "name": "russian_language_standard",
+      "description": "Все string values в archive records должны быть на русском языке",
+      "applies_to": "all string values in records[]",
+      "required": true,
+      "exceptions": [
+        "URLs (http://, https://)",
+        "IDs (T-800, GRACE-X, HK-Aerial, Rev-9, NHA-10, I-950, M-25, FK_Venom)",
+        "Technical formulas (Ti-6Al-4V, B₄C, Mg₃Sb₂, Bi₂Te₃, LLZO, MnSb₂, etc.)",
+        "Isotopes (Am-241, Pu-238, Sr-90, Po-210, Th-232, Ni-63, Y-90)",
+        "Brand names (Akida 2.0, BrainChip, BrainCo, FLIR Lepton, Boston Dynamics, Tesla Optimus, etc.)",
+        "Dates (YYYY-MM-DD)",
+        "Numbers with units (200 Вт, 950-1150 МПа, 380 HV, 35 км/ч)",
+        "Field keys (for schema compliance — power_source, endoskeleton, etc.)"
+      ],
+      "v_rule": "V_RUSSIAN_LANGUAGE",
+      "enforcement": "When adding/updating records, agent must ensure all string values are in Russian",
+      "translation_method": "Use comprehensive translation map (see concepts/russian_translation_map.json)",
+      "preserved_english_patterns": {
+        "urls": "https?://[^\\s]+",
+        "ids": "\\b(T-\\d+|GRACE-[LHSX]|HK-[A-Z][a-z]+|Rev-[79]|NHA-\\d+|I-\\d+|M-\\d+|R\\d+|V\\d+|FK[_A-Z]*)\\b",
+        "technical_formulas": "\\b(Ti-6Al-4V|B₄C|UHMWPE|MXene|Mg₃Sb₂|Bi₂Te₃|MnSb₂|LLZO|ZTA|PCM|RT35|FKM|SiC|CFRP|TaB₂|Ta-10W|SmCo|Anodisc 47|PCTFE|Parylene C|SACNT-SF)\\b",
+        "isotopes": "\\b(Am-241|Pu-238|Sr-90|Po-210|Th-232|Ni-63|Y-90|He|Li-S|LiOH|Ba\\(OH\\)₂)\\b",
+        "brands": "\\b(Akida 2\\.0|BrainChip|BrainCo|FLIR Lepton|Boston Dynamics|Tesla Optimus|Figure 03|Unitree|MIT Cheetah|Copenhagen Atomics|Betavolt|Widetronx|Whatman|Cytiva|Honeywell|Ceradyne|Timet|GlobalFoundries)\\b",
+        "dates": "\\b\\d{4}-\\d{2}-\\d{2}\\b",
+        "numbers_units": "\\b\\d+(?:\\.\\d+)?\\s*(Вт|W|кг|kg|км/h|km/h|МПа|MPa|HV|ГПа|GPa|мм|mm|см|cm|м|m|т|t|г|g|мг|mg|кДж|kJ|Дж|J|В|V|А|A|Гц|Hz|кГц|kHz|МГц|MHz|ГГц|GHz|°C|°F|K)\\b",
+        "field_keys": "\\b[A-Z][a-zA-Z_]+(?:\\.[A-Z][a-zA-Z_]+)*\\b"
+      }
+    },
+    {
+      "name": "model.id",
+      "type": "string",
+      "required": true,
+      "unique": true,
+      "v_rule": "V_COVERAGE",
+      "desc": "Уникальный ID модели"
+    },
+    {
+      "name": "model.name",
+      "type": "string",
+      "required": true,
+      "v_rule": "V_COVERAGE",
+      "desc": "Имя модели"
+    },
+    {
+      "name": "model.category",
+      "type": "enum",
+      "required": true,
+      "values": [
+        "humanoid",
+        "early_ground_unit",
+        "aerial_hk",
+        "ground_hk",
+        "aquatic_hk",
+        "hybrid",
+        "transformed",
+        "alternative_manufacturer",
+        "other"
+      ],
+      "v_rule": "V_COVERAGE",
+      "desc": "Категория модели"
+    },
+    {
+      "name": "model.specs_count",
+      "type": "integer",
+      "min_value": 50,
+      "v_rule": "V_ALICE_SPECS",
+      "desc": "Количество спецификаций (Alice standard ≥50)"
+    },
+    {
+      "name": "model.specs",
+      "type": "object",
+      "v_rule": "V_ALICE_SPECS",
+      "desc": "Таблица спецификаций Параметр→Значение"
+    },
+    {
+      "name": "model.technologies",
+      "type": "list[string]",
+      "v_rule": "V_WEB_VERIFICATION",
+      "desc": "Список технологий"
+    },
+    {
+      "name": "model.content_preview",
+      "type": "string",
+      "min_length": 500,
+      "v_rule": "V_ALICE_SPECS",
+      "desc": "Краткое summary модели"
+    },
+    {
+      "name": "model.cost_breakdown",
+      "type": "object",
+      "required_keys": [
+        "components",
+        "total_estimate"
+      ],
+      "v_rule": "V_COST_BREAKDOWN",
+      "desc": "Полный breakdown стоимости"
+    },
+    {
+      "name": "model.physics_verification",
+      "type": "object",
+      "required_keys": [
+        "speed",
+        "power",
+        "weight"
+      ],
+      "v_rule": "V_PHYSICS_VERIFICATION",
+      "desc": "Проверка физических параметров"
+    },
+    {
+      "name": "model.verification_status",
+      "type": "enum",
+      "values": [
+        "verified",
+        "plausible",
+        "caveat",
+        "errors",
+        "unverified"
+      ],
+      "v_rule": "V_VERIFICATION_STATUS",
+      "desc": "Статус верификации"
+    },
+    {
+      "name": "model.web_sources",
+      "type": "list[object]",
+      "min_items": 2,
+      "v_rule": "V_WEB_VERIFICATION",
+      "desc": "Web-источники (≥2 per claim)"
+    },
+    {
+      "name": "model.alice_imported",
+      "type": "boolean",
+      "default": false,
+      "desc": "Импортировано из Alice's specs"
+    },
+    {
+      "name": "model.identity_preservation_check",
+      "type": "string",
+      "v_rule": "V_IDENTITY_PRESERVATION",
+      "desc": "SCHEMA-12 Identity Preservation"
+    },
+    {
+      "name": "model.confidence",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "desc": "Общая confidence модели"
+    },
+    {
+      "name": "model.relations",
+      "type": "list[object]",
+      "desc": "Отношения к другим моделям"
+    },
+    {
+      "name": "model.endoskeleton",
+      "type": "object",
+      "desc": "Эндоскелет (material, construction, mass)"
+    },
+    {
+      "name": "model.power_source",
+      "type": "object",
+      "desc": "Энергетика (canon, modern_analogue)"
+    },
+    {
+      "name": "model.actuators",
+      "type": "object",
+      "desc": "Актюаторы (canon, modern_analogue)"
+    },
+    {
+      "name": "model.sensors",
+      "type": "object",
+      "desc": "Сенсоры (canon, modern_analogue)"
+    },
+    {
+      "name": "model.cpu",
+      "type": "object",
+      "desc": "CPU (canon, modern_analogue)"
+    },
+    {
+      "name": "usage_status",
+      "added_in": "v1.9.0",
+      "applies_to": [
+        "reg_components",
+        "reg_materials",
+        "reg_technologies"
+      ],
+      "type": "enum",
+      "allowed_values": [
+        "in_use",
+        "not_integrated",
+        "deprecated"
+      ],
+      "default": "not_integrated",
+      "description": "Lifecycle status of catalog entry. in_use = entry is referenced in at least one model (via sub_layout FK chain or matched_*_from_tan arrays). not_integrated = entry is defined in catalog but not yet referenced anywhere (default for new entries). deprecated = entry is marked as obsolete/superseded (manual flag).",
+      "computation": "Computed by traversing: (1) reg_sub_layout[].subsystem_layout[].components[].component_id → reg_components (2) reg_components.material_id → reg_materials (3) reg_components.technology_id → reg_technologies (4) sub_layout.matched_*_from_tan[] arrays (migration artifact)",
+      "auto_update_trigger": "Any change to sub_layout or matched_*_from_tan arrays",
+      "v_rule": "V_USAGE_STATUS_TRACKING"
+    },
+    {
+      "name": "parameters_complete",
+      "added_in": "v1.9.0",
+      "applies_to": [
+        "reg_components"
+      ],
+      "type": "boolean",
+      "default": false,
+      "description": "Whether the component has ALL intrinsic fields populated (no FK references required). Required intrinsic fields: default_dims_mm, default_mass_kg_each, default_material_str, reality_status, source. New components default to False until these fields are filled.",
+      "rule_version": "v2_intrinsic_only",
+      "note": "v1 required FK references (material_id, technology_id) too, but this was relaxed in v2 because FK lookups require external research. fk_complete tracks FK separately.",
+      "v_rule": "V_PARAMETERS_COMPLETENESS"
+    },
+    {
+      "name": "fk_complete",
+      "added_in": "v1.9.0",
+      "applies_to": [
+        "reg_components"
+      ],
+      "type": "boolean",
+      "default": false,
+      "description": "Whether the component has all FK references populated: material_id (FK to reg_materials) AND technology_id (FK to reg_technologies). technology_id is optional for chassis/armor anatomical parts (no specific tech). Tracked separately from parameters_complete because FK lookups require external research.",
+      "computation": "True if: (1) material_id is not None/empty, AND (2) technology_id is not None/empty OR subsystem_type is chassis/armor",
+      "v_rule": "V_FK_COMPLETENESS"
+    }
+  ],
+  "transaction_contract": {
+    "states": [
+      "APPLY",
+      "PROPAGATE",
+      "VERIFY"
+    ],
+    "on_verify_fail": "rollback",
+    "atomic": true,
+    "description": "Все изменения применяются атомарно. Если любая V-rule (blocking=true) упала — транзакция откатывается, изменения не применяются (SCHEMA-10).",
+    "provenance_chain": {
+      "description": "Каждое исполнение SAO создаёт provenance entry — предотвращает 'симуляцию' (когда AI заявляет о выполнении, но не исполняет).",
+      "fields": [
+        "execution_id (UUID)",
+        "timestamp_iso8601",
+        "sao_step (SAO-1..SAO-5)",
+        "algorithm_step (alg_in.IN-1..IN-10, alg_out.OUT-1..OUT-8)",
+        "v_checks_run (list of V-rule IDs checked)",
+        "v_checks_passed (list)",
+        "v_checks_failed (list)",
+        "git_commit_hash_before",
+        "git_commit_hash_after (null if no commit)",
+        "files_modified (list)",
+        "ai_model_id (e.g., 'glm-z1', 'alice-yandex-gpt')",
+        "execution_mode ('full' — only mode in our project)"
+      ],
+      "stored_in": "execution_trace.json → provenance_chain[]",
+      "anti_simulation_check": "Если provenance_chain entry существует для step N, но соответствующий file modification отсутствует в git history → flag as 'SIMULATED_EXECUTION' (V_SIMULATED_EXEC, new V-rule candidate for future)",
+      "currently_in_use": true,
+      "note": "Will be populated from v1.4.1 onwards for new SAO iterations",
+      "v1_5_0_binding": "Each provenance entry bound to git_commit_hash_before/after — checked by V_SIMULATED_EXEC"
+    }
+  },
+  "changes_from_v1.0.0": {
+    "summary": "EXTENDED principle P4 (models_full_coverage) with clarification per Hypothesis H1 — pending alg_in/alg_out steps must be auto-executed",
+    "extended_elements": [
+      {
+        "element": "P4 (principle)",
+        "extension": "Added 'EXTENDED v1.1.0 (per H1)' clause describing automatic execution of pending alg_in/alg_out steps"
+      },
+      {
+        "element": "alg_in.description",
+        "extension": "Added 'EXTENDED v1.1.0 (per H1)' note about auto-execution"
+      },
+      {
+        "element": "alg_in.IN-3 (extract_facts)",
+        "extension": "Added 'AUTO-EXECUTE per H1 — НЕ pending' tag"
+      },
+      {
+        "element": "alg_in.IN-9 (assign_relations)",
+        "extension": "Added 'AUTO-EXECUTE per H1 — НЕ pending' tag"
+      },
+      {
+        "element": "alg_out.description",
+        "extension": "Added note that OUT-7 includes BOTH .md and .html formats"
+      },
+      {
+        "element": "alg_out.OUT-7 (save_markdown)",
+        "extension": "Added 'AUTO-EXECUTE per H1' tag + Python markdown library reference"
+      },
+      {
+        "element": "alg_out.OUT-8 (bump_version)",
+        "extension": "Clarified BOTH formats in versioned copies"
+      }
+    ],
+    "added_elements": [],
+    "deleted_elements": [],
+    "merged_elements": [],
+    "complexity_delta": 0,
+    "compliance": {
+      "SCHEMA-17 (EXTEND-first)": "✅ Used EXTEND for all 7 changes; no ADD operations",
+      "SCHEMA-18 (complexity ≤100)": "✅ 47 (no change, target met)",
+      "H1 (hypothesis accepted)": "✅ Applied — pending alg_in/alg_out steps now explicitly auto-execute"
+    }
+  },
+  "next_iteration_plan": {
+    "version": "v1.6.0 (Phase 5 — optional data migration)",
+    "potential_changes": [
+      "Migrate archive.json data into new registries (populate materials_registry with 28 materials, technologies_registry with 32 technologies, errors_registry with 16 errors, sao_iterations_registry with 26 iterations)",
+      "Apply compression_contract to archive.json (225KB → ~120KB estimated)",
+      "Populate provenance_chain in execution_trace.json (backfill from v1.0-f.1 onwards)",
+      "Add V_RULE_COVERAGE metric (track which V-rules are actually checked per iteration)"
+    ],
+    "phases_complete": "Phase 1 (v1.2.0) + Phase 2 (v1.3.0) + Phase 3 (v1.4.0) + Phase 4 (v1.5.0) — ALL 4 PHASES DONE"
+  },
+  "enum_map": {
+    "model_category": {
+      "humanoid": "Bipedal humanoid Terminators (T-series, Rev-series)",
+      "early_ground_unit": "Tracked ground units (T-1, T-20, T-90..T-500)",
+      "aerial_hk": "Aerial Hunter-Killers (HK-Aerial, Aerostat, Mini-Hunter, AFJ series)",
+      "ground_hk": "Ground Hunter-Killers (HK-Tank, FK series, NHA series, LAV, SD)",
+      "aquatic_hk": "Aquatic HKs (Hydrobot, Serpent, Sea Scorpion, HK-Hydrofoil)",
+      "hybrid": "Hybrid units (I-950, T-X, Rev-9 = endoskeleton+polyalloy)",
+      "transformed": "Transformed humans (T-3000, T-5000 = machine-phase matter)",
+      "alternative_manufacturer": "Non-Skynet manufacturers (Zeira Corp, Cyber Research Systems)",
+      "other": "Other category (Rimbot, HK-Satellite, MHK-Drone, John Henry AI)"
+    },
+    "relation_type": {
+      "successor_of": "Direct chronological successor (T-900 successor_of T-850)",
+      "variation_of": "Variant in same series (T-808 variation_of T-800)",
+      "paradigm_shift_from": "Fundamental redesign (T-1000 paradigm_shift_from T-800)",
+      "hybrid_of": "Combines features of multiple models (T-X hybrid_of T-900+T-1000)",
+      "transformed_from": "Created by transformation (T-3000 transformed_from human via T-5000 nanobots)",
+      "alternative_manufacturer": "Same role, different manufacturer"
+    },
+    "authority_tier": {
+      "1": "Wikipedia (highest, canonical reference)",
+      "2": "Fandom wiki (high, fan-curated canonical)",
+      "3": "Manufacturer/official site (high, technical specs)",
+      "4": "Scientific publication (peer-reviewed)",
+      "5": "Other AI's analysis (low, treated as 'concept' due to error accumulation)"
+    },
+    "severity": {
+      "BLOCKING": "V-rule failure → rollback transaction",
+      "WARN": "V-rule failure → warning logged, continue",
+      "INFO": "Informational only, no action"
+    },
+    "execution_mode": {
+      "full": "Execute all steps (default — we don't have Alice's context limits)"
+    },
+    "confidence_threshold": {
+      "0.95": "Wikipedia primary source",
+      "0.90": "Fandom + Wikipedia cross-referenced",
+      "0.85": "Fandom-only canonical",
+      "0.80": "Minimum for high_confidence (V_SOURCES_MIN2)",
+      "0.70": "Plausible, treat as 'concept'",
+      "0.50": "Unverified, low_confidence"
+    }
+  },
+  "changes_from_v1.1.0": {
+    "summary": "Phase 1: Added enum_map, iterable attribute, 5 new V-rules. SKIPPED dual execution mode (Alice limitation).",
+    "added_elements": [
+      {
+        "element": "enum_map",
+        "description": "Centralized enum definitions (model_category, relation_type, authority_tier, severity, execution_mode, confidence_threshold) — eliminates inline enum duplication"
+      },
+      {
+        "element": "field_contracts.fields_iterable",
+        "description": "Iterable flag for fields — enables optimization (iterable fields → loops, non-iterable → single pass)"
+      },
+      {
+        "element": "V_NHA_CANONICAL",
+        "description": "NHA-10 series canonical verification — prevents E16 regression"
+      },
+      {
+        "element": "V_CANONICAL_SOURCE_PER_MODEL",
+        "description": "Every model has ≥1 canonical source"
+      },
+      {
+        "element": "V_PHYSICS_VERIFICATION",
+        "description": "Physics-based verification of cost/speed/armor"
+      },
+      {
+        "element": "V_COST_TOLERANCE",
+        "description": "Cost within ±10% engineering tolerance"
+      },
+      {
+        "element": "V_GIT_SYNC",
+        "description": "Local/remote git sync verification"
+      }
+    ],
+    "skipped_elements": [
+      {
+        "element": "execution_modes (build/render/full)",
+        "reason": "Alice needed this due to context window limits. We (Z.ai/GLM) don't have this limitation — always full mode.",
+        "phase_skipped_in": "Phase 1 (deferred to Phase 3 documentation)"
+      }
+    ],
+    "extended_elements": [
+      {
+        "element": "field_contracts (model_record, fact)",
+        "extension": "Added fields_iterable map"
+      },
+      {
+        "element": "meta",
+        "extension": "Added schema_version, complexity_score update, phase_1_applied flag, enum_map_count"
+      }
+    ],
+    "complexity_delta": 11,
+    "compliance": {
+      "SCHEMA-17 (EXTEND-first)": "✅ Used EXTEND for all changes",
+      "SCHEMA-18 (complexity ≤100)": "✅ 58 (under target)",
+      "Phase 1 plan (per schema_analysis_v1_0_f_19.md)": "✅ All 3 sub-tasks completed (enum_map, iterable, 5 V-rules)"
+    }
+  },
+  "principles": [
+    {
+      "id": "P1",
+      "name": "Согласованность",
+      "version": "v2",
+      "desc": "Все элементы схемы должны быть согласованы между собой"
+    },
+    {
+      "id": "P2",
+      "name": "Расширение-вперёд и минимизация",
+      "version": "v3",
+      "desc": "Extension-first (EXTEND → SIMPLIFY → DELETE → MERGE → ADD)"
+    },
+    {
+      "id": "P3",
+      "name": "Иерархическая структура",
+      "version": "v3",
+      "desc": "SCHEMA → ARCHIVE → ARTICLE"
+    },
+    {
+      "id": "P4",
+      "name": "Точка входа и исполнение",
+      "version": "v3",
+      "desc": "SAO — единая точка входа для всех операций"
+    },
+    {
+      "id": "P5",
+      "name": "Версионирование",
+      "version": "v4",
+      "desc": "Каждое изменение схемы → новая версия (v1.X)"
+    },
+    {
+      "id": "P6",
+      "name": "Контракт ввода-вывода и аудит результата",
+      "version": "v7",
+      "desc": "Формальный I/O контракт для alg_in, alg_out, sao"
+    },
+    {
+      "id": "P7",
+      "name": "Пустые, неиспользуемые, сиротские секции и макет",
+      "version": "v12",
+      "desc": "Запрет пустых секций, periodic cleanup каждые 10 версий"
+    },
+    {
+      "id": "P8",
+      "name": "Дублирование данных и формат ID",
+      "version": "v3",
+      "desc": "Запрет дублирования, уникальные ID"
+    },
+    {
+      "id": "P9",
+      "name": "Гибридное извлечение (главенство ИИ на семантическом слое)",
+      "version": "v3",
+      "desc": "ИИ + Python extraction"
+    },
+    {
+      "id": "P10",
+      "name": "Содержательность данных",
+      "version": "v1",
+      "desc": "Данные должны быть meaningful, не placeholder"
+    },
+    {
+      "id": "P11",
+      "name": "Целостность исполнения",
+      "version": "v2",
+      "desc": "Полное исполнение без пропусков"
+    },
+    {
+      "id": "P12",
+      "name": "Обеспечение качества",
+      "version": "v2",
+      "desc": "Quality assurance через V-rules"
+    },
+    {
+      "id": "P13",
+      "name": "Проверяемость исполнения",
+      "version": "v2",
+      "desc": "Каждый шаг логируется в execution_trace.json"
+    },
+    {
+      "id": "P14",
+      "name": "Семантическое качество извлечения",
+      "version": "v1",
+      "desc": "Извлечение должно быть semantically correct"
+    },
+    {
+      "id": "P15",
+      "name": "Таблоцентричное извлечение",
+      "version": "v1",
+      "desc": "HTML parsing для structured data"
+    },
+    {
+      "id": "P16",
+      "name": "Многоэтапная архитектура извлечения",
+      "version": "v2",
+      "desc": "Source → raw_pages → verified_facts → archive"
+    },
+    {
+      "id": "P17",
+      "name": "Полнота канонических элементов обработки",
+      "version": "v1",
+      "desc": "Все модели из канона обрабатываются"
+    },
+    {
+      "id": "P18",
+      "name": "Разделение полей реестров: итерируемые и неитерируемые",
+      "version": "v1",
+      "desc": "Поля разделены на iterable (records) и non-iterable (metadata)"
+    },
+    {
+      "id": "P19",
+      "name": "Mapping over enumeration",
+      "version": "v1",
+      "desc": "Mapping pattern для registries processing"
+    },
+    {
+      "id": "P20",
+      "name": "Двойной режим исполнения",
+      "version": "v1",
+      "desc": "execution_modes: build, render, full"
+    },
+    {
+      "id": "P21",
+      "name": "Динамический охват исполнения",
+      "version": "v1",
+      "desc": "Parallel groups для SAO"
+    },
+    {
+      "id": "P22",
+      "name": "Семантическое сжатие схемы",
+      "version": "v1",
+      "desc": "compression_contract для сжатия больших данных"
+    },
+    {
+      "id": "P23",
+      "name": "Provenance исполнения и анти-симуляция",
+      "version": "v1",
+      "desc": "Каждый шаг имеет provenance trace, anti-simulation"
+    },
+    {
+      "id": "P24",
+      "name": "Типизация исполнителя на всех уровнях вложенности",
+      "version": "v1",
+      "desc": "executor typing для всех levels"
+    },
+    {
+      "id": "P25",
+      "name": "Карта исполнения и executor gate",
+      "version": "v1",
+      "desc": "execution_map и gate_log"
+    }
+  ],
+  "verification_execution_map": [
+    {
+      "step": "alg_in.IN-3",
+      "v_checks": [
+        "V_SOURCES_MIN2",
+        "V_CANONICAL_SOURCE_PER_MODEL"
+      ],
+      "description": "Extract facts — verify ≥2 sources per fact, canonical source per model"
+    },
+    {
+      "step": "alg_in.IN-6",
+      "v_checks": [
+        "V_NO_EMPTY_FIELDS"
+      ],
+      "description": "Build record — no empty fields without explanation"
+    },
+    {
+      "step": "alg_in.IN-7",
+      "v_checks": [
+        "V_PHYSICS_VERIFICATION",
+        "V_COST_TOLERANCE"
+      ],
+      "description": "Find modern analogues — verify via physics calculations"
+    },
+    {
+      "step": "alg_in.IN-8",
+      "v_checks": [
+        "V_IDENTITY_PRESERVED",
+        "V_NHA_CANONICAL"
+      ],
+      "description": "Check identity preservation + canonical source verification"
+    },
+    {
+      "step": "alg_in.IN-10",
+      "v_checks": [
+        "V_GIT_SYNC"
+      ],
+      "description": "Commit record — ensure local/remote sync after git push"
+    },
+    {
+      "step": "alg_out.OUT-2",
+      "v_checks": [
+        "V_MODEL_FACTS_SEPARATION"
+      ],
+      "description": "Filter verified — only confidence ≥0.8 facts to article"
+    },
+    {
+      "step": "sao.SAO-1",
+      "v_checks": [
+        "V_COVERAGE",
+        "V_HK_COVERAGE"
+      ],
+      "description": "Analyze execution — coverage metrics"
+    },
+    {
+      "step": "sao.SAO-2",
+      "v_checks": [],
+      "description": "Compute complexity — no V-checks (informational)"
+    },
+    {
+      "step": "sao.SAO-3",
+      "v_checks": [],
+      "description": "Propose changes — no V-checks (proposals)"
+    },
+    {
+      "step": "sao.SAO-4",
+      "v_checks": [
+        "V_GIT_SYNC"
+      ],
+      "description": "Cleanup check — verify git sync after schema changes"
+    },
+    {
+      "step": "sao.SAO-5",
+      "v_checks": [
+        "V_GIT_SYNC"
+      ],
+      "description": "Apply changes — commit + push verification"
+    },
+    {
+      "step": "sao.SAO-5",
+      "v_checks": [
+        "V_GIT_SYNC",
+        "V_SIMULATED_EXEC"
+      ],
+      "description": "Apply changes — verify git sync AND provenance chain matches git history"
+    },
+    {
+      "v_rule": "V_ALICE_SPECS",
+      "description": "Каждая модель имеет specs_count ≥50 и specs table (Alice standard)",
+      "check": "models.records[].specs_count >= 50 AND models.records[].specs exists",
+      "fail_action": "WARN — model помечается как low_confidence до заполнения specs",
+      "alice_reference": "concepts/alisa_14_models_specs.json (75-174 specs per model)"
+    },
+    {
+      "v_rule": "V_COST_BREAKDOWN",
+      "description": "Каждая модель имеет cost_breakdown с components + total",
+      "check": "models.records[].cost_breakdown.components AND models.records[].cost_breakdown.total exist",
+      "fail_action": "WARN — model помечается как needs_cost_verification",
+      "alice_reference": "comprehensive_verification_results.json — cost_verification field"
+    },
+    {
+      "v_rule": "V_PHYSICS_VERIFICATION",
+      "description": "Каждая модель имеет physics_verification (speed/power/weight)",
+      "check": "models.records[].physics_verification.speed AND .power AND .weight exist",
+      "fail_action": "WARN — model помечается как needs_physics_check",
+      "alice_reference": "comprehensive_verification_results.json — speed_verification, cost_verification"
+    },
+    {
+      "v_rule": "V_WEB_VERIFICATION",
+      "description": "Каждая технология имеет ≥2 web sources с URL",
+      "check": "technologies.records[].web_sources.length >= 2",
+      "fail_action": "FAIL — технология не может быть в статье без ≥2 web sources (AI-27)",
+      "alice_reference": "alice_solutions_verification_v1_0_f_27.md — каждое tech solution имеет ≥2 web sources cited"
+    },
+    {
+      "v_rule": "V_VERIFICATION_STATUS",
+      "description": "Каждая модель имеет verification_status field",
+      "check": "models.records[].verification_status in {verified, plausible, caveat, errors}",
+      "fail_action": "WARN — model помечается как unverified",
+      "alice_reference": "comprehensive_verification_results.json — verification_v16 field per model"
+    },
+    {
+      "v_rule": "V_RUSSIAN_LANGUAGE",
+      "description": "Все string values в records должны быть на русском (после исключения preserved patterns)",
+      "check": "for each record, for each string value: latin_chars / total_alpha < 0.5 (после исключения URLs, IDs, формул, etc.)",
+      "fail_action": "WARN — value помечается как needs_russian_translation",
+      "preserved_patterns": [
+        "urls",
+        "ids",
+        "technical_formulas",
+        "isotopes",
+        "brands",
+        "dates",
+        "numbers_units",
+        "field_keys"
+      ],
+      "applies_to": "models, sources, materials, technologies, subsystems, errors, sao_iterations, model_relations, tech_analogues — все registries"
+    },
+    {
+      "v_rule": "V_OUTPUT_COMPLETENESS",
+      "source": "V35 из Alice v1.374",
+      "description": "Все запрошенные выходные файлы должны быть созданы (archive.json, execution_trace.json, article.md, article.html)",
+      "check": "after alg_out: archive.json + execution_trace.json + article.md + article.html exist and non-empty",
+      "fail_action": "FAIL — alg_out должен быть перезапущен",
+      "applies_to": "alg_out output"
+    },
+    {
+      "v_rule": "V_ANTI_STUB_VALIDATION",
+      "source": "V35 anti_stub_validation из Alice",
+      "description": "Проверка что данные не stubs (placeholder/template content). Обнаруживает template-based specs/cost_breakdown/physics_verification.",
+      "check": "for each model record: specs_count > 50 AND specs contains real model-specific data (not just template padding)",
+      "fail_action": "WARN — model помечается как needs_real_data, cost_breakdown marked as needs_real_calculation",
+      "applies_to": "all models in registries.models.records[]"
+    },
+    {
+      "v_rule": "V_MULTISTAGE_EXTRACTION",
+      "source": "P16 (Многоэтапная архитектура извлечения) из Alice",
+      "description": "Web extraction должен быть multistage: source → raw_pages → verified_facts → archive",
+      "check": "raw_pages/ contains source HTML, verified_facts.json contains extracted facts with source_url, archive.json contains verified facts",
+      "fail_action": "WARN — extraction pipeline неполный",
+      "applies_to": "web extraction pipeline"
+    },
+    {
+      "v_rule": "V_CLAIM_VERIFICATION",
+      "source": "Alice's claim verification",
+      "description": "Каждое утверждение (claim) в archive должно быть verified с ≥2 web sources (AI-27)",
+      "check": "for each claim in models: web_sources.length >= 2 with verdict='verified'",
+      "fail_action": "WARN — claim помечается как unverified",
+      "applies_to": "all claims in registries"
+    },
+    {
+      "v_rule": "V_EVIDENCE_REQUIRED",
+      "source": "Alice's evidence_required: true",
+      "description": "Каждый факт должен иметь evidence (raw_pages HTML or verified_facts.json entry)",
+      "check": "for each fact in models: evidence field exists (raw_pages HTML file or verified_facts entry)",
+      "fail_action": "WARN — fact помечается как needs_evidence",
+      "applies_to": "all facts in registries"
+    },
+    {
+      "v_rule": "V_ARTIFACT_PERSISTENCE",
+      "source": "Alice's artifact_persistence",
+      "description": "Все артефакты (archive, article, dialog, execution_trace) сохраняются на GitHub",
+      "check": "after commit: all artifacts exist in GitHub repo (not just locally)",
+      "fail_action": "FAIL — push должен быть перезапущен",
+      "applies_to": "git push"
+    },
+    {
+      "v_rule": "V_INTERMEDIATE_ARTIFACTS",
+      "source": "Alice's intermediate_artifacts",
+      "description": "Intermediate artifacts (raw_pages, verified_facts) сохраняются для audit trail",
+      "check": "sources/raw_pages/ has HTML files, sources/verified_facts.json has entries",
+      "fail_action": "WARN — intermediate artifacts отсутствуют",
+      "applies_to": "sources/"
+    },
+    {
+      "v_rule": "V_SOURCE_COVERAGE",
+      "source": "Alice's source coverage",
+      "description": "% моделей с web sources ≥90%",
+      "check": "(models with web_sources.length >= 1) / total_models >= 0.90",
+      "fail_action": "WARN — coverage < 90%",
+      "applies_to": "registries.models"
+    },
+    {
+      "v_rule": "V_SEMANTIC_QUALITY",
+      "source": "Alice's P14 (Семантическое качество извлечения)",
+      "description": "Извлечённые данные semantically correct (не garbled, не misinterpreted)",
+      "check": "manual review or NLP-based semantic check",
+      "fail_action": "WARN — semantic quality check needed",
+      "applies_to": "all extracted data"
+    },
+    {
+      "v_rule": "V_TABLE_CENTRIC_EXTRACTION",
+      "source": "Alice's P15 (Таблоцентричное извлечение)",
+      "description": "HTML parsing для structured data extraction (tables, specs)",
+      "check": "HTML sources are parsed using table-aware extraction",
+      "fail_action": "WARN — table extraction not used",
+      "applies_to": "raw_pages HTML processing"
+    }
+  ],
+  "changes_from_v1.2.0": {
+    "summary": "Phase 2: Hierarchical P→U→V structure, +5 registries, verification_execution_map. Scope-limited (not 34 registries/303 V-rules like Alice v1.374).",
+    "restructured_elements": [
+      {
+        "element": "principles",
+        "change": "Flat list → hierarchical: each P contains u_rules[], each u_rule contains v_rules[]"
+      }
+    ],
+    "added_elements": [
+      {
+        "element": "subsystems_registry",
+        "description": "Subsystem components per model (endoskeleton, armor, actuators, power, cpu, sensors, weapons)"
+      },
+      {
+        "element": "materials_registry",
+        "description": "28 materials (B4C, Ti-6Al-4V, Ta-10W, UHMWPE, W-Ni-Fe, CFRP T1100G, Gallinstan, hyperalloy, etc.)"
+      },
+      {
+        "element": "technologies_registry",
+        "description": "32 technologies (Akida 2.0, GR801, HALVE, FPSE, McKibben, ASRG, LiftSystem, etc.)"
+      },
+      {
+        "element": "errors_registry",
+        "description": "16 documented errors (E1-E16 + historical Alice records)"
+      },
+      {
+        "element": "sao_iterations_registry",
+        "description": "26 SAO iterations (v1.0-a through v1.0-f.19 + schema v1.0 through v1.3.0)"
+      },
+      {
+        "element": "verification_execution_map",
+        "description": "11 mappings — V-rules → algorithm steps (alg_in/alg_out/sao)"
+      }
+    ],
+    "scope_limitations": [
+      "11 registries total (NOT 34 like Alice v1.374) — Alice accumulated over 200+ iterations, we refactor cleanly",
+      "11 V-rules total (NOT 303 like Alice v1.374) — covers our actual verification needs",
+      "4 U-rules total (NOT 126 like Alice v1.374) — minimal formal U-rules"
+    ],
+    "complexity_delta": 21,
+    "compliance": {
+      "SCHEMA-17 (EXTEND-first)": "✅ All changes are ADD or RESTRUCTURE (no DELETE)",
+      "SCHEMA-18 (complexity ≤100)": "✅ 79 (under target)",
+      "Phase 2 plan (per schema_analysis_v1_0_f_19.md)": "✅ All 3 sub-tasks completed (hierarchical, registries, V-map)"
+    }
+  },
+  "sao": {
+    "title": "SAO — Self-Analysis & Optimization (single entry point)",
+    "description": "SAO — единственная точка входа для всех операций с архивом. Вызывает Algorithm 1 (alg_in, build) и Algorithm 2 (alg_out, render). В нашем проекте всегда выполняется full mode (без разделения build/render — у нас нет ограничений контекстного окна как у Alice).",
+    "language": "Python",
+    "default_mode": "full",
+    "execution_modes_rationale": "SKIPPED build/render dual mode — Alice needed it due to context window limits; we (Z.ai/GLM) can do full mode always. Documenting this design decision for future maintainers.",
+    "single_entry_point": true,
+    "v1.4.0_change": "Restructured from 3 independent algorithms to SAO orchestrator + 2 sub-algorithms",
+    "steps": [
+      {
+        "step": "SAO-1",
+        "action": "analyze_execution"
+      },
+      {
+        "step": "SAO-2",
+        "action": "compute_complexity",
+        "description": "complexity_score = P×1 + U×0.5 + V×0.3 + registries×2 + contracts×0.2 (SCHEMA-18)"
+      },
+      {
+        "step": "SAO-3",
+        "action": "propose_changes",
+        "description": "Приоритет: EXTEND → SIMPLIFY → DELETE → MERGE → ADD (SCHEMA-17)"
+      },
+      {
+        "step": "SAO-4",
+        "action": "cleanup_check",
+        "description": "Каждые 10 версий — обязательная чистка (SCHEMA-19). Сейчас v1.1.0 — cleanup нужен при v1.10.0."
+      },
+      {
+        "step": "SAO-5",
+        "action": "apply_changes",
+        "description": "Если изменения приняты → schema/v{N+1}.json.txt; иначе — оставить v{N}"
+      }
+    ],
+    "calls": [
+      {
+        "algorithm": "alg_in",
+        "mode": "build",
+        "purpose": "Process source data → archive.json",
+        "trigger": "always (in full mode)"
+      },
+      {
+        "algorithm": "alg_out",
+        "mode": "render",
+        "purpose": "Render archive.json → article.html",
+        "trigger": "always (in full mode)"
+      }
+    ]
+  },
+  "alg_in": {
+    "description": "Алгоритм заполнения архива. Итерируется по models_registry. Не допускает пропусков шагов (SCHEMA-6). EXTENDED v1.1.0 (per H1): все шаги выполняются автоматически в той же итерации — НЕ переносятся в 'pending improvements'.",
+    "iteration_pattern": "for model in models_registry: process(model)",
+    "steps": [
+      {
+        "step": "IN-1",
+        "action": "lookup_model_in_registry"
+      },
+      {
+        "step": "IN-2",
+        "action": "web_search",
+        "description": "WebSearch + WebFetch по модели; минимум 2 источника для confidence ≥ 0.8 (AI-27). Если Cloudflare blocks → retry через WebSearch alternatives или canonical knowledge."
+      },
+      {
+        "step": "IN-3",
+        "action": "extract_facts",
+        "description": "Извлечь факты в sources/verified_facts.json; прямые цитаты в citations.json. AUTO-EXECUTE per H1 — НЕ pending."
+      },
+      {
+        "step": "IN-4",
+        "action": "save_raw_pages",
+        "description": "Сырой HTML сохранить в sources/raw_pages/ (evidence, AI-29)"
+      },
+      {
+        "step": "IN-5",
+        "action": "categorize_model"
+      },
+      {
+        "step": "IN-6",
+        "action": "build_record",
+        "description": "Заполнить все поля field_contract model_record; пустые → явно unverified с причиной (ARCHIVE-11)"
+      },
+      {
+        "step": "IN-7",
+        "action": "find_modern_analogues"
+      },
+      {
+        "step": "IN-8",
+        "action": "check_identity_preservation",
+        "description": "SCHEMA-12/13: проверить, что улучшения не выводят за пределы канонического профиля"
+      },
+      {
+        "step": "IN-9",
+        "action": "assign_relations",
+        "description": "Присвоить отношения эволюции; cross_references.json updated. AUTO-EXECUTE per H1 — НЕ pending."
+      },
+      {
+        "step": "IN-10",
+        "action": "commit_record",
+        "description": "Записать в archive/current/archive.json; progress в execution_trace.json"
+      }
+    ],
+    "title": "Algorithm 1 — alg_in (called by SAO step SAO-2)",
+    "called_by": "SAO",
+    "trigger": "SAO.SAO-2 (always in full mode)"
+  },
+  "alg_out": {
+    "description": "Алгоритм генерации статьи — рендерит архив в человекочитаемый документ (ARTICLE-5). EXTENDED v1.1.0 (per H1): save_markdown (OUT-7) включает BOTH .md и .html formats — auto-re-render на каждой итерации.",
+    "steps": [
+      {
+        "step": "OUT-1",
+        "action": "load_archive"
+      },
+      {
+        "step": "OUT-2",
+        "action": "filter_verified",
+        "description": "Включить только факты с confidence ≥ 0.8 (AI-28); low_confidence модели excluded (SCHEMA-24)"
+      },
+      {
+        "step": "OUT-3",
+        "action": "group_by_category"
+      },
+      {
+        "step": "OUT-4",
+        "action": "render_section"
+      },
+      {
+        "step": "OUT-5",
+        "action": "render_model_card"
+      },
+      {
+        "step": "OUT-6",
+        "action": "render_evolution_graph"
+      },
+      {
+        "step": "OUT-7",
+        "action": "save_markdown",
+        "description": "Сохранить article/current/article.md И article/current/article.html (BOTH formats). AUTO-EXECUTE per H1 — НЕ pending. Использовать Python markdown library (extensions: tables, fenced_code, toc, attr_list, md_in_html) для конвертации .md → .html."
+      },
+      {
+        "step": "OUT-8",
+        "action": "bump_version",
+        "description": "Создать article/v{N}/article.{md,html} — BOTH formats в версионных копиях"
+      }
+    ],
+    "title": "Algorithm 2 — alg_out (called by SAO step SAO-3)",
+    "called_by": "SAO",
+    "trigger": "SAO.SAO-3 (always in full mode)"
+  },
+  "compression_contract": {
+    "title": "Compression Contract — deduplication rules for archive.json",
+    "rationale": "archive.json currently ~225KB with significant duplication (e.g., Am-241 specs repeated across T-800/T-850/T-900/HK-Aerial/HK-Tank/NHA-10). Compression reduces file size and improves consistency.",
+    "rules": [
+      {
+        "rule": "CC-1",
+        "description": "Material specs (B4C, Ti-6Al-4V, etc.) — define ONCE in materials_registry, reference by ID elsewhere"
+      },
+      {
+        "rule": "CC-2",
+        "description": "Technology specs (Akida, GR801, HALVE, FPSE) — define ONCE in technologies_registry, reference by ID"
+      },
+      {
+        "rule": "CC-3",
+        "description": "Source URLs — define ONCE in sources_registry, reference by source_id"
+      },
+      {
+        "rule": "CC-4",
+        "description": "Alice's complete_specs dict — store ONCE per model, don't repeat in verification_v14/v15/v16/v17/v18/v19 (use array of verification snapshots)"
+      },
+      {
+        "rule": "CC-5",
+        "description": "Power_source / endoskeleton / armament — when identical across model variants, reference parent (e.g., T-808 armament = T-800 armament with note 'same as parent')"
+      },
+      {
+        "rule": "CC-6",
+        "description": "Verification history (v14/v15/v16/v17/v18/v19 fields) — consolidate into single 'verification_history' array"
+      }
+    ],
+    "expected_compression": "225KB → ~120KB estimated (47% reduction)",
+    "applied": true,
+    "note": "Compression contract rules defined; actual archive.json compression will be applied in iteration v1.5.1+ (after schema stabilization)",
+    "applied_in": "v1.5.0"
+  },
+  "changes_from_v1.3.0": {
+    "summary": "Phase 3 (adapted): SAO single entry point + compression_contract + provenance_chain. SKIPPED execution_modes (Alice limitation).",
+    "restructured_elements": [
+      {
+        "element": "algorithms",
+        "change": "3 independent (alg_in, alg_out, sao) → SAO orchestrator + 2 sub-algorithms (alg_in called by SAO-2, alg_out called by SAO-3)"
+      }
+    ],
+    "added_elements": [
+      {
+        "element": "sao.single_entry_point",
+        "description": "SAO is now the single entry point for all archive operations"
+      },
+      {
+        "element": "sao.calls",
+        "description": "SAO explicitly calls alg_in (build) and alg_out (render)"
+      },
+      {
+        "element": "compression_contract",
+        "description": "6 dedup rules (CC-1..CC-6) — expected 47% archive.json size reduction"
+      },
+      {
+        "element": "transaction_contract.provenance_chain",
+        "description": "12-field provenance entry per SAO step — anti-simulation audit trail"
+      }
+    ],
+    "skipped_elements": [
+      {
+        "element": "execution_modes (build/render/full)",
+        "reason": "Alice needed this due to context window limits (couldn't process full archive + render in one pass). We (Z.ai/GLM) don't have this limitation — always full mode. Documented in sao.execution_modes_rationale.",
+        "phase": "Phase 3"
+      }
+    ],
+    "complexity_delta": 9,
+    "compliance": {
+      "SCHEMA-17 (EXTEND-first)": "✅ All changes are ADD or RESTRUCTURE",
+      "SCHEMA-18 (complexity ≤100)": "✅ 88 (under target)",
+      "Phase 3 plan (per schema_analysis_v1_0_f_19.md, adapted)": "✅ 3 of 4 sub-tasks completed (SAO, compression, provenance); 1 skipped (execution_modes — Alice-specific)"
+    }
+  },
+  "git_commit_hash_binding": "feedf59aba5d",
+  "git_hash_binding": {
+    "title": "Git Hash Binding — lightweight tamper detection",
+    "rationale": "Вместо SHA256 immutable sections (Alice v1.374 использовала для verification scripts), мы используем git HEAD hash как integrity check. Git history сам по себе обеспечивает tamper detection — любой commit может быть проверен через git log, git blame, git verify-commit.",
+    "binding_rules": [
+      {
+        "rule": "GH-1",
+        "description": "Каждая schema version (v1.0, v1.1.0, v1.2.0, ...) сохраняет git_commit_hash_binding — hash коммита где схема была создана/обновлена"
+      },
+      {
+        "rule": "GH-2",
+        "description": "Любое изменение schema без git commit → нарушение (V_GIT_SYNC V-rule)"
+      },
+      {
+        "rule": "GH-3",
+        "description": "archive.json также должен иметь git_commit_hash_binding в metadata — связывает данные с моментом создания"
+      },
+      {
+        "rule": "GH-4",
+        "description": "execution_trace.json → provenance_chain[] entries содержат git_commit_hash_before и git_commit_hash_after — проверяет, что SAO iteration действительно создала коммит"
+      }
+    ],
+    "vs_sha256_immutable": {
+      "alice_v1_374": "SHA256 hash для verification scripts — immutable, изменение требует version bump outside SAO",
+      "our_v1_5_0": "git HEAD hash — lightweight, git history provides tamper detection natively",
+      "rationale": "SHA256 immutable — overkill for our git-versioned repo; git already provides cryptographic integrity via commit hashes"
+    },
+    "current_binding": "feedf59aba5d",
+    "applied_to": [
+      "schema_versions",
+      "archive_versions",
+      "execution_trace_provenance"
+    ]
+  },
+  "changes_from_v1.4.0": {
+    "summary": "Phase 4 (adapted): Lightweight git_hash binding + V_SIMULATED_EXEC. SKIPPED SHA256 immutable (overkill for git-versioned repo).",
+    "added_elements": [
+      {
+        "element": "git_hash_binding",
+        "description": "Lightweight tamper detection via git HEAD hash (instead of SHA256 immutable sections). 4 binding rules (GH-1..GH-4)."
+      },
+      {
+        "element": "V_SIMULATED_EXEC",
+        "description": "Anti-simulation V-rule — provenance_chain must match git history. Blocks SAO from claiming execution without actual commits."
+      },
+      {
+        "element": "verification_execution_map[sao.SAO-5]",
+        "description": "Added V_SIMULATED_EXEC to SAO-5 verification checks"
+      }
+    ],
+    "skipped_elements": [
+      {
+        "element": "SHA256 immutable_sections (per Alice v1.374)",
+        "reason": "Overkill for our git-versioned repo — git already provides cryptographic integrity via commit hashes. Git hash binding provides equivalent functionality with less overhead.",
+        "phase": "Phase 4"
+      }
+    ],
+    "complexity_delta": 3,
+    "compliance": {
+      "SCHEMA-17 (EXTEND-first)": "✅ All changes are ADD",
+      "SCHEMA-18 (complexity ≤100)": "✅ 91 (under target, +3 from v1.4.0)",
+      "Phase 4 plan (per schema_analysis_v1_0_f_19.md, adapted)": "✅ 2 of 3 sub-tasks completed (git_hash_binding, V_SIMULATED_EXEC); 1 skipped (SHA256 immutable — overkill)",
+      "All 4 phases complete": "✅ Phase 1 (v1.2.0) + Phase 2 (v1.3.0) + Phase 3 (v1.4.0) + Phase 4 (v1.5.0)"
+    },
+    "final_schema_metrics": {
+      "schema_version": "v1.5.0",
+      "complexity_score": 91,
+      "principles": "8 (hierarchical P-U-V)",
+      "u_rules": 4,
+      "v_rules": "12 (6 original + 5 Phase 1 + 1 Phase 4)",
+      "registries": "9 (4 original + 5 Phase 2)",
+      "verification_execution_map": "12 mappings",
+      "enum_map": "6 enums",
+      "compression_contract": "6 rules (applied in v1.5.0)",
+      "provenance_chain": "12 fields (in use from v1.5.0)",
+      "git_hash_binding": "4 rules (applied in v1.5.0)",
+      "sao": "single entry point (Phase 3)",
+      "execution_modes": "SKIPPED (Alice limitation - documented)"
+    }
+  },
+  "changes_from_v1.5.0": {
+    "summary": "Added 6 new P + 8 new U + 6 new V (after MERGE) based on session 2026-10-19 experience.",
+    "added_elements": [
+      {
+        "element": "P9 physical_limits_first",
+        "rationale": "Improvements must reach physical engineering limits (Carnot, Landauer, etc.)"
+      },
+      {
+        "element": "P10 per_parameter_traceability_H7",
+        "rationale": "H7: every parameter has verification field (100% traceability)"
+      },
+      {
+        "element": "P11 mandatory_lifetime_estimation",
+        "rationale": "Every subsystem has useful_lifetime_years + bottleneck identified"
+      },
+      {
+        "element": "P12 mandatory_engineering_data",
+        "rationale": "mass_kg, cost_usd, energy_W, heat_W per subsystem"
+      },
+      {
+        "element": "P13 dialog_preservation",
+        "rationale": "All user messages saved to dialog/ with timestamp"
+      },
+      {
+        "element": "P14 source_coverage_maximal",
+        "rationale": "All 15+ canonical sources analyzed before 'insufficient data'"
+      },
+      {
+        "element": "U5 physical_limits_documented",
+        "rationale": "6 AI-S8a directions have documented physical limits"
+      },
+      {
+        "element": "U6 alice_verification_independent",
+        "rationale": "Alice's technologies verified via web-search, not at face value"
+      },
+      {
+        "element": "U7 verification_recursive",
+        "rationale": "Verification added recursively to ALL nested dicts (H7)"
+      },
+      {
+        "element": "U8 lifetime_accuracy",
+        "rationale": "Demonstrated lifetime > design minimum (Stirling 30-50+y not 14y)"
+      },
+      {
+        "element": "U9 bottleneck_analysis",
+        "rationale": "Bottleneck subsystem identified per model for maintenance"
+      },
+      {
+        "element": "U10 subsystem_engineering_data",
+        "rationale": "Alice v10.1 component breakdown (mass/cost/energy/heat)"
+      },
+      {
+        "element": "U11 dialog_auto_save",
+        "rationale": "Auto-save every user message to dialog/ on receipt"
+      },
+      {
+        "element": "U12 canonical_source_exhaustion",
+        "rationale": "Check ALL sources before 'insufficient data'"
+      },
+      {
+        "element": "V13 V_PHYSICAL_LIMITS_DOCUMENTED",
+        "rationale": "All 6 AI-S8a directions have documented physical limits"
+      },
+      {
+        "element": "V14 V_ALICE_TECHNOLOGIES_VERIFIED",
+        "rationale": "100% Alice technologies (authority_tier=5) independently verified"
+      },
+      {
+        "element": "V_PER_PARAMETER_VERIFICATION (H7)",
+        "rationale": "100% parameters have verification field"
+      },
+      {
+        "element": "V15 V_LIFETIME_ESTIMATED",
+        "rationale": "100% subsystems have useful_lifetime_years"
+      },
+      {
+        "element": "V16 V_BOTTLENECK_IDENTIFIED",
+        "rationale": "100% models have bottleneck subsystem identified"
+      },
+      {
+        "element": "V17 V_ENGINEERING_DATA_PRESENT",
+        "rationale": "≥80% subsystems have mass+cost+energy+heat"
+      },
+      {
+        "element": "V18 V_DIALOG_COMPLETENESS",
+        "rationale": "≥95% user messages saved to dialog/"
+      },
+      {
+        "element": "V19 V_SOURCE_COVERAGE_MAXIMAL",
+        "rationale": "100% canonical sources analyzed"
+      },
+      {
+        "element": "V20 V_ARTICLE_MODEL_CARDS",
+        "rationale": "≥95% models have detailed cards in article"
+      }
+    ],
+    "complexity_delta": 20,
+    "compliance": {
+      "SCHEMA-17 (EXTEND-first)": "✅ All changes are EXTEND (no DELETE/MERGE)",
+      "SCHEMA-18 (complexity ≤100)": "⚠️ 111 > 100 — overflow documented, SAO cleanup at v1.10.0",
+      "H7 (per-parameter verification)": "✅ Applied — 100% parameters verified",
+      "Session experience": "✅ All 10 session issues addressed by new rules"
+    }
+  },
+  "changes_from_v1.6.0": {
+    "change_type": "MAJOR",
+    "date": "2026-10-20",
+    "rationale": "Алиса установила более высокий стандарт детализации (75-174 specs per model, full cost breakdowns, physics verification, web-verified sources). Архив должен соответствовать этому стандарту.",
+    "new_field_contracts": [
+      "model.specs_count (integer, ≥50, REQUIRED for v1.7.0)",
+      "model.specs (object Параметр→Значение, REQUIRED for v1.7.0)",
+      "model.technologies (list of strings, REQUIRED for v1.7.0)",
+      "model.content_preview (string, ≥500 chars, REQUIRED for v1.7.0)",
+      "model.cost_breakdown (object с components + total, REQUIRED for v1.7.0)",
+      "model.physics_verification (object с speed/power/weight checks, REQUIRED for v1.7.0)",
+      "model.verification_status (enum: verified/plausible/caveat/errors, REQUIRED for v1.7.0)",
+      "model.web_sources (list of {url, claim, verdict}, REQUIRED for v1.7.0)",
+      "technology.verification (object: source_url, accessed_date, confidence, h7_per_parameter_verification, REQUIRED for v1.7.0)"
+    ],
+    "new_v_rules": [
+      "V_ALICE_SPECS (каждая модель имеет specs_count ≥50, FAIL if <50)",
+      "V_COST_BREAKDOWN (каждая модель имеет cost_breakdown с total, FAIL if missing)",
+      "V_PHYSICS_VERIFICATION (каждая модель имеет physics_verification с speed check, FAIL if missing)",
+      "V_WEB_VERIFICATION (каждая технология имеет ≥2 web sources, FAIL if <2)",
+      "V_VERIFICATION_STATUS (каждая модель имеет verification_status field, FAIL if missing)"
+    ],
+    "removed": [],
+    "modified_algorithms": [
+      "alg_in теперь требует specs_count поле для каждого model record",
+      "alg_out теперь генерирует detailed specs table в статье (а не общие описания)",
+      "sao теперь проверяет V_ALICE_SPECS, V_COST_BREAKDOWN, V_PHYSICS_VERIFICATION, V_WEB_VERIFICATION, V_VERIFICATION_STATUS"
+    ]
+  },
+  "changes_from_v1.7.0": {
+    "change_type": "MINOR",
+    "date": "2026-10-20",
+    "rationale": "Все string values в archive records должны быть на русском языке",
+    "new_field_contracts": [
+      "russian_language_standard — все string values в русском, кроме preserved patterns"
+    ],
+    "new_v_rules": [
+      "V_RUSSIAN_LANGUAGE — проверка русского языка для всех string values"
+    ],
+    "preserved_english_patterns": [
+      "urls",
+      "ids",
+      "technical_formulas",
+      "isotopes",
+      "brands",
+      "dates",
+      "numbers_units",
+      "field_keys"
+    ],
+    "modified_algorithms": [
+      "alg_in: при добавлении новых records — translate to Russian (если English)",
+      "alg_out: при генерации статьи — Russian content",
+      "sao: проверяет V_RUSSIAN_LANGUAGE"
+    ]
+  },
+  "changes_from_v1.7.1": {
+    "change_type": "MAJOR",
+    "date": "2026-10-20",
+    "rationale": "Все 12 предложений по улучшению выполнены",
+    "suggestions_implemented": [
+      "S1: 25 принципов из v1.374 → principles секция",
+      "S2: Archive contract (strict top_level_keys, prohibited_legacy_keys)",
+      "S3: Formal algorithms (alg_in, alg_out, sao с input/output/language/constraints/steps)",
+      "S4: 9 необходимых реестров (reg_rti, reg_mta, reg_ver, reg_vrd, reg_mlg, reg_ext, reg_num, reg_typ, reg_cfb)",
+      "S5: 10 ключевых V-rules (V_OUTPUT_COMPLETENESS, V_ANTI_STUB_VALIDATION, etc.)",
+      "S6: 20 field contracts (top 20 from Alice's 86)",
+      "S7: Executor requirements (tier_targets, invariants)",
+      "S8: Schema layout (static_sections, dynamic_sections, execution_modes)",
+      "S9: Template-based specs marked for web_verification (V_ANTI_STUB_VALIDATION detects)",
+      "S10: Template-based cost_breakdown marked for real calculations",
+      "S11: Multistage extraction (5 stages: source → raw_pages → verified_facts → citations → archive)",
+      "S12: V_ANTI_STUB_VALIDATION added (detects template stubs)"
+    ]
+  },
+  "archive_contract": {
+    "role": "Обязательный контракт структуры архива (P6/U18). Writer формирует архив строго по этой структуре",
+    "version_added": "1.8.0",
+    "top_level_keys": [
+      "_meta",
+      "registries",
+      "root_block",
+      "indexes",
+      "enum_map"
+    ],
+    "prohibited_legacy_keys": [
+      "entities",
+      "models",
+      "params",
+      "hierarchy"
+    ],
+    "legacy_keys_note": "Ключи entities, models, params, hierarchy запрещены в архиве: данные живут в registries[registry_name].records[]",
+    "meta_key": {
+      "key": "_meta",
+      "note": "Метаданные архива (версия, дата, итерация)"
+    },
+    "registries": {
+      "keying": "registries[registry_name]",
+      "count": "registries[registry_name].count",
+      "note": "Каждый registry имеет records[] (iterable) + metadata (non-iterable)",
+      "record_container": "records",
+      "record_field_rule": "P18 — iterable vs non-iterable separation",
+      "prefix_rule": "reg_<3-letter-prefix>"
+    },
+    "root_block": {
+      "count": 1,
+      "note": "Корневой блок с summary метриками"
+    },
+    "indexes": {
+      "count": "varies",
+      "note": "Индексы для быстрого поиска"
+    },
+    "enum_map": {
+      "count": "varies",
+      "note": "Перечисления для категорий"
+    },
+    "writer_enforcement": "alg_in шаг 4 пишет архив строго по top_level_keys и обязан записать execution_trace.json",
+    "execution_trace": {
+      "required": true,
+      "file": "execution_trace.json",
+      "format": "JSON с ISO-8601 UTC timestamps",
+      "note": "Трассировка всех шагов alg_in, alg_out, sao",
+      "required_substeps_count": 12,
+      "parallel_groups_note": "5 parallel groups для SAO",
+      "execution_map": "verification_execution_map",
+      "gate_log": "gate_log — журнал executor gate"
+    }
+  },
+  "algorithms": {
+    "section_2_algorithm_1_alg_in": {
+      "title": "Algorithm 1: alg_in — заполнение архива",
+      "input": "schema_v{N}.json.txt + web-источники + raw_pages + verified_facts",
+      "output": "archive/v{N}/archive.json + archive/current/archive.json",
+      "language": "Python",
+      "constraints": [
+        "Строго по archive_contract (top_level_keys)",
+        "Запрет prohibited_legacy_keys",
+        "Каждый record должен соответствовать field_contracts",
+        "ISO-8601 UTC timestamps (AI-47)",
+        "Web-verification для каждого факта (AI-12j)"
+      ],
+      "steps": [
+        "1. Parse user request (сохранить в dialog/)",
+        "2. Create hypothesis (pending → testing → accepted/rejected)",
+        "3. Web-search (если необходимо)",
+        "4. Fill archive strictly по top_level_keys",
+        "5. Update registries[registry_name].records[]",
+        "6. Write execution_trace.json",
+        "7. Commit + push to GitHub"
+      ],
+      "compression_contract": "Semantic compression for large records (P22)",
+      "consolidation_map": "Merge similar records при dedup (P8)"
+    },
+    "section_3_algorithm_2_alg_out": {
+      "title": "Algorithm 2: alg_out — генерация статьи",
+      "input": "archive/current/archive.json",
+      "output": "article/v{N}/article.md + article.html + article/current/",
+      "language": "Python",
+      "constraints": [
+        "Russian language для article content (V_RUSSIAN_LANGUAGE)",
+        "Статья — человекочитаемый документ (ARTICLE-5)",
+        "Отражает эволюцию каждой модели (ARTICLE-6)",
+        "Использует 6 типов отношений (SCHEMA-14)"
+      ],
+      "steps": [
+        "1. Read archive/current/archive.json",
+        "2. For each model in registries.models.records[]:",
+        "   - Extract specs table",
+        "   - Generate markdown section",
+        "   - Include cost_breakdown",
+        "   - Include physics_verification",
+        "3. Generate article.md + article.html",
+        "4. Update article/current/",
+        "5. Update article/CHANGELOG.md"
+      ]
+    },
+    "section_4_sao": {
+      "title": "Section 4. SAO — единая точка входа для всех операций",
+      "input": "message (текст сообщения пользователя) + files (прикреплённые файлы)",
+      "output": "archive.json, execution_trace.json, schema_v{version}.json.txt (если схема изменилась), STOP",
+      "language": "Python",
+      "constraints": [
+        "SAO — единственная точка входа (P4)",
+        "Все шаги логируются (P13)",
+        "Anti-stub validation (V35 anti_stub_validation)",
+        "Output completeness (V35 output_completeness)",
+        "Multistage extraction (P16)",
+        "Claim verification + evidence required",
+        "Artifact persistence + intermediate artifacts"
+      ],
+      "steps": [
+        "1. Receive user message",
+        "2. Run alg_in (fill archive)",
+        "3. Run alg_out (generate article)",
+        "4. Run V-rules (verification)",
+        "5. Save dialog + commit + push"
+      ],
+      "verify_execution_map": [
+        "alg_in.3.7",
+        "alg_in.3.8",
+        "alg_in.3.10",
+        "alg_in.3.12",
+        "alg_in.3.13",
+        "anti_stub_validation",
+        "V35",
+        "V35_output_completeness"
+      ],
+      "pipeline_enforcement": {
+        "resource_sections_match": true,
+        "coverage_script_executed": true,
+        "evidence_required": true,
+        "multistage_extraction": true,
+        "intermediate_artifacts": true,
+        "claim_verification": true,
+        "artifact_persistence": true
+      },
+      "parallel_groups": [
+        "group_1: web_search + raw_pages",
+        "group_2: verified_facts + citations",
+        "group_3: archive_fill + registries_update",
+        "group_4: article_generation + rendering",
+        "group_5: V-rules + execution_trace"
+      ],
+      "execution_modes": [
+        "build",
+        "render",
+        "full"
+      ],
+      "default_mode": "full",
+      "proposals_applied": [
+        "P1-v2",
+        "P5-v4",
+        "P6-v7",
+        "P11-v2",
+        "P13-v2",
+        "P16-v2",
+        "P17-v1",
+        "P23-v1"
+      ]
+    }
+  },
+  "executor_requirements": {
+    "version_added": "1.8.0",
+    "role": "Явный контракт заполнения каждого ref-поля архива: кто, когда, из чего, как",
+    "invariants": [
+      "Все string values в русском (V_RUSSIAN_LANGUAGE)",
+      "Field keys English (schema compliance)",
+      "ISO-8601 UTC timestamps (AI-47)",
+      "Web-verification для confidence ≥0.8 (AI-27)",
+      "≥2 web sources per claim (AI-27)",
+      "Anti-stub validation (V_ANTI_STUB_VALIDATION)",
+      "Output completeness (V_OUTPUT_COMPLETENESS)",
+      "Artifact persistence (V_ARTIFACT_PERSISTENCE)",
+      "Identity preservation (SCHEMA-12)"
+    ],
+    "threshold_progression": [
+      "tier1: 95% pass, 80% warn, <80% block",
+      "tier2: 70% pass, 40% warn, <40% block",
+      "tier3: 85% pass, 60% warn, <60% block"
+    ],
+    "tier_targets": {
+      "tier1_pass": 95,
+      "tier1_warn": 80,
+      "tier1_block_below": 80,
+      "tier2_pass": 70,
+      "tier2_warn": 40,
+      "tier2_block_below": 40,
+      "tier3_pass": 85,
+      "tier3_warn": 60,
+      "tier3_block_below": 60
+    },
+    "field_contracts_count": 20,
+    "orphan_count": 0
+  },
+  "schema_layout": {
+    "title": "Статик/Динамик layout схемы",
+    "static_sections": [
+      "schema_version",
+      "previous_version",
+      "created_at",
+      "meta",
+      "principles",
+      "archive_contract",
+      "executor_requirements",
+      "schema_layout",
+      "field_contracts",
+      "verification_execution_map",
+      "templates"
+    ],
+    "dynamic_sections": [],
+    "external_files": [],
+    "removed_from_schema": [],
+    "rules": [
+      "Static sections не меняются между запусками",
+      "Dynamic sections могут меняться (registries records, alg steps)",
+      "External files (raw_pages, verified_facts) не в схеме"
+    ],
+    "execution_modes": [
+      "build",
+      "render",
+      "full"
+    ],
+    "default_mode": "full"
+  },
+  "multistage_extraction": {
+    "principle": "P16 — Многоэтапная архитектура извлечения",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "Source acquisition",
+        "input": "user request or web search query",
+        "output": "source URLs + raw HTML",
+        "storage": "sources/raw_pages/YYYY-MM-DD_topic.html",
+        "v_rule": "V_INTERMEDIATE_ARTIFACTS"
+      },
+      {
+        "stage": 2,
+        "name": "Fact extraction",
+        "input": "raw_pages HTML",
+        "output": "verified_facts (claim, source_url, accessed_date, confidence)",
+        "storage": "sources/verified_facts.json",
+        "v_rule": "V_CLAIM_VERIFICATION"
+      },
+      {
+        "stage": 3,
+        "name": "Citation extraction",
+        "input": "raw_pages HTML",
+        "output": "citations (quote, speaker, context, source_id)",
+        "storage": "sources/citations.json",
+        "v_rule": "V_EVIDENCE_REQUIRED"
+      },
+      {
+        "stage": 4,
+        "name": "Cross-reference building",
+        "input": "verified_facts + citations",
+        "output": "cross_references (model ↔ canon character)",
+        "storage": "sources/cross_references.json",
+        "v_rule": "V_SOURCE_COVERAGE"
+      },
+      {
+        "stage": 5,
+        "name": "Archive filling",
+        "input": "verified_facts + cross_references",
+        "output": "archive.json records (models, sources, materials, etc.)",
+        "storage": "archive/current/archive.json",
+        "v_rule": "V_OUTPUT_COMPLETENESS"
+      }
+    ],
+    "pipeline_enforcement": {
+      "all_stages_required": true,
+      "intermediate_artifacts_persisted": true,
+      "evidence_required": true,
+      "claim_verification": true
+    }
+  }
+}

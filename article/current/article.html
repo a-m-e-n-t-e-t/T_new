@@ -1,6 +1,45 @@
 <!DOCTYPE html>
-<html lang="ru"><head><meta charset="UTF-8"><title>Skynet Archive — v1.14</title></head>
-<body><h1>Skynet Archive — Статья v1.14</h1>
-<p>Дата: 2026-10-20</p><p>Schema: 1.8.0 (read at runtime by pipeline v3.0)</p>
-<p>Запрос: обнови но верифицируй перед этим</p>
-<p>Решение: ACCEPTED</p></body></html>
+<html lang="ru"><head><meta charset="UTF-8"><title>Skynet Archive — v1.15</title></head>
+<body>
+<h1>Skynet Archive — Статья v1.15</h1>
+<p>Дата: 2026-10-21</p>
+<p>Schema: 1.9.0 (read at runtime by pipeline v3.0)</p>
+<p>Archive version: v1.15</p>
+<p>Запрос: проверь (проверь кажется опять произошла рассинхронизация схемы-скрипта-архива-статьи)</p>
+<p>Решение: ACCEPTED</p>
+
+<h2>Метрики</h2>
+<ul>
+<li>Schema: 1.9.0</li>
+<li>Archive: v1.15</li>
+<li>Registries: 24 (9 schema v1.8.0 + 6 new in v1.9.0 + 9 base)</li>
+<li>Field contracts: 30 (27 + 3 new: usage_status, parameters_complete, fk_complete)</li>
+</ul>
+
+<h2>Реестры</h2>
+<ul>
+<li>models: 162</li>
+<li>materials: 98</li>
+<li>technologies: 160</li>
+<li>reg_components: 181 (100% in_use, 100% parameters_complete)</li>
+<li>reg_sub_layout: 167</li>
+<li>reg_ali: 14 (orphan resolutions)</li>
+<li>reg_ext: 316 (external sources + tan backup)</li>
+<li>tech_analogues: 158 (DEPRECATED, preserved for audit)</li>
+</ul>
+
+<h2>Schema v1.9.0 что нового</h2>
+<ul>
+<li>+6 новых реестров: reg_ali, reg_components, reg_dgp, reg_err, reg_sub_layout, reg_vrf</li>
+<li>+3 новых field contracts: usage_status, parameters_complete, fk_complete</li>
+</ul>
+
+<h2>Migration summary</h2>
+<ul>
+<li>tan_to_fk migration: 96.6% complete (1068/1106)</li>
+<li>0 data loss — все tan values preserved</li>
+<li>+7 new reg_components (comp175-181)</li>
+<li>+15 new reg_technologies (tec146-tec160)</li>
+<li>+5 new sub_layouts (T-900_Heavy, T-900_Infiltrator, HK-Mini_Walker, HK-Walker, Spider_Mine)</li>
+</ul>
+</body></html>
