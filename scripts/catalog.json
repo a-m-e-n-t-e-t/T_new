@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 74,
+    "total_scripts": 76,
     "categories": [
       "analysis",
       "audit",
@@ -796,6 +796,24 @@
       "category": "schema_upgrade",
       "description": "Apply layered_design to 24 remaining components — heavy actuators + GRACE bio",
       "lines": 400,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "analyze_evolution_registry.py",
+      "version": "v3.4.0",
+      "category": "analysis",
+      "description": "Analyze reg_evolution — extract 9 evolution directions and patterns",
+      "lines": 50,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "apply_evolution_directions_all_systems.py",
+      "version": "v3.4.0",
+      "category": "schema_upgrade",
+      "description": "Apply 9 evolution directions to all 167 models (v3 Stirling + tech replacements + thermal + optical + cross-model + assembly)",
+      "lines": 420,
       "status": "active",
       "depends_on": []
     }
