@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-20T06:03:52.990123+00:00",
-    "total_scripts": 67,
+    "total_scripts": 68,
     "categories": [
       "analysis",
       "audit",
@@ -21,7 +21,7 @@
       "v2",
       "v1.7.1"
     ],
-    "last_updated": "2026-10-21T05:31:12.769105+00:00",
+    "last_updated": "2026-10-21T05:41:46.960367+00:00",
     "catalog_version": "v1.9.0"
   },
   "scripts": [
@@ -727,6 +727,17 @@
       "category": "audit",
       "description": "Pre-commit hook for schema-archive-article synchronization. Runs audit_synchronization.py and BLOCKS commit if issues found.  Setup (one-time): ln -sf /home/z/my-project/scripts/pre_commit_sync_check.",
       "lines": 95,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "find_new_component_params.py",
+      "version": "v2",
+      "category": "misc",
+      "description": "Task — Find all parameters for new components + technologies. Update comp175-181 and tec146-160 with web-verified parameters.",
+      "lines": 467,
       "status": "active",
       "depends_on": [],
       "added_in": "catalog_v1.9.0",
