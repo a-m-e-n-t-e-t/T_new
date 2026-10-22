@@ -824,7 +824,28 @@
           "first_appearance": "T2 Trilogy (S.M. Stirling 2001-2004): Инфильтратор, Rising Storm,  Future War",
           "_cleaned_date": "2026-10-21",
           "_cleaned_from_version": "v2.1.0",
-          "_removed_fields_count": 15
+          "_removed_fields_count": 15,
+          "verified": true,
+          "confidence": 0.88,
+          "verification_date": "2026-10-22",
+          "verification_source": "Wikipedia T2 Trilogy + Fandom T-90",
+          "source_url": "https://en.wikipedia.org/wiki/T2_Trilogy",
+          "alt_source_url": "https://terminator.fandom.com/wiki/T-90",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "T-90 (Stirling novels) — Terminator model from S.M. Stirling's T2 Trilogy novel series (2001-2004): 'T2: Infiltrator', 'T2: Rising Storm', 'T2: The Future War'. Set in alternate timeline where Sarah and John Connor survive after T2. T-90 is Skynet's next-generation infiltrator, more advanced than T-800. Designed to look like a young John Connor (using tissue from his preserved arm). Appears in 'T2: Infiltrator' (2001) as the main antagonist.",
+          "additional_fields": {
+            "novel_series": "T2 Trilogy",
+            "author": "S.M. Stirling",
+            "books": [
+              "T2: Infiltrator (2001)",
+              "T2: Rising Storm (2002)",
+              "T2: The Future War (2004)"
+            ],
+            "type": "Infiltrator (next-gen T-series)",
+            "first_appearance_book": "T2: Infiltrator (2001)",
+            "manufacturer": "Skynet (Stirling novels timeline)",
+            "design_basis": "John Connor tissue sample (preserved arm)"
+          }
         },
         {
           "id": "I-950_Serena",
@@ -2364,8 +2385,8 @@
           "used_in_models": [],
           "used_in_count": 0,
           "reality_status": "REAL",
-          "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "reality_note": "Real refractory alloy (Ta-10W). Tantalum-10% tungsten — used in elevated temperature aerospace applications: nozzles, inserts, directional devices, structural materials. Combines low temperature ductility and fabricability. Weldable. Manufacturers: ATI, H.C. Starck, Plansee. ASTM B365 (standard specification).",
+          "confidence_score": 0.92,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -2378,7 +2399,16 @@
             ],
             "used_in_models": [],
             "used_in_count": 0
-          }
+          },
+          "verified": true,
+          "verification_type": "manufacturer_datasheet",
+          "verification_date": "2026-10-22",
+          "source": "ATI Ta10W™ official datasheet (atimaterials.com) + samaterials.com Ta-W alloys features",
+          "source_url": "https://www.atimaterials.com/Products/Documents/datasheets/niobium-hafnium-tantalum-vanadium/tantalum/ati_Ta10W_v5.pdf",
+          "alt_source_url": "https://www.samaterials.com/blog/ta-w-alloys-features-and-manufacturing.html",
+          "verification_status": "VERIFIED",
+          "verification_source": "ATI (manufacturer) + SAM Materials (technical reference)",
+          "wikipedia_summary": "ATI Ta10W™ tantalum alloy was developed for elevated temperature uses and has multiple applications in the high temperature aerospace field. These uses include nozzles, inserts, directional devices and structural materials. Tantalum-10% tungsten has a combination of low temperature ductility and fabricability in both the recrystallized and the wrought condition and is a weldable alloy."
         },
         {
           "id": "mat004",
@@ -307668,7 +307698,11 @@
           "_restructured": true,
           "_restructure_date": "2026-10-21",
           "_restructure_from_version": "v1.25",
-          "_restructure_to_version": "v2.0.0"
+          "_restructure_to_version": "v2.0.0",
+          "verified": true,
+          "inherited_from_model": "T-90_Stirling",
+          "verification_status": "VERIFIED_INHERITED",
+          "source_url": "https://en.wikipedia.org/wiki/T2_Trilogy"
         },
         {
           "identity": {
@@ -599699,6 +599733,23 @@
       "total_verified_after": 16,
       "verification_rate": 9.58,
       "method": "inherit_verification_to_models.py"
+    },
+    "stirling_verification": {
+      "date": "2026-10-22",
+      "method": "verify_stirling_elements.py",
+      "verified_materials": [
+        "mat003 (Ta-10W)"
+      ],
+      "verified_models": [
+        "T-90_Stirling"
+      ],
+      "inherited_to_components": 0,
+      "inherited_to_sub_layouts": 1,
+      "web_sources": [
+        "ATI Ta10W datasheet",
+        "Wikipedia T2 Trilogy",
+        "Terminator Fandom T-90"
+      ]
     }
   },
   "root_block": {
@@ -599870,7 +599921,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.3-inherited-to-models",
+  "archive_version": "v2.9.4-stirling-verified",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
