@@ -2,12 +2,12 @@
 
 > Автономный AI-управляемый репозиторий канонических моделей машин Скайнет (Terminator franchise) и их современных функциональных аналогов на 2025-2026+.
 
-[![Archive](https://img.shields.io/badge/archive-v3.11.0-blue)]()
+[![Archive](https://img.shields.io/badge/archive-v3.12.1-blue)]()
 [![Schema](https://img.shields.io/badge/schema-v2.0.1-blue)]()
 [![Models](https://img.shields.io/badge/models-167-brightgreen)]()
 [![Components](https://img.shields.io/badge/components-182-brightgreen)]()
 [![Materials](https://img.shields.io/badge/materials-123-brightgreen)]()
-[![Scripts](https://img.shields.io/badge/scripts-71-9cf)]()
+[![Scripts](https://img.shields.io/badge/scripts-72-9cf)]()
 [![Schema Primacy](https://img.shields.io/badge/schema--primacy-enforced-red)]()
 [![Transactional](https://img.shields.io/badge/commits-transactional-critical)]()
 
@@ -28,11 +28,11 @@
 
 | Параметр | Значение |
 |----------|----------|
-| **Версия архива** | v3.11.0 |
+| **Версия архива** | v3.12.1 |
 | **Версия схемы** | v2.0.1 |
 | **Последнее обновление** | 2026-10-22 |
 | **Размер архива** | 17.06 MB |
-| **Скриптов в каталоге** | 71 |
+| **Скриптов в каталоге** | 72 |
 | **Моделей** | 167 |
 | **Компонентов** | 182 |
 | **Материалов** | 123 |
@@ -61,7 +61,6 @@
 
 | Реестр | Описание | Записей |
 |--------|----------|---------|
-| `errors` | — | 12 |
 | `materials` | Материалы (Ti-MMC, B4C, SiC, Inconel 625, etc.) | 123 |
 | `model_relations` | Model relationships | 71 |
 | `models` | Модели Скайнет (канон + современные аналоги) | 167 |
@@ -72,14 +71,10 @@
 | `reg_err` | — | 12 |
 | `reg_evolution` | Evolution history (v1-v25+ + cross-model improvements) | 167 |
 | `reg_ext` | External sources | 316 |
-| `reg_mlg` | — | 0 |
-| `reg_mta` | — | 0 |
-| `reg_num` | — | 0 |
 | `reg_rti` | RTI records | 423 |
 | `reg_sub_layout` | Per-model subsystem layout | 167 |
 | `reg_tre` | Subsystem tree (deep hierarchy) | 640 |
 | `reg_typ` | Subsystem type taxonomy | 68 |
-| `reg_ver` | — | 0 |
 | `reg_vrd` | — | 30 |
 | `reg_vrf` | — | 3 |
 | `sao_iterations` | — | 51 |
@@ -92,7 +87,6 @@
 
 ### Архив (последние 10 версий)
 
-- v3.3.0: Apply layered_design to remaining 24 components — 19 heavy actuators (hydraulic cylinders + BLDC motors + turret + plasma + pumps + micro servos) + 5 GRACE layered bio-components (cyber brain cocoon, vertebrae, heart pumps, hands/feet replacement)
 - v3.4.0: Apply 9 evolution directions to all 167 models — v3 Stirling (28 new) + technology_replacements (9 universal + Stirling-specific) + thermal_stealth (5 patterns) + optical (6 patterns) + cross_model (12 patterns) + assembly_bottlenecks (scaled per model)
 - v3.5.0: Merge reg_dgp_data.json back into archive.json — external file was only 1.23 MB after v2.5.0 template compression (original 7.3 MB motivation gone). Single-file archive for simpler distribution + referential integrity.
 - v3.6.0: Migrate component-specific degradation data from reg_dgp templates to component records (degradation field) — electronics_degradation_solutions → CPU components, endoskeleton lifetime → chassis, power_source lifetime → power components. reg_dgp keeps only per-MODEL data.
@@ -102,10 +96,12 @@
 - v3.9.0: Apply weakest-link verification inheritance — assign verification_status to all 182 components (was 116 unassigned), compute subsystem verification = WEAKEST component, model verification = WEAKEST subsystem. Same principle as lifetime inheritance.
 - v3.10.0: Apply weakest-link / aggregation / union inheritance to ALL relevant fields — confidence_score, reality_status, efficiency, pressure, rpm, mass_sum, force_sum, power_sum, failure_modes_union, mitigations_union. Same principle as lifetime/verification but for 17+ fields.
 - v3.11.0: Update schema v1.9.0 → v2.0.0 — added 24 new component fields (evolution, degradation, layered_design), 17 new material fields (v5_upgrade_path), 15 new reg_dgp fields (computed_subsystem_inheritance, computed_model_inheritance), 20 new reg_evolution fields, 7 new field_contracts (weakest_link_inheritance, aggregation_sum, union_inheritance, etc.)
+- v3.12.1: Cleanup low-count registries — removed 4 empty (reg_mlg/mta/num/ver) + 1 duplicate (errors=reg_err). Schema v2.0.1 → v2.0.2 (subsystems added, reg_vrd documented as in_progress).
 
 ### Git commits (последние 10)
 
 ```
+e86dca9 feat(readme-auto-update): auto-update README.md on every commit (v3.12.0)
 c618ff1 fix(schema-primacy): enforce schema-first principle (schema is master)
 2c3fda7 feat(transactional-update): master orchestrator + FK integrity checker
 cee0d6b feat(scripts-drift-detector): auto-detect + auto-add + cleanup scripts catalog
@@ -115,7 +111,6 @@ f7d8cf4 feat(schema-v2.0.0): update schema to reflect all archive changes (v3.11
 7212aa1 feat(field-inheritance): apply to 17+ fields with weakest-link/sum/union (v3.10.0)
 bc2b3cc feat(verification-inheritance): apply weakest-link to verification status (v3.9.0)
 318e24f verify(v5-flexure): WebSearch verification of 5 flexure methods (v3.8.1)
-93d6e26 fix(v5-flexure): add missing Пятиосевая оптимизация флексур from Alice (v3.8.0)
 ```
 
 ## Workflow (schema-first principle)
