@@ -462412,7 +462412,11 @@
           "superseded_date": "2026-10-22",
           "evolution_chain_id": "stirling_engine",
           "evolution_phase": "v2_baseline",
-          "superseded_reason": "v3 upgrade (comp182) provides: hot_temp +100°C, real_eff +5.5pp, service_life +93% (14y→27y), power +59% (110W→175W). comp047 retained in reg_components for history + v5_upgrade_path."
+          "superseded_reason": "v3 upgrade (comp182) provides: hot_temp +100°C, real_eff +5.5pp, service_life +93% (14y→27y), power +59% (110W→175W). comp047 retained in reg_components for history + v5_upgrade_path.",
+          "merge_eligible": true,
+          "merge_into": "comp182",
+          "merge_note": "comp047 can be merged into comp182. Full v2→v3 transition is stored in reg_evolution_chains[stirling_engine].transitions[0] as evolution_diff with field-level changes (old_value/new_value, old_array/new_array). comp047 can be RECONSTRUCTED from comp182 + reverse-applying evolution_diff when needed.",
+          "merge_date_planned": "2026-10-22 (or later when user confirms)"
         },
         {
           "identity": {
@@ -477137,7 +477141,16 @@
           "supersedes": "comp047",
           "is_current_version": true,
           "evolution_chain_id": "stirling_engine",
-          "evolution_phase": "v3_upgraded"
+          "evolution_phase": "v3_upgraded",
+          "evolution_diffs": [
+            {
+              "transition_id": "v2_to_v3",
+              "from_component_id": "comp047",
+              "applied_date": "2026-10-22",
+              "stored_in": "reg_evolution_chains[stirling_engine].transitions[0]",
+              "reconstructable": true
+            }
+          ]
         }
       ],
       "description": "Catalog of unique component types across all models. Each component has FK to reg_materials (material_id) and reg_technologies (technology_id).",
@@ -598586,7 +598599,8 @@
                 "REAL reality_status (NASA ASC-e space-qualified)",
                 "verified_sources (4 references)",
                 "web_verification_sources (4 references)"
-              ]
+              ],
+              "transition_to_next": "v2_to_v3"
             },
             {
               "phase": "v3_upgraded_ASRG",
@@ -598600,7 +598614,8 @@
                 "real_efficiency": "30% → 35.5% (+5.5pp)",
                 "service_life": "14y → 27y (+93%)",
                 "power_per_unit": "110W → 175W (+59%)"
-              }
+              },
+              "transition_from_previous": "v2_to_v3"
             },
             {
               "phase": "v5_future",
@@ -598619,6 +598634,356 @@
               "applies_to_evolution_phase": "v3_upgraded",
               "v5_upgrade_path_now_in": "comp182.evolution.layered_design.v5_upgrade_available",
               "historical_reference_in": "comp047 (superseded)"
+            }
+          ],
+          "transitions": [
+            {
+              "transition_id": "v2_to_v3",
+              "transition_name": "v2_ASRG_hybrid → v3_upgraded_ASRG",
+              "applied_date": "2026-10-22",
+              "from_phase": "v2_ASRG_hybrid",
+              "from_component_id": "comp047",
+              "from_component_name": "fpse_stirling",
+              "to_phase": "v3_upgraded_ASRG",
+              "to_component_id": "comp182",
+              "to_component_name": "fpse_stirling_v3_upgraded",
+              "evolution_chain_id": "evo_chain_stirling_engine",
+              "changes_count": 17,
+              "changes": [
+                {
+                  "field": "identity.id",
+                  "old_value": "comp047",
+                  "new_value": "comp182"
+                },
+                {
+                  "field": "identity.name",
+                  "old_value": "fpse_stirling",
+                  "new_value": "fpse_stirling_v3_upgraded"
+                },
+                {
+                  "field": "defaults.default_dims_mm",
+                  "old_value": "Ø80×70mm",
+                  "new_value": "ASRG v3: MarM-247 hot head (850°C) + SiC ceramic heater (950°C) + SiC monocrystalline piston + Nikasil cylinder + porous SiC gas bearing + Inconel 625 flexures + He working gas"
+                },
+                {
+                  "field": "defaults.default_mass_kg_each",
+                  "old_value": 1.3,
+                  "new_value": 1.5
+                },
+                {
+                  "field": "defaults.default_material_str",
+                  "old_value": "FPSE (Free Piston Stirling Engine), 46% efficiency",
+                  "new_value": "Composite: MarM-247 hot head + SiC mono piston + Inconel 625 flexures + He gas + DLC/Nikasil/CrN coatings"
+                },
+                {
+                  "field": "defaults.instance_count",
+                  "old_value": 40,
+                  "new_value": 42
+                },
+                {
+                  "field": "defaults.first_seen_in",
+                  "old_value": "T-800",
+                  "new_value": "T-800 (Alice v10.1 expert design v3)"
+                },
+                {
+                  "field": "fk_references.material_id",
+                  "old_value": "mat038",
+                  "new_value": "mat055"
+                },
+                {
+                  "field": "fk_references.additional_material_ids",
+                  "old_array": [
+                    "mat100",
+                    "mat055",
+                    "mat099",
+                    "mat052",
+                    "mat101",
+                    "mat003"
+                  ],
+                  "new_array": [
+                    "mat055",
+                    "mat099",
+                    "mat102",
+                    "mat103",
+                    "mat104",
+                    "mat105",
+                    "mat052",
+                    "mat101",
+                    "mat003"
+                  ],
+                  "added": [
+                    "mat102",
+                    "mat103",
+                    "mat104",
+                    "mat105"
+                  ],
+                  "removed": [
+                    "mat100"
+                  ]
+                },
+                {
+                  "field": "classification.reality_status",
+                  "old_value": "REAL",
+                  "new_value": "SPECULATIVE"
+                },
+                {
+                  "field": "classification.reality_note",
+                  "old_value": "NASA ASC-e FPSE Stirling converter (real, space-qualified)",
+                  "new_value": "Alice v10.1 v3 upgrade design — 6 upgrades to FPSE Stirling converter using existing materials"
+                },
+                {
+                  "field": "classification.confidence_score",
+                  "old_value": 0.8,
+                  "new_value": 0.85
+                },
+                {
+                  "field": "classification.usage_status",
+                  "old_value": "not_integrated",
+                  "new_value": "in_use"
+                },
+                {
+                  "field": "provenance.source",
+                  "old_value": "Manufacturer + research: NASA ASC-e Stirling (nasa.gov), NH3 SOFC research (DOE), TEG SnSe cascade research",
+                  "new_value": "Alice v10.1 HTML 1-10.html block #7 (Stirling upgrades response)"
+                },
+                {
+                  "field": "evolution.layered_design.design_phase",
+                  "old_value": "deep-hierarchy-stirling-basic",
+                  "new_value": "deep-hierarchy-stirling-v3-migrated"
+                },
+                {
+                  "field": "evolution.layered_design.design_source",
+                  "old_value": "Alice v10.1 HTML 1-10.html — Stirling block (pre-v3)",
+                  "new_value": "Alice v10.1 HTML 1-10.html — Stirling v3 upgrade block (MarM-247 + SiC + Nikasil + DLC + Inconel 625 + He)"
+                },
+                {
+                  "field": "evolution.layered_design.sub_assemblies",
+                  "old_array": [
+                    {
+                      "name": "hot_head",
+                      "materials": [
+                        "mat055",
+                        "mat003"
+                      ],
+                      "function": "Heat receiver from Pu-238 RTG (alt: Ta-10W for >1125°C)"
+                    },
+                    {
+                      "name": "heater",
+                      "materials": [
+                        "mat099"
+                      ],
+                      "function": "SiC ceramic heat transfer to gas"
+                    },
+                    {
+                      "name": "piston_cylinder",
+                      "materials": [
+                        "mat099"
+                      ],
+                      "function": "SiC monocrystalline piston + cylinder (free-piston design)"
+                    },
+                    {
+                      "name": "flexures",
+                      "materials": [
+                        "mat052"
+                      ],
+                      "function": "Inconel 625 spring-back flexures",
+                      "verified": true,
+                      "verification_status": "VERIFIED_INHERITED_FROM_MATERIAL",
+                      "verified_from_material": "mat052",
+                      "verification_date": "2026-10-22",
+                      "verification_note": "Inherited verified=true from mat052 (Inconel 625). mat052 has verification_status=VERIFIED_WITH_CAVEAT — material itself is REAL and well-documented, specific cycle count 1.5×10^10 is Alice's design claim consistent with material properties."
+                    },
+                    {
+                      "name": "working_gas",
+                      "materials": [
+                        "mat101"
+                      ],
+                      "function": "Helium working fluid, 5-10 MPa"
+                    }
+                  ],
+                  "new_array": [
+                    {
+                      "name": "hot",
+                      "materials": [
+                        "mat055"
+                      ],
+                      "function": "Sub-assembly: hot"
+                    },
+                    {
+                      "name": "heater",
+                      "materials": [
+                        "mat099"
+                      ],
+                      "function": "Sub-assembly: heater"
+                    },
+                    {
+                      "name": "piston",
+                      "materials": [
+                        "mat102",
+                        "mat099"
+                      ],
+                      "function": "Sub-assembly: piston"
+                    },
+                    {
+                      "name": "cylinder",
+                      "materials": [
+                        "tec162",
+                        "mat103",
+                        "mat099"
+                      ],
+                      "function": "Sub-assembly: cylinder"
+                    },
+                    {
+                      "name": "gas",
+                      "materials": [
+                        "mat104",
+                        "mat105"
+                      ],
+                      "function": "Sub-assembly: gas"
+                    },
+                    {
+                      "name": "flexures",
+                      "materials": [
+                        "mat052"
+                      ],
+                      "function": "Sub-assembly: flexures",
+                      "verified": true,
+                      "verification_status": "VERIFIED_INHERITED_FROM_MATERIAL",
+                      "verified_from_material": "mat052",
+                      "verification_date": "2026-10-22",
+                      "verification_note": "Inherited verified=true from mat052 (Inconel 625). mat052 has verification_status=VERIFIED_WITH_CAVEAT — material itself is REAL and well-documented, specific cycle count 1.5×10^10 is Alice's design claim consistent with material properties."
+                    },
+                    {
+                      "name": "working",
+                      "materials": [
+                        "mat101"
+                      ],
+                      "function": "Sub-assembly: working"
+                    },
+                    {
+                      "name": "alt",
+                      "materials": [
+                        "mat003"
+                      ],
+                      "function": "Sub-assembly: alt"
+                    }
+                  ],
+                  "added": [
+                    {
+                      "name": "hot",
+                      "materials": [
+                        "mat055"
+                      ],
+                      "function": "Sub-assembly: hot"
+                    },
+                    {
+                      "name": "heater",
+                      "materials": [
+                        "mat099"
+                      ],
+                      "function": "Sub-assembly: heater"
+                    },
+                    {
+                      "name": "piston",
+                      "materials": [
+                        "mat102",
+                        "mat099"
+                      ],
+                      "function": "Sub-assembly: piston"
+                    },
+                    {
+                      "name": "cylinder",
+                      "materials": [
+                        "tec162",
+                        "mat103",
+                        "mat099"
+                      ],
+                      "function": "Sub-assembly: cylinder"
+                    },
+                    {
+                      "name": "gas",
+                      "materials": [
+                        "mat104",
+                        "mat105"
+                      ],
+                      "function": "Sub-assembly: gas"
+                    },
+                    {
+                      "name": "flexures",
+                      "materials": [
+                        "mat052"
+                      ],
+                      "function": "Sub-assembly: flexures",
+                      "verified": true,
+                      "verification_status": "VERIFIED_INHERITED_FROM_MATERIAL",
+                      "verified_from_material": "mat052",
+                      "verification_date": "2026-10-22",
+                      "verification_note": "Inherited verified=true from mat052 (Inconel 625). mat052 has verification_status=VERIFIED_WITH_CAVEAT — material itself is REAL and well-documented, specific cycle count 1.5×10^10 is Alice's design claim consistent with material properties."
+                    },
+                    {
+                      "name": "working",
+                      "materials": [
+                        "mat101"
+                      ],
+                      "function": "Sub-assembly: working"
+                    },
+                    {
+                      "name": "alt",
+                      "materials": [
+                        "mat003"
+                      ],
+                      "function": "Sub-assembly: alt"
+                    }
+                  ],
+                  "removed": [
+                    {
+                      "name": "hot_head",
+                      "materials": [
+                        "mat055",
+                        "mat003"
+                      ],
+                      "function": "Heat receiver from Pu-238 RTG (alt: Ta-10W for >1125°C)"
+                    },
+                    {
+                      "name": "heater",
+                      "materials": [
+                        "mat099"
+                      ],
+                      "function": "SiC ceramic heat transfer to gas"
+                    },
+                    {
+                      "name": "piston_cylinder",
+                      "materials": [
+                        "mat099"
+                      ],
+                      "function": "SiC monocrystalline piston + cylinder (free-piston design)"
+                    },
+                    {
+                      "name": "flexures",
+                      "materials": [
+                        "mat052"
+                      ],
+                      "function": "Inconel 625 spring-back flexures",
+                      "verified": true,
+                      "verification_status": "VERIFIED_INHERITED_FROM_MATERIAL",
+                      "verified_from_material": "mat052",
+                      "verification_date": "2026-10-22",
+                      "verification_note": "Inherited verified=true from mat052 (Inconel 625). mat052 has verification_status=VERIFIED_WITH_CAVEAT — material itself is REAL and well-documented, specific cycle count 1.5×10^10 is Alice's design claim consistent with material properties."
+                    },
+                    {
+                      "name": "working_gas",
+                      "materials": [
+                        "mat101"
+                      ],
+                      "function": "Helium working fluid, 5-10 MPa"
+                    }
+                  ]
+                }
+              ],
+              "reconstruction_possible": true,
+              "reconstruction_method": "To reconstruct comp047 from comp182: reverse-apply all changes (for old_value/new_value: replace new_value with old_value; for old_array/new_array: replace new_array with old_array). Original comp047 will be reconstructed.",
+              "merge_eligible": true,
+              "merge_note": "After this evolution_diff is stored in reg_evolution_chains, comp047 can be deleted from reg_components.records. comp047 can be RECONSTRUCTED from comp182 + reverse-applying this evolution_diff when needed. This eliminates confusion between comp047 and comp182 — only one component (comp182) is current, history is in evolution_diff."
             }
           ]
         }
@@ -599989,6 +600354,15 @@
       "comp047_status": "v5 retained as historical_reference with applies_to_current_version=false",
       "comp182_status": "v5 added as active_upgrade_path with applies_to_current_version=true",
       "reg_evolution_chains_v5_future_updated": true
+    },
+    "evolution_diffs_created": {
+      "date": "2026-10-22",
+      "method": "create_evolution_diffs.py",
+      "transition_created": "v2_to_v3 (comp047 → comp182)",
+      "changes_documented": 17,
+      "merge_eligible": true,
+      "reconstruction_possible": true,
+      "next_step": "Merge comp047 into comp182 (delete comp047 from reg_components.records), history preserved in evolution_diff"
     }
   },
   "root_block": {
@@ -600160,7 +600534,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.9-v5-moved-to-comp182",
+  "archive_version": "v2.9.10-evolution-diffs",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
