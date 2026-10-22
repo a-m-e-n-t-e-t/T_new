@@ -172,6 +172,21 @@ def main():
     update_mode = "--update" in sys.argv
     hook_mode = "--hook" in sys.argv
     
+    if update_mode:
+        print("⚠ WARNING: --update mode violates schema primacy!")
+        print("   Schema should be master, archive conforms to schema.")
+        print("   Auto-adding fields from archive to schema is BACKWARDS.")
+        print("   ")
+        print("   Instead, use enforce_schema_primacy.py to:")
+        print("   1. Detect archive fields NOT in schema (violations)")
+        print("   2. Manually update schema FIRST (bump version, document)")
+        print("   3. Then commit archive changes")
+        print()
+        print("   To override (NOT RECOMMENDED), use --force-update")
+        if "--force-update" not in sys.argv:
+            sys.exit(2)
+        update_mode = True
+    
     print("=== Schema-Archive Drift Detection ===")
     
     if not os.path.exists(ARCHIVE_PATH):

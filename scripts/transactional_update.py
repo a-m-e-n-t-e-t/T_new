@@ -30,9 +30,9 @@ ARCHIVE_PATH = f"{REPO_PATH}/archive/current/archive.json"
 # All checks to run
 CHECKS = [
     {
-        "name": "schema_archive_drift",
-        "description": "Schema fields cover all archive fields",
-        "script": f"{REPO_PATH}/scripts/detect_schema_archive_drift.py",
+        "name": "schema_primacy",
+        "description": "Schema is master — archive fields must be declared in schema FIRST",
+        "script": f"{REPO_PATH}/scripts/enforce_schema_primacy.py",
         "args": ["--hook"],
         "critical": True
     },
