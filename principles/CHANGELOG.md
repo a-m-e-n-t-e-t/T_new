@@ -89,3 +89,30 @@ Files with principle mentions:
 - `2026-10-19/15-45-00.md`: гипотеза
 - `2026-10-20/04-08-41.md`: автообновл
 - `2026-10-20/06-55-03_user_request.md`: rule, V-rule
+
+### 2026-10-22 — Full dialog scan
+Scanned 98 dialog files. Found principle keywords in 4 files.
+
+Files with principle mentions:
+- `2026-10-19/01-20-00.md`: гипотеза
+- `2026-10-19/15-45-00.md`: гипотеза
+- `2026-10-20/04-08-41.md`: автообновл
+- `2026-10-20/06-55-03_user_request.md`: rule, V-rule
+
+### 2026-10-22 — Full dialog scan
+Scanned 98 dialog files. Found principle keywords in 4 files.
+
+Files with principle mentions:
+- `2026-10-19/01-20-00.md`: гипотеза
+- `2026-10-19/15-45-00.md`: гипотеза
+- `2026-10-20/04-08-41.md`: автообновл
+- `2026-10-20/06-55-03_user_request.md`: rule, V-rule
+
+### 2026-10-22 — Full dialog scan
+Scanned 98 dialog files. Found principle keywords in 4 files.
+
+Files with principle mentions:
+- `2026-10-19/01-20-00.md`: гипотеза
+- `2026-10-19/15-45-00.md`: гипотеза
+- `2026-10-20/04-08-41.md`: автообновл
+- `2026-10-20/06-55-03_user_request.md`: rule, V-rule

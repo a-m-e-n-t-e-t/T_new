@@ -39,6 +39,8 @@ CURRENT_PRINCIPLES = f"{PRINCIPLES_DIR}/current/principles.md"
 INDEX_PATH = f"{PRINCIPLES_DIR}/INDEX.md"
 CHANGELOG_PATH = f"{PRINCIPLES_DIR}/CHANGELOG.md"
 DIALOG_LATEST = f"{REPO_PATH}/dialog/current/latest.md"
+PROMPT_FILE = f"{REPO_PATH}/prompts/current/prompt.md"
+PROMPT_HASH_CACHE = f"{PRINCIPLES_DIR}/.prompt_hash_cache"
 
 # Keywords that indicate a user proposal might modify principles
 PRINCIPLE_KEYWORDS = [
@@ -203,6 +205,198 @@ def save_historical_version(version):
     hist_path = os.path.join(hist_dir, "principles.md")
     shutil.copy(CURRENT_PRINCIPLES, hist_path)
     return hist_path
+
+
+def get_prompt_hash():
+    """Get SHA-256 hash of current prompt file content."""
+    if not os.path.exists(PROMPT_FILE):
+        return None
+    import hashlib
+    h = hashlib.sha256()
+    with open(PROMPT_FILE, "rb") as f:
+        while chunk := f.read(8192):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def get_cached_prompt_hash():
+    """Get cached prompt hash (last known)."""
+    if not os.path.exists(PROMPT_HASH_CACHE):
+        return None
+    try:
+        with open(PROMPT_HASH_CACHE, "r") as f:
+            return f.read().strip()
+    except Exception:
+        return None
+
+
+def save_prompt_hash(hash_value):
+    """Save prompt hash to cache for future comparison."""
+    with open(PROMPT_HASH_CACHE, "w") as f:
+        f.write(hash_value)
+
+
+def extract_initial_principles_from_prompt():
+    """Extract AI/SCHEMA/ARCHIVE/ARTICLE rules from prompt v5.0.
+    Returns list of {category, name, brief} dicts."""
+    if not os.path.exists(PROMPT_FILE):
+        return []
+    
+    with open(PROMPT_FILE, "r", encoding="utf-8") as f:
+        content = f.read()
+    
+    # Find all #### rule headings
+    rules = []
+    for m in re.finditer(r"^####\s+(AI|SCHEMA|ARCHIVE|ARTICLE)\s+—\s+(.+)$", content, re.MULTILINE):
+        category = m.group(1)
+        name = m.group(2).strip()
+        # Get brief from next ~200 chars
+        start = m.end()
+        end = min(len(content), start + 300)
+        next_section = content[start:end]
+        # First non-empty non-header line
+        brief = ""
+        for line in next_section.split("\n"):
+            line = line.strip()
+            if line and not line.startswith("#") and not line.startswith("---"):
+                brief = line[:200]
+                break
+        rules.append({"category": category, "name": name, "brief": brief})
+    
+    return rules
+
+
+def get_prompt_version():
+    """Extract version from prompt header."""
+    if not os.path.exists(PROMPT_FILE):
+        return None
+    with open(PROMPT_FILE, "r", encoding="utf-8") as f:
+        content = f.read(500)
+    m = re.search(r"v(\d+\.\d+)", content)
+    return m.group(1) if m else "5.0"
+
+
+def detect_prompt_change():
+    """Check if prompt file has changed since last principles extraction.
+    Returns (changed, new_hash, old_hash, new_version)."""
+    new_hash = get_prompt_hash()
+    old_hash = get_cached_prompt_hash()
+    
+    if new_hash is None:
+        return False, None, old_hash, None
+    
+    if old_hash is None:
+        # First run — initialize cache
+        save_prompt_hash(new_hash)
+        return False, new_hash, None, get_prompt_version()
+    
+    if new_hash != old_hash:
+        # Prompt changed!
+        return True, new_hash, old_hash, get_prompt_version()
+    
+    return False, new_hash, old_hash, get_prompt_version()
+
+
+def re_extract_initial_principles(new_prompt_version):
+    """Re-extract initial principles from updated prompt.
+    Updates the Initial Principles section in principles/current/principles.md."""
+    rules = extract_initial_principles_from_prompt()
+    if not rules:
+        return False
+    
+    # Read current principles
+    if not os.path.exists(CURRENT_PRINCIPLES):
+        return False
+    
+    with open(CURRENT_PRINCIPLES, "r", encoding="utf-8") as f:
+        content = f.read()
+    
+    # Build new Initial Principles section
+    # Group by category
+    by_cat = {"AI": [], "SCHEMA": [], "ARCHIVE": [], "ARTICLE": []}
+    for r in rules:
+        if r["category"] in by_cat:
+            by_cat[r["category"]].append(r)
+    
+    new_section_lines = [
+        f"## Initial Principles (from prompt v{new_prompt_version})",
+        "",
+        f"**Source:** `prompts/current/prompt.md` (latest version v{new_prompt_version})",
+        "**Author:** User (system prompt, externally provided)",
+        "**Re-extracted:** " + datetime.now(timezone.utc).isoformat(),
+        "",
+    ]
+    
+    for cat in ["AI", "SCHEMA", "ARCHIVE", "ARTICLE"]:
+        items = by_cat[cat]
+        if not items:
+            continue
+        new_section_lines.append(f"### {cat} Rules ({len(items)})")
+        new_section_lines.append("")
+        new_section_lines.append("| # | Name | Brief |")
+        new_section_lines.append("|---|------|-------|")
+        for i, r in enumerate(items, 1):
+            brief = r["brief"][:80] if r["brief"] else "—"
+            new_section_lines.append(f"| {i} | {r['name'][:80]} | {brief} |")
+        new_section_lines.append("")
+    
+    new_section = "\n".join(new_section_lines)
+    
+    # Replace existing Initial Principles section
+    # Find "## Initial Principles" up to next "## " header
+    pattern = re.compile(
+        r"## Initial Principles \(from prompt v[\d.]+\).+?(?=^## )",
+        re.DOTALL | re.MULTILINE
+    )
+    new_content = pattern.sub(new_section + "\n\n", content, count=1)
+    
+    # Update front-matter: initial_principles_version, last_updated
+    new_content = re.sub(
+        r"initial_principles_version: [\d.]+",
+        f"initial_principles_version: {new_prompt_version}",
+        new_content
+    )
+    new_content = re.sub(
+        r"initial_principles_count: \d+",
+        f"initial_principles_count: {len(rules)}",
+        new_content
+    )
+    
+    # Bump version (e.g., 1.2 → 1.3)
+    m = re.search(r"^version: ([\d.]+)", new_content, re.MULTILINE)
+    if m:
+        old_v = m.group(1)
+        parts = old_v.split(".")
+        if len(parts) == 2:
+            parts[1] = str(int(parts[1]) + 1)
+            new_v = ".".join(parts)
+        else:
+            new_v = old_v + ".1"
+        new_content = re.sub(
+            r"^version: [\d.]+",
+            f"version: {new_v}",
+            new_content,
+            count=1,
+            flags=re.MULTILINE
+        )
+    
+    # Update last_updated
+    new_content = re.sub(
+        r"^last_updated: [\d-]+",
+        f"last_updated: {datetime.now(timezone.utc).strftime('%Y-%m-%d')}",
+        new_content,
+        count=1,
+        flags=re.MULTILINE
+    )
+    
+    # Save new content
+    with open(CURRENT_PRINCIPLES, "w", encoding="utf-8") as f:
+        f.write(new_content)
+    
+    # Update prompt hash cache
+    save_prompt_hash(get_prompt_hash())
+    
+    return True
 
 
 def update_principles_metadata(modification_info=None):
@@ -376,8 +570,35 @@ def main():
         print(f"  ⚠ {CURRENT_PRINCIPLES} not found — skipping")
         return
     
+    # === Step 0: Check if prompt file changed → re-extract initial principles ===
+    print("  [0/4] Detect prompt file changes (initial principles may have evolved)")
+    prompt_changed, new_hash, old_hash, prompt_version = detect_prompt_change()
+    
+    if prompt_changed:
+        print(f"    ⚠ PROMPT CHANGED! (hash: {old_hash[:8] if old_hash else 'None'}... → {new_hash[:8]}...)")
+        print(f"    New prompt version: v{prompt_version}")
+        print(f"    Re-extracting initial principles...")
+        
+        if not check_only:
+            # Save current principles as historical first
+            content = read_current_principles()
+            fm, _ = parse_front_matter(content)
+            old_principles_version = fm.get("version", "1.2")
+            save_historical_version(old_principles_version)
+            print(f"    ✓ Saved historical: principles/v{old_principles_version}/principles.md")
+            
+            # Re-extract initial principles
+            success = re_extract_initial_principles(prompt_version)
+            if success:
+                print(f"    ✓ Re-extracted initial principles from prompt v{prompt_version}")
+                print(f"    ✓ Bumped principles version")
+            else:
+                print(f"    ⚠ Re-extraction failed")
+    else:
+        print(f"    ✓ Prompt unchanged (v{prompt_version}, hash: {new_hash[:8] if new_hash else 'N/A'}...)")
+    
     # === Step 1: Detect principle modification in latest dialog ===
-    print("  [1/4] Detecting principle modification in LATEST dialog")
+    print("\n  [1/4] Detecting principle modification in LATEST dialog")
     modification_info = detect_principle_modification_request()
     
     if modification_info:
@@ -408,14 +629,16 @@ def main():
     
     # === Step 3: Update principles metadata (version bump if modification detected) ===
     print("\n  [3/4] Updating principles/current/principles.md metadata")
-    if modification_info:
+    if modification_info and not prompt_changed:
+        # Only save historical + bump if prompt didn't already trigger it
         content = read_current_principles()
         fm, _ = parse_front_matter(content)
-        old_version = fm.get("version", "1.0")
+        old_version = fm.get("version", "1.2")
         hist_path = save_historical_version(old_version)
         print(f"    ✓ Saved historical: principles/v{old_version}/principles.md")
     
-    update_principles_metadata(modification_info)
+    if not prompt_changed:
+        update_principles_metadata(modification_info)
     print(f"    ✓ Updated metadata (last_updated)")
     
     # === Step 4: Regenerate INDEX.md + update CHANGELOG.md ===
@@ -425,8 +648,19 @@ def main():
     
     update_changelog(modification_info)
     
-    # Add comprehensive scan results to CHANGELOG if any matches
-    if scan_result and scan_result['files_with_matches'] > 0:
+    # Add prompt change event to CHANGELOG if applicable
+    if prompt_changed:
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        prompt_change_entry = (
+            f"\n### {today} — Prompt revision detected\n"
+            f"Prompt file changed: hash {old_hash[:8] if old_hash else 'None'}... → {new_hash[:8]}...\n"
+            f"New prompt version: v{prompt_version}\n"
+            f"Action: Re-extracted initial principles, bumped principles version\n"
+        )
+        with open(CHANGELOG_PATH, "a", encoding="utf-8") as f:
+            f.write(prompt_change_entry)
+        print(f"    ✓ CHANGELOG.md updated with prompt change event")
+    elif scan_result and scan_result['files_with_matches'] > 0:
         today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         with open(CHANGELOG_PATH, "r", encoding="utf-8") as f:
             existing = f.read()
@@ -441,7 +675,6 @@ def main():
             scan_entry += f"- ... +{len(scan_result['files']) - 20} more\n"
         
         if today in existing:
-            # Append to today's section
             with open(CHANGELOG_PATH, "a", encoding="utf-8") as f:
                 f.write(scan_entry)
         else:

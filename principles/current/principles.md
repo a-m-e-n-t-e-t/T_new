@@ -1,12 +1,18 @@
 ---
-version: 1.1
+version: 1.2
 last_updated: 2026-10-22
 auto_update: true
 source: extracted from prompt v5.0 + pipeline_v3.py + transactional_update.py + worklog.md
 initial_principles_source: prompts/current/prompt.md (v5.0, 798 lines)
-initial_principles_count: 30 (20 AI + 6 SCHEMA + 4 ARCHIVE + 2 ARTICLE - 2 NICE duplicates)
+initial_principles_version: 5.0
+initial_principles_count: 28
 derived_principles_count: 12
-total_principles_count: 42
+total_principles_count: 40
+revision_history: 
+- version: 1.2
+date: 2026-10-22
+initial_source: prompt v5.0
+changes: "Added revision history + tracking for initial principles changes via prompt revisions"
 ---
 
 # Skynet Archive — Principles (current)
@@ -15,13 +21,40 @@ total_principles_count: 42
 >
 > **Два уровня принципов:**
 > 1. **Initial Principles (from prompt v5.0)** — foundational rules defined by user in system prompt
->    - Source: `prompts/current/prompt.md` (AI/SCHEMA/ARCHIVE/ARTICLE rules)
->    - Cannot be modified by agent (per AI-N12)
+>    - Source: `prompts/current/prompt.md` (latest version)
+>    - **CAN change via prompt revisions (v5.0 → v5.1 → v5.2 ...)**
+>    - Each revision: re-extract initial principles → bump principles version
+>    - Per AI-N12: agent proposes meta-hypotheses for manual application
 > 2. **Derived Principles** — principles established during conversations (worklog, scripts)
 >    - Auto-extracted by `update_principles.py`
 >    - Can evolve as project grows
 >
 > Auto-update: `scripts/update_principles.py` (Phase 6 in transactional_update.py)
+
+## Important: Initial Principles CAN Change
+
+**Contrary to common assumption**, initial principles are NOT immutable. They evolve through prompt revisions:
+
+1. User provides prompt v5.0 → `prompts/current/prompt.md`
+2. `principles/current/principles.md` extracts 28 initial principles from v5.0
+3. **User revises prompt v5.0 → v5.1** (modifies some AI rules)
+   - Per Meta_H2: RI-004 (fix AI-12q), RI-005 (fix AI-12r), RI-006 (fix section 2), RI-007 (fix earliest version)
+4. `prompts/current/prompt.md` becomes v5.1
+5. `update_principles.py` detects prompt change (mtime/hash):
+   - Saves current principles as historical: `principles/v{prev_version}/principles.md`
+   - Re-extracts initial principles from new prompt version
+   - Bumps principles version (1.2 → 1.3)
+   - Notes in `principles/CHANGELOG.md`: "Initial principles re-extracted from prompt v5.1"
+
+**Revision history tracked in front-matter** `revision_history[]` array.
+
+## Revision History
+
+| Principles Version | Date | Initial Source | Changes |
+|--------------------|------|----------------|---------|
+| 1.0 | 2026-10-22 | prompt v5.0 | Initial document — 12 derived principles |
+| 1.1 | 2026-10-22 | prompt v5.0 | Added Initial Principles section (28 rules from v5.0) |
+| 1.2 | 2026-10-22 | prompt v5.0 | Added revision history + tracking for initial principles changes |
 
 ## Initial Principles (from prompt v5.0)
 
