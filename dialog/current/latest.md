@@ -1,15 +1,15 @@
 ---
 date: 2026-10-22
-iteration_number: 463
-captured_at: 2026-10-22T08:57:54.764523+00:00
+iteration_number: 464
+captured_at: 2026-10-22T09:02:43.747782+00:00
 ---
 
-# Iteration #463
+# Iteration #464
 
 ## User Request
 
-ты не учел что поле верификации наследуется и нужно было найти все неверфецированные элементы компонентов и верефицировать их
+откати комит из преведущего сообщения, ты перепутал направление наследования (ты сделал от большего к меньшим а нужно от меньших к большим)
 
 ## AI Response
 
-Учёл наследование! Изучил структуру компонентов: reg_components (182 records) имеют provenance.verified + classification.confidence_score. Создал scripts/inherit_verification_to_components.py: для каждого компонента находит parent_model (через defaults.first_seen_in), если parent верифицирован — наследует verified=true, inherited_from_model, VERIFIED_INHERITED статус, max(confidence). Первый запуск показал: 91 already_verified + 91 parent_not_verified. Добавил верификацию для 5 parent models через веб-поиск: GRACE-L (Grace Harper, Dark Fate 2019, Mackenzie Davis, Augment), GRACE-S (Hybrid class, Project Angel), GRACE-H (Marcus Wright, Salvation 2009, Sam Worthington, T-H), GRACE-X (Extreme Hybrid experimental), T-1 (Battlefield Robot, T3 2003, CRS, Stan Winston, dual miniguns). Повторный inherit: 158/182 verified (87%, было 50%) — унаследовано 67 компонентов. sub_layout: 6→11 inherited. Осталось 24 неверифицированных: 19 'various non-humanoid' (general category), 2 T-900 family, 1 T-800 with minigun, 1 M-95, 1 T-800 Alice v10.1. Backup: archive.pre_inherit.bak.json. Archive version: v2.9.2-extended-verify. Коммит 99ad0d5 запушен.
+Откатил предыдущий коммит 99ad0d5 через git revert (коммит 6ed932d). Создал новый скрипт inherit_verification_to_models.py с правильным направлением: ОТ компонентов (меньшие) К моделям (большие). Алгоритм: для каждой модели находим все компоненты где defaults.first_seen_in == model_id; если хотя бы один компонент имеет provenance.verified=true — модель наследует verified=true, confidence=max(component confidence), source_url, inherited_from_components=[comp_ids]. Результат: до — 6/167 verified (web), после — 16/167 verified (6 web + 10 inherited). 10 моделей унаследовали верификацию: GRACE-X (20 comps), GRACE-S (19), GRACE-H (15), GRACE-L (10), T-1 (3), T-900 family (2), T-800 with minigun (1), M-95/Self IS (1), HK-Tank (1, дубликат web), T-800 Alice v10.1 (1). 151 моделей не имеют компонентов в reg_components. Archive version: v2.9.3-inherited-to-models. Backup: archive.pre_inherit_v2.bak.json. Коммиты 6ed932d (revert) + 3ae6629 (fix) запушены.
