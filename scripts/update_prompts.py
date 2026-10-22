@@ -2,21 +2,21 @@
 """
 Auto-update prompts/ — Phase 7 of transactional_update.py.
 
-The prompt is the user-provided external system prompt (v5.0) that defines
-all operational rules. Stored in prompts/current/prompt.md as canonical copy.
+IMPORTANT: The prompt file is IMMUTABLE — it's the frozen snapshot of the initial
+concept (v5.0). It's stored as HISTORY (snapshot of where we started).
 
-Auto-update actions:
-1. Check if external prompt file was updated (re-import if newer)
-2. Detect prompt revision proposals in latest dialog (keywords: промпт, prompt, v5.1, v5.2)
-3. If revision detected:
-   - Save historical: prompts/v{version}/prompt.md
-   - Bump version (5.0 → 5.1)
-   - Note in CHANGELOG.md
-4. Regenerate INDEX.md with stats
-5. Update first dialog message to reference attached prompt
+The LIVE principles (which can be modified) live in `principles/current/principles.md`,
+NOT in the prompt file.
+
+This script:
+1. Verifies prompt file exists (immutable snapshot)
+2. Detects prompt revision proposals in latest dialog
+3. If detected: notes in CHANGELOG (does NOT modify prompt itself)
+4. New prompt versions (if user provides them externally) go to prompts/v{version}/prompt.md
+   as separate immutable snapshots — current/ stays as the original v5.0
 
 Usage:
-  python3 scripts/update_prompts.py          # auto-update
+  python3 scripts/update_prompts.py          # check + verify
   python3 scripts/update_prompts.py --check  # check only
 """
 import json
@@ -48,26 +48,19 @@ PROMPT_KEYWORDS = [
 
 
 def reimport_external_prompt():
-    """Re-import external prompt if newer than current."""
+    """Do NOT re-import external prompt — current/ is IMMUTABLE snapshot of v5.0.
+    New prompt versions go to prompts/v{version}/prompt.md as separate immutable snapshots."""
     if not os.path.exists(EXTERNAL_PROMPT):
         return False, "external prompt not found"
     
     if not os.path.exists(CURRENT_PROMPT):
-        # Initial import
+        # Initial import only (one-time)
         shutil.copy(EXTERNAL_PROMPT, CURRENT_PROMPT)
-        return True, "initial import"
+        return True, "initial import (one-time, prompt is now IMMUTABLE)"
     
-    # Compare modification times
-    ext_mtime = os.path.getmtime(EXTERNAL_PROMPT)
-    cur_mtime = os.path.getmtime(CURRENT_PROMPT)
-    
-    if ext_mtime > cur_mtime:
-        # External is newer — re-import
-        # Save current as historical first
-        # (Read version from INDEX.md front-matter)
-        return True, "re-imported (external newer)"
-    
-    return False, "current is up to date"
+    # Current prompt exists — it's IMMUTABLE, do NOT overwrite
+    # If user provides new version externally, it goes to prompts/v{new_version}/
+    return False, "prompt is IMMUTABLE (snapshot of v5.0, not overwritten)"
 
 
 def detect_prompt_revision_request():
@@ -258,32 +251,31 @@ def update_changelog(modification_info=None, reimported=False):
 def main():
     check_only = "--check" in sys.argv
     
-    print("=== Phase 7: Auto-update prompts/ ===")
+    print("=== Phase 7: Auto-update prompts/ (IMMUTABLE snapshot) ===")
     
-    # === Step 1: Re-import external prompt if newer ===
-    print("  [1/4] Re-import external prompt if newer")
+    # === Step 1: Verify prompt file exists (immutable) ===
+    print("  [1/4] Verify prompt file (IMMUTABLE snapshot of v5.0)")
     reimported, msg = reimport_external_prompt()
     print(f"    {msg}")
     
-    # === Step 2: Detect prompt revision in latest dialog ===
-    print("\n  [2/4] Detect prompt revision in latest dialog")
+    # === Step 2: Detect prompt revision proposals in latest dialog ===
+    print("\n  [2/4] Detect prompt revision proposals in latest dialog")
     modification_info = detect_prompt_revision_request()
     if modification_info:
         print(f"    ⚠ Keywords detected: {', '.join(modification_info['matched_keywords'])}")
         print(f"    User text: {modification_info['user_text_excerpt'][:120]}...")
+        print(f"    NOTE: prompt is IMMUTABLE — new versions go to prompts/v{{version}}/")
+        print(f"    LIVE principles modification goes to principles/current/principles.md")
     else:
         print(f"    ✓ No prompt revision keywords in latest dialog")
     
     if check_only:
         return
     
-    # === Step 3: Save historical + bump version if modification detected ===
-    print("\n  [3/4] Update prompts/current/prompt.md metadata")
-    if modification_info:
-        stats = get_prompt_stats()
-        old_version = stats.get("version", "5.0")
-        hist_path = save_historical_version(old_version)
-        print(f"    ✓ Saved historical: prompts/v{old_version}/prompt.md")
+    # === Step 3: Update prompts metadata (NOTE: prompt content NOT modified) ===
+    print("\n  [3/4] Update prompts/current/prompt.md metadata (IMMUTABLE — no content change)")
+    # We only update INDEX.md + CHANGELOG.md, NOT the prompt.md itself
+    print(f"    ✓ Prompt content unchanged (IMMUTABLE snapshot)")
     
     # === Step 4: Update INDEX + CHANGELOG + first dialog reference ===
     print("\n  [4/4] Update INDEX.md + CHANGELOG.md + first dialog reference")
@@ -293,7 +285,7 @@ def main():
     update_changelog(modification_info, reimported)
     print(f"    ✓ CHANGELOG.md updated")
     
-    # Update first dialog message to reference prompt
+    # Update first dialog message to reference prompt (one-time)
     updated_first = update_first_dialog_reference()
     if updated_first:
         print(f"    ✓ First dialog message now references attached prompt")

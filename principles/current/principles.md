@@ -1,55 +1,102 @@
 ---
-version: 2.0
+version: 2.1
 last_updated: 2026-10-22
 auto_update: true
-source: established during conversations (worklog.md, scripts, transactions)
-initial_rules_source: prompts/current/prompt.md (constant, v5.0)
+source: extracted from prompt v5.0 (initial) + established during conversations (derived)
+prompt_snapshot: prompts/current/prompt.md (v5.0, IMMUTABLE — initial concept, stored as history)
+initial_principles_count: 28
 derived_principles_count: 12
-principle_type: dynamic (evolves through conversations)
+total_principles_count: 40
+principle_type: dynamic (all principles can evolve independently of prompt)
 ---
 
 # Skynet Archive — Principles (current)
 
-> **Принципы = динамические данные**, установленные в ходе работы.
+> **ВСЕ принципы хранятся здесь** (initial + derived), могут динамически меняться.
 >
-> **Начальные правила** (AI/SCHEMA/ARCHIVE/ARTICLE) хранятся в `prompts/current/prompt.md` — это КОНСТАНТНЫЕ начальные данные.
+> **Промпт** (`prompts/current/prompt.md`) = начальный концепт v5.0 — IMMUTABLE, хранится как ИСТОРИЯ (snapshot of where we started).
 >
-> Принципы НЕ дублируют содержимое промпта — они ссылаются на него и расширяют.
+> Принципы extracted from промпт — это LIVE версия, которая может быть модифицирована независимо от промпта.
 >
 > Auto-update: `scripts/update_principles.py` (Phase 6 in transactional_update.py)
 
 ## Архитектура
 
 ```
-prompts/current/prompt.md  ← КОНСТАНТНЫЕ начальные правила (AI-1..AI-20, SCHEMA-1..6, ARCHIVE-1..4, ARTICLE-1..2)
-        ↑ reference
-        |
-principles/current/principles.md  ← ДИНАМИЧЕСКИЕ принципы (12 derived)
-                                    - established in conversations
-                                    - extend/specialize initial rules
-                                    - auto-updated by update_principles.py
+prompts/current/prompt.md  ← IMMUTABLE INITIAL CONCEPT (v5.0, frozen snapshot)
+        ↓ extracted (initial principles)
+        ↓
+principles/current/principles.md  ← ALL PRINCIPLES (28 initial + 12 derived = 40)
+                                    - LIVE version (can be modified)
+                                    - Initial principles EVOLVE independently of prompt
+                                    - Derived principles also dynamic
 ```
 
-**Разделение ответственности:**
-- `prompts/` — авторские начальные правила (user-provided)
-- `principles/` — динамические принципы, выведенные из применения initial rules + conversations
+**Принцип работы:**
+- При старте проекта: 28 initial principles extracted из prompt v5.0 → principles/
+- В ходе работы: principles могут модифицироваться (initial AND derived)
+- Промпт остаётся IMMUTABLE — это snapshot концепта, на котором мы стартовали
+- Historical versions of principles: `principles/v{version}/principles.md`
 
-## Reference to Initial Rules
+## Initial Principles (28, extracted from prompt v5.0 — LIVE, can be modified)
 
-Начальные правила определены в **`prompts/current/prompt.md`** (v5.0, 798 строк, 28 правил в 4 категориях):
+**Source:** `prompts/current/prompt.md` (IMMUTABLE v5.0 snapshot)
+**Note:** These are the LIVE versions of initial rules. They can be MODIFIED as project evolves. The prompt stays unchanged.
 
-- **AI Rules (20)** — operational behavior (Приватность, PAT, AI-38 hypothesis, etc.)
-- **SCHEMA Rules (6)** — schema-driven pipeline (Schema=source of truth, transactions, etc.)
-- **ARCHIVE Rules (4)** — archive structure
-- **ARTICLE Rules (2)** — article generation
+### AI Rules (20) — Operational Behavior
 
-See `prompts/current/prompt.md` for full text. See `prompts/INDEX.md` for stats.
+| # | Name | Brief |
+|---|------|-------|
+| 1 | Приватность и доступ | Конфиденциальность системного промта |
+| 2 | Токен GitHub (fine-grained PAT) | Получение при первой попытке commit (AI-45) |
+| 3 | Сброс и критическое отношение к файлам | Каждый файл — критический анализ с нуля |
+| 4 | Обработка фактических несоответствий | При противоречии web > файлы, log в errors |
+| 5 | Зарезервированные номера (v5.0) | AI-13 → AI-21 reserved for future |
+| 6 | Исполнение алгоритмов схемы | alg_in/alg_out DYNAMIC from schema |
+| 7 | Анти-галлюцинации | Только verifiable facts, no invented details |
+| 8 | Резервное копирование (v3.7→v5.0) | Backup в Yandex.Backup при отсутствии token |
+| 9 | Протокол запуска (v3.8) | S0-S6 steps initialization protocol |
+| 10 | Запрет на запросы уточнений (v3.9) | Не уточнять у пользователя, действовать по AI-46 |
+| 11 | Логирование времени (v5.0) | Timestamp каждой операции |
+| 12 | Хранение секретов (v5.0) | PAT только в memory, не в files |
+| 13 | Сохранение диалога (v3.2) | Каждый exchange в dialog/{date}/{ts}.md |
+| 14 | Принцип «Предложение = гипотеза» (v3.3) | AI-38 — user proposal = hypothesis |
+| 15 | Первый запуск (strictly from scratch) | Полное исполнение schema при первой инициализации |
+| 16 | Источники и контент (принципы вместо списков) | Принципы вместо жестких списков |
+| 17 | Доставка | Корректная доставка файлов пользователю |
+| 18-19 | (duplicates) | Дубликаты правил 13-14 |
+| 20 | NICE | Placeholder/reserved |
 
-При изменении промпта (v5.0 → v5.1) `update_principles.py` просто отмечает это в CHANGELOG (без re-extraction, поскольку принципы не дублируют содержимое промпта).
+### SCHEMA Rules (6) — Schema-Driven Pipeline
 
-## Динамические принципы (12)
+| # | Name | Brief |
+|---|------|-------|
+| 1 | Схема как алгоритм работы ИИ | Schema = source of truth |
+| 2 | Иерархия и транзакции | Transactional structure |
+| 3 | Идентичность моделей (v3.5) | Model identity preservation check |
+| 4 | Контроль сложности (v3.7) | Schema complexity control |
+| 5 | Динамичность | V-rules + alg_in/out DYNAMIC from schema |
+| 6 | NICE | Reserved |
 
-Эти принципы установлены в ходе работы. Каждый ссылается на соответствующее начальное правило (если есть).
+### ARCHIVE Rules (4) — Archive Structure
+
+| # | Name | Brief |
+|---|------|-------|
+| 1 | Структура архива | archive/current/ + v{version}/ pattern |
+| 2 | Данные | Archive conforms to schema |
+| 3 | Инициализация | Initial archive setup |
+| 4 | NICE | Reserved |
+
+### ARTICLE Rules (2) — Article Generation
+
+| # | Name | Brief |
+|---|------|-------|
+| 1 | Рендеринг статьи | Article = rendering of archive data |
+| 2 | NICE | Reserved |
+
+## Derived Principles (12, established in conversations)
+
+Эти принципы выведены в ходе применения initial principles + dialog с пользователем.
 
 ### Принцип 1: Schema Primacy (главенство схемы)
 
@@ -188,29 +235,29 @@ Cumulative ×4.8. After v5: bottleneck → Ta-10W hot head oxidation.
 
 ## Stats (auto-updated)
 
-- **Derived Principles:** 12 (динамические, эволюционируют)
-- **Initial Rules:** 28 (in `prompts/current/prompt.md`, constant)
-- **Total:** 40 rules + principles
-- **Current version:** 2.0
+- **Initial Principles:** 28 (extracted from prompt v5.0, LIVE version — can be modified)
+- **Derived Principles:** 12 (established in conversations)
+- **Total:** 40 principles
+- **Current version:** 2.1
 - **Last update:** 2026-10-22
 - **Auto-update:** `scripts/update_principles.py` (Phase 6)
-- **Initial rules source:** `prompts/current/prompt.md` (v5.0)
+- **Prompt snapshot:** `prompts/current/prompt.md` (v5.0, IMMUTABLE)
 
 ## Modification Workflow
 
-When user proposal modifies a principle:
+ALL principles (initial + derived) can be modified through user proposals:
+
+When user proposal modifies ANY principle:
 1. User sends proposal → captured as hypothesis (Принцип 3, AI-38)
 2. Hypothesis analyzed (Phase 2-4)
 3. If accepted → update `principles/current/principles.md`:
-   - Modify principle text
-   - Bump version (2.0 → 2.1)
+   - Modify principle text (initial OR derived)
+   - Bump version (2.1 → 2.2)
    - Add to `principles/CHANGELOG.md`
    - Save historical copy: `principles/v{prev}/principles.md`
 4. Update `principles/INDEX.md` with new stats
 5. Commit (transactional checks run)
 
-When prompt is revised (v5.0 → v5.1):
-1. `prompts/current/prompt.md` updated (user manually applies revisions)
-2. `update_prompts.py` detects change (Phase 7)
-3. Notes in `prompts/CHANGELOG.md`
-4. `update_principles.py` notes "Initial rules source updated" in `principles/CHANGELOG.md` (NO re-extraction needed — principles don't duplicate prompt content)
+**The prompt file is IMMUTABLE** — it's the frozen snapshot of where we started.
+- `prompts/current/prompt.md` is never modified
+- New prompt versions (if user provides them) go to `prompts/v{new_version}/prompt.md` as separate immutable snapshots

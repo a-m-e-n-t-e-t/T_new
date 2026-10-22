@@ -101,6 +101,7 @@
 ### Git commits (последние 10)
 
 ```
+2ddaff3 refactor(principles): remove duplication — prompt=constant, principles=dynamic (v2.0, archive v3.13.1)
 1a08501 feat(principles-evolution): initial principles CAN change via prompt revisions (v3.13.0, principles v1.2)
 5d56de6 feat(principles-initial): extract initial principles from prompt v5.0 (v3.12.9)
 50d501f feat(prompts): add prompts/ with current/ + first dialog attachment (Phase 7) (v3.12.8)
@@ -110,7 +111,6 @@
 71209ff fix(hypotheses-ai38): RESTORE user proposal → hypothesis auto-capture (v3.12.4)
 5beb31a feat(proposal-tracking-auto): add Phase 5 for dialog/hypotheses/improvements (v3.12.3)
 80543d4 feat(schema-current): add schema/current/ for canonical schema (v3.12.2)
-74b117a cleanup(low-count-registries): remove 4 empty + 1 duplicate (v3.12.1, schema v2.0.2)
 ```
 
 ## Workflow (schema-first principle)
