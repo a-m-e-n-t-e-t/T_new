@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 86,
+    "total_scripts": 67,
     "categories": [
       "analysis",
       "audit",
@@ -22,7 +22,9 @@
       "v1.7.1"
     ],
     "last_updated": "2026-10-21T05:41:46.960367+00:00",
-    "catalog_version": "v1.9.0"
+    "catalog_version": "v1.9.0",
+    "last_auto_update": "2026-10-22T03:12:56.123026+00:00",
+    "last_cleanup": "2026-10-22T03:13:23.170131+00:00"
   },
   "scripts": [
     {
@@ -227,17 +229,6 @@
       "added_date": "2026-10-21"
     },
     {
-      "filename": "analyze_usage_status.py",
-      "version": "v2",
-      "category": "analysis",
-      "description": "Analyze reg_components / reg_materials / reg_technologies usage status and parameter completeness — to plan implementation of two new fields: 1. usage_status: deprecated | in_use | not_integrated 2. p",
-      "lines": 212,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
       "filename": "apply_engineering_data_from_html.py",
       "version": "v2",
       "category": "schema_upgrade",
@@ -282,55 +273,11 @@
       "added_date": "2026-10-21"
     },
     {
-      "filename": "audit_synchronization.py",
-      "version": "v2",
-      "category": "audit",
-      "description": "Audit schema-script-archive-article synchronization. Detect all desynchronization issues.",
-      "lines": 248,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "compare_tech_analogues_vs_fk.py",
-      "version": "v2",
-      "category": "analysis",
-      "description": "Deep analysis: tech_analogues vs Variant C FK chain (subsystem_layout → reg_components → technologies) For each model: - Extract 7 tech_analogues fields (endoskeleton, power_source, armor, cpu, actuat",
-      "lines": 258,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
       "filename": "comprehensive_fix_tasks_1_2_3.py",
       "version": "v2",
       "category": "migration",
       "description": "Comprehensive fix for 3 tasks:",
       "lines": 504,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "create_schema_v1_9_0.py",
-      "version": "v2",
-      "category": "schema_upgrade",
-      "description": "Fix Issue #1 + #2 (HIGH severity): - Add 6 missing registry definitions to schema (reg_ali, reg_components, reg_dgp, reg_err, reg_sub_layout, reg_vrf) - Add new field definitions (usage_status, parame",
-      "lines": 242,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "enum_all_registries.py",
-      "version": "v2",
-      "category": "misc",
-      "description": "Enumerate ALL registries in archive.json to find which ones are technology-related. User asked: 'у нас кажется несколько реестров технологий' (we seem to have several tech registries).",
-      "lines": 89,
       "status": "active",
       "depends_on": [],
       "added_in": "catalog_v1.9.0",
@@ -436,83 +383,6 @@
       "added_date": "2026-10-21"
     },
     {
-      "filename": "phase1_backup_tech_analogues.py",
-      "version": "v2",
-      "category": "migration",
-      "description": "Phase 1 of C' migration plan: 1. Backup tech_analogues (158 records) into reg_ext (External Sources pattern) 2. Create migration_log.json with full audit trail",
-      "lines": 241,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "phase2_2_migrate_plasma_armament.py",
-      "version": "v2",
-      "category": "migration",
-      "description": "Phase 2.2 — Migrate plasma_weapon_canon in armament field (90 entries) → FK to tec027 (M-25 Plasma Rifle).  Approach (Variant C compliant — no overrides): - Keep comp002 (primary) generic (technology_",
-      "lines": 356,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "phase2_3_preserve_hyper_alloy_notes.py",
-      "version": "v2",
-      "category": "migration",
-      "description": "Phase 2.3 — Migrate canon_hyper_alloy_mimetic (100 entries) → preserve as descriptive_note in chassis subsystem.  These entries describe canon→modern transitions like: \"Hyper-alloy (canonical) → moder",
-      "lines": 142,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "phase2_4_migrate_specific_specs.py",
-      "version": "v2",
-      "category": "migration",
-      "description": "Phase 2.4 — Migrate specific_specs (442 entries) → parse + create FK references.  Approach: 1. Build a dictionary mapping tech_analogues strings to reg_technologies IDs via fuzzy matching (case-insens",
-      "lines": 299,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "phase2_5_combined_matcher.py",
-      "version": "v2",
-      "category": "migration",
-      "description": "Phase 2.4b + 2.5 — Combined migration: - Phase 2.4b: Match remaining manual_review_needed entries via MATERIAL fuzzy matcher (those that didn't match technology but describe armor/chassis materials) -",
-      "lines": 356,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "phase3_normalizer_and_finalize.py",
-      "version": "v2",
-      "category": "migration",
-      "description": "Phase 3 — Tech-name normalizer + final verification.  Tasks: 1. Build a name normalizer to handle 'Akida 2.0' vs 'Akida 2' style variants 2. Re-process the 47 'no_match' entries with normalized values",
-      "lines": 468,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "phase4_finalize_and_add_fields.py",
-      "version": "v2",
-      "category": "migration",
-      "description": "Phase 4.1 + 4.3 — Final cleanup: - Mark 82 orphaned entries (model_id not in reg_sub_layout) as 'orphaned_no_target_model' - Final verification of migration completeness - Add usage_status + parameter",
-      "lines": 230,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
       "filename": "phase_25_28_alice_verify.py",
       "version": "v2",
       "category": "migration",
@@ -551,17 +421,6 @@
       "category": "docs",
       "description": "Apply proportional subsystem dimensions to T-8xx family based on verified T-800 baseline.",
       "lines": 365,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "regenerate_article.py",
-      "version": "v2",
-      "category": "docs",
-      "description": "Fix Issue #3 + #4 + #6 (article): - Update archive.json to reference schema v1.9.0 - Bump archive_version from v1.14 to v1.15 - Regenerate article.md + article.html with current state",
-      "lines": 278,
       "status": "active",
       "depends_on": [],
       "added_in": "catalog_v1.9.0",
@@ -612,61 +471,6 @@
       "added_date": "2026-10-21"
     },
     {
-      "filename": "task1_fill_source_field.py",
-      "version": "v2",
-      "category": "migration",
-      "description": "Task 1 — Fill missing `source` field on 89 components based on subsystem_type + reality_status. This will set parameters_complete=True on those that have all other required fields filled.",
-      "lines": 151,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "task2_decompose_pending.py",
-      "version": "v2",
-      "category": "migration",
-      "description": "Task 2 — Decompose 38 manual_review_pending entries: 1. Create new reg_technologies entries for unique techs mentioned 2. Apply FK references to corresponding models 3. Mark remaining as 'descriptive_",
-      "lines": 503,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "task3_integrate_orphan_components.py",
-      "version": "v2",
-      "category": "migration",
-      "description": "Task 3 — Audit and integrate 66 not_integrated components: - 64 grace_specific components → add grace_specific subsystem to GRACE-L (and S/H/X) - 2 actuators (hydraulic_cylinder_aerial, brushless_moto",
-      "lines": 301,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "task4_resolve_orphans.py",
-      "version": "v2",
-      "category": "migration",
-      "description": "Task 4 — Resolve 14 orphan models: - HK-Aerial → English alias of HK-Воздушный - HK-Mini_Walker, HK-Walker, Spider_Mine → canonical standalone models (create minimal sub_layout) - T-900_Heavy, T-900_I",
-      "lines": 407,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "update_scripts_catalog.py",
-      "version": "v2",
-      "category": "docs",
-      "description": "Fix Issue #5 (scripts catalog): - Scan /home/z/my-project/scripts/*.py - Update repo/scripts/catalog.json with new entries",
-      "lines": 117,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
       "filename": "variant_c_normalization.py",
       "version": "v2",
       "category": "misc",
@@ -705,39 +509,6 @@
       "category": "misc",
       "description": "Download Token.docx from Yandex Disk public link and extract GitHub PAT.",
       "lines": 148,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "auto_regenerate_article.py",
-      "version": "v2",
-      "category": "docs",
-      "description": "Auto-regenerate article from current archive state. Run this script AFTER any archive change to keep article.md / article.html in sync.  Usage: python3 /home/z/my-project/scripts/auto_regenerate_artic",
-      "lines": 111,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "pre_commit_sync_check.py",
-      "version": "v2",
-      "category": "audit",
-      "description": "Pre-commit hook for schema-archive-article synchronization. Runs audit_synchronization.py and BLOCKS commit if issues found.  Setup (one-time): ln -sf /home/z/my-project/scripts/pre_commit_sync_check.",
-      "lines": 95,
-      "status": "active",
-      "depends_on": [],
-      "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
-    },
-    {
-      "filename": "find_new_component_params.py",
-      "version": "v2",
-      "category": "misc",
-      "description": "Task — Find all parameters for new components + technologies. Update comp175-181 and tec146-160 with web-verified parameters.",
-      "lines": 467,
       "status": "active",
       "depends_on": [],
       "added_in": "catalog_v1.9.0",
@@ -910,15 +681,34 @@
       "depends_on": []
     },
     {
-      "filename": "pre-commit-hook",
-      "version": "v2.0.1",
-      "category": "misc",
-      "description": "Pre-commit hook that blocks commit if schema-archive drift detected",
-      "lines": 25,
+      "filename": "audit_scripts_optimization.py",
+      "version": "auto",
+      "category": "audit",
+      "description": "Audit all 86 scripts for: duplicates, mergers, hierarchy, optimization.",
+      "lines": 249,
       "status": "active",
-      "depends_on": [
-        "detect_schema_archive_drift.py"
-      ]
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "detect_scripts_drift.py",
+      "version": "auto",
+      "category": "audit",
+      "description": "Detect drift in scripts catalog — ensure catalog.json matches actual files.",
+      "lines": 228,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "sync_scripts_to_repo.py",
+      "version": "auto",
+      "category": "audit",
+      "description": "Синхронизация Python скриптов с GitHub репозиторием.",
+      "lines": 79,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
     }
   ]
 }

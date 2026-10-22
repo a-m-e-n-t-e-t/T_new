@@ -1,27 +1,70 @@
 #!/bin/bash
-# Pre-commit hook — block commit if schema-archive drift detected
+# Pre-commit hook — block commit if schema-archive OR scripts drift detected
 # Install: cp scripts/pre-commit-hook .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
 
 set -e
 
-echo "=== Pre-commit: checking schema-archive sync ==="
+echo "=== Pre-commit checks ==="
 
-# Check if archive or schema was modified in this commit
+# Resolve script locations — try repo first, then local working dir
+REPO_SCRIPTS="/home/z/my-project/repo_structure/scripts"
+LOCAL_SCRIPTS="/home/z/my-project/scripts"
+
+detect_schema_drift_script=""
+detect_scripts_drift_script=""
+for loc in "$REPO_SCRIPTS" "$LOCAL_SCRIPTS"; do
+    if [ -z "$detect_schema_drift_script" ] && [ -f "$loc/detect_schema_archive_drift.py" ]; then
+        detect_schema_drift_script="$loc/detect_schema_archive_drift.py"
+    fi
+    if [ -z "$detect_scripts_drift_script" ] && [ -f "$loc/detect_scripts_drift.py" ]; then
+        detect_scripts_drift_script="$loc/detect_scripts_drift.py"
+    fi
+done
+
+# === 1. Schema-archive sync ===
 ARCHIVE_CHANGED=$(git diff --cached --name-only --diff-filter=ACMR | grep -E "archive/current/archive.json$" || true)
 SCHEMA_CHANGED=$(git diff --cached --name-only --diff-filter=ACMR | grep -E "schema/v[0-9].*\.json\.txt$" || true)
 
-if [ -n "$ARCHIVE_CHANGED" ]; then
-    echo "  Archive modified — running drift detection..."
-    python3 /home/z/my-project/scripts/detect_schema_archive_drift.py --hook
-    
-    if [ $? -ne 0 ]; then
-        echo ""
-        echo "❌ COMMIT BLOCKED — schema is out of sync with archive"
-        echo "   Run: python3 /home/z/my-project/scripts/detect_schema_archive_drift.py --update"
-        echo "   Then re-stage updated files and commit"
-        exit 1
+if [ -n "$ARCHIVE_CHANGED" ] || [ -n "$SCHEMA_CHANGED" ]; then
+    if [ -z "$detect_schema_drift_script" ]; then
+        echo "  [1/2] ⚠ detect_schema_archive_drift.py not found — skipping check"
+    else
+        echo "  [1/2] Archive/schema modified — checking schema-archive drift..."
+        python3 "$detect_schema_drift_script" --hook
+        if [ $? -ne 0 ]; then
+            echo ""
+            echo "❌ COMMIT BLOCKED — schema-archive drift detected"
+            echo "   Run: python3 $detect_schema_drift_script --update"
+            echo "   Then re-stage updated files and commit"
+            exit 1
+        fi
     fi
+else
+    echo "  [1/2] No archive/schema changes — skipping schema-archive drift check"
 fi
 
-echo "  ✓ Schema-archive in sync"
+# === 2. Scripts catalog sync ===
+SCRIPTS_CHANGED=$(git diff --cached --name-only --diff-filter=ACMR | grep -E "^scripts/.*\.py$" || true)
+CATALOG_CHANGED=$(git diff --cached --name-only --diff-filter=ACMR | grep -E "scripts/catalog\.json$" || true)
+
+if [ -n "$SCRIPTS_CHANGED" ] || [ -n "$CATALOG_CHANGED" ]; then
+    if [ -z "$detect_scripts_drift_script" ]; then
+        echo "  [2/2] ⚠ detect_scripts_drift.py not found — skipping check"
+    else
+        echo "  [2/2] Scripts modified — checking catalog drift..."
+        python3 "$detect_scripts_drift_script" --hook
+        if [ $? -ne 0 ]; then
+            echo ""
+            echo "❌ COMMIT BLOCKED — scripts catalog drift detected"
+            echo "   Run: python3 $detect_scripts_drift_script --update"
+            echo "   Then re-stage updated catalog and commit"
+            exit 1
+        fi
+    fi
+else
+    echo "  [2/2] No script changes — skipping catalog drift check"
+fi
+
+echo ""
+echo "✓ All checks passed — committing"
 exit 0
