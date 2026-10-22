@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 80,
+    "total_scripts": 81,
     "categories": [
       "analysis",
       "audit",
@@ -856,6 +856,17 @@
       "lines": 220,
       "status": "active",
       "depends_on": []
+    },
+    {
+      "filename": "verify_v5_flexure_methods.py",
+      "version": "v3.8.1",
+      "category": "audit",
+      "description": "WebSearch verification of 5 v5 flexure improvement methods (ECAP/LSP/USRP/geometry/TiN)",
+      "lines": 130,
+      "status": "active",
+      "depends_on": [
+        "fix_v5_flexure_optimization.py"
+      ]
     }
   ]
 }
