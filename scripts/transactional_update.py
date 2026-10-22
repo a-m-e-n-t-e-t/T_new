@@ -406,6 +406,45 @@ def main():
     else:
         print(f"  ⚠ update_principles.py not found — skipping")
     
+    # === Phase 8: Auto-render article + check sync ===
+    print(f"\n=== Phase 8: Auto-render article + check sync ===")
+    article_script = f"{REPO_PATH}/scripts/render_article.py"
+    if not os.path.exists(article_script):
+        article_script = "/home/z/my-project/scripts/render_article.py"
+    if os.path.exists(article_script):
+        result = subprocess.run(["python3", article_script], capture_output=True, text=True, timeout=30)
+        for line in result.stdout.strip().split("\n"):
+            if line.strip():
+                print(f"  {line}")
+    else:
+        print(f"  ⚠ render_article.py not found — skipping")
+    
+    # === Phase 9: Verify sources/ FK ===
+    print(f"\n=== Phase 9: Verify sources/ FK ===")
+    sources_script = f"{REPO_PATH}/scripts/check_sources_fk.py"
+    if not os.path.exists(sources_script):
+        sources_script = "/home/z/my-project/scripts/check_sources_fk.py"
+    if os.path.exists(sources_script):
+        result = subprocess.run(["python3", sources_script], capture_output=True, text=True, timeout=30)
+        for line in result.stdout.strip().split("\n"):
+            if line.strip():
+                print(f"  {line}")
+    else:
+        print(f"  ⚠ check_sources_fk.py not found — skipping")
+    
+    # === Phase 10: Verify 3D models ===
+    print(f"\n=== Phase 10: Verify 3D models ===")
+    models_script = f"{REPO_PATH}/scripts/check_3d_models.py"
+    if not os.path.exists(models_script):
+        models_script = "/home/z/my-project/scripts/check_3d_models.py"
+    if os.path.exists(models_script):
+        result = subprocess.run(["python3", models_script], capture_output=True, text=True, timeout=30)
+        for line in result.stdout.strip().split("\n"):
+            if line.strip():
+                print(f"  {line}")
+    else:
+        print(f"  ⚠ check_3d_models.py not found — skipping")
+    
 
     # === Summary ===
     print(f"\n=== Summary ===")
