@@ -1,8 +1,9 @@
 {
   "latest_date": "2026-10-22",
-  "latest_iteration": 456,
-  "latest_file": "456.md",
-  "last_updated": "2026-10-22T08:14:17.018469+00:00",
+  "latest_iteration": 458,
+  "latest_file": "458.md",
+  "last_updated": "2026-10-22T08:25:45.872563+00:00",
   "format": "counter-based",
-  "note": "Last 4 iterations (#453-#456) are reconstructions of session continuation messages not in HTML export"
+  "autosync_status": "manual_capture_required",
+  "note": "Iterations #457-#458 captured retroactively. Auto-hook not yet implemented."
 }
