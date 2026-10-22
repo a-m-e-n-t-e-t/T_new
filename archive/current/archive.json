@@ -59,26 +59,11 @@
           "id": "T-1",
           "name": "T-1 Наземный Штурм Unit",
           "category": "ранняя_наземная_единица",
-          "manufacturer": "Cyber Research Systems (CRS)",
+          "manufacturer": "Скайнет",
           "first_appearance": "Терминатор 3: Восстание машин (2003) — referenced в pre-Judgment Day lore",
           "_cleaned_date": "2026-10-21",
           "_cleaned_from_version": "v2.1.0",
-          "_removed_fields_count": 19,
-          "source_url": "https://terminator.fandom.com/wiki/T-1",
-          "alt_source_url": "https://www.stanwinstonschool.com/blog/terminator-3-behind-the-scenes-t-1-robots",
-          "verified": true,
-          "confidence": 0.92,
-          "verification_date": "2026-10-22",
-          "verification_source": "Terminator Fandom + Stan Winston School",
-          "wikipedia_summary": "T-1 (Battlefield Robot) — fully autonomous Ground Offensive System, first Terminator-class robot and prototype for Hunter-Killer Tank. Featured in 'Terminator 3: Rise of the Machines' (2003). Built by Cyber Research Systems (CRS). Tracked vehicle with dual .50 cal miniguns. Stan Winston Studio built 5 T-1 robots for the film (2 fully functional hydraulic). Used by Skynet to seize CRS complex and kill humans.",
-          "first_appearance_film": "Terminator 3: Rise of the Machines (2003)",
-          "type": "Battlefield Robot (ground offensive system)",
-          "class": "T-series first (prototype for HK-Tank)",
-          "main_armament": "dual .50 cal miniguns",
-          "designer": "Stan Winston Studio",
-          "units_built_for_film": "5 (2 fully functional hydraulic)",
-          "height_ft": 8,
-          "weight_tons_est": 1
+          "_removed_fields_count": 19
         },
         {
           "id": "HK-Воздушный",
@@ -1702,31 +1687,11 @@
           "id": "GRACE-L",
           "name": "GRACE-L Лёгкий Инфильтратор (augmented human)",
           "category": "трансформированный",
-          "manufacturer": "Resistance / Legion (alternate timeline)",
+          "manufacturer": "Скайнет (human donor + cybernetic augmentation)",
           "first_appearance": "Extrapolation из Аугмент-concept (Dark Fate 2019)",
           "_cleaned_date": "2026-10-21",
           "_cleaned_from_version": "v2.1.0",
-          "_removed_fields_count": 17,
-          "source_url": "https://terminator.fandom.com/wiki/Grace_Harper",
-          "alt_source_url": "https://en.wikipedia.org/wiki/Terminator:_Dark_Fate",
-          "verified": true,
-          "confidence": 0.92,
-          "verification_date": "2026-10-22",
-          "verification_source": "Terminator Fandom + Wikipedia (Dark Fate)",
-          "wikipedia_summary": "GRACE-L (Grace Harper class) — Resistance Augment super-soldier from 'Terminator: Dark Fate' (2019). Portrayed by Mackenzie Davis. Cybernetically-enhanced human (Augment) with: enhanced strength, increased metabolism, head-up display, increased speed. Sent back from 2042 to 2020 to protect Dani Ramos from Rev-9. Built by Legion (successor AI to Skynet) in alternate timeline. Unlike T-series, GRACE-L is augmented human, not pure machine.",
-          "portrayed_by": "Mackenzie Davis",
-          "first_appearance_film": "Terminator: Dark Fate (2019)",
-          "type": "Augment (cybernetically-enhanced human)",
-          "human_brain": true,
-          "human_heart": false,
-          "abilities": [
-            "enhanced strength",
-            "increased metabolism",
-            "HUD",
-            "speed"
-          ],
-          "time_travel_from": 2042,
-          "time_travel_to": 2020
+          "_removed_fields_count": 17
         },
         {
           "id": "GRACE-S",
@@ -1736,73 +1701,27 @@
           "first_appearance": "Терминатор: Тёмная судьба (2019) — Грейс Харпер",
           "_cleaned_date": "2026-10-21",
           "_cleaned_from_version": "v2.1.0",
-          "_removed_fields_count": 17,
-          "source_url": "https://terminator.fandom.com/wiki/Hybrid",
-          "alt_source_url": "https://terminator.fandom.com/wiki/Marcus_Wright",
-          "verified": true,
-          "confidence": 0.88,
-          "verification_date": "2026-10-22",
-          "verification_source": "Terminator Fandom (Hybrid class)",
-          "wikipedia_summary": "GRACE-S (Small Hybrid) — class of human-machine hybrids from Project Angel / Project Theta. Human brain and organs retained in hyper-alloy endoskeleton. Includes Marcus Wright (T-H) from Terminator Salvation (2009). Infiltration prototype by Skynet. Hyper-alloy skeleton with living tissue, regenerative capabilities. Different from T-series (which are pure machines).",
-          "canonical_member": "Marcus Wright (Sam Worthington, Salvation 2009)",
-          "project": "Project Angel (Cyberdyne) → Project Theta (Skynet)",
-          "type": "Hybrid (human-machine cyborg)",
-          "human_brain": true,
-          "human_organs": true,
-          "endoskeleton_material": "hyper-alloy",
-          "regenerative_tissue": true,
-          "weakness": "human brain (destruction = death)"
+          "_removed_fields_count": 17
         },
         {
           "id": "GRACE-H",
           "name": "GRACE-H Тяжёлый Штурм (augmented human)",
           "category": "трансформированный",
-          "manufacturer": "Cyberdyne Systems Genetic Research Division → Skynet",
+          "manufacturer": "Скайнет (extrapolation из Аугмент-concept, scaled up)",
           "first_appearance": "Extrapolation из Аугмент-concept (Dark Fate 2019, scaled)",
           "_cleaned_date": "2026-10-21",
           "_cleaned_from_version": "v2.1.0",
-          "_removed_fields_count": 17,
-          "source_url": "https://terminator.fandom.com/wiki/Marcus_Wright",
-          "alt_source_url": "https://en.wikipedia.org/wiki/Terminator_Salvation",
-          "verified": true,
-          "confidence": 0.92,
-          "verification_date": "2026-10-22",
-          "verification_source": "Terminator Fandom + Wikipedia (Salvation)",
-          "wikipedia_summary": "GRACE-H (Heavy Hybrid / Marcus Wright class) — T-H Hybrid from 'Terminator Salvation' (2009). Portrayed by Sam Worthington. Marcus Wright was a death-row inmate who donated his body to Cyberdyne Systems Genetic Research Division (Dr. Serena Kogan). Converted via Project Angel into cybernetic organism with human brain and heart preserved in hyper-alloy endoskeleton. Infiltration Prototype for Skynet, but Marcus rejected Skynet control and joined Resistance.",
-          "portrayed_by": "Sam Worthington",
-          "first_appearance_film": "Terminator Salvation (2009)",
-          "project": "Project Angel",
-          "type": "Hybrid (T-H / Theta)",
-          "human_brain": true,
-          "human_heart": true,
-          "endoskeleton_material": "hyper-alloy",
-          "year_origin": "2003 (execution) → 2018 (reactivation)",
-          "notable_quote": "I'm the only hope you have."
+          "_removed_fields_count": 17
         },
         {
           "id": "GRACE-X",
           "name": "GRACE-X Экстремальный Гибрид (T-950-class, Маркус Райт / I-950 canon)",
           "category": "трансформированный",
-          "manufacturer": "Cyberdyne Systems / Skynet (post-Salvation)",
+          "manufacturer": "Кибердайн Systems (Проект Ангел) + Скайнет enhancements",
           "first_appearance": "Терминатор: Да придёт спаситель (2009) — Маркус Райт; alt: T2: Инфильтратор (Stirling, 2001) — Серена Бёрнс (I-950)",
           "_cleaned_date": "2026-10-21",
           "_cleaned_from_version": "v2.1.0",
-          "_removed_fields_count": 17,
-          "source_url": "https://en.wikipedia.org/wiki/Terminator_Salvation",
-          "alt_source_url": "https://terminator.fandom.com/wiki/Hybrid",
-          "verified": true,
-          "confidence": 0.85,
-          "verification_date": "2026-10-22",
-          "verification_source": "Wikipedia + Fandom (Hybrid class, Marcus Wright continuation)",
-          "wikipedia_summary": "GRACE-X (Extreme Hybrid / Experimental) — advanced class of human-machine hybrids. Successor to T-H (Marcus Wright) concept. Combines: human brain, augmented organs, hyper-alloy endoskeleton, mimetic polyalloy outer shell (experimental). Conceptual extension from Project Angel/Theta. Features regenerative tissue, enhanced strength, partial shapeshifting capability (polyalloy shell only). In archive: conceptual model derived from GRACE-H + T-X hybridization.",
-          "type": "Extreme Hybrid (experimental class)",
-          "based_on": "T-H (Marcus Wright) + T-X hybridization",
-          "human_brain": true,
-          "augmented_organs": true,
-          "endoskeleton_material": "hyper-alloy",
-          "outer_shell": "mimetic polyalloy (experimental)",
-          "regenerative_tissue": true,
-          "confidence_note": "Conceptual — derived from canon sources, not direct film appearance"
+          "_removed_fields_count": 17
         },
         {
           "id": "T-900_Heavy",
@@ -162992,12 +162911,7 @@
           "_restructured": true,
           "_restructure_date": "2026-10-21",
           "_restructure_from_version": "v1.25",
-          "_restructure_to_version": "v2.0.0",
-          "verified": true,
-          "inherited_from_model": "T-800",
-          "verification_status": "VERIFIED_INHERITED",
-          "verification_source": "Wikipedia (en) + Terminator Fandom",
-          "source_url": "https://en.wikipedia.org/wiki/Terminator_(character)"
+          "_restructure_to_version": "v2.0.0"
         },
         {
           "identity": {
@@ -166461,12 +166375,7 @@
           "_restructured": true,
           "_restructure_date": "2026-10-21",
           "_restructure_from_version": "v1.25",
-          "_restructure_to_version": "v2.0.0",
-          "verified": true,
-          "inherited_from_model": "T-1000",
-          "verification_status": "VERIFIED_INHERITED",
-          "verification_source": "Wikipedia (en) + Terminator Fandom",
-          "source_url": "https://en.wikipedia.org/wiki/T-1000"
+          "_restructure_to_version": "v2.0.0"
         },
         {
           "identity": {
@@ -167538,12 +167447,7 @@
           "_restructured": true,
           "_restructure_date": "2026-10-21",
           "_restructure_from_version": "v1.25",
-          "_restructure_to_version": "v2.0.0",
-          "verified": true,
-          "inherited_from_model": "T-1",
-          "verification_status": "VERIFIED_INHERITED",
-          "verification_source": "Terminator Fandom + Stan Winston School",
-          "source_url": "https://terminator.fandom.com/wiki/T-1"
+          "_restructure_to_version": "v2.0.0"
         },
         {
           "identity": {
@@ -168907,12 +168811,7 @@
           "_restructured": true,
           "_restructure_date": "2026-10-21",
           "_restructure_from_version": "v1.25",
-          "_restructure_to_version": "v2.0.0",
-          "verified": true,
-          "inherited_from_model": "HK-Воздушный",
-          "verification_status": "VERIFIED_INHERITED",
-          "verification_source": "Terminator Fandom + hobbyDB",
-          "source_url": "https://terminator.fandom.com/wiki/HK-Aerial"
+          "_restructure_to_version": "v2.0.0"
         },
         {
           "identity": {
@@ -170101,12 +170000,7 @@
           "_restructured": true,
           "_restructure_date": "2026-10-21",
           "_restructure_from_version": "v1.25",
-          "_restructure_to_version": "v2.0.0",
-          "verified": true,
-          "inherited_from_model": "HK-Tank",
-          "verification_status": "VERIFIED_INHERITED",
-          "verification_source": "Kaijumatic + Terminator Fandom",
-          "source_url": "https://kaiju.wikidot.com/wiki:hunter-killer"
+          "_restructure_to_version": "v2.0.0"
         },
         {
           "identity": {
@@ -171556,12 +171450,7 @@
           "_restructured": true,
           "_restructure_date": "2026-10-21",
           "_restructure_from_version": "v1.25",
-          "_restructure_to_version": "v2.0.0",
-          "verified": true,
-          "inherited_from_model": "T-X",
-          "verification_status": "VERIFIED_INHERITED",
-          "verification_source": "Wikipedia (en) + Terminator Fandom",
-          "source_url": "https://en.wikipedia.org/wiki/Terminator_3:_Rise_of_the_Machines"
+          "_restructure_to_version": "v2.0.0"
         },
         {
           "identity": {
@@ -172836,12 +172725,7 @@
           "_restructured": true,
           "_restructure_date": "2026-10-21",
           "_restructure_from_version": "v1.25",
-          "_restructure_to_version": "v2.0.0",
-          "verified": true,
-          "inherited_from_model": "Rev-9",
-          "verification_status": "VERIFIED_INHERITED",
-          "verification_source": "Wikipedia (en) + Terminator Fandom",
-          "source_url": "https://en.wikipedia.org/wiki/Terminator:_Dark_Fate"
+          "_restructure_to_version": "v2.0.0"
         },
         {
           "identity": {
@@ -439729,12 +439613,7 @@
           "_restructured": true,
           "_restructure_date": "2026-10-21",
           "_restructure_from_version": "v1.25",
-          "_restructure_to_version": "v2.0.0",
-          "verified": true,
-          "inherited_from_model": "GRACE-L",
-          "verification_status": "VERIFIED_INHERITED",
-          "verification_source": "Terminator Fandom + Wikipedia (Dark Fate)",
-          "source_url": "https://terminator.fandom.com/wiki/Grace_Harper"
+          "_restructure_to_version": "v2.0.0"
         },
         {
           "identity": {
@@ -443449,12 +443328,7 @@
           "_restructured": true,
           "_restructure_date": "2026-10-21",
           "_restructure_from_version": "v1.25",
-          "_restructure_to_version": "v2.0.0",
-          "verified": true,
-          "inherited_from_model": "GRACE-S",
-          "verification_status": "VERIFIED_INHERITED",
-          "verification_source": "Terminator Fandom (Hybrid class)",
-          "source_url": "https://terminator.fandom.com/wiki/Hybrid"
+          "_restructure_to_version": "v2.0.0"
         },
         {
           "identity": {
@@ -447084,12 +446958,7 @@
           "_restructured": true,
           "_restructure_date": "2026-10-21",
           "_restructure_from_version": "v1.25",
-          "_restructure_to_version": "v2.0.0",
-          "verified": true,
-          "inherited_from_model": "GRACE-H",
-          "verification_status": "VERIFIED_INHERITED",
-          "verification_source": "Terminator Fandom + Wikipedia (Salvation)",
-          "source_url": "https://terminator.fandom.com/wiki/Marcus_Wright"
+          "_restructure_to_version": "v2.0.0"
         },
         {
           "identity": {
@@ -451038,12 +450907,7 @@
           "_restructured": true,
           "_restructure_date": "2026-10-21",
           "_restructure_from_version": "v1.25",
-          "_restructure_to_version": "v2.0.0",
-          "verified": true,
-          "inherited_from_model": "GRACE-X",
-          "verification_status": "VERIFIED_INHERITED",
-          "verification_source": "Wikipedia + Fandom (Hybrid class, Marcus Wright continuation)",
-          "source_url": "https://en.wikipedia.org/wiki/Terminator_Salvation"
+          "_restructure_to_version": "v2.0.0"
         },
         {
           "identity": {
@@ -599646,25 +599510,6 @@
       "verified_models_count": 5,
       "verification_source": "Wikipedia + Terminator Fandom + Kaijumatic",
       "verification_method": "web_search + apply_verification_to_models.py"
-    },
-    "inheritance_verification": {
-      "date": "2026-10-22",
-      "inherited_count": 0,
-      "already_verified": 158,
-      "no_parent_orphans": 0,
-      "parent_not_verified": 24,
-      "method": "inherit_verification_to_components.py"
-    },
-    "extended_verification": {
-      "date": "2026-10-22",
-      "additional_models_verified": [
-        "T-1",
-        "GRACE-L",
-        "GRACE-S",
-        "GRACE-H",
-        "GRACE-X"
-      ],
-      "method": "apply_verification_to_models_v2.py"
     }
   },
   "root_block": {
@@ -599836,7 +599681,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.1-inherited",
+  "archive_version": "v2.9.0-verified",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
