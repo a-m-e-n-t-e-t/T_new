@@ -347,6 +347,26 @@ def main():
                 else:
                     print(f"  ❌ {name} STILL FAILED (exit {exit_code})")
                     all_passed = False
+
+    # === Post-commit: auto-update README ===
+    print(f"\n=== Phase 4: Auto-update README ===")
+    readme_script = f"{REPO_PATH}/scripts/update_readme.py"
+    if not os.path.exists(readme_script):
+        readme_script = "/home/z/my-project/scripts/update_readme.py"
+    if os.path.exists(readme_script):
+        result = subprocess.run(
+            ["python3", readme_script],
+            capture_output=True, text=True, timeout=30
+        )
+        if result.returncode == 0:
+            print(f"  ✓ README updated")
+            # Print last 3 lines
+            for line in result.stdout.strip().split("\n")[-3:]:
+                print(f"    {line}")
+        else:
+            print(f"  ⚠ README update failed: {result.stderr[:200]}")
+    else:
+        print(f"  ⚠ update_readme.py not found — skipping README update")
     
     # === Summary ===
     print(f"\n=== Summary ===")

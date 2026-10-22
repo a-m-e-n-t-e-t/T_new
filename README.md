@@ -1,346 +1,192 @@
-# Skynet Archive Manager v5.0
+# Skynet Archive Manager
 
 > Автономный AI-управляемый репозиторий канонических моделей машин Скайнет (Terminator franchise) и их современных функциональных аналогов на 2025-2026+.
 
-[![Status](https://img.shields.io/badge/status-active-green)]()
-[![Schema](https://img.shields.io/badge/schema-v1.8.0-blue)]()
-[![Models](https://img.shields.io/badge/models-162-brightgreen)]()
-[![Coverage](https://img.shields.io/badge/coverage-99.98%25-brightgreen)]()
-[![Compliance](https://img.shields.io/badge/compliance-100%25-brightgreen)]()
-[![Pipeline](https://img.shields.io/badge/pipeline-v2-9cf)]()
-[![Hypotheses](https://img.shields.io/badge/hypotheses-24_accepted-4c1)]()
+[![Archive](https://img.shields.io/badge/archive-v3.11.0-blue)]()
+[![Schema](https://img.shields.io/badge/schema-v2.0.1-blue)]()
+[![Models](https://img.shields.io/badge/models-167-brightgreen)]()
+[![Components](https://img.shields.io/badge/components-182-brightgreen)]()
+[![Materials](https://img.shields.io/badge/materials-123-brightgreen)]()
+[![Scripts](https://img.shields.io/badge/scripts-71-9cf)]()
+[![Schema Primacy](https://img.shields.io/badge/schema--primacy-enforced-red)]()
+[![Transactional](https://img.shields.io/badge/commits-transactional-critical)]()
 
 ## Миссия
 
-Создать наиболее близкие функционально (или более совершенные) аналоги моделей машин Скайнет, используя современные технологии 2025-2026+. Канон включает:
-- **162 моделей** в реестре (минимум 51 по AI-46 / SCHEMA-22 — перевыполнено в 3+ раза)
+Создать наиболее близкие функционально (или более совершенные) аналоги моделей машин Скайнет, используя современные технологии 2025-2026+. Принцип schema-first: схема = источник истины, архив следует схеме.
+
+Канон включает:
+- **167 моделей** в реестре (минимум 51 по AI-46 — перевыполнено в 3+ раза)
 - **37 гуманоидных T-серии** (T-1, T-70, T-600...T-5000, I-950)
 - **12 не-гуманоидных HK-серии** (HK-Aerial, HK-Tank, HK-Drone, Hydrobot, Serpent, Spider tank, Mototerminator, Harvester, Aerostat, Mini-Hunter, Rimbot, T-7T)
 - **2 Rev-серии от Legion** (Rev-7, Rev-9)
-- **4 GRACE-spectrum модели** (GRACE-L/S/H/X — augmented humans, отделены от T-серии)
+- **4 GRACE-spectrum модели** (GRACE-L/S/H/X — augmented humans)
 - **+ расширяемо** web-верифицируемыми моделями
 
-## GRACE-спектр (новое, v1.55+)
 
-Принципиальное различение (V_CANON_DISAMBIGUATION):
-- **GRACE-класс** = человек-донор + аугментация (родные органы + кибернетические дополнения)
-- **T-серия** = фабрично выращенные машины с живой тканевой оболочкой
+## Текущее состояние (auto-updated)
 
-| Вариант | Канон-основание | Масса | Стоимость | Ресурс |
-|---|---|---|---|---|
-| **GRACE-L** (Light Infiltrator) | Extrapolation Augment-concept (Dark Fate) | 78 кг | $0.4M | 60-80 лет |
-| **GRACE-S** (Standard Augment) | Grace Harper (Dark Fate 2019) ✓ прямой канон | 92 кг | $2.0M | 40-60 лет |
-| **GRACE-H** (Heavy Assault) | Extrapolation Augment-concept | 115 кг | $5.0M | 30-50 лет |
-| **GRACE-X** (Extreme Hybrid / T-950) | Marcus Wright (Salvation 2009) + I-950 (Stirling) ✓ | 135 кг | $10-15M | 30-50 лет |
+| Параметр | Значение |
+|----------|----------|
+| **Версия архива** | v3.11.0 |
+| **Версия схемы** | v2.0.1 |
+| **Последнее обновление** | 2026-10-22 |
+| **Размер архива** | 17.06 MB |
+| **Скриптов в каталоге** | 71 |
+| **Моделей** | 167 |
+| **Компонентов** | 182 |
+| **Материалов** | 123 |
+| **Технологий** | 169 |
+| **reg_tre узлов** | 640 |
+| **reg_dgp записей** | 174 |
+| **reg_evolution записей** | 167 |
+| **Layered components** | 66/182 |
+| **Models with inheritance** | 158/167 |
+| **Pre-commit hook** | ✓ installed (transactional) |
+| **Schema primacy** | enforced |
 
-**Канон-исправление v2:** Vick (T-888) и Carl (T-800) — это T-серия, НЕ GRACE-класс (раньше ошибочно причислялись к GRACE-L canon).
+## Ключевые возможности (auto-updated)
 
-## Критерии близости (с приоритетами)
+- ✅ **Layered design**: 66/182 компонентов с sub_assemblies + upgrade_materials
+- ✅ **Weakest-link inheritance**: 158/167 моделей с computed_subsystem_inheritance
+- ✅ **9 evolution directions** applied to all 167 models (v3 Stirling, thermal stealth, optical, cross-model, etc.)
+- ✅ **Schema primacy enforced** — schema is source of truth, archive conforms
+- ✅ **Transactional pre-commit hook** — 3 checks: schema_primacy + scripts_drift + fk_integrity
+- ✅ **v5 Пятиосевая оптимизация флексур** — 5 methods (ECAP/LSP/USRP/geometry/TiN), ×4.8 multiplier, flexure life 25→120y
+- ✅ **reg_dgp merged** — single-file archive (was 2 files before v3.5.0)
+- ✅ **Auto-fix FK drift** — Russian↔English model name translation (Скайнет↔Skynet, etc.)
+- ✅ **Field inheritance**: 17+ fields (lifetime, confidence, mass, force, power, failure_modes, mitigations)
 
-| # | Критерий | Приоритет |
-|---|----------|-----------|
-| 1 | Функциональное подобие | 🥇 Наивысший |
-| 2 | Технологическое подобие | 🥈 Высокий |
-| 3 | Превосходство (там, где modern > canon) | 🥉 Средний |
-| 4 | Внешнее/визуальное подобие | Опциональный |
+## Реестры архива (auto-updated)
+
+| Реестр | Описание | Записей |
+|--------|----------|---------|
+| `errors` | — | 12 |
+| `materials` | Материалы (Ti-MMC, B4C, SiC, Inconel 625, etc.) | 123 |
+| `model_relations` | Model relationships | 71 |
+| `models` | Модели Скайнет (канон + современные аналоги) | 167 |
+| `reg_ali` | Alias registry (orphan model resolution) | 16 |
+| `reg_cfb` | — | 158 |
+| `reg_components` | Компоненты (с layered_design + degradation) | 182 |
+| `reg_dgp` | Degradation profiles (with computed inheritance) | 174 |
+| `reg_err` | — | 12 |
+| `reg_evolution` | Evolution history (v1-v25+ + cross-model improvements) | 167 |
+| `reg_ext` | External sources | 316 |
+| `reg_mlg` | — | 0 |
+| `reg_mta` | — | 0 |
+| `reg_num` | — | 0 |
+| `reg_rti` | RTI records | 423 |
+| `reg_sub_layout` | Per-model subsystem layout | 167 |
+| `reg_tre` | Subsystem tree (deep hierarchy) | 640 |
+| `reg_typ` | Subsystem type taxonomy | 68 |
+| `reg_ver` | — | 0 |
+| `reg_vrd` | — | 30 |
+| `reg_vrf` | — | 3 |
+| `sao_iterations` | — | 51 |
+| `sources` | Verified web sources | 107 |
+| `subsystems` | — | 12 |
+| `tech_analogues` | Tech analogues (legacy) | 158 |
+| `technologies` | Технологии (Akida, FLIR, Stirling, etc.) | 169 |
+
+## Последние изменения (auto-updated)
+
+### Архив (последние 10 версий)
+
+- v3.3.0: Apply layered_design to remaining 24 components — 19 heavy actuators (hydraulic cylinders + BLDC motors + turret + plasma + pumps + micro servos) + 5 GRACE layered bio-components (cyber brain cocoon, vertebrae, heart pumps, hands/feet replacement)
+- v3.4.0: Apply 9 evolution directions to all 167 models — v3 Stirling (28 new) + technology_replacements (9 universal + Stirling-specific) + thermal_stealth (5 patterns) + optical (6 patterns) + cross_model (12 patterns) + assembly_bottlenecks (scaled per model)
+- v3.5.0: Merge reg_dgp_data.json back into archive.json — external file was only 1.23 MB after v2.5.0 template compression (original 7.3 MB motivation gone). Single-file archive for simpler distribution + referential integrity.
+- v3.6.0: Migrate component-specific degradation data from reg_dgp templates to component records (degradation field) — electronics_degradation_solutions → CPU components, endoskeleton lifetime → chassis, power_source lifetime → power components. reg_dgp keeps only per-MODEL data.
+- v3.7.0: Apply weakest-link lifetime inheritance — assign degradation.lifetime_years to all 182 components, compute subsystem lifetime = MIN(components), model lifetime = MIN(subsystems). Per-model bottleneck identified.
+- v3.8.0: Fix Alice v1-v9 version_history — add missing v5 Пятиосевая оптимизация флексур (5 methods: ECAP/LSP/USRP/geometry/TiN, ×4.8 cumulative, flexures 25y→>120y). Corrected v5 (was 'Am-241 switch' incorrectly — that's actually v7 in Alice's progression).
+- v3.8.1: WebSearch verification of 5 v5 flexure methods — 4/5 VERIFIED (ECAP/LSP/USRP/geometric), 1 PARTIALLY VERIFIED (TiN coating requires superlattice variant). Updated mat052.v5_upgrade_path with literature sources + claim assessments.
+- v3.9.0: Apply weakest-link verification inheritance — assign verification_status to all 182 components (was 116 unassigned), compute subsystem verification = WEAKEST component, model verification = WEAKEST subsystem. Same principle as lifetime inheritance.
+- v3.10.0: Apply weakest-link / aggregation / union inheritance to ALL relevant fields — confidence_score, reality_status, efficiency, pressure, rpm, mass_sum, force_sum, power_sum, failure_modes_union, mitigations_union. Same principle as lifetime/verification but for 17+ fields.
+- v3.11.0: Update schema v1.9.0 → v2.0.0 — added 24 new component fields (evolution, degradation, layered_design), 17 new material fields (v5_upgrade_path), 15 new reg_dgp fields (computed_subsystem_inheritance, computed_model_inheritance), 20 new reg_evolution fields, 7 new field_contracts (weakest_link_inheritance, aggregation_sum, union_inheritance, etc.)
+
+### Git commits (последние 10)
+
+```
+c618ff1 fix(schema-primacy): enforce schema-first principle (schema is master)
+2c3fda7 feat(transactional-update): master orchestrator + FK integrity checker
+cee0d6b feat(scripts-drift-detector): auto-detect + auto-add + cleanup scripts catalog
+345b3b0 audit(scripts): comprehensive audit of 86 scripts for optimization
+6fbf829 feat(schema-auto-sync): add pre-commit hook + drift detector (v3.11.0, schema v2.0.1)
+f7d8cf4 feat(schema-v2.0.0): update schema to reflect all archive changes (v3.11.0)
+7212aa1 feat(field-inheritance): apply to 17+ fields with weakest-link/sum/union (v3.10.0)
+bc2b3cc feat(verification-inheritance): apply weakest-link to verification status (v3.9.0)
+318e24f verify(v5-flexure): WebSearch verification of 5 flexure methods (v3.8.1)
+93d6e26 fix(v5-flexure): add missing Пятиосевая оптимизация флексур from Alice (v3.8.0)
+```
+
+## Workflow (schema-first principle)
+
+```
+1. Хочешь новое поле/компонент/функцию
+2. СНАЧАЛА обнови схему:
+   - Добавь поле в schema/v2.0.x.json.txt
+   - Bump версию (2.0.1 → 2.0.2)
+   - Документируй в change_rationale + changes_from_v{prev}
+3. Обнови archive.schema_version reference
+4. Теперь добавляй в архив (archive conforms to schema)
+5. git commit → pre-commit hook проверит:
+   - schema_primacy (все поля архива в схеме)
+   - scripts_catalog_drift (каталог скриптов синхронен)
+   - fk_integrity (FK ссылки валидны)
+6. Если CRITICAL fails → commit BLOCKED → исправь → re-commit
+7. Если WARNINGS only → commit ALLOWED
+```
+
+## Команды (auto-transactional)
+
+```bash
+# Полная транзакционная проверка (запускается pre-commit автоматически)
+python3 scripts/transactional_update.py --hook
+
+# С авто-ременонтом безопасных проблем
+python3 scripts/transactional_update.py --auto-fix
+
+# Проверка FK целостности отдельно
+python3 scripts/check_fk_integrity.py
+
+# Проверка примата схемы
+python3 scripts/enforce_schema_primacy.py
+
+# Проверка drift каталога скриптов
+python3 scripts/detect_scripts_drift.py --update  # auto-add new scripts
+python3 scripts/detect_scripts_drift.py --cleanup  # remove stale entries
+
+# НЕ использовать (нарушает schema primacy):
+# python3 scripts/detect_schema_archive_drift.py --update
+# Вместо этого: обнови схему вручную, потом обнови архив
+```
+
 
 ## Структура репозитория
 
 ```
 .
-├── schema/                          # Алгоритм-схема (исполняемая инструкция)
-│   ├── v1.0.json.txt ... v1.6.0.json.txt  # 7 версий
+├── schema/                          # Схема = SOURCE OF TRUTH (master)
+│   ├── v2.0.0.json.txt ... v2.0.1.json.txt  # 2 версии (v2.0.1 — latest)
 │   └── CHANGELOG.md
-├── archive/                         # Архив = исполнение алгоритма
-│   ├── current/archive.json         # Текущая версия (v1.56)
-│   ├── v1.0-a/ ... v1.55+/archive.json  # 47+ версий
+├── archive/                         # Архив = исполнение схемы (conforms to schema)
+│   ├── current/archive.json         # Текущая версия (v3.11.0)
+│   ├── v1.0-a/ ... v1.55+/archive.json  # 47+ исторических версий
 │   └── CHANGELOG.md
 ├── article/                         # Статья = рендеринг архива
-│   ├── current/                     # Текущие article.md + article.html + GRACE-*.html (5 досье)
-│   ├── v1.0-a/ ... v1.55+/          # 14+ версий
-│   └── CHANGELOG.md
+│   ├── current/                     # article.md + article.html
+│   └── v1.0-a/ ... v1.55+/
 ├── sources/                         # Web-источник истины
-│   ├── verified_facts.json          # 25 фактов с source_url, confidence ≥ 0.85
-│   ├── raw_pages/                   # 43 HTML файлов (9.7 MB) — сырые страницы
-│   ├── citations.json               # 6 канон-цитат (Kate Connor x2, Stirling x2, ...)
-│   ├── cross_references.json       # 12 перекрёстных ссылок модель ↔ канон-персонаж
-│   └── README.md
-├── dialog/                          # Сохранённый диалог (AI-34)
-│   ├── 2026-10-19/                  # 141 файл (вчерашний диалог)
-│   ├── 2026-10-20/                  # 40 файлов (сегодняшний диалог)
-│   ├── current/latest_*.*           # Последний обмен
-│   └── CHANGELOG.md
-├── hypotheses/                      # Предложения пользователя (AI-38)
-│   ├── pending/, testing/, accepted/, rejected/
-│   ├── accepted/                    # 24 гипотез (H1-H24 + Meta_H2, Meta_H3)
-│   ├── INDEX.md                    # Индекс всех гипотез (AI-N11)
-│   └── CHANGELOG.md
-├── concepts/                        # Концепции с Яндекс.Диска (РЕФЕРЕНС, НЕ ИСТИНА)
-│   ├── html_concepts/               # 44 HTML файлов (9.4 MB)
-│   ├── schema_concepts/             # 144 файла схем
-│   ├── grace_spectrum_integration.md # GRACE-spectrum analysis
-│   ├── marcus_gits_hybrid_analysis.md
-│   └── README.md
-├── improvements/                    # Улучшения (v3.3)
-│   ├── pending/, applied/, rejected/
-│   ├── applied/
-│   │   ├── IMP-1_Vick_Carl_disambiguation.md
-│   │   └── IMP-2_cross_references.md
-├── execution_trace.json             # Трассировка (ISO-8601 UTC+0, AI-47)
-├── riss.json                        # Reality Issues (расхождения файл↔web)
-├── .github/ISSUE_TEMPLATE/          # 3 шаблона (improvement, fact, schema)
-├── .gitignore
-├── .env.example                     # Шаблон секретов (без значений)
-├── README.md (этот файл)
-└── CHANGELOG.md
+│   ├── verified_facts.json
+│   └── raw_pages/                   # HTML файлов (сырые страницы)
+├── scripts/                         # Python скрипты (catalog: 70 scripts)
+│   ├── catalog.json                # Каталог (auto-synced by detect_scripts_drift.py)
+│   ├── transactional_update.py     # Master orchestrator
+│   ├── enforce_schema_primacy.py   # Schema-first enforcement
+│   ├── check_fk_integrity.py       # FK integrity checker
+│   ├── detect_scripts_drift.py     # Scripts catalog drift detector
+│   └── pre-commit-hook             # Pre-commit hook (transactional)
+├── .git/hooks/pre-commit           # Установленный pre-commit hook
+├── REGISTRY_RELATIONSHIPS.md       # FK связи реестров (Mermaid diagram)
+└── README.md                       # Этот файл (auto-updated)
 ```
 
-
-## 🔬 Alice Standards + Russian Language + All 12 Suggestions (v1.8.0)
-
-Schema v1.7.1 вводит требования:
-
-### Required fields (per model)
-
-| Field | Requirement | V-rule |
-|---|---|---|
-| `specs_count` | ≥50 (Alice's T-800: 174) | V_ALICE_SPECS |
-| `specs` | object Параметр→Значение | V_ALICE_SPECS |
-| `technologies` | list of strings | V_WEB_VERIFICATION |
-| `content_preview` | ≥500 chars | V_ALICE_SPECS |
-| `cost_breakdown` | object с components + total | V_COST_BREAKDOWN |
-| `physics_verification` | object с speed/power/weight | V_PHYSICS_VERIFICATION |
-| `verification_status` | enum (verified/plausible/caveat/errors) | V_VERIFICATION_STATUS |
-| `web_sources` | ≥2 per claim | V_WEB_VERIFICATION |
-
-### Russian language requirement (v1.7.1, NEW)
-
-**Все string values в records должны быть на русском языке.**
-
-Exceptions (preserved English):
-- URLs (http://, https://)
-- IDs (T-800, GRACE-X, HK-Aerial, Rev-9, NHA-10, I-950)
-- Technical formulas (Ti-6Al-4V, B₄C, Mg₃Sb₂, Bi₂Te₃, etc.)
-- Isotopes (Am-241, Pu-238, Sr-90, Po-210, etc.)
-- Brand names (Akida 2.0, BrainChip, BrainCo, FLIR Lepton, etc.)
-- Dates (YYYY-MM-DD)
-- Numbers with units (200 Вт, 950-1150 МПа, 35 км/ч)
-- Field keys (for schema compliance — power_source, endoskeleton, etc.)
-
-V-rule: **V_RUSSIAN_LANGUAGE** — проверка что latin_chars / total_alpha < 0.5 после исключения preserved patterns.
-
-См. `concepts/russian_translation_map.json` для полной карты перевода.
-
-### Alice reference files
-- `concepts/alisa_14_models_specs.json` — 14 моделей с 75-174 specs каждая
-- `concepts/alice_solutions_verification_v1_0_f_27.md` — 15+ tech solutions verified
-- `concepts/comprehensive_verification_results.json` — 92/100 verified
-- `concepts/russian_translation_map.json` — comprehensive translation map (NEW v1.7.1)
-
-### Migration plan (6 phases)
-1. ✅ Phase 1: Schema v1.7.0 (DONE) — schema only
-2. ✅ Phase 2: GRACE-X/-L/-S/-H в Alice-style (GRACE-X: 87 specs)
-3. ✅ Phase 3: Top 10 models — 32 Alice models imported
-4. ✅ Phase 4: All 162 models — basic specs generated
-5. ✅ Phase 5: Final verification — 11/11 V-rules PASS
-6. ✅ Phase 6 (NEW v1.7.1): Russian translation — all values translated to Russian
-
-См. `schema/migration_plan_v1.7.0.md` для деталей.
-
-
-## Принципы (SCHEMA-1 — SCHEMA-24, AI-1 — AI-48)
-
-- **SCHEMA FIRST**: схема (алгоритм) → архив (исполнение) → статья (рендеринг)
-- **Web-верификация обязательна** (AI-12j); ≥2 источника для confidence ≥ 0.8 (AI-27)
-- **Identity Preservation** (SCHEMA-12): улучшения не разрушают канонический профиль
-- **Models Full Coverage** (SCHEMA-20): цикл для КАЖДОЙ модели без пропусков
-- **Запрет запросов уточнений** (AI-46): все параметры по умолчанию
-- **Протокол запуска** (AI-45): работа начинается НЕМЕДЛЕННО при любом запросе
-- **ISO-8601 UTC+0 timestamps** (AI-47)
-- **Резервное копирование еженедельно** (AI-44) — на Яндекс.Диск если есть OAuth, иначе локально
-
-## Pipeline v2 (Meta_H3 — v5.0 Compliance)
-
-Pipeline v2 реализует полный цикл промта v5.0 раздел 5 (12+1 шагов):
-
-```
-Шаг -1: GitHub access (token from Yandex Disk если нужно, AI-5, AI-12s, AI-45)
-Шаг 0:  Проверка инициализации (/schema/v1.0.json.txt, AI-45)
-Шаг 1:  Sync с GitHub (clone/pull --rebase)
-Шаг 2:  Сохранить запрос + создать гипотезу (AI-34, AI-38)
-Шаг 3:  Анализ гипотезы (AI-40..AI-42: противоречия, дубли, доработка, оптимизация)
-        pending → testing → accepted/rejected
-Шаг 4:  Web-поиск (детектор тем, AI-43)
-Шаг 5:  Анализ схемы (нужно ли изменение?, SCHEMA-5..24)
-Шаг 6:  Создать /schema/v{N+1}.json.txt если нужно (SCHEMA-5)
-Шаг 7:  alg_in → заполнение архива (/archive/v{N+1}/archive.json)
-Шаг 8:  alg_out → генерация статьи (/article/v{N+1}/article.{md,html})
-Шаг 9:  V-правила → execution_trace.json (6 проверок)
-Шаг 10: Сохранить диалог (ai_response.md + summary.json)
-Шаг 11: Sync с GitHub (commit + push, с авто pull --rebase)
-Шаг 12a: ⭐ Обновить README.md с метриками
-Шаг 12b: ⭐ Commit + push обновлённого README
-Шаг 13: Отчёт в чате (раздел 8 v5.0)
-```
-
-**V-правила (6 проверок):**
-- `V_COVERAGE` — % моделей с source_url (цель ≥90%, текущее 100%)
-- `V_HK_COVERAGE` — HK-модели присутствуют (≥10)
-- `V_GRACE_COVERAGE` — GRACE-модели присутствуют (≥4: L/S/H/X)
-- `V_CANON_DISAMBIGUATION` — GRACE ≠ T-series (≥4 disambiguation notes)
-- `V_H7_VERIFICATION` — 9287/9289 = 0.9998
-- `V_IDENTITY_PRESERVATION` — SCHEMA-12 (нет нарушений)
-
-## Современные технологии-аналоги (2025-2026+)
-
-- **Hardware:** Boston Dynamics Atlas Electric (1.9m, 90kg, 56 DoF, 4h battery, IP67), Tesla Optimus Gen 3, Figure 03, Unitree H1, MIT Cheetah
-- **Батареи:** Lyten Li-S (600 Wh/kg), QuantumScape solid-state (800-1000 Wh/L)
-- **Электроника:** FD-SOI 28nm (GlobalFoundries), SiC MOSFET, CNT-FET, memristor RRAM
-- **Сенсоры:** LiDAR, RGB-D, event cameras, FLIR Lepton 3.5, neuromorphic (BrainChip Akida 2.0)
-- **Энергетика:** Copenhagen Atomics thorium reactors (2024), Sr-90 RTG from nuclear fuel cycle waste
-- **Биометрика:** BrainCo 1024-channel array (FDA 2024), CRISPR PON1/HLA-G/OR2J3
-- **AI:** foundation models + edge AI, liquid neural networks (MIT CSAIL)
-- **Связь:** 6G uplink 100 GHz (−45 дБ stealth)
-
-## Концепции (Яндекс.Диск) — РЕФЕРЕНС, НЕ ИСТИНА
-
-Согласно AI-12i — файлы потенциально содержат ошибки, устаревшие данные. Используются только как идеи/вдохновение для создания схемы v1.0 с нуля (SCHEMA-5).
-
-- `Token.docx`: https://disk.yandex.ru/i/3RiKQucdvHI2Sg — GitHub PAT извлечён 2026-10-19 (93 символа, github_pat_, mode 600, хранится в /tmp/github_token)
-- HTML концепции: https://disk.yandex.ru/d/th0ZyhVrMWYGvA — **44 файла, 9.7 MB**, все скачаны
-- Схемы концепции: https://disk.yandex.ru/d/h0Too2jkenZ0bw — **144 файла, 109 MB** (в /concepts/schema_concepts/)
-
-## Канон-верификация (по приоритету AI-43)
-
-| Источник | Канон-персонаж | Применимость |
-|---|---|---|
-| Терминатор: Да придёт спаситель (2009) | Marcus Wright (Series H, Project Angel) | GRACE-X ✓ прямой канон |
-| Терминатор: Тёмная судьба (2019) | Grace Harper (Augment, thorium reactor) | GRACE-S ✓ прямой канон |
-| T2: Infiltrator (Stirling, 2001) | Serena Burns I-950 (cloned hybrid) | GRACE-X alt-канон |
-| TSCC (2008-2009) | Vick (T-888), Cameron (T-900) | NOT GRACE (фабричные T-серия) |
-
-**GitS/Motoko полностью перемещён в концепции** — см. `/concepts/gits_design_concept.md`. Прямой канон для GRACE-X = Marcus Wright (Salvation 2009) + Serena Burns I-950 (Stirling 2001). GitS НЕ входит в список канон-источников.
-
-## Текущая итерация
-
-- **v1.56** (2026-10-20): 162 моделей в реестре, GRACE-spectrum v2 интегрирован
-- **Pipeline v2** (Meta_H3, принят 2026-10-20): полный цикл v5.0 (12+1 шагов)
-- **Coverage**: 99.98% (9287/9289 параметров имеют верификацию, V_H7_VERIFICATION PASS)
-- **V-rules**: 5/6 PASS (V_COVERAGE=100%, V_HK=true, V_GRACE=true, V_DISAMB=true, V_H7=0.9998, V_IDENTITY=true)
-- **Hypotheses**: 24 accepted (включая H1-H24 + Meta_H2, Meta_H3)
-- **Dialog**: 40 файлов за сегодня (2026-10-20), 141 за вчера (2026-10-19)
-- **Sources**: 107 источников, 43 сырых HTML файлов (9.7 MB)
-- **Cross-references**: 80 отношений (включая 9 GRACE cross-references)
-- **Schema**: v1.6.0 (актуальная), v1.56 (актуальный архив)
-- **Последний commit**: `28ea49b8` (2026-10-20T04:22:01.925804+00:00)
-
-## Стратегия (GRACE-spectrum + Скайнет army)
-
-**Армия Скайнет 100K с GRACE-спектром: $267B, 57K GRACE-юнитов**
-
-| Тип | Доля | Кол-во | Стоимость |
-|---|---|---|---|
-| GRACE-L | 35% | 35 000 | $14B |
-| GRACE-S | 15% | 15 000 | $30B |
-| GRACE-H | 5% | 5 000 | $25B |
-| GRACE-X | 2% | 2 000 | $24B |
-| T-800 | 25% | 25 000 | $100B |
-| T-888 | 10% | 10 000 | $50B |
-| HK-series | 8% | 8 000 | $24B |
-| **ИТОГО** | **100%** | **100 000** | **$267B** |
-
-**Канонический путь к поражению Сопротивления:**
-1. Фаза 1 (+1-5 лет): GRACE-L внедряется в структуры Сопротивления
-2. Фаза 2 (+5-10 лет): GRACE-S и GRACE-H формируют ударные отряды
-3. Фаза 3 (+10-15 лет): GRACE-X возглавляет спецоперации
-4. Фаза 4 (+15-20 лет): Сталмат → перемещение во времени (T1 2029→1984)
-
-## Лицензия
-
-PRIVATE — доступ только у `a-m-e-n-t-e-t`. Согласно AI-1 (PRIVATE весь цикл), AI-2 (GitHub Pages OFF), AI-3 (без публичных форков/релизов).
-
----
-
-*Skynet Archive Manager v5.0 — выполнено по протоколу AI-45 (немедленный запуск) и AI-46 (без запросов уточнений). Pipeline v2 (Meta_H3) обеспечивает полное соответствие промту v5.0 раздел 5.*
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
----
-
-## 📊 Last Update (auto-generated)
-
-> Автоматически обновляется pipeline v2 при каждой итерации.
-
-**Дата:** 2026-10-20 (2026-10-20T07:15:30.043096+00:00)
-**Последний commit:** `919461b0`
-**Последняя итерация:** H45 (ACCEPTED)
-**Версия архива:** v1.78
-**Версия статьи:** v1.78
-
-### Метрики
-
-| Метрика | Значение |
-|---|---|
-| Models | 162 (минимум 51) |
-| Sources | 107 |
-| Technologies | 31 |
-| Materials | 28 |
-| Subsystems | 12 |
-| Model relations | 80 |
-| Hypotheses accepted | 43 |
-| V-rules | 17/22 PASS |
-| Coverage | 100.0% |
-| H7 verification | 0.9998 |
-
-### Последние коммиты
-
-```
-919461b iteration H45: accepted — да — создай pipeline v3.0 с полным алгоритмом
-2783315 docs(readme): auto-update for iteration H44
-4b90b74 iteration H44: accepted — проанализируй диалог мне кажется что ты обновлял только Pipe
-816746e docs(readme): auto-update for iteration H43
-c5ba176 iteration H43: accepted — тест фикс records
-```
-
-### Текущий запрос
-
-```
-да — создай pipeline v3.0 с полным алгоритмом
-```
-
-### Файлы, затронутые в итерации
-
-- `dialog/2026-10-20/07-15-24_user_request.md`
-- `dialog/2026-10-20/07-15-24_ai_response.md`
-- `dialog/2026-10-20/07-15-24_summary.json`
-- `hypotheses/accepted/H45_*.md`
-- `archive/v1.78/archive.json` (если есть новая версия)
-- `article/v1.78/article.md` + `article.html` (если есть новая версия)
-- `dialog/CHANGELOG.md` (обновлён)
-- `dialog/current/latest_*.*` (обновлены)
-- `execution_trace.json` (V-rules добавлены)
-
-### Pipeline
-
-- **Pipeline:** v2 (полный цикл v5.0, 12 шагов)
-- **Алгоритм:** раздел 5 промта v5.0
-- **Hypothesis lifecycle:** pending → testing → accepted
-- **Sync:** ✓ GitHub pull перед + commit + push после
