@@ -1,5 +1,5 @@
 ---
-version: 2.1
+version: 2.3
 last_updated: 2026-10-22
 auto_update: true
 source: extracted from prompt v5.0 (initial) + established during conversations (derived)
@@ -8,6 +8,7 @@ initial_principles_count: 28
 derived_principles_count: 12
 total_principles_count: 40
 principle_type: dynamic (all principles can evolve independently of prompt)
+last_modification: User proposal detected with keywords: principle, schema-first. Review and apply manually if principle text needs update.
 ---
 
 # Skynet Archive — Principles (current)

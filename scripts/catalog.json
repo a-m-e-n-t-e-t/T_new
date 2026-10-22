@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 77,
+    "total_scripts": 78,
     "categories": [
       "analysis",
       "audit",
@@ -23,7 +23,7 @@
     ],
     "last_updated": "2026-10-21T05:41:46.960367+00:00",
     "catalog_version": "v1.9.0",
-    "last_auto_update": "2026-10-22T04:28:11.348634+00:00",
+    "last_auto_update": "2026-10-22T04:57:55.617602+00:00",
     "last_cleanup": "2026-10-22T03:13:23.170131+00:00"
   },
   "scripts": [
@@ -806,6 +806,16 @@
       "category": "docs",
       "description": "Auto-update prompts/ — Phase 7 of transactional_update.py.",
       "lines": 249,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "sync_dialog_from_worklog.py",
+      "version": "auto",
+      "category": "audit",
+      "description": "Sync dialog/ with worklog.md — capture ONLY real user-request-driven iterations.",
+      "lines": 155,
       "status": "active",
       "depends_on": [],
       "auto_added_date": "2026-10-22"

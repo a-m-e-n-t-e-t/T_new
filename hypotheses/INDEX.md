@@ -5,14 +5,14 @@
 
 ## Статистика (auto-updated)
 
-- **Total hypotheses:** 159
+- **Total hypotheses:** 177
 - **Accepted:** 61
-- **Pending:** 98
+- **Pending:** 116
 - **Testing:** 0
 - **Rejected:** 0
-- **Acceptance rate:** 38.4% (61/159)
+- **Acceptance rate:** 34.5% (61/177)
 - **Auto-captured this run:** 0
-- **Last updated:** 2026-10-22 04:51 UTC
+- **Last updated:** 2026-10-22 04:57 UTC
 
 ## Lifecycle (per AI-38 / pipeline_v3.py)
 
@@ -207,7 +207,7 @@
 ### Meta_H3_pipeline_v5_compliance.md
 **Meta_H3: Pipeline v2 — Полное соответствие промту v5.0 (раздел 5)**
 
-## Pending (98)
+## Pending (116)
 
 ### H100_prover_sozdany_li_vse_kommity_na_githab_i_zakachen.md
 **проверь созданы ли все коммиты на гитхаб и закачены ли туда все версии файлов**
@@ -388,6 +388,60 @@
 
 ### H159_obnovi_no_verificiruy_pered_etim.md
 **обнови но верифицируй перед этим**
+
+### H160_vosstanovit_neobhodimye_fayly_soglasno_novomu_algo.md
+**Восстановить необходимые файлы согласно новому алгоритму pipeline v2 для предыдущих версий (ретроактивная обработка прош**
+
+### H161_apply_t-800_verified_baseline_1-10html_to_t-8xx_fa.md
+**Apply T-800 verified baseline (1-10.html) to T-8xx family proportionally per dialogue H4 methodology; sync with GitHub f**
+
+### H162_execute_tasks_1_2_3_skip_task_4_industrial_datashe.md
+**Execute Tasks 1, 2, 3 (skip Task 4 industrial_datasheet per user — modern analogue is the goal, not canon verification)**
+
+### H163_verify_industrial_datasheet_entries_user_asked_to.md
+**Verify industrial_datasheet entries (user asked to re-check — maybe misunderstood the verification purpose)**
+
+### H164_audit_all_10_subsystems_for_multi-component_array.md
+**Audit all 10 subsystems for multi-component array nature (user: McKibben не единственный с массивом габаритов)**
+
+### H165_convert_subsystems_to_objects_with_components_arra.md
+**Convert subsystems to objects with components[] array + achieve 100% verification**
+
+### H166_execute_variant_c__full_normalization_with_reg_com.md
+**Execute Variant C — full normalization with reg_components catalog + FK references**
+
+### H167_manually_read_1-10html_alice_v101_27mb_find_engine.md
+**Manually read 1-10.html (Alice v10.1, 2.7MB), find engineering data, verify, adapt for all models**
+
+### H168_merge_reg_dgp_datajson_back_into_archivejson_singl.md
+**Merge reg_dgp_data.json back into archive.json (single-file archive)**
+
+### H169_migrate_component-specific_degradation_data_from_r.md
+**Migrate component-specific degradation data from reg_dgp templates to component records**
+
+### H170_apply_weakest-link_lifetime_inheritance_principle.md
+**Apply weakest-link lifetime inheritance principle — subsystem lifetime = MIN(components), model lifetime = MIN(subsystem**
+
+### H171_fix_alice_v1-v9_version_history__add_missing_v5_py.md
+**Fix Alice v1-v9 version_history — add missing v5 Пятиосевая оптимизация флексур**
+
+### H172_websearch_verification_of_5_v5_flexure_improvement.md
+**WebSearch verification of 5 v5 flexure improvement methods**
+
+### H173_apply_weakest-link_verification_inheritance__same.md
+**Apply weakest-link verification inheritance — same principle as lifetime**
+
+### H174_apply_weakest-link__aggregation__union_inheritance.md
+**Apply weakest-link / aggregation / union inheritance to ALL relevant fields**
+
+### H175_update_schema_v190__v200_to_reflect_all_archive_ch.md
+**Update schema v1.9.0 → v2.0.0 to reflect all archive changes**
+
+### H176_create_automatic_schema-archive_sync_mechanism__pr.md
+**Create automatic schema-archive sync mechanism + pre-commit hook**
+
+### H177_audit__cleanup_registries_with__20_records.md
+**Audit + cleanup registries with < 20 records**
 
 ### H62_vypolni_esli_nuzhno_ciklichno_adaptaciyu_vseh_mode.md
 **выполни (если нужно циклично) адаптацию всех моделей (для которых это еще не сделано) (переход с фантастических на совре**
