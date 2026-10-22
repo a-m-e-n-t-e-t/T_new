@@ -7,10 +7,10 @@
 ## Статистика (auto-updated)
 
 - **Total principles:** 0
-- **Current version:** 2.9
+- **Current version:** 2.10
 - **Last updated:** 2026-10-22
-- **Historical versions:** 8 (v2.1, v2.2, v2.3, v2.4, v2.5, v2.6, v2.7, v2.8)
-- **Auto-update timestamp:** 2026-10-22 06:16 UTC
+- **Historical versions:** 9 (v2.1, v2.2, v2.3, v2.4, v2.5, v2.6, v2.7, v2.8, v2.9)
+- **Auto-update timestamp:** 2026-10-22 06:29 UTC
 
 ## Workflow
 

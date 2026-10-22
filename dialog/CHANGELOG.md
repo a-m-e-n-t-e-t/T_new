@@ -457,3 +457,8 @@
 - Filtered out 33 'readme-auto-update' auto-generated entries (noise)
 - Filtered out duplicate task IDs (kept first occurrence only)
 - Filtered out tasks already in dialog/2026-10-19/ or 2026-10-20/
+
+## 2026-10-22 — Full conversation sync
+- Synced 69 real user messages from this conversation
+- Created 69 new dialog entries
+- Total dialog/2026-10-22/ now: 88 files

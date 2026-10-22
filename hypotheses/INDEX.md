@@ -5,14 +5,14 @@
 
 ## Статистика (auto-updated)
 
-- **Total hypotheses:** 177
+- **Total hypotheses:** 248
 - **Accepted:** 61
-- **Pending:** 116
+- **Pending:** 187
 - **Testing:** 0
 - **Rejected:** 0
-- **Acceptance rate:** 34.5% (61/177)
+- **Acceptance rate:** 24.6% (61/248)
 - **Auto-captured this run:** 0
-- **Last updated:** 2026-10-22 06:16 UTC
+- **Last updated:** 2026-10-22 06:29 UTC
 
 ## Lifecycle (per AI-38 / pipeline_v3.py)
 
@@ -207,7 +207,7 @@
 ### Meta_H3_pipeline_v5_compliance.md
 **Meta_H3: Pipeline v2 — Полное соответствие промту v5.0 (раздел 5)**
 
-## Pending (116)
+## Pending (187)
 
 ### H100_prover_sozdany_li_vse_kommity_na_githab_i_zakachen.md
 **проверь созданы ли все коммиты на гитхаб и закачены ли туда все версии файлов**
@@ -442,6 +442,219 @@
 
 ### H177_audit__cleanup_registries_with__20_records.md
 **Audit + cleanup registries with < 20 records**
+
+### H178_pochemu_zapis_dialoga_v_realnom_vremeni_ne_rabotae.md
+**почему запись диалога в реальном времени не работает**
+
+### H179_sinhroniziruy_realnyy_i_hranyaschiysya_v_githab_di.md
+**синхронизируй реальный и хранящийся в гитхаб диалог**
+
+### H180_t_novyehtml_prochitay_etot_fayl_v_ruchnom_rezhime.md
+**т новые.html прочитай этот файл в ручном режиме (возможно ты чтото упустил)**
+
+### H181_predpolozheniya_1_kazhdyy_komponentmaterialtehnolo.md
+**предположения (1 каждый компонент/материал/технология должен иметь поле 'статус использования'... 2 каждый компонент име**
+
+### H182_u_nas_kazhetsya_neskolko_reestrov_tehnologiy.md
+**у нас кажется несколько реестров технологий**
+
+### H183_variant_s_no_uglublenno_proanalizirovav_neobhodimo.md
+**вариант с, но углубленно проанализировав необходимость интеграции**
+
+### H184_c__obnovlennyy_plan_vyshe_4_etapa_bez_poteri_danny.md
+**C' — обновлённый план выше (4 этапа, без потери данных)**
+
+### H185_vypolni_vse_predlozheniya__razberis_s_modelyami_si.md
+**выполни все предложения + разберись с моделями сиротами**
+
+### H186_prover_prover_kazhetsya_opyat_proizoshla_rassinhro.md
+**проверь (проверь кажется опять произошла рассинхронизация схемы-скрипта-архива-статьи)**
+
+### H187_pochemu_proizoshla_rassinhronizaciya_ved_ranee_etu.md
+**почему произошла рассинхронизация ведь ранее эту проблему уже решили успешно (так было сказано)**
+
+### H188_naydi_vse_paramery_dlya_novyh_komponentov.md
+**найди все парамеры для новых компонентов**
+
+### H189_pokazhi_vse_svyazi_reestrov_ya_poteryal_kak_modeli.md
+**покажи все связи реестров я потерял как модели связаны с компонентами, технологиями, материалами**
+
+### H190_v_kakom_reestre_hranyatsya_gabarity_i_parametry_ko.md
+**в каком реестре хранятся габариты и параметры компонентов**
+
+### H191_skolko_komponentovmaterialovtehnologiy_ne_integrir.md
+**сколько компонентов/материалов/технологий не интегрированы**
+
+### H192_prover_fayl_1-10html_alisy_ona_kazhetsya_menyala_k.md
+**проверь файл 1-10.хтмл алисы она кажется меняла компоненты и обновление (т новые.html) как они могут быть интегрированы **
+
+### H193_primer_chto_eto_ne_verno_otvet_v_rezhime_intellekt.md
+**пример что это не верно (Ответ в режиме интеллекта «Эксперт»...)**
+
+### H194_chast_puti_razvitiya_riteg_iz_1-10html_riteg.md
+**часть пути развития ритег из 1-10.хтмл (РИТЭГ...)**
+
+### H195_i_propuschen_apgreyd_stirlinga_shest_apgreydov.md
+**и пропущен апгрейд стирлинга (Шесть апгрейдов...)**
+
+### H196_pri_semanticheskom_analize_ne_nahodilos_li_chto_li.md
+**при семантическом анализе не находилось ли что либо подобное (мне кажется в т новые чтото такое есть)**
+
+### H197_primeni_vse_uluchsheniya.md
+**примени все улучшения**
+
+### H198_mozhno_li_sozdat_mnogosloynuyu_3d-model_kazhdoy_mo.md
+**можно ли создать многослойную 3д-модель каждой модели**
+
+### H199_variant_2_i_3.md
+**вариант 2 и 3**
+
+### H200_mozhno_li_ih_hranit_v_arhive_i_integrirovat_v_stat.md
+**можно ли их хранить в архиве и интегрировать в статью**
+
+### H201_prover_est_li_problemy_v_arhive.md
+**проверь есть ли проблемы в архиве**
+
+### H202_prover_vse_parametry_podsistem_vozmozhno_ih_nuzhno.md
+**проверь все параметры подсистем возможно их нужно пересчетать**
+
+### H203_integrirovany_li_novye_komponentymaterialytehnolog.md
+**интегрированы ли новые компоненты/материалы/технологии из т новые в т800 и другие модели серии**
+
+### H204_proanaliziruy_arhiv_vozmozhno_polya_sleduet_skompo.md
+**проанализируй архив возможно поля следует скомпоновать по другому**
+
+### H205_variant_s_potom_uglublenno_proverit_esli_neobhodim.md
+**вариант с потом углубленно проверить, если необходимо - попробовать снова**
+
+### H206_sinhroniziruysya_s_githab.md
+**Синхронизируйся с гитхаб**
+
+### H207_dobav_reestr_evolyucii.md
+**Добавь реестр эволюции**
+
+### H208_reestr_modeli_imeet_slishkom_mnogo_istoricheskih_r.md
+**Реестр модели имеет слишком много исторических рудиментов**
+
+### H209_prover_vse_reestry_na_rudimentydublirovanie_dannyh.md
+**Проверь все реестры на рудименты/дублирование данных**
+
+### H210_obrabotay_reg_dgp.md
+**Обработай рег дгп**
+
+### H211_lifetime_per_subsystem_obyasni_chto_hranit_eto_pol.md
+**Lifetime per subsystem объясни что хранит это поле**
+
+### H212_togda_poluchaetsya_eto_dannye_komponentov_i_takzhe.md
+**Тогда получается это данные компонентов и также некоторые модели имеют незаполненный до конца набор компонентов (в чем р**
+
+### H213_dozapolni_i_posle_prover_dublirovanie.md
+**Дозаполни и после проверь дублирование**
+
+### H214_prover_vozmozhno_chast_dgp_eto_evolyucii.md
+**Проверь возможно часть дгп это эволюции**
+
+### H215_proanaliziruy_kriticheski_i_semanticheski_v_koncep.md
+**Проанализируй критически и семантически в концепциях схемы реестры итерации (возможно это просто другое название эволюци**
+
+### H216_ya_imel_vvidu_proanalizirovat_reestry_iteracii_i_d.md
+**Я имел ввиду проанализировать реестры итерации и дерево подсистем и все что с ними связано в концепциях схем**
+
+### H217_naydi_papku_koncepciy_na_githab_i_vozmi_dlya_anali.md
+**Найди папку концепций на гитхаб и возьми для анализа последнию версию преведущей попытки схемы оттуда**
+
+### H218_ne_kopiruy_alisu_a_ispolzuy_kak_vdohnoveniemne_kaz.md
+**Не копируй Алису а используй как вдохновение.(мне кажется что переименование не нужно)**
+
+### H219_posmotrite_evolyuciyu_stirlinga_kazhetsya_dlya_neg.md
+**Посмотрите эволюцию Стирлинга кажется для него вложенность будет больше 4 (возможно и для других компонентов)**
+
+### H220_prover_vse_komponenty.md
+**Проверь все компоненты**
+
+### H221_da_primeni.md
+**Да примени**
+
+### H222_sdelay_i_prover_vse_komponenty_vozmozhno_ya_chto-t.md
+**Сделай и проверь все компоненты возможно я что-то упускаю**
+
+### H223_no_kazhetsya_vse_eto_uzhe_bylo_prover_versii_arhiv.md
+**но кажется все это уже было проверь версии архива**
+
+### H224_otkatit.md
+**Откатить**
+
+### H225_sinhroniziruysya_s_githab.md
+**Синхронизируйся с гитхаб**
+
+### H226_vozmozhno_nekotorye_polya_dgp_stoit_perenesti_v_ko.md
+**возможно некоторые поля дгп стоит перенести в компоненты**
+
+### H227_no_kazhetsya_u_alisy_est_apgreyd_fleksur_v_1-10.md
+**но кажется у алисы есть апгрейд флексур в 1-10**
+
+### H228_uluchsheniya_fleksur_verificirovany.md
+**улучшения флексур верифицированы?**
+
+### H229_vozmozhno_verifikaciya_dolzhna_nasledovatsya_kak_v.md
+**возможно верификация должна наследоватся как время жизни**
+
+### H230_prover_kakie_polya_esche_dolzhny_nasledovatsya.md
+**проверь какие поля еще должны наследоваться**
+
+### H231_shema_obnovilas_tozhe.md
+**схема обновилась тоже?**
+
+### H232_kazhetsya_poteryano_glavenstvo_shemy_ranee_obsuzhd.md
+**кажется потеряно главенство схемы (ранее обсуждалось в диалоге и даже создавался скрипт для этого)**
+
+### H233_kazhetsya_dialog_i_ego_hranenie_v_repozitorii_rass.md
+**кажется диалог и его хранение в репозитории рассинхронизировано**
+
+### H234_prover_pervoe_soobschenie_v_dialoge_na_principy_i.md
+**проверь первое сообщение в диалоге на принципы и весь диалог**
+
+### H235_v_pervom_soobschenii_dolzhen_byt_prikreplen_fayl_p.md
+**в первом сообщении должен быть прикреплен файл промпта, он доступен?**
+
+### H236_v_etom_prompte_dolzhny_byt_nachalnye_principy.md
+**в этом промпте должны быть начальные принципы**
+
+### H237_no_v_hode_raboty_nekotorye_nachalnye_principy_mogu.md
+**но в ходе работы некоторые начальные принципы могут измениться**
+
+### H238_ne_sovsem_verno_1_principy_hranyatsya_vse_i_dinami.md
+**не совсем верно (1 принципы хранятся все и динамически могут меняться. 2 промпт - начальные принципы/концепция - неизмен**
+
+### H239_pokazhi_algoritm_raboty_pri_poluchenii_soobscheniy.md
+**покажи алгоритм работы при получении сообщения пользователя**
+
+### H240_vozmozhno_papka_reestry_istoricheskiy_artefakt.md
+**возможно папка реестры исторический артефакт**
+
+### H241_vozmozhno_net_neobhodimosti_hranit_stolko_3d-model.md
+**возможно нет необходимости хранить столько 3д-моделей для каждой модели**
+
+### H242_esli_ostavit_1_fayl_prosmotrschik_smozhet_pokazyva.md
+**если оставить 1 файл просмотрщик сможет показывать слои?**
+
+### H243_da.md
+**да**
+
+### H244_prover_direktoriyu_3d-model_na_githab_i_udali_star.md
+**проверь директорию 3д-модель на гитхаб и удали старые файлы**
+
+### H245_vypolni_dannyy_todo_article_render_sources_fk_3d_v.md
+**выполни данный тодо (article render, sources FK, 3D verify, dialog capture)**
+
+### H246_naydi_v_dialoge_posledniy_algoritm_raboty_s_soobsc.md
+**найди в диалоге последний алгоритм работы с сообщением пользователя и проверь что выполняется**
+
+### H247_pochemu_zapis_dialoga_v_realnom_vremeni_ne_rabotae.md
+**почему запись диалога в реальном времени не работает**
+
+### H248_sinhroniziruy_realnyy_i_hranyaschiysya_v_githab_di.md
+**синхронизируй реальный и хранящийся в гитхаб диалог**
 
 ### H62_vypolni_esli_nuzhno_ciklichno_adaptaciyu_vseh_mode.md
 **выполни (если нужно циклично) адаптацию всех моделей (для которых это еще не сделано) (переход с фантастических на совре**

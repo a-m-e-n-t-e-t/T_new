@@ -1,11 +1,11 @@
 {
   "latest_date": "2026-10-22",
-  "latest_timestamp": "06-20-01",
+  "latest_timestamp": "21-08-00",
   "latest_dir": "dialog/2026-10-22/",
   "files_in_latest": [
-    "06-20-01.md"
+    "21-08-00.md"
   ],
   "merged": true,
-  "last_updated": "2026-10-22T06:20:01.008506+00:00",
-  "session_id": "real-time-capture"
+  "last_updated": "2026-10-22T06:29:24.146690+00:00",
+  "session_id": "auto-tracked"
 }

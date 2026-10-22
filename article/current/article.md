@@ -1,6 +1,6 @@
 # Skynet Archive — Engineering Article (auto-rendered v3.12.1)
 
-> Auto-generated from archive/current/archive.json on 2026-10-22 06:16 UTC
+> Auto-generated from archive/current/archive.json on 2026-10-22 06:29 UTC
 > This article is a rendering of the archive data. Do not edit manually — auto-regenerated on every commit.
 
 ## Миссия
@@ -217,6 +217,6 @@
 См. [principles/current/principles.md](../../principles/current/principles.md)
 
 ---
-*Auto-rendered by scripts/render_article.py on 2026-10-22 06:16 UTC*
+*Auto-rendered by scripts/render_article.py on 2026-10-22 06:29 UTC*
 *Archive version: v3.12.1*
 *Schema version: v2.0.2*

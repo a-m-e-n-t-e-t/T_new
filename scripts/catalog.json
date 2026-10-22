@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 83,
+    "total_scripts": 84,
     "categories": [
       "analysis",
       "audit",
@@ -23,7 +23,7 @@
     ],
     "last_updated": "2026-10-21T05:41:46.960367+00:00",
     "catalog_version": "v1.9.0",
-    "last_auto_update": "2026-10-22T06:16:14.117505+00:00",
+    "last_auto_update": "2026-10-22T06:29:23.397347+00:00",
     "last_cleanup": "2026-10-22T06:16:14.140748+00:00"
   },
   "scripts": [
@@ -866,6 +866,16 @@
       "category": "misc",
       "description": "Auto-render article from archive data.",
       "lines": 152,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "sync_real_conversation.py",
+      "version": "auto",
+      "category": "audit",
+      "description": "Sync real conversation with dialog/ storage.",
+      "lines": 220,
       "status": "active",
       "depends_on": [],
       "auto_added_date": "2026-10-22"
