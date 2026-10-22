@@ -1,5 +1,5 @@
 ---
-version: 2.5
+version: 2.7
 last_updated: 2026-10-22
 auto_update: true
 source: extracted from prompt v5.0 (initial) + established during conversations (derived)

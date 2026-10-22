@@ -101,6 +101,7 @@
 ### Git commits (последние 10)
 
 ```
+32b193b refactor(repo-architecture): move prompt to concepts/, establish all relationships (v3.14.0)
 4430109 fix(dialog-desync): reconstruct 18 iterations from worklog.md (v3.13.3)
 7320c09 refactor(principles-architecture): prompt=IMMUTABLE history, principles=ALL+dynamic (v3.13.2, principles v2.1)
 2ddaff3 refactor(principles): remove duplication — prompt=constant, principles=dynamic (v2.0, archive v3.13.1)
@@ -110,7 +111,6 @@
 2e0efb8 feat(principles-full-scan): scan ALL dialog + first message (v3.12.7)
 710913c feat(principles): add principles/ with current/ + auto-update (Phase 6) (v3.12.6)
 1348f9f perf(dialog-storage): optimize — merge 3 files/iteration → 1 .md + gzip old (v3.12.5)
-71209ff fix(hypotheses-ai38): RESTORE user proposal → hypothesis auto-capture (v3.12.4)
 ```
 
 ## Workflow (schema-first principle)

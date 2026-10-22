@@ -51,7 +51,7 @@
 │  └──────────┘                 └──────────┘          └──────────┘│
 │                                                                  │
 │  ┌──────────┐                                                    │
-│  │registries/│ (flat-file view of archive registries)           │
+│  │(removed)│ (flat-file view of archive registries)           │
 │  └──────────┘                                                    │
 └─────────────────────────────────────────────────────────────────┘
 ```
@@ -71,7 +71,7 @@
 | `article/` | ⚠ NEEDS | Phase 8 (TODO) | (not yet created) | Should auto-render from archive |
 | `sources/` | ⚠ NEEDS | Phase 9 (TODO) | (not yet created) | Should verify source FKs |
 | `3d_models/` | ⚠ NEEDS | Phase 10 (TODO) | (not yet created) | Should verify model-component match |
-| `registries/` | ⚠ NEEDS | Phase 11 (TODO) | (not yet created) | Should sync with archive registries |
+| `(removed)` | ⚠ NEEDS | Phase 11 (TODO) | (not yet created) | Should sync with archive registries |
 | `concepts/` | ❌ NO | — | — | NON-TRANSACTIONAL (historical/reference only) |
 
 ## Folder Relationships (FK chain)
@@ -92,7 +92,7 @@
 - Should verify model files match archive component list (currently manual)
 
 ### Archive → Registries (flat-file view)
-- `registries/*.json` = flat-file per-registry view of archive data
+- `(removed)*.json` = flat-file per-registry view of archive data
 - 9 files: models.json, materials.json, technologies.json, etc.
 - Should sync with archive registries (currently manual)
 
@@ -156,7 +156,7 @@ Phase 7: REMOVED (prompts moved to concepts/, non-transactional)
 Phase 8: TODO — Auto-render article/ from archive
 Phase 9: TODO — Verify sources/ FKs
 Phase 10: TODO — Verify 3d_models/ match archive components
-Phase 11: TODO — Sync registries/ with archive registries
+Phase 11: TODO — Sync (removed) with archive registries
 ```
 
 ## concepts/ — NON-TRANSACTIONAL (historical/reference)
