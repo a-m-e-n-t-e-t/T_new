@@ -1,15 +1,15 @@
 ---
 date: 2026-10-22
-iteration_number: 487
-captured_at: 2026-10-22T18:05:49.087204+00:00
+iteration_number: 488
+captured_at: 2026-10-22T18:11:39.440291+00:00
 ---
 
-# Iteration #487
+# Iteration #488
 
 ## User Request
 
-PHDE верифицируй
+Почему большинство моделей не имеют компонентов
 
 ## AI Response
 
-PHDE верифицирован! Найдено: PHDE = Processable High-performance Dielectric Elastomer, UCLA 2022. Source: UCLA PEI Group (Qibing Pei) + Science.org (Shi 2022, cited 338×) + EurekAlert (Jul 7 2022) + UCLA Technology Publisher (Case 2021-225). Inventors: Qibing Pei, Erin Askounis, Ye Shi (UCLA MSE). Ключевые факты: maximum areal strain 190% (без prestretching); maintains >110% strain at 2 Hz; dry stacking process enables multilayer actuators (high efficiency + scalability); combines high strain AND high frequency response (в отличие от silicone=low strain или acrylic=poor freq); no rigid supporting structures needed; compliant and shock resistant. Applications: soft robotics, haptics, wearable devices, flexible sensors, artificial muscles. Поле mat024 обновлено: verified=true, confidence=0.95, source_url=Science.org, verification_status=VERIFIED, wikipedia_summary, inventors, ucla_case='2021-225', advantages[], applications[]. NEW RATES: Materials 121/123 (98.4% ← was 97.6%, +0.8pp); Technologies 167/169 (98.8%); Components 181/181 (100%); Models 17/167 (10.2%); OVERALL 486/640 (75.94% ← was 75.78%, +0.16pp). REMAINING UNVERIFIED (4 total — все fictional story elements): mat008 Hyper-alloy (canonical, Terminator franchise), mat025 Enduralloy (hyper-alloy concept), tec027 M-25 Plasma Rifle (Terminator future weapon), tec028 ФЛ-4H v4 (Alice v10.1 conceptual DEW). Materials + Technologies verification теперь COMPLETE (кроме 4 fictional) — все реальные материалы и технологии верифицированы! Backup: archive.pre_PHDE_verify.bak.json. Archive version: v2.9.17-PHDE-verified. Коммит 2d88b8c запушен.
+Ключевое открытие: модели ИМЕЮТ компоненты, но в другом месте! Архитектура: (1) reg_components (181 records) = shared library of canonical templates, НО только 14 parent моделей имеют first_seen_in (T-800=85, GRACE-X=20, various non-humanoid=19, GRACE-S=19, GRACE-H=15, GRACE-L=10, T-1=3, T-X=3, T-900 family=2, HK-Tank=1, HK-Воздушный=1, M-95=1, T-800 Alice v3=1, T-800 with minigun=1); (2) reg_sub_layout (167/167 records) = per-model subsystem layout — ВСЕ 167 моделей имеют его! Каждая модель имеет 10 subsystems (chassis, armor, weapons, etc.), каждый subsystem имеет components[] embedded array с name+mass (без comp_id). Components встроены как embedded refs, не уникальные IDs в library. (3) reg_evolution (167/167) = per-model timeline, каждая модель имеет 27-version history. ПОЧЕМУ КАЖЕТСЯ что нет компонентов: reg_components.first_seen_in только 14 baseline моделей; 13 variant моделей inherit from baseline (T-800: 6 variants — T-808, T-810, T-820, T-831, T-835, T-870, T-882; T-900: 5 variants — T-910, T-920, T-930, T-940, T-950; T-700: 1 — T-710; T-850: 1 — T-853); 154 standalone models имеют embedded components в sub_layout но не в reg_components library. Пример T-810 (variant of T-800): reg_sub_layout[T-810].subsystem_layout[0] (chassis): subsystem=chassis, verified=True, components count=11 (spine, spinal_rod, ribcage, ... embedded names без comp_id) — та же структура что у T-800 baseline. РЕКОМЕНДАЦИИ: (1) Option 1: добавить inherited_from field к variant моделям (T-808.inherited_from=T-800); (2) Option 2: register components для standalone моделей в reg_components library с first_seen_in=model_id; (3) Option 3: verify модели через sub_layout.components[] (если any verified — model inherits); (4) Option 4: mark some models with insufficient canon data as 'unverifiable'. Отчёт: concepts/why_models_have_no_components_analysis.json. Коммит ae79687 запушен.
