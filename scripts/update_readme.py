@@ -339,6 +339,11 @@ def update_readme():
 │   ├── current/schema.json.txt     # Текущая canonical схема (v2.0.2)
 │   ├── v1.0.json.txt ... v2.0.2.json.txt  # 14 исторических версий (flat)
 │   └── CHANGELOG.md
+├── principles/                      # Принципы развития репозитория (auto-updated)
+│   ├── current/principles.md        # 12 принципов (canonical, v1.0)
+│   ├── INDEX.md                     # Stats + workflow
+│   ├── CHANGELOG.md                 # Лог изменений принципов
+│   └── v{version}/                 # Historical (when principle modified)
 ├── archive/                         # Архив = исполнение схемы (conforms to schema)
 │   ├── current/archive.json         # Текущая версия (v3.12.1)
 │   ├── v1.0-a/ ... v1.55+/archive.json  # 47+ исторических версий
@@ -346,15 +351,31 @@ def update_readme():
 ├── article/                         # Статья = рендеринг архива
 │   ├── current/                     # article.md + article.html + GRACE-*.html
 │   └── v1.0-a/ ... v1.55+/
+├── dialog/                          # Диалог (merged .md format per iteration)
+│   ├── current/latest.md            # Latest conversation (single merged file)
+│   ├── {date}/{ts}.md               # Iterations (1 file per iteration)
+│   └── CHANGELOG.md
+├── hypotheses/                      # AI-38: user proposals → hypotheses
+│   ├── INDEX.md                     # Stats + lifecycle
+│   ├── pending/ H{N}_*.md           # Auto-captured from dialog
+│   ├── accepted/                    # Verified + applied
+│   └── rejected/
+├── improvements/                    # Improvement tracker
+│   ├── INDEX.md + CHANGELOG.md
+│   ├── applied/, pending/, rejected/
 ├── sources/                         # Web-источник истины
 │   ├── verified_facts.json
 │   └── raw_pages/                   # HTML файлов (сырые страницы)
-├── scripts/                         # Python скрипты (catalog: 72 scripts)
+├── scripts/                         # Python скрипты (catalog: 75 scripts)
 │   ├── catalog.json                # Каталог (auto-synced by detect_scripts_drift.py)
-│   ├── transactional_update.py     # Master orchestrator
+│   ├── transactional_update.py     # Master orchestrator (6 phases)
 │   ├── enforce_schema_primacy.py   # Schema-first enforcement
 │   ├── check_fk_integrity.py       # FK integrity checker
 │   ├── detect_scripts_drift.py     # Scripts catalog drift detector
+│   ├── update_proposal_tracking.py # dialog/hypotheses/improvements auto-update
+│   ├── update_principles.py        # Principles auto-update (Phase 6)
+│   ├── update_readme.py            # README auto-update (Phase 4)
+│   ├── optimize_dialog_storage.py  # Merge 3-file iterations → 1 .md
 │   └── pre-commit-hook             # Pre-commit hook (transactional)
 ├── .git/hooks/pre-commit           # Установленный pre-commit hook
 ├── REGISTRY_RELATIONSHIPS.md       # FK связи реестров (Mermaid diagram)
@@ -364,7 +385,10 @@ def update_readme():
 **Pattern for updatable elements:**
 - `current/` subdir = canonical/latest version (referenced by scripts)
 - `v{version}/` subdirs or `v{version}.json.txt` flat files = historical versions
-- Schema follows: `schema/current/schema.json.txt` (latest) + `schema/v{version}.json.txt` (history)
+- Schema: `schema/current/schema.json.txt` (latest) + `schema/v{version}.json.txt` (history)
+- Principles: `principles/current/principles.md` (latest) + `principles/v{version}/principles.md` (history)
+- Archive: `archive/current/archive.json` (latest) + `archive/v{version}/archive.json` (history)
+- Dialog: `dialog/current/latest.md` (latest) + `dialog/{date}/{ts}.md` (iterations)
 
 """)
     

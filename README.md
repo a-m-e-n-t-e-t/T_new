@@ -7,7 +7,7 @@
 [![Models](https://img.shields.io/badge/models-167-brightgreen)]()
 [![Components](https://img.shields.io/badge/components-182-brightgreen)]()
 [![Materials](https://img.shields.io/badge/materials-123-brightgreen)]()
-[![Scripts](https://img.shields.io/badge/scripts-74-9cf)]()
+[![Scripts](https://img.shields.io/badge/scripts-75-9cf)]()
 [![Schema Primacy](https://img.shields.io/badge/schema--primacy-enforced-red)]()
 [![Transactional](https://img.shields.io/badge/commits-transactional-critical)]()
 
@@ -32,7 +32,7 @@
 | **Версия схемы** | v2.0.2 |
 | **Последнее обновление** | 2026-10-22 |
 | **Размер архива** | 17.06 MB |
-| **Скриптов в каталоге** | 74 |
+| **Скриптов в каталоге** | 75 |
 | **Моделей** | 167 |
 | **Компонентов** | 182 |
 | **Материалов** | 123 |
@@ -101,6 +101,7 @@
 ### Git commits (последние 10)
 
 ```
+1348f9f perf(dialog-storage): optimize — merge 3 files/iteration → 1 .md + gzip old (v3.12.5)
 71209ff fix(hypotheses-ai38): RESTORE user proposal → hypothesis auto-capture (v3.12.4)
 5beb31a feat(proposal-tracking-auto): add Phase 5 for dialog/hypotheses/improvements (v3.12.3)
 80543d4 feat(schema-current): add schema/current/ for canonical schema (v3.12.2)
@@ -110,7 +111,6 @@ c618ff1 fix(schema-primacy): enforce schema-first principle (schema is master)
 2c3fda7 feat(transactional-update): master orchestrator + FK integrity checker
 cee0d6b feat(scripts-drift-detector): auto-detect + auto-add + cleanup scripts catalog
 345b3b0 audit(scripts): comprehensive audit of 86 scripts for optimization
-6fbf829 feat(schema-auto-sync): add pre-commit hook + drift detector (v3.11.0, schema v2.0.1)
 ```
 
 ## Workflow (schema-first principle)
@@ -164,6 +164,11 @@ python3 scripts/detect_scripts_drift.py --cleanup  # remove stale entries
 │   ├── current/schema.json.txt     # Текущая canonical схема (v2.0.2)
 │   ├── v1.0.json.txt ... v2.0.2.json.txt  # 14 исторических версий (flat)
 │   └── CHANGELOG.md
+├── principles/                      # Принципы развития репозитория (auto-updated)
+│   ├── current/principles.md        # 12 принципов (canonical, v1.0)
+│   ├── INDEX.md                     # Stats + workflow
+│   ├── CHANGELOG.md                 # Лог изменений принципов
+│   └── v{version}/                 # Historical (when principle modified)
 ├── archive/                         # Архив = исполнение схемы (conforms to schema)
 │   ├── current/archive.json         # Текущая версия (v3.12.1)
 │   ├── v1.0-a/ ... v1.55+/archive.json  # 47+ исторических версий
@@ -171,15 +176,31 @@ python3 scripts/detect_scripts_drift.py --cleanup  # remove stale entries
 ├── article/                         # Статья = рендеринг архива
 │   ├── current/                     # article.md + article.html + GRACE-*.html
 │   └── v1.0-a/ ... v1.55+/
+├── dialog/                          # Диалог (merged .md format per iteration)
+│   ├── current/latest.md            # Latest conversation (single merged file)
+│   ├── {date}/{ts}.md               # Iterations (1 file per iteration)
+│   └── CHANGELOG.md
+├── hypotheses/                      # AI-38: user proposals → hypotheses
+│   ├── INDEX.md                     # Stats + lifecycle
+│   ├── pending/ H{N}_*.md           # Auto-captured from dialog
+│   ├── accepted/                    # Verified + applied
+│   └── rejected/
+├── improvements/                    # Improvement tracker
+│   ├── INDEX.md + CHANGELOG.md
+│   ├── applied/, pending/, rejected/
 ├── sources/                         # Web-источник истины
 │   ├── verified_facts.json
 │   └── raw_pages/                   # HTML файлов (сырые страницы)
-├── scripts/                         # Python скрипты (catalog: 72 scripts)
+├── scripts/                         # Python скрипты (catalog: 75 scripts)
 │   ├── catalog.json                # Каталог (auto-synced by detect_scripts_drift.py)
-│   ├── transactional_update.py     # Master orchestrator
+│   ├── transactional_update.py     # Master orchestrator (6 phases)
 │   ├── enforce_schema_primacy.py   # Schema-first enforcement
 │   ├── check_fk_integrity.py       # FK integrity checker
 │   ├── detect_scripts_drift.py     # Scripts catalog drift detector
+│   ├── update_proposal_tracking.py # dialog/hypotheses/improvements auto-update
+│   ├── update_principles.py        # Principles auto-update (Phase 6)
+│   ├── update_readme.py            # README auto-update (Phase 4)
+│   ├── optimize_dialog_storage.py  # Merge 3-file iterations → 1 .md
 │   └── pre-commit-hook             # Pre-commit hook (transactional)
 ├── .git/hooks/pre-commit           # Установленный pre-commit hook
 ├── REGISTRY_RELATIONSHIPS.md       # FK связи реестров (Mermaid diagram)
@@ -189,5 +210,8 @@ python3 scripts/detect_scripts_drift.py --cleanup  # remove stale entries
 **Pattern for updatable elements:**
 - `current/` subdir = canonical/latest version (referenced by scripts)
 - `v{version}/` subdirs or `v{version}.json.txt` flat files = historical versions
-- Schema follows: `schema/current/schema.json.txt` (latest) + `schema/v{version}.json.txt` (history)
+- Schema: `schema/current/schema.json.txt` (latest) + `schema/v{version}.json.txt` (history)
+- Principles: `principles/current/principles.md` (latest) + `principles/v{version}/principles.md` (history)
+- Archive: `archive/current/archive.json` (latest) + `archive/v{version}/archive.json` (history)
+- Dialog: `dialog/current/latest.md` (latest) + `dialog/{date}/{ts}.md` (iterations)
 

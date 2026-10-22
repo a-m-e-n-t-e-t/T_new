@@ -379,7 +379,6 @@ def main():
             capture_output=True, text=True, timeout=30
         )
         if result.returncode == 0:
-            # Print summary lines
             for line in result.stdout.strip().split("\n"):
                 if line.strip():
                     print(f"  {line}")
@@ -387,6 +386,25 @@ def main():
             print(f"  ⚠ Proposal tracking update failed: {result.stderr[:200]}")
     else:
         print(f"  ⚠ update_proposal_tracking.py not found — skipping")
+    
+    # === Phase 6: Auto-update principles ===
+    print(f"\n=== Phase 6: Auto-update principles (detect modification requests) ===")
+    principles_script = f"{REPO_PATH}/scripts/update_principles.py"
+    if not os.path.exists(principles_script):
+        principles_script = "/home/z/my-project/scripts/update_principles.py"
+    if os.path.exists(principles_script):
+        result = subprocess.run(
+            ["python3", principles_script],
+            capture_output=True, text=True, timeout=30
+        )
+        if result.returncode == 0:
+            for line in result.stdout.strip().split("\n"):
+                if line.strip():
+                    print(f"  {line}")
+        else:
+            print(f"  ⚠ Principles update failed: {result.stderr[:200]}")
+    else:
+        print(f"  ⚠ update_principles.py not found — skipping")
     
     # === Summary ===
     print(f"\n=== Summary ===")
