@@ -1,0 +1,96 @@
+{
+  "query": "На какую версию 5 для Стирлинга ты постоянно ссылаешься",
+  "answer": "v5 — это T-800 evolution timeline v5: Пятиосевая оптимизация флексур (5-axis flexure optimization). Это НЕ отдельная версия Stirling engine, а UPGRADE LAYER для оптимизации флексур Stirling engine.",
+  "source_locations": {
+    "1_reg_evolution_T800_v5": {
+      "location": "archive.registries.reg_evolution.records[model_id=T-800].version_history[4]",
+      "version": "v5",
+      "name": "Пятиосевая оптимизация флексур",
+      "description": "5 методов повышения усталостного предела Ti-6Al-4V: ECAP (измельчение зерна до 250нм, +60%), LSP (лазерная ударная обработка, +35%), USRP (ультразвуковое прокатывание, +7.5%), геометрическая оптимизация (8 дисков по 0.15мм, спираль 720°, разгрузочные отверстия — напряжение ×0.5), TiN-покрытие (+5-10%). Кумулятивный множитель ×4.8. Запас прочности 9.2×. Ресурс флексур — >120 лет. Теперь лимит — окисление Ta-10W головки",
+      "note": "Это T-800 model timeline (per-model evolution), не Stirling engine component evolution"
+    },
+    "2_comp047_v5_upgrade_available": {
+      "location": "archive.registries.reg_components.records[comp047].evolution.layered_design.v5_upgrade_available",
+      "upgrade_name": "Пятиосевая оптимизация флексур",
+      "description": "5 methods to extend Ti-6Al-4V flexure life from 15-20y to >120y (when used in basic Stirling)",
+      "lifetime_extension": "flexures 15-20y → >120y",
+      "applies_after": "v3 (MarM-247 hot head upgrade) + v4 (Ti-6Al-4V flexures from endoskeleton)",
+      "source": "Alice v10.1 HTML 1-10.html v5",
+      "note": "Это upgrade_available field — означает что v5 можно применить к comp047"
+    },
+    "3_mat052_v5_upgrade_path": {
+      "location": "archive.registries.materials.records[mat052=Inconel 625].v5_upgrade_path",
+      "upgrade_name": "Пятиосевая оптимизация флексур (5-axis flexure optimization)",
+      "applies_to_role": "flexures",
+      "methods_count": 5,
+      "methods": [
+        {
+          "method": "ECAP",
+          "name": "Equal-Channel Angular Pressing",
+          "verification_status": "VERIFIED",
+          "fatigue_limit_boost_pct": 60
+        },
+        {
+          "method": "LSP",
+          "name": "Laser Shock Peening",
+          "verification_status": "VERIFIED",
+          "fatigue_limit_boost_pct": 35
+        },
+        {
+          "method": "USRP",
+          "name": "Ultrasonic Surface Rolling Process",
+          "verification_status": "VERIFIED",
+          "fatigue_limit_boost_pct": 7.5
+        },
+        {
+          "method": "Geometric",
+          "name": "Geometric optimization",
+          "verification_status": "VERIFIED",
+          "stress_reduction_factor": 0.5
+        },
+        {
+          "method": "TiN_coating",
+          "name": "TiN PVD coating",
+          "verification_status": "PARTIALLY_VERIFIED_WITH_CAVEAT",
+          "fatigue_limit_boost_pct": 7.5,
+          "caveat": "Zhang 2023 + Zhu 2019 show TiN may DECREASE fatigue"
+        }
+      ]
+    },
+    "4_reg_evolution_chains_v5_future_phase": {
+      "location": "archive.registries.reg_evolution_chains.records[stirling_engine].phases[3]",
+      "phase": "v5_future",
+      "component_id": null,
+      "status": "planned",
+      "based_on": "comp182",
+      "planned_improvements": [
+        "5-axis flexure optimization (ECAP, LSP, USRP, Geometric, TiN_coating)",
+        "Flexure lifetime 15-20y → >120y",
+        "Source: comp047.v5_upgrade_available"
+      ]
+    }
+  },
+  "interpretation": {
+    "is_v5_a_separate_stirling_version": false,
+    "v5_nature": "UPGRADE LAYER applied to v3 (comp182) for flexure optimization",
+    "applies_after": "v3 (MarM-247 hot head upgrade, comp182) + v4 (Ti-6Al-4V flexures from endoskeleton)",
+    "v4_status": "v4 (Эндоскелетные) exists in T-800 version_history but NO separate comp??? component for it yet",
+    "main_goal": "Extend flexure lifetime from 15-20y to >120y",
+    "cumulative_multiplier": "×4.8 (60% × 35% × 7.5% × 0.5 reduction × 7.5%)",
+    "safety_factor_after_v5": "9.2×",
+    "next_bottleneck_after_v5": "Ta-10W hot head oxidation (already addressed by v8 with silicide coating)",
+    "source": "Alice v10.1 HTML 1-10.html v5 block"
+  },
+  "t800_full_evolution_chain_for_reference": {
+    "v1_РИТЭГ": "baseline Pu-238 RTG + TEG cascade (456W, 88y, $6.05M)",
+    "v2_ASRG": "4× ASRG (Stirling+Pu-238) + TEG + SOFC + Ni-63 (690W, 14y, $3.04M)",
+    "v3_Кастум": "Upgraded ASRG with MarM-247/SiC/DLC/Nikasil/Inconel 625/He (810W, 25-30y, $3.18M) — это comp182",
+    "v4_Эндоскелетные": "Унификация: 8 материалов эндоскелета в конвертере (Ta-10W головка, WC-Co цилиндр...)",
+    "v5_Пятиосевая_оптимизация_флексур": "5 методов ECAP/LSP/USRP/Geometric/TiN — флексуры >120y ← ЭТО ВЕРСИЯ 5",
+    "v6_Итеративное": "улучшение всех подсистем, 30+y, $3.04M",
+    "v7_Pu-238→Am-241": "Am-241 isotope (T½ 87.7→432y), 14→120+ лет",
+    "v8_Финальная": "Ta-10W silicide coating (1000°C без окисления)",
+    "v9-25": "дальнейшие улучшения (маскировка, сенсоры, оптика, финал...)"
+  },
+  "why_i_refer_to_v5": "Я ссылаюсь на v5 в следующих контекстах: (1) reg_evolution_chains.stirling_engine.phases[3] = v5_future (planned, based_on comp182), (2) comp047.v5_upgrade_available — это upgrade path который можно применить к comp047, (3) mat052.v5_upgrade_path — 5 методов для Inconel 625 flexure material, (4) ранее в описании evolution chain v5 как planned phase. v5 = UPGRADE LAYER (не отдельный component), который при применении к comp182 создаст новый компонент comp??? (v5_upgraded_stirling) в будущем."
+}
