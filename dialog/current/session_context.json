@@ -1,9 +1,7 @@
 {
   "latest_date": "2026-10-22",
-  "latest_iteration": 458,
-  "latest_file": "458.md",
-  "last_updated": "2026-10-22T08:25:45.872563+00:00",
-  "format": "counter-based",
-  "autosync_status": "manual_capture_required",
-  "note": "Iterations #457-#458 captured retroactively. Auto-hook not yet implemented."
+  "latest_iteration": 459,
+  "latest_file": "459.md",
+  "last_updated": "2026-10-22T08:37:08.990511+00:00",
+  "format": "counter-based"
 }
