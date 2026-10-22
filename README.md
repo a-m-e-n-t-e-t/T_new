@@ -7,7 +7,7 @@
 [![Models](https://img.shields.io/badge/models-167-brightgreen)]()
 [![Components](https://img.shields.io/badge/components-182-brightgreen)]()
 [![Materials](https://img.shields.io/badge/materials-123-brightgreen)]()
-[![Scripts](https://img.shields.io/badge/scripts-76-9cf)]()
+[![Scripts](https://img.shields.io/badge/scripts-77-9cf)]()
 [![Schema Primacy](https://img.shields.io/badge/schema--primacy-enforced-red)]()
 [![Transactional](https://img.shields.io/badge/commits-transactional-critical)]()
 
@@ -32,7 +32,7 @@
 | **Версия схемы** | v2.0.2 |
 | **Последнее обновление** | 2026-10-22 |
 | **Размер архива** | 17.06 MB |
-| **Скриптов в каталоге** | 76 |
+| **Скриптов в каталоге** | 77 |
 | **Моделей** | 167 |
 | **Компонентов** | 182 |
 | **Материалов** | 123 |
@@ -101,6 +101,7 @@
 ### Git commits (последние 10)
 
 ```
+2e0efb8 feat(principles-full-scan): scan ALL dialog + first message (v3.12.7)
 710913c feat(principles): add principles/ with current/ + auto-update (Phase 6) (v3.12.6)
 1348f9f perf(dialog-storage): optimize — merge 3 files/iteration → 1 .md + gzip old (v3.12.5)
 71209ff fix(hypotheses-ai38): RESTORE user proposal → hypothesis auto-capture (v3.12.4)
@@ -110,7 +111,6 @@
 e86dca9 feat(readme-auto-update): auto-update README.md on every commit (v3.12.0)
 c618ff1 fix(schema-primacy): enforce schema-first principle (schema is master)
 2c3fda7 feat(transactional-update): master orchestrator + FK integrity checker
-cee0d6b feat(scripts-drift-detector): auto-detect + auto-add + cleanup scripts catalog
 ```
 
 ## Workflow (schema-first principle)
@@ -169,6 +169,11 @@ python3 scripts/detect_scripts_drift.py --cleanup  # remove stale entries
 │   ├── INDEX.md                     # Stats + workflow
 │   ├── CHANGELOG.md                 # Лог изменений принципов
 │   └── v{version}/                 # Historical (when principle modified)
+├── prompts/                         # System prompt (user-provided, auto-updated)
+│   ├── current/prompt.md            # v5.0, 798 lines (canonical)
+│   ├── INDEX.md                     # Stats + workflow
+│   ├── CHANGELOG.md                 # Лог изменений prompt
+│   └── v{version}/                  # Historical (when prompt revised)
 ├── archive/                         # Архив = исполнение схемы (conforms to schema)
 │   ├── current/archive.json         # Текущая версия (v3.12.1)
 │   ├── v1.0-a/ ... v1.55+/archive.json  # 47+ исторических версий

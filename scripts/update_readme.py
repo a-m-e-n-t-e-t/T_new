@@ -344,6 +344,11 @@ def update_readme():
 │   ├── INDEX.md                     # Stats + workflow
 │   ├── CHANGELOG.md                 # Лог изменений принципов
 │   └── v{version}/                 # Historical (when principle modified)
+├── prompts/                         # System prompt (user-provided, auto-updated)
+│   ├── current/prompt.md            # v5.0, 798 lines (canonical)
+│   ├── INDEX.md                     # Stats + workflow
+│   ├── CHANGELOG.md                 # Лог изменений prompt
+│   └── v{version}/                  # Historical (when prompt revised)
 ├── archive/                         # Архив = исполнение схемы (conforms to schema)
 │   ├── current/archive.json         # Текущая версия (v3.12.1)
 │   ├── v1.0-a/ ... v1.55+/archive.json  # 47+ исторических версий
