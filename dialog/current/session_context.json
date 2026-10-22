@@ -1,11 +1,7 @@
 {
   "latest_date": "2026-10-22",
-  "latest_timestamp": "21-08-00",
-  "latest_dir": "dialog/2026-10-22/",
-  "files_in_latest": [
-    "21-08-00.md"
-  ],
-  "merged": true,
-  "last_updated": "2026-10-22T06:29:24.146690+00:00",
-  "session_id": "auto-tracked"
+  "latest_iteration": 202,
+  "latest_file": "202.md",
+  "last_updated": "2026-10-22T07:07:00.277138+00:00",
+  "format": "counter-based"
 }

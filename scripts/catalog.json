@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 84,
+    "total_scripts": 85,
     "categories": [
       "analysis",
       "audit",
@@ -23,7 +23,7 @@
     ],
     "last_updated": "2026-10-21T05:41:46.960367+00:00",
     "catalog_version": "v1.9.0",
-    "last_auto_update": "2026-10-22T06:29:23.397347+00:00",
+    "last_auto_update": "2026-10-22T07:07:00.301952+00:00",
     "last_cleanup": "2026-10-22T06:16:14.140748+00:00"
   },
   "scripts": [
@@ -876,6 +876,16 @@
       "category": "audit",
       "description": "Sync real conversation with dialog/ storage.",
       "lines": 220,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "migrate_dialog_to_counter.py",
+      "version": "auto",
+      "category": "migration",
+      "description": "Migrate dialog storage from timestamp-based to counter-based filenames.",
+      "lines": 224,
       "status": "active",
       "depends_on": [],
       "auto_added_date": "2026-10-22"
