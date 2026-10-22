@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 84,
+    "total_scripts": 86,
     "categories": [
       "analysis",
       "audit",
@@ -899,6 +899,26 @@
       "lines": 280,
       "status": "active",
       "depends_on": []
+    },
+    {
+      "filename": "detect_schema_archive_drift.py",
+      "version": "v2.0.1",
+      "category": "audit",
+      "description": "Detect fields in archive not in schema (drift detection) — supports --update and --hook modes",
+      "lines": 270,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "pre-commit-hook",
+      "version": "v2.0.1",
+      "category": "misc",
+      "description": "Pre-commit hook that blocks commit if schema-archive drift detected",
+      "lines": 25,
+      "status": "active",
+      "depends_on": [
+        "detect_schema_archive_drift.py"
+      ]
     }
   ]
 }

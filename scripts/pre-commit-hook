@@ -1,0 +1,27 @@
+#!/bin/bash
+# Pre-commit hook — block commit if schema-archive drift detected
+# Install: cp scripts/pre-commit-hook .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
+
+set -e
+
+echo "=== Pre-commit: checking schema-archive sync ==="
+
+# Check if archive or schema was modified in this commit
+ARCHIVE_CHANGED=$(git diff --cached --name-only --diff-filter=ACMR | grep -E "archive/current/archive.json$" || true)
+SCHEMA_CHANGED=$(git diff --cached --name-only --diff-filter=ACMR | grep -E "schema/v[0-9].*\.json\.txt$" || true)
+
+if [ -n "$ARCHIVE_CHANGED" ]; then
+    echo "  Archive modified — running drift detection..."
+    python3 /home/z/my-project/scripts/detect_schema_archive_drift.py --hook
+    
+    if [ $? -ne 0 ]; then
+        echo ""
+        echo "❌ COMMIT BLOCKED — schema is out of sync with archive"
+        echo "   Run: python3 /home/z/my-project/scripts/detect_schema_archive_drift.py --update"
+        echo "   Then re-stage updated files and commit"
+        exit 1
+    fi
+fi
+
+echo "  ✓ Schema-archive in sync"
+exit 0
