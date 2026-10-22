@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 77,
+    "total_scripts": 78,
     "categories": [
       "analysis",
       "audit",
@@ -825,6 +825,17 @@
       "lines": 130,
       "status": "active",
       "depends_on": []
+    },
+    {
+      "filename": "migrate_dgp_to_components.py",
+      "version": "v3.6.0",
+      "category": "migration",
+      "description": "Migrate component-specific degradation data from reg_dgp templates to component records",
+      "lines": 240,
+      "status": "active",
+      "depends_on": [
+        "merge_reg_dgp_back.py"
+      ]
     }
   ]
 }
