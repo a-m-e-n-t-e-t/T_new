@@ -17,7 +17,7 @@ import re
 from collections import defaultdict
 
 ARCHIVE_PATH = "/home/z/my-project/repo_structure/archive/current/archive.json"
-SCHEMA_PATH = "/home/z/my-project/repo_structure/schema/v2.0.0.json.txt"
+SCHEMA_PATH = "/home/z/my-project/repo_structure/schema/current/schema.json.txt"
 
 
 def collect_field_paths(obj, prefix="", max_depth=6):

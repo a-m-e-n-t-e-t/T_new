@@ -8,7 +8,7 @@ README principle:
 
 Dynamic data sources:
 1. archive/current/archive.json — meta (version, last_updated, changes), registry counts
-2. schema/v2.0.1.json.txt — schema_version
+2. schema/current/schema.json.txt — schema_version
 3. scripts/catalog.json — scripts count
 4. git log — recent commits
 5. FK integrity check — warnings count
@@ -41,7 +41,7 @@ from datetime import datetime, timezone
 
 REPO_PATH = "/home/z/my-project/repo_structure"
 ARCHIVE_PATH = f"{REPO_PATH}/archive/current/archive.json"
-SCHEMA_PATH = f"{REPO_PATH}/schema/v2.0.0.json.txt"
+SCHEMA_PATH = f"{REPO_PATH}/schema/current/schema.json.txt"
 SCRIPTS_CATALOG = f"{REPO_PATH}/scripts/catalog.json"
 README_PATH = f"{REPO_PATH}/README.md"
 
@@ -245,7 +245,7 @@ def generate_workflow():
 ```
 1. Хочешь новое поле/компонент/функцию
 2. СНАЧАЛА обнови схему:
-   - Добавь поле в schema/v2.0.x.json.txt
+   - Добавь поле в schema/current/schema.json.txt
    - Bump версию (2.0.1 → 2.0.2)
    - Документируй в change_rationale + changes_from_v{prev}
 3. Обнови archive.schema_version reference
@@ -336,19 +336,20 @@ def update_readme():
 ```
 .
 ├── schema/                          # Схема = SOURCE OF TRUTH (master)
-│   ├── v2.0.0.json.txt ... v2.0.1.json.txt  # 2 версии (v2.0.1 — latest)
+│   ├── current/schema.json.txt     # Текущая canonical схема (v2.0.2)
+│   ├── v1.0.json.txt ... v2.0.2.json.txt  # 14 исторических версий (flat)
 │   └── CHANGELOG.md
 ├── archive/                         # Архив = исполнение схемы (conforms to schema)
-│   ├── current/archive.json         # Текущая версия (v3.11.0)
+│   ├── current/archive.json         # Текущая версия (v3.12.1)
 │   ├── v1.0-a/ ... v1.55+/archive.json  # 47+ исторических версий
 │   └── CHANGELOG.md
 ├── article/                         # Статья = рендеринг архива
-│   ├── current/                     # article.md + article.html
+│   ├── current/                     # article.md + article.html + GRACE-*.html
 │   └── v1.0-a/ ... v1.55+/
 ├── sources/                         # Web-источник истины
 │   ├── verified_facts.json
 │   └── raw_pages/                   # HTML файлов (сырые страницы)
-├── scripts/                         # Python скрипты (catalog: 70 scripts)
+├── scripts/                         # Python скрипты (catalog: 72 scripts)
 │   ├── catalog.json                # Каталог (auto-synced by detect_scripts_drift.py)
 │   ├── transactional_update.py     # Master orchestrator
 │   ├── enforce_schema_primacy.py   # Schema-first enforcement
@@ -359,6 +360,11 @@ def update_readme():
 ├── REGISTRY_RELATIONSHIPS.md       # FK связи реестров (Mermaid diagram)
 └── README.md                       # Этот файл (auto-updated)
 ```
+
+**Pattern for updatable elements:**
+- `current/` subdir = canonical/latest version (referenced by scripts)
+- `v{version}/` subdirs or `v{version}.json.txt` flat files = historical versions
+- Schema follows: `schema/current/schema.json.txt` (latest) + `schema/v{version}.json.txt` (history)
 
 """)
     

@@ -3,7 +3,7 @@
 > Автономный AI-управляемый репозиторий канонических моделей машин Скайнет (Terminator franchise) и их современных функциональных аналогов на 2025-2026+.
 
 [![Archive](https://img.shields.io/badge/archive-v3.12.1-blue)]()
-[![Schema](https://img.shields.io/badge/schema-v2.0.1-blue)]()
+[![Schema](https://img.shields.io/badge/schema-v2.0.2-blue)]()
 [![Models](https://img.shields.io/badge/models-167-brightgreen)]()
 [![Components](https://img.shields.io/badge/components-182-brightgreen)]()
 [![Materials](https://img.shields.io/badge/materials-123-brightgreen)]()
@@ -29,7 +29,7 @@
 | Параметр | Значение |
 |----------|----------|
 | **Версия архива** | v3.12.1 |
-| **Версия схемы** | v2.0.1 |
+| **Версия схемы** | v2.0.2 |
 | **Последнее обновление** | 2026-10-22 |
 | **Размер архива** | 17.06 MB |
 | **Скриптов в каталоге** | 72 |
@@ -101,6 +101,7 @@
 ### Git commits (последние 10)
 
 ```
+74b117a cleanup(low-count-registries): remove 4 empty + 1 duplicate (v3.12.1, schema v2.0.2)
 e86dca9 feat(readme-auto-update): auto-update README.md on every commit (v3.12.0)
 c618ff1 fix(schema-primacy): enforce schema-first principle (schema is master)
 2c3fda7 feat(transactional-update): master orchestrator + FK integrity checker
@@ -110,7 +111,6 @@ cee0d6b feat(scripts-drift-detector): auto-detect + auto-add + cleanup scripts c
 f7d8cf4 feat(schema-v2.0.0): update schema to reflect all archive changes (v3.11.0)
 7212aa1 feat(field-inheritance): apply to 17+ fields with weakest-link/sum/union (v3.10.0)
 bc2b3cc feat(verification-inheritance): apply weakest-link to verification status (v3.9.0)
-318e24f verify(v5-flexure): WebSearch verification of 5 flexure methods (v3.8.1)
 ```
 
 ## Workflow (schema-first principle)
@@ -118,7 +118,7 @@ bc2b3cc feat(verification-inheritance): apply weakest-link to verification statu
 ```
 1. Хочешь новое поле/компонент/функцию
 2. СНАЧАЛА обнови схему:
-   - Добавь поле в schema/v2.0.x.json.txt
+   - Добавь поле в schema/current/schema.json.txt
    - Bump версию (2.0.1 → 2.0.2)
    - Документируй в change_rationale + changes_from_v{prev}
 3. Обнови archive.schema_version reference
@@ -161,19 +161,20 @@ python3 scripts/detect_scripts_drift.py --cleanup  # remove stale entries
 ```
 .
 ├── schema/                          # Схема = SOURCE OF TRUTH (master)
-│   ├── v2.0.0.json.txt ... v2.0.1.json.txt  # 2 версии (v2.0.1 — latest)
+│   ├── current/schema.json.txt     # Текущая canonical схема (v2.0.2)
+│   ├── v1.0.json.txt ... v2.0.2.json.txt  # 14 исторических версий (flat)
 │   └── CHANGELOG.md
 ├── archive/                         # Архив = исполнение схемы (conforms to schema)
-│   ├── current/archive.json         # Текущая версия (v3.11.0)
+│   ├── current/archive.json         # Текущая версия (v3.12.1)
 │   ├── v1.0-a/ ... v1.55+/archive.json  # 47+ исторических версий
 │   └── CHANGELOG.md
 ├── article/                         # Статья = рендеринг архива
-│   ├── current/                     # article.md + article.html
+│   ├── current/                     # article.md + article.html + GRACE-*.html
 │   └── v1.0-a/ ... v1.55+/
 ├── sources/                         # Web-источник истины
 │   ├── verified_facts.json
 │   └── raw_pages/                   # HTML файлов (сырые страницы)
-├── scripts/                         # Python скрипты (catalog: 70 scripts)
+├── scripts/                         # Python скрипты (catalog: 72 scripts)
 │   ├── catalog.json                # Каталог (auto-synced by detect_scripts_drift.py)
 │   ├── transactional_update.py     # Master orchestrator
 │   ├── enforce_schema_primacy.py   # Schema-first enforcement
@@ -184,4 +185,9 @@ python3 scripts/detect_scripts_drift.py --cleanup  # remove stale entries
 ├── REGISTRY_RELATIONSHIPS.md       # FK связи реестров (Mermaid diagram)
 └── README.md                       # Этот файл (auto-updated)
 ```
+
+**Pattern for updatable elements:**
+- `current/` subdir = canonical/latest version (referenced by scripts)
+- `v{version}/` subdirs or `v{version}.json.txt` flat files = historical versions
+- Schema follows: `schema/current/schema.json.txt` (latest) + `schema/v{version}.json.txt` (history)
 

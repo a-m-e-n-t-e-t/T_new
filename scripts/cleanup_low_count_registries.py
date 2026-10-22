@@ -28,8 +28,8 @@ import shutil
 from datetime import datetime, timezone
 
 ARCHIVE_PATH = "/home/z/my-project/repo_structure/archive/current/archive.json"
-SCHEMA_PATH = "/home/z/my-project/repo_structure/schema/v2.0.0.json.txt"
-NEW_SCHEMA_PATH = "/home/z/my-project/repo_structure/schema/v2.0.2.json.txt"
+SCHEMA_PATH = "/home/z/my-project/repo_structure/schema/current/schema.json.txt"
+NEW_SCHEMA_PATH = "/home/z/my-project/repo_structure/schema/current/schema.json.txt"
 
 # Registries to remove (empty + duplicate)
 REGISTRIES_TO_REMOVE = [
@@ -197,7 +197,7 @@ Actions taken (schema-first principle):
    * Updated schema_version reference to 2.0.2
 
 Files:
-- New: schema/v2.0.2.json.txt (replaces v2.0.0 as canonical)
+- New: schema/current/schema.json.txt (replaces v2.0.0 as canonical)
 - Updated: archive/current/archive.json (v3.12.1, schema_version=2.0.2)
 """
     with open("/home/z/my-project/worklog.md", "a") as f:
