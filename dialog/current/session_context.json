@@ -1,8 +1,11 @@
 {
-  "session_id": "web-a50001aa-75e6-4841-8723-af3ff89cd85c",
-  "total_user_messages": 50,
-  "total_dialog_files": 141,
-  "session_date": "2026-10-19",
-  "last_iteration": "v1.0-f.37",
-  "all_messages_saved": true
+  "latest_date": "2026-10-22",
+  "latest_timestamp": "17-25-00",
+  "latest_dir": "dialog/2026-10-22/",
+  "files_in_latest": [
+    "17-25-00.md"
+  ],
+  "merged": true,
+  "last_updated": "2026-10-22T05:18:04.286292+00:00",
+  "session_id": "auto-tracked"
 }

@@ -1,23 +1,30 @@
 {
   "_meta": {
-    "generated": "2026-10-20T06:03:52.990123+00:00",
-    "total_scripts": 19,
+    "generated": "2026-10-21T17:24:38.992869+00:00",
+    "total_scripts": 78,
     "categories": [
-      "schema_upgrade",
+      "analysis",
+      "audit",
+      "canon_fix",
+      "docs",
+      "grace",
       "initial_setup",
       "main_pipeline",
-      "canon_fix",
       "migration",
+      "misc",
       "recovery",
-      "grace",
-      "docs"
+      "schema_upgrade"
     ],
     "versions": [
       "v1",
       "v1.7.0",
       "v2",
       "v1.7.1"
-    ]
+    ],
+    "last_updated": "2026-10-21T05:41:46.960367+00:00",
+    "catalog_version": "v1.9.0",
+    "last_auto_update": "2026-10-22T04:57:55.617602+00:00",
+    "last_cleanup": "2026-10-22T03:13:23.170131+00:00"
   },
   "scripts": [
     {
@@ -198,6 +205,620 @@
       "depends_on": [
         "motoko_concept_fix.py"
       ]
+    },
+    {
+      "filename": "add_3_level_hybrid_actuators.py",
+      "version": "v2",
+      "category": "schema_upgrade",
+      "description": "Add 3-level hybrid actuator system to catalog — beyond just McKibben.",
+      "lines": 317,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "analyze_schema_v1_374.py",
+      "version": "v2",
+      "category": "analysis",
+      "description": "Анализ schema v1.374 (Alice's comprehensive schema concept).  По запросу пользователя — проанализируй концепцию схема 1,374, возможно Алиса поможет структурировать архив.  Schema v1.374 (1 MB, 144 sch",
+      "lines": 610,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "apply_engineering_data_from_html.py",
+      "version": "v2",
+      "category": "schema_upgrade",
+      "description": "Manually extracted engineering data from 1-10.html (Alice v10.1, 2.7MB).",
+      "lines": 524,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "audit_generated_sources.py",
+      "version": "v2",
+      "category": "audit",
+      "description": "Audit GENERATED entries: sample by source category, identify what data is based on.",
+      "lines": 184,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "audit_multi_component_subsystems.py",
+      "version": "v2",
+      "category": "audit",
+      "description": "Audit all 10 subsystems for multi-component nature.",
+      "lines": 138,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "audit_subsystem_dims.py",
+      "version": "v2",
+      "category": "audit",
+      "description": "Audit reg_sub_layout to identify which subsystems are:",
+      "lines": 215,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "comprehensive_fix_tasks_1_2_3.py",
+      "version": "v2",
+      "category": "migration",
+      "description": "Comprehensive fix for 3 tasks:",
+      "lines": 504,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "estimate_variant_c_size.py",
+      "version": "v2",
+      "category": "misc",
+      "description": "Estimate actual unique component count via deduplication.",
+      "lines": 112,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "extended_fix_inheritance.py",
+      "version": "v2",
+      "category": "misc",
+      "description": "Extend fix: apply baselines to remaining models via variant inheritance.",
+      "lines": 231,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "extract_alice_html_sections.py",
+      "version": "v2",
+      "category": "misc",
+      "description": "Manually read 1-10.html and extract sections relevant to engineering instruction fields.",
+      "lines": 115,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "fix_alignment_v1.8.0.py",
+      "version": "v2",
+      "category": "misc",
+      "description": "ФИКС: Согласование схемы, скрипта, и архива (v1.8.0).  Проблемы (по аудиту): 1. Archive не соответствует archive_contract: 17 extra top-level keys, 3 required keys missing (root_block, indexes, enum_m",
+      "lines": 543,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "fix_discrepancies_and_verify_assembly_fmea.py",
+      "version": "v2",
+      "category": "audit",
+      "description": "Task 1: Fix discrepancies + Task 2: Verify assembly_steps + FMEA mitigations.",
+      "lines": 392,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "fix_locomotor_normalization.py",
+      "version": "v2",
+      "category": "misc",
+      "description": "Fix locomotor system (actuators/muscular) — normalize muscle_groups[] into reg_components catalog.",
+      "lines": 339,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "fix_non_humanoid_actuators.py",
+      "version": "v2",
+      "category": "misc",
+      "description": "Fix non-humanoid models that wrongly got McKibben PAM actuators.",
+      "lines": 310,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "mckibben_anatomical_scaling.py",
+      "version": "v2",
+      "category": "misc",
+      "description": "Fix McKibben PAM actuators with per-body-part scaling (anatomically correct).",
+      "lines": 205,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "multi_component_subsystem_fix.py",
+      "version": "v2",
+      "category": "misc",
+      "description": "Multi-component fix for all 8 remaining subsystems.",
+      "lines": 434,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "phase_25_28_alice_verify.py",
+      "version": "v2",
+      "category": "migration",
+      "description": "Phase 25-28: Парсинг HTML Alice specs + верификация вычислениями + пометка мигрированных  1. Парсить HTML файлы → извлечь полные specs (49-122 per model, не 40 из truncated JSON) 2. Верифицировать чис",
+      "lines": 589,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "pipeline_v3.py",
+      "version": "v2",
+      "category": "main_pipeline",
+      "description": "PIPELINE v3.0 — Полный алгоритм обработки сообщений (Фаза 0 → Фаза 11)  КЛЮЧЕВОЕ ОТЛИЧИЕ от v2: - Pipeline READS schema at runtime (schema = source of truth) - V-rules are DYNAMIC (read from schema.ve",
+      "lines": 937,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "pre_integration_analysis.py",
+      "version": "v2",
+      "category": "analysis",
+      "description": "Комплексная задача перед интеграцией Alice's schema v1.374:  1. Синхронизировать наши (схему, скрипт, архив, статью) 2. Проанализировать весь диалог 3. Критически проверить все ли элементы схемы алисы",
+      "lines": 842,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "proportional_t8xx_update.py",
+      "version": "v2",
+      "category": "docs",
+      "description": "Apply proportional subsystem dimensions to T-8xx family based on verified T-800 baseline.",
+      "lines": 365,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "restructure_model_records_v2.py",
+      "version": "v2",
+      "category": "misc",
+      "description": "РЕСТРУКТУРИЗАЦИЯ MODEL RECORDS: 51 → 25 полей  Выполняет: 1. endoskeleton → chassis (переименовать, speed вынести в physics_verification) 2. status → iteration_verification_status (переименовать для я",
+      "lines": 433,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "schema_v1.8.0_all_12_suggestions.py",
+      "version": "v2",
+      "category": "misc",
+      "description": "SCHEMA v1.8.0 — ВЫПОЛНЕНИЕ ВСЕХ 12 ПРЕДЛОЖЕНИЙ ПО УЛУЧШЕНИЮ  S1 (HIGH): 25 принципов из v1.374 → principles секция S2 (HIGH): Archive contract (strict top_level_keys, prohibited_legacy_keys) S3 (HIGH)",
+      "lines": 963,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "subsystem_object_array_structure.py",
+      "version": "v2",
+      "category": "misc",
+      "description": "Convert all multi-component subsystems to proper object structure with components[] array.",
+      "lines": 446,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "sync_scripts_to_github.py",
+      "version": "v2",
+      "category": "audit",
+      "description": "Копирует все Python скрипты в репозиторий GitHub (a-m-e-n-t-e-t/T/scripts/).  По запросу пользователя — питон скрипты тоже следует хранить по версиям на GitHub.  Структура /scripts/ в репо: - v1/     ",
+      "lines": 610,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "variant_c_normalization.py",
+      "version": "v2",
+      "category": "misc",
+      "description": "Variant C: Full normalization with reg_components catalog + FK references.",
+      "lines": 443,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "verify_engineering_data.py",
+      "version": "v2",
+      "category": "audit",
+      "description": "Verify engineering data extracted from 1-10.html against external sources.",
+      "lines": 408,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "verify_industrial_datasheet.py",
+      "version": "v2",
+      "category": "audit",
+      "description": "Mark industrial_datasheet entries as VERIFIED (modern analogue) + fix dimensions to match real datasheets.",
+      "lines": 154,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "yandex_download_token.py",
+      "version": "v2",
+      "category": "misc",
+      "description": "Download Token.docx from Yandex Disk public link and extract GitHub PAT.",
+      "lines": 148,
+      "status": "active",
+      "depends_on": [],
+      "added_in": "catalog_v1.9.0",
+      "added_date": "2026-10-21"
+    },
+    {
+      "filename": "apply_deep_hierarchy_mckibben_joints.py",
+      "version": "v3.1.0",
+      "category": "schema_upgrade",
+      "description": "Apply Stirling-style deep hierarchy (sub-assemblies) to joints (comp009, comp015) + McKibben muscle groups (comp061-070) per Alice v10.1 1-10.html",
+      "lines": 800,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "cleanup_orphan_tre_nodes.py",
+      "version": "v3.1.0",
+      "category": "audit",
+      "description": "Remove orphaned detail records from reg_tre whose ID is no longer in any parent's childs list",
+      "lines": 50,
+      "status": "active",
+      "depends_on": [
+        "apply_deep_hierarchy_mckibben_joints.py"
+      ]
+    },
+    {
+      "filename": "audit_all_components_hierarchy.py",
+      "version": "v3.2.0",
+      "category": "audit",
+      "description": "Audit all 182 components for layered_design needs",
+      "lines": 130,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "apply_layered_design_all_remaining.py",
+      "version": "v3.2.0",
+      "category": "schema_upgrade",
+      "description": "Apply layered_design to all 30 remaining multi-layer components (armor, Stirling, TEG, SMA, TCP, TSA, HALVE, subdermal)",
+      "lines": 500,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "add_grace_specific_group_and_comp111_tree.py",
+      "version": "v3.2.0",
+      "category": "schema_upgrade",
+      "description": "Add grace_specific group + comp111 deep tree",
+      "lines": 80,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "apply_layered_design_heavy_actuators_grace.py",
+      "version": "v3.3.0",
+      "category": "schema_upgrade",
+      "description": "Apply layered_design to 24 remaining components — heavy actuators + GRACE bio",
+      "lines": 400,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "analyze_evolution_registry.py",
+      "version": "v3.4.0",
+      "category": "analysis",
+      "description": "Analyze reg_evolution — extract 9 evolution directions and patterns",
+      "lines": 50,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "apply_evolution_directions_all_systems.py",
+      "version": "v3.4.0",
+      "category": "schema_upgrade",
+      "description": "Apply 9 evolution directions to all 167 models (v3 Stirling + tech replacements + thermal + optical + cross-model + assembly)",
+      "lines": 420,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "merge_reg_dgp_back.py",
+      "version": "v3.5.0",
+      "category": "migration",
+      "description": "Merge reg_dgp_data.json back into archive.json (single-file archive)",
+      "lines": 130,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "migrate_dgp_to_components.py",
+      "version": "v3.6.0",
+      "category": "migration",
+      "description": "Migrate component-specific degradation data from reg_dgp templates to component records",
+      "lines": 240,
+      "status": "active",
+      "depends_on": [
+        "merge_reg_dgp_back.py"
+      ]
+    },
+    {
+      "filename": "apply_weakest_link_lifetime.py",
+      "version": "v3.7.0",
+      "category": "schema_upgrade",
+      "description": "Apply weakest-link lifetime inheritance — subsystem=MIN(components), model=MIN(subsystems)",
+      "lines": 380,
+      "status": "active",
+      "depends_on": [
+        "migrate_dgp_to_components.py"
+      ]
+    },
+    {
+      "filename": "fix_v5_flexure_optimization.py",
+      "version": "v3.8.0",
+      "category": "canon_fix",
+      "description": "Fix Alice v1-v9 version_history — add missing v5 Пятиосевая оптимизация флексур",
+      "lines": 220,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "verify_v5_flexure_methods.py",
+      "version": "v3.8.1",
+      "category": "audit",
+      "description": "WebSearch verification of 5 v5 flexure improvement methods (ECAP/LSP/USRP/geometry/TiN)",
+      "lines": 130,
+      "status": "active",
+      "depends_on": [
+        "fix_v5_flexure_optimization.py"
+      ]
+    },
+    {
+      "filename": "apply_weakest_link_verification.py",
+      "version": "v3.9.0",
+      "category": "schema_upgrade",
+      "description": "Apply weakest-link verification inheritance — subsystem=WEAKEST component, model=WEAKEST subsystem",
+      "lines": 290,
+      "status": "active",
+      "depends_on": [
+        "apply_weakest_link_lifetime.py"
+      ]
+    },
+    {
+      "filename": "apply_field_inheritance_all.py",
+      "version": "v3.10.0",
+      "category": "schema_upgrade",
+      "description": "Apply weakest-link/aggregation/union inheritance to 17+ fields (confidence, mass, force, power, failure_modes, etc.)",
+      "lines": 380,
+      "status": "active",
+      "depends_on": [
+        "apply_weakest_link_lifetime.py",
+        "apply_weakest_link_verification.py"
+      ]
+    },
+    {
+      "filename": "update_schema_v2_0_0.py",
+      "version": "v2.0.0",
+      "category": "schema_upgrade",
+      "description": "Update schema v1.9.0 → v2.0.0 — add 76+ fields across 4 registries + 7 field_contracts",
+      "lines": 280,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "detect_schema_archive_drift.py",
+      "version": "v2.0.1",
+      "category": "audit",
+      "description": "Detect fields in archive not in schema (drift detection) — supports --update and --hook modes",
+      "lines": 270,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "audit_scripts_optimization.py",
+      "version": "auto",
+      "category": "audit",
+      "description": "Audit all 86 scripts for: duplicates, mergers, hierarchy, optimization.",
+      "lines": 249,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "detect_scripts_drift.py",
+      "version": "auto",
+      "category": "audit",
+      "description": "Detect drift in scripts catalog — ensure catalog.json matches actual files.",
+      "lines": 228,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "sync_scripts_to_repo.py",
+      "version": "auto",
+      "category": "audit",
+      "description": "Синхронизация Python скриптов с GitHub репозиторием.",
+      "lines": 79,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "check_fk_integrity.py",
+      "version": "auto",
+      "category": "misc",
+      "description": "Check ALL FK integrity in the archive.",
+      "lines": 244,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "transactional_update.py",
+      "version": "auto",
+      "category": "docs",
+      "description": "Master transactional update — runs ALL integrity checks atomically.",
+      "lines": 216,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "enforce_schema_primacy.py",
+      "version": "auto",
+      "category": "schema_upgrade",
+      "description": "Enforce SCHEMA PRIMACY — schema is the master/source of truth, archive conforms.",
+      "lines": 154,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "update_readme.py",
+      "version": "auto",
+      "category": "docs",
+      "description": "Auto-update README.md from current archive + schema + scripts state.",
+      "lines": 353,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "cleanup_low_count_registries.py",
+      "version": "auto",
+      "category": "misc",
+      "description": "Cleanup low-count registries — remove empty + duplicate, document under-filled.",
+      "lines": 181,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "update_proposal_tracking.py",
+      "version": "auto",
+      "category": "docs",
+      "description": "Auto-update proposal tracking directories:",
+      "lines": 284,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "optimize_dialog_storage.py",
+      "version": "auto",
+      "category": "misc",
+      "description": "Optimize dialog storage — eliminate redundancy + compress old iterations.",
+      "lines": 320,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "update_principles.py",
+      "version": "auto",
+      "category": "docs",
+      "description": "Auto-update principles/ — Phase 6 of transactional_update.py.",
+      "lines": 279,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "scan_all_dialog_for_principles.py",
+      "version": "auto",
+      "category": "misc",
+      "description": "Scan ALL dialog messages for principle modification keywords.",
+      "lines": 195,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "update_prompts.py",
+      "version": "auto",
+      "category": "docs",
+      "description": "Auto-update prompts/ — Phase 7 of transactional_update.py.",
+      "lines": 249,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "sync_dialog_from_worklog.py",
+      "version": "auto",
+      "category": "audit",
+      "description": "Sync dialog/ with worklog.md — capture ONLY real user-request-driven iterations.",
+      "lines": 155,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
     }
   ]
 }

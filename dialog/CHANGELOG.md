@@ -445,3 +445,15 @@
 - Commits made: 2 (Init v1.0-a + v1.0-b)
 
 
+
+## 2026-10-22 — Sync from worklog
+
+- Reconstructed 42 dialog iterations from worklog.md
+- These iterations were missed during the live session (dialog storage was not auto-capturing)
+
+## 2026-10-22 — Sync from worklog
+
+- Reconstructed 18 unique dialog iterations from worklog.md
+- Filtered out 33 'readme-auto-update' auto-generated entries (noise)
+- Filtered out duplicate task IDs (kept first occurrence only)
+- Filtered out tasks already in dialog/2026-10-19/ or 2026-10-20/

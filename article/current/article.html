@@ -1,6 +1,57 @@
 <!DOCTYPE html>
-<html lang="ru"><head><meta charset="UTF-8"><title>Skynet Archive — v1.14</title></head>
-<body><h1>Skynet Archive — Статья v1.14</h1>
-<p>Дата: 2026-10-20</p><p>Schema: 1.8.0 (read at runtime by pipeline v3.0)</p>
-<p>Запрос: обнови но верифицируй перед этим</p>
-<p>Решение: ACCEPTED</p></body></html>
+<html lang="ru"><head><meta charset="UTF-8"><title>Skynet Archive v1.22</title>
+<style>
+body { font-family: -apple-system, sans-serif; background: #0d1117; color: #c9d1d9; margin: 0; padding: 20px; max-width: 1000px; margin: 0 auto; }
+h1 { color: #58a6ff; }
+h2 { color: #58a6ff; border-bottom: 2px solid #30363d; padding-bottom: 8px; }
+table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 13px; }
+th { background: #21262d; color: #f0f6fc; padding: 8px 12px; border: 1px solid #30363d; }
+td { padding: 8px 12px; border: 1px solid #30363d; }
+tr:nth-child(even) { background: #161b22; }
+.viewer-link { display: inline-block; background: #1f6feb; color: white; padding: 10px 24px; border-radius: 6px; font-size: 14px; margin: 16px 0; text-decoration: none; }
+.viewer-link:hover { background: #388bfd; }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: bold; margin: 2px; }
+.badge-green { background: rgba(63, 185, 80, 0.2); color: #3fb950; }
+.badge-blue { background: rgba(88, 166, 255, 0.2); color: #58a6ff; }
+</style></head><body>
+
+<h1>Skynet Archive — Статья v1.22</h1>
+<p>Дата: 2026-10-21</p>
+<p>Schema: 1.9.0 · Archive: v1.22</p>
+
+<h2>🎥 3D Models — Interactive Viewer</h2>
+<p><strong>162 модели</strong> с многослойными 3D-моделями (5 слоёв × 2 формата = 1,784 files, 52 MB)</p>
+<a href="../3d_models/viewer.html" class="viewer-link">🚀 Открыть 3D Viewer</a>
+
+<table>
+<tr><th>Layer</th><th>Name</th><th>Description</th></tr>
+<tr><td>1</td><td>Skin</td><td>External shell (skin/hull)</td></tr>
+<tr><td>2</td><td>Armor</td><td>Ti-MMC + B4C + UHMWPE (12mm)</td></tr>
+<tr><td>3</td><td>Chassis</td><td>Ti-6Al-4V endoskeleton</td></tr>
+<tr><td>4</td><td>Internals</td><td>RTG + Stirling v3 + TEG + TPV</td></tr>
+<tr><td>5</td><td>Subsystems</td><td>Actuators + LiDAR + IR</td></tr>
+</table>
+
+<h2>Метрики</h2>
+<table>
+<tr><th>Метрика</th><th>Значение</th></tr>
+<tr><td>Archive</td><td>v1.22</td></tr>
+<tr><td>Models</td><td>162</td></tr>
+<tr><td>Materials</td><td>118</td></tr>
+<tr><td>Technologies</td><td>169</td></tr>
+<tr><td>Components</td><td>182 (100% in_use)</td></tr>
+<tr><td>3D Models</td><td>162 (1,784 files, 52 MB)</td></tr>
+</table>
+
+<h2>v3 Stirling Upgrade (42 models)</h2>
+<table>
+<tr><th>Parameter</th><th>v2</th><th>v3</th></tr>
+<tr><td>Hot head</td><td>650°C</td><td>850°C</td></tr>
+<tr><td>Carnot</td><td>64%</td><td>70.4%</td></tr>
+<tr><td>Real eff</td><td>30%</td><td>35.5%</td></tr>
+<tr><td>Life</td><td>14y</td><td>25-30y</td></tr>
+</table>
+
+<p><span class="badge badge-green">✅ All verified</span><span class="badge badge-blue">📊 0 data loss</span></p>
+
+</body></html>
