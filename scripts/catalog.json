@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 78,
+    "total_scripts": 83,
     "categories": [
       "analysis",
       "audit",
@@ -23,8 +23,8 @@
     ],
     "last_updated": "2026-10-21T05:41:46.960367+00:00",
     "catalog_version": "v1.9.0",
-    "last_auto_update": "2026-10-22T04:57:55.617602+00:00",
-    "last_cleanup": "2026-10-22T03:13:23.170131+00:00"
+    "last_auto_update": "2026-10-22T06:16:14.117505+00:00",
+    "last_cleanup": "2026-10-22T06:16:14.140748+00:00"
   },
   "scripts": [
     {
@@ -801,21 +801,71 @@
       "auto_added_date": "2026-10-22"
     },
     {
-      "filename": "update_prompts.py",
-      "version": "auto",
-      "category": "docs",
-      "description": "Auto-update prompts/ — Phase 7 of transactional_update.py.",
-      "lines": 249,
-      "status": "active",
-      "depends_on": [],
-      "auto_added_date": "2026-10-22"
-    },
-    {
       "filename": "sync_dialog_from_worklog.py",
       "version": "auto",
       "category": "audit",
       "description": "Sync dialog/ with worklog.md — capture ONLY real user-request-driven iterations.",
       "lines": 155,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "capture_dialog_iteration.py",
+      "version": "auto",
+      "category": "misc",
+      "description": "Capture dialog iteration in real-time.",
+      "lines": 97,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "check_3d_models.py",
+      "version": "auto",
+      "category": "misc",
+      "description": "Verify 3D model files match archive models.",
+      "lines": 53,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "check_article_sync.py",
+      "version": "auto",
+      "category": "audit",
+      "description": "Check article/ sync with archive.",
+      "lines": 34,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "check_sources_fk.py",
+      "version": "auto",
+      "category": "misc",
+      "description": "Verify sources/ FK integrity.",
+      "lines": 64,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "generate_3d_models_optimized.py",
+      "version": "auto",
+      "category": "misc",
+      "description": "Generate optimized 3D models — 1 GLB per model with named layers inside.",
+      "lines": 563,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "render_article.py",
+      "version": "auto",
+      "category": "misc",
+      "description": "Auto-render article from archive data.",
+      "lines": 152,
       "status": "active",
       "depends_on": [],
       "auto_added_date": "2026-10-22"

@@ -7,7 +7,7 @@
 [![Models](https://img.shields.io/badge/models-167-brightgreen)]()
 [![Components](https://img.shields.io/badge/components-182-brightgreen)]()
 [![Materials](https://img.shields.io/badge/materials-123-brightgreen)]()
-[![Scripts](https://img.shields.io/badge/scripts-78-9cf)]()
+[![Scripts](https://img.shields.io/badge/scripts-83-9cf)]()
 [![Schema Primacy](https://img.shields.io/badge/schema--primacy-enforced-red)]()
 [![Transactional](https://img.shields.io/badge/commits-transactional-critical)]()
 
@@ -32,7 +32,7 @@
 | **Версия схемы** | v2.0.2 |
 | **Последнее обновление** | 2026-10-22 |
 | **Размер архива** | 17.06 MB |
-| **Скриптов в каталоге** | 78 |
+| **Скриптов в каталоге** | 83 |
 | **Моделей** | 167 |
 | **Компонентов** | 182 |
 | **Материалов** | 123 |
@@ -101,16 +101,16 @@
 ### Git commits (последние 10)
 
 ```
+edbe786 feat(todo-phases): implement Phases 8-10 (article render + sources FK + 3D verify) (v3.15.0)
+0683d0b cleanup(3d-models): delete 1782 old format files (v3.14.3)
+abc667b merge: resolve 3d_models conflicts (keep optimized version)
+e5851d1 feat(3d-models-optimized): 162 GLB files with named layers (v3.14.2)
+ff51a26 cleanup(registries): remove historical artifact (v3.14.1)
 32b193b refactor(repo-architecture): move prompt to concepts/, establish all relationships (v3.14.0)
 4430109 fix(dialog-desync): reconstruct 18 iterations from worklog.md (v3.13.3)
 7320c09 refactor(principles-architecture): prompt=IMMUTABLE history, principles=ALL+dynamic (v3.13.2, principles v2.1)
 2ddaff3 refactor(principles): remove duplication — prompt=constant, principles=dynamic (v2.0, archive v3.13.1)
 1a08501 feat(principles-evolution): initial principles CAN change via prompt revisions (v3.13.0, principles v1.2)
-5d56de6 feat(principles-initial): extract initial principles from prompt v5.0 (v3.12.9)
-50d501f feat(prompts): add prompts/ with current/ + first dialog attachment (Phase 7) (v3.12.8)
-2e0efb8 feat(principles-full-scan): scan ALL dialog + first message (v3.12.7)
-710913c feat(principles): add principles/ with current/ + auto-update (Phase 6) (v3.12.6)
-1348f9f perf(dialog-storage): optimize — merge 3 files/iteration → 1 .md + gzip old (v3.12.5)
 ```
 
 ## Workflow (schema-first principle)
