@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 82,
+    "total_scripts": 83,
     "categories": [
       "analysis",
       "audit",
@@ -877,6 +877,18 @@
       "status": "active",
       "depends_on": [
         "apply_weakest_link_lifetime.py"
+      ]
+    },
+    {
+      "filename": "apply_field_inheritance_all.py",
+      "version": "v3.10.0",
+      "category": "schema_upgrade",
+      "description": "Apply weakest-link/aggregation/union inheritance to 17+ fields (confidence, mass, force, power, failure_modes, etc.)",
+      "lines": 380,
+      "status": "active",
+      "depends_on": [
+        "apply_weakest_link_lifetime.py",
+        "apply_weakest_link_verification.py"
       ]
     }
   ]
