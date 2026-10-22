@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 83,
+    "total_scripts": 84,
     "categories": [
       "analysis",
       "audit",
@@ -890,6 +890,15 @@
         "apply_weakest_link_lifetime.py",
         "apply_weakest_link_verification.py"
       ]
+    },
+    {
+      "filename": "update_schema_v2_0_0.py",
+      "version": "v2.0.0",
+      "category": "schema_upgrade",
+      "description": "Update schema v1.9.0 → v2.0.0 — add 76+ fields across 4 registries + 7 field_contracts",
+      "lines": 280,
+      "status": "active",
+      "depends_on": []
     }
   ]
 }
