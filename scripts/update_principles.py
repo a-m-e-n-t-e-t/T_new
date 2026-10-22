@@ -88,7 +88,8 @@ def get_principle_count(content):
 
 
 def detect_principle_modification_request():
-    """Check if latest dialog user request mentions principle keywords."""
+    """Check if latest dialog user request mentions principle keywords.
+    Also checks first message + scans all dialog for principle mentions."""
     if not os.path.exists(DIALOG_LATEST):
         return None
     
@@ -104,15 +105,95 @@ def detect_principle_modification_request():
     
     matched_keywords = []
     for kw in PRINCIPLE_KEYWORDS:
-        if kw.lower() in user_text:
-            matched_keywords.append(kw)
+        # Use regex for wildcards
+        try:
+            pattern = kw.replace(".*", ".*?").replace(" ", r"\s+")
+            if re.search(pattern, user_text, re.IGNORECASE):
+                matched_keywords.append(kw)
+        except re.error:
+            continue
     
     if matched_keywords:
         return {
             "matched_keywords": matched_keywords,
-            "user_text_excerpt": user_text[:300]
+            "user_text_excerpt": user_text[:300],
+            "scope": "latest"
         }
     return None
+
+
+def scan_all_dialog_for_principles():
+    """Scan ALL dialog files (not just latest) for principle keywords.
+    Returns summary of files with matches + first message check."""
+    all_files = []
+    if not os.path.exists(DIALOG_DIR := f"{REPO_PATH}/dialog"):
+        return None
+    
+    for date_dir in sorted(os.listdir(DIALOG_DIR)):
+        full_dir = os.path.join(DIALOG_DIR, date_dir)
+        if not os.path.isdir(full_dir) or not re.match(r"\d{4}-\d{2}-\d{2}", date_dir):
+            continue
+        for fn in sorted(os.listdir(full_dir)):
+            if re.match(r"\d{2}-\d{2}-\d{2}\.md$", fn):
+                all_files.append({
+                    "path": os.path.join(full_dir, fn),
+                    "date": date_dir,
+                    "filename": fn,
+                    "format": "merged"
+                })
+            elif re.match(r"\d{2}-\d{2}-\d{2}_user_request\.md$", fn):
+                all_files.append({
+                    "path": os.path.join(full_dir, fn),
+                    "date": date_dir,
+                    "filename": fn,
+                    "format": "legacy"
+                })
+    
+    if not all_files:
+        return None
+    
+    files_with_matches = []
+    for file_info in all_files:
+        try:
+            with open(file_info["path"], "r", encoding="utf-8") as f:
+                content = f.read()
+            
+            # Extract user request
+            m = re.search(r"## User Request\s*\n\s*(.+?)(?:\n##|\Z)", content, re.DOTALL)
+            if not m:
+                m = re.search(r"## Полный текст запроса\s*\n\s*(.+?)(?:\n##|\Z)", content, re.DOTALL)
+            if not m:
+                continue
+            
+            user_text = m.group(1).lower()
+            matched_kws = []
+            for kw in PRINCIPLE_KEYWORDS:
+                try:
+                    pattern = kw.replace(".*", ".*?").replace(" ", r"\s+")
+                    if re.search(pattern, user_text, re.IGNORECASE):
+                        matched_kws.append(kw)
+                except re.error:
+                    continue
+            
+            if matched_kws:
+                files_with_matches.append({
+                    "file": f"{file_info['date']}/{file_info['filename']}",
+                    "matched_keywords": matched_kws,
+                    "user_text_excerpt": user_text[:200]
+                })
+        except Exception:
+            continue
+    
+    return {
+        "total_files_scanned": len(all_files),
+        "files_with_matches": len(files_with_matches),
+        "first_file": all_files[0]["date"] + "/" + all_files[0]["filename"] if all_files else None,
+        "first_message_has_keywords": any(
+            f["file"] == (all_files[0]["date"] + "/" + all_files[0]["filename"])
+            for f in files_with_matches
+        ) if all_files else False,
+        "files": files_with_matches
+    }
 
 
 def save_historical_version(version):
@@ -295,23 +376,39 @@ def main():
         print(f"  ⚠ {CURRENT_PRINCIPLES} not found — skipping")
         return
     
-    # Step 1: Detect if latest user request modifies principles
-    print("  [1/3] Detecting principle modification in latest dialog")
+    # === Step 1: Detect principle modification in latest dialog ===
+    print("  [1/4] Detecting principle modification in LATEST dialog")
     modification_info = detect_principle_modification_request()
     
     if modification_info:
-        print(f"    ⚠ Detected keywords: {', '.join(modification_info['matched_keywords'])}")
-        print(f"    User text excerpt: {modification_info['user_text_excerpt'][:100]}...")
+        print(f"    ⚠ LATEST message keywords: {', '.join(modification_info['matched_keywords'])}")
+        print(f"    User text: {modification_info['user_text_excerpt'][:120]}...")
     else:
-        print("    ✓ No principle modification keywords detected in latest dialog")
+        print("    ✓ No principle keywords in latest dialog")
+    
+    # === Step 2: Scan ALL dialog for principle mentions ===
+    print("\n  [2/4] Scanning ALL dialog history for principle mentions")
+    scan_result = scan_all_dialog_for_principles()
+    
+    if scan_result:
+        print(f"    Total files scanned: {scan_result['total_files_scanned']}")
+        print(f"    Files with principle keywords: {scan_result['files_with_matches']}")
+        print(f"    First dialog file: {scan_result.get('first_file', 'N/A')}")
+        print(f"    First message has principle keywords: {scan_result.get('first_message_has_keywords', False)}")
+        
+        if scan_result['files']:
+            print(f"\n    === Files with principle mentions ===")
+            for entry in scan_result['files'][:10]:
+                print(f"      • {entry['file']}: {', '.join(entry['matched_keywords'])}")
+            if len(scan_result['files']) > 10:
+                print(f"      ... +{len(scan_result['files']) - 10} more")
     
     if check_only:
         return
     
-    # Step 2: Update principles metadata (version bump if modification detected)
-    print("  [2/3] Updating principles/current/principles.md metadata")
+    # === Step 3: Update principles metadata (version bump if modification detected) ===
+    print("\n  [3/4] Updating principles/current/principles.md metadata")
     if modification_info:
-        # Save historical + bump version
         content = read_current_principles()
         fm, _ = parse_front_matter(content)
         old_version = fm.get("version", "1.0")
@@ -321,14 +418,38 @@ def main():
     update_principles_metadata(modification_info)
     print(f"    ✓ Updated metadata (last_updated)")
     
-    # Step 3: Regenerate INDEX.md
-    print("  [3/3] Regenerating principles/INDEX.md")
+    # === Step 4: Regenerate INDEX.md + update CHANGELOG.md ===
+    print("\n  [4/4] Regenerating INDEX.md + updating CHANGELOG.md")
     update_index()
     print(f"    ✓ INDEX.md updated")
     
-    # Step 4: Update CHANGELOG.md
     update_changelog(modification_info)
-    if modification_info:
+    
+    # Add comprehensive scan results to CHANGELOG if any matches
+    if scan_result and scan_result['files_with_matches'] > 0:
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        with open(CHANGELOG_PATH, "r", encoding="utf-8") as f:
+            existing = f.read()
+        
+        scan_entry = f"\n### {today} — Full dialog scan\n"
+        scan_entry += f"Scanned {scan_result['total_files_scanned']} dialog files. "
+        scan_entry += f"Found principle keywords in {scan_result['files_with_matches']} files.\n\n"
+        scan_entry += "Files with principle mentions:\n"
+        for entry in scan_result['files'][:20]:
+            scan_entry += f"- `{entry['file']}`: {', '.join(entry['matched_keywords'])}\n"
+        if len(scan_result['files']) > 20:
+            scan_entry += f"- ... +{len(scan_result['files']) - 20} more\n"
+        
+        if today in existing:
+            # Append to today's section
+            with open(CHANGELOG_PATH, "a", encoding="utf-8") as f:
+                f.write(scan_entry)
+        else:
+            with open(CHANGELOG_PATH, "a", encoding="utf-8") as f:
+                f.write(f"\n## {today}\n{scan_entry}")
+        
+        print(f"    ✓ CHANGELOG.md updated with full scan results")
+    elif modification_info:
         print(f"    ✓ CHANGELOG.md updated with modification note")
     else:
         print(f"    ✓ CHANGELOG.md (no changes today)")
