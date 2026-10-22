@@ -101,6 +101,7 @@
 ### Git commits (последние 10)
 
 ```
+50d501f feat(prompts): add prompts/ with current/ + first dialog attachment (Phase 7) (v3.12.8)
 2e0efb8 feat(principles-full-scan): scan ALL dialog + first message (v3.12.7)
 710913c feat(principles): add principles/ with current/ + auto-update (Phase 6) (v3.12.6)
 1348f9f perf(dialog-storage): optimize — merge 3 files/iteration → 1 .md + gzip old (v3.12.5)
@@ -110,7 +111,6 @@
 74b117a cleanup(low-count-registries): remove 4 empty + 1 duplicate (v3.12.1, schema v2.0.2)
 e86dca9 feat(readme-auto-update): auto-update README.md on every commit (v3.12.0)
 c618ff1 fix(schema-primacy): enforce schema-first principle (schema is master)
-2c3fda7 feat(transactional-update): master orchestrator + FK integrity checker
 ```
 
 ## Workflow (schema-first principle)
