@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 78,
+    "total_scripts": 79,
     "categories": [
       "analysis",
       "audit",
@@ -835,6 +835,17 @@
       "status": "active",
       "depends_on": [
         "merge_reg_dgp_back.py"
+      ]
+    },
+    {
+      "filename": "apply_weakest_link_lifetime.py",
+      "version": "v3.7.0",
+      "category": "schema_upgrade",
+      "description": "Apply weakest-link lifetime inheritance — subsystem=MIN(components), model=MIN(subsystems)",
+      "lines": 380,
+      "status": "active",
+      "depends_on": [
+        "migrate_dgp_to_components.py"
       ]
     }
   ]
