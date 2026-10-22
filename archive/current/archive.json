@@ -462216,7 +462216,9 @@
               "mat052",
               "mat101",
               "mat003"
-            ]
+            ],
+            "evolution_chain_id": "evo_chain_stirling_engine",
+            "evolution_phase": "v2_baseline"
           },
           "classification": {
             "reality_status": "REAL",
@@ -476709,7 +476711,9 @@
               "tec167",
               "tec161",
               "tec163"
-            ]
+            ],
+            "evolution_chain_id": "evo_chain_stirling_engine",
+            "evolution_phase": "v3_upgraded"
           },
           "classification": {
             "reality_status": "SPECULATIVE",
@@ -598515,6 +598519,70 @@
       "max_depth": 7,
       "rebuilt_date": "2026-10-21",
       "rebuilt_date_v2": "2026-10-21"
+    },
+    "reg_evolution_chains": {
+      "registry_name": "evolution_chains",
+      "schema_field": "evolution_chains",
+      "prefix": "evo_chain_",
+      "count": 1,
+      "description": "Registry of component evolution chains. Each chain tracks supersession history of components (e.g., v2 baseline → v3 upgraded → v5 future). Used to determine is_current_version and superseded_by fields in reg_components.",
+      "records": [
+        {
+          "id": "evo_chain_stirling_engine",
+          "name": "stirling_engine",
+          "description": "Evolution chain of Stirling engine components in Skynet Archive",
+          "created_date": "2026-10-22",
+          "rule_applied": "Каждая модель ссылается только на is_current_version=true компонент (comp182). comp047 сохранён в reg_components для history + v5_upgrade_path, но удалён из reg_rti, reg_sub_layout и других runtime registries.",
+          "phases": [
+            {
+              "phase": "v1_baseline",
+              "component_id": null,
+              "description": "Pu-238 RTG + TEG (6× 0.8kg capsules, 456W, 88y, $6.05M)",
+              "status": "historical_reference",
+              "source": "comp182.specialized.evolution_context"
+            },
+            {
+              "phase": "v2_ASRG_hybrid",
+              "component_id": "comp047",
+              "description": "4× ASRG + TEG + SOFC + Ni-63 (690W, 14y, $3.04M)",
+              "status": "superseded",
+              "superseded_by": "comp182",
+              "superseded_date": "2026-10-22",
+              "key_fields_preserved": [
+                "v5_upgrade_path (5 flexure optimization methods)",
+                "REAL reality_status (NASA ASC-e space-qualified)",
+                "verified_sources (4 references)",
+                "web_verification_sources (4 references)"
+              ]
+            },
+            {
+              "phase": "v3_upgraded_ASRG",
+              "component_id": "comp182",
+              "description": "4× ASRG with MarM-247/SiC/DLC + TEG + SOFC + Ni-63 (810W, 25-30y, $3.18M)",
+              "status": "current",
+              "is_current_version": true,
+              "supersedes": "comp047",
+              "key_improvements": {
+                "hot_temp": "750°C → 850°C (+100°C)",
+                "real_efficiency": "30% → 35.5% (+5.5pp)",
+                "service_life": "14y → 27y (+93%)",
+                "power_per_unit": "110W → 175W (+59%)"
+              }
+            },
+            {
+              "phase": "v5_future",
+              "component_id": null,
+              "status": "planned",
+              "based_on": "comp182",
+              "planned_improvements": [
+                "5-axis flexure optimization (ECAP, LSP, USRP, Geometric, TiN_coating)",
+                "Flexure lifetime 15-20y → >120y",
+                "Source: comp047.v5_upgrade_available"
+              ]
+            }
+          ]
+        }
+      ]
     }
   },
   "_meta": {
@@ -599829,6 +599897,23 @@
           "based_on": "comp182"
         }
       ]
+    },
+    "evolution_chains_registry_added": {
+      "date": "2026-10-22",
+      "method": "move_evolution_chains_to_archive.py",
+      "new_registry": "reg_evolution_chains",
+      "initial_records_count": 1,
+      "initial_record_id": "evo_chain_stirling_engine",
+      "fk_added_to_components": [
+        "comp047",
+        "comp182"
+      ],
+      "fk_fields": [
+        "evolution_chain_id",
+        "evolution_phase"
+      ],
+      "concepts_path_moved_from": "concepts/evolution_chains/stirling_engine.json",
+      "concepts_path_moved_to": "archive.registries.reg_evolution_chains.records[0]"
     }
   },
   "root_block": {
@@ -600000,7 +600085,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.6-evolution-supersession",
+  "archive_version": "v2.9.7-evolution-chains-registry",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
