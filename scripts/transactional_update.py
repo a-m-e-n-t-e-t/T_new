@@ -406,25 +406,7 @@ def main():
     else:
         print(f"  ⚠ update_principles.py not found — skipping")
     
-    # === Phase 7: Auto-update prompts ===
-    print(f"\n=== Phase 7: Auto-update prompts (re-import + detect revisions) ===")
-    prompts_script = f"{REPO_PATH}/scripts/update_prompts.py"
-    if not os.path.exists(prompts_script):
-        prompts_script = "/home/z/my-project/scripts/update_prompts.py"
-    if os.path.exists(prompts_script):
-        result = subprocess.run(
-            ["python3", prompts_script],
-            capture_output=True, text=True, timeout=30
-        )
-        if result.returncode == 0:
-            for line in result.stdout.strip().split("\n"):
-                if line.strip():
-                    print(f"  {line}")
-        else:
-            print(f"  ⚠ Prompts update failed: {result.stderr[:200]}")
-    else:
-        print(f"  ⚠ update_prompts.py not found — skipping")
-    
+
     # === Summary ===
     print(f"\n=== Summary ===")
     passed = sum(1 for r in results if r["success"])

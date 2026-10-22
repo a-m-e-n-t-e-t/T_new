@@ -344,7 +344,7 @@ def update_readme():
 │   ├── INDEX.md                     # Stats + workflow
 │   ├── CHANGELOG.md                 # Лог изменений принципов
 │   └── v{version}/                 # Historical (when principle modified)
-├── prompts/                         # System prompt (user-provided, auto-updated)
+├── concepts/                         # System prompt (user-provided, auto-updated)
 │   ├── current/prompt.md            # v5.0, 798 lines (canonical)
 │   ├── INDEX.md                     # Stats + workflow
 │   ├── CHANGELOG.md                 # Лог изменений prompt

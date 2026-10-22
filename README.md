@@ -101,6 +101,7 @@
 ### Git commits (последние 10)
 
 ```
+4430109 fix(dialog-desync): reconstruct 18 iterations from worklog.md (v3.13.3)
 7320c09 refactor(principles-architecture): prompt=IMMUTABLE history, principles=ALL+dynamic (v3.13.2, principles v2.1)
 2ddaff3 refactor(principles): remove duplication — prompt=constant, principles=dynamic (v2.0, archive v3.13.1)
 1a08501 feat(principles-evolution): initial principles CAN change via prompt revisions (v3.13.0, principles v1.2)
@@ -110,7 +111,6 @@
 710913c feat(principles): add principles/ with current/ + auto-update (Phase 6) (v3.12.6)
 1348f9f perf(dialog-storage): optimize — merge 3 files/iteration → 1 .md + gzip old (v3.12.5)
 71209ff fix(hypotheses-ai38): RESTORE user proposal → hypothesis auto-capture (v3.12.4)
-5beb31a feat(proposal-tracking-auto): add Phase 5 for dialog/hypotheses/improvements (v3.12.3)
 ```
 
 ## Workflow (schema-first principle)
@@ -169,7 +169,7 @@ python3 scripts/detect_scripts_drift.py --cleanup  # remove stale entries
 │   ├── INDEX.md                     # Stats + workflow
 │   ├── CHANGELOG.md                 # Лог изменений принципов
 │   └── v{version}/                 # Historical (when principle modified)
-├── prompts/                         # System prompt (user-provided, auto-updated)
+├── concepts/                         # System prompt (user-provided, auto-updated)
 │   ├── current/prompt.md            # v5.0, 798 lines (canonical)
 │   ├── INDEX.md                     # Stats + workflow
 │   ├── CHANGELOG.md                 # Лог изменений prompt

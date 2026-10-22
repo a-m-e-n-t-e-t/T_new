@@ -1,9 +1,9 @@
 ---
-version: 2.3
+version: 2.5
 last_updated: 2026-10-22
 auto_update: true
 source: extracted from prompt v5.0 (initial) + established during conversations (derived)
-prompt_snapshot: prompts/current/prompt.md (v5.0, IMMUTABLE — initial concept, stored as history)
+prompt_snapshot: concepts/prompt_v5.0.md (v5.0, IMMUTABLE — initial concept, stored as history)
 initial_principles_count: 28
 derived_principles_count: 12
 total_principles_count: 40
@@ -15,7 +15,7 @@ last_modification: User proposal detected with keywords: principle, schema-first
 
 > **ВСЕ принципы хранятся здесь** (initial + derived), могут динамически меняться.
 >
-> **Промпт** (`prompts/current/prompt.md`) = начальный концепт v5.0 — IMMUTABLE, хранится как ИСТОРИЯ (snapshot of where we started).
+> **Промпт** (`concepts/prompt_v5.0.md`) = начальный концепт v5.0 — IMMUTABLE, хранится как ИСТОРИЯ (snapshot of where we started).
 >
 > Принципы extracted from промпт — это LIVE версия, которая может быть модифицирована независимо от промпта.
 >
@@ -24,7 +24,7 @@ last_modification: User proposal detected with keywords: principle, schema-first
 ## Архитектура
 
 ```
-prompts/current/prompt.md  ← IMMUTABLE INITIAL CONCEPT (v5.0, frozen snapshot)
+concepts/prompt_v5.0.md  ← IMMUTABLE INITIAL CONCEPT (v5.0, frozen snapshot)
         ↓ extracted (initial principles)
         ↓
 principles/current/principles.md  ← ALL PRINCIPLES (28 initial + 12 derived = 40)
@@ -41,7 +41,7 @@ principles/current/principles.md  ← ALL PRINCIPLES (28 initial + 12 derived = 
 
 ## Initial Principles (28, extracted from prompt v5.0 — LIVE, can be modified)
 
-**Source:** `prompts/current/prompt.md` (IMMUTABLE v5.0 snapshot)
+**Source:** `concepts/prompt_v5.0.md` (IMMUTABLE v5.0 snapshot)
 **Note:** These are the LIVE versions of initial rules. They can be MODIFIED as project evolves. The prompt stays unchanged.
 
 ### AI Rules (20) — Operational Behavior
@@ -178,7 +178,7 @@ Commit блокируется если ЛЮБОЙ из 3 critical checks fails:
 3. `hypotheses/INDEX.md` (Phase 5c)
 4. `improvements/INDEX.md` + `CHANGELOG.md` (Phase 5d)
 5. `principles/current/principles.md` + `INDEX.md` + `CHANGELOG.md` (Phase 6)
-6. `prompts/current/prompt.md` + `INDEX.md` + `CHANGELOG.md` (Phase 7)
+6. `concepts/prompt_v5.0.md` + `INDEX.md` + `CHANGELOG.md` (Phase 7)
 7. First dialog message references attached prompt
 
 ### Принцип 8: Dialog Storage Optimization
@@ -242,7 +242,7 @@ Cumulative ×4.8. After v5: bottleneck → Ta-10W hot head oxidation.
 - **Current version:** 2.1
 - **Last update:** 2026-10-22
 - **Auto-update:** `scripts/update_principles.py` (Phase 6)
-- **Prompt snapshot:** `prompts/current/prompt.md` (v5.0, IMMUTABLE)
+- **Prompt snapshot:** `concepts/prompt_v5.0.md` (v5.0, IMMUTABLE)
 
 ## Modification Workflow
 
@@ -260,5 +260,5 @@ When user proposal modifies ANY principle:
 5. Commit (transactional checks run)
 
 **The prompt file is IMMUTABLE** — it's the frozen snapshot of where we started.
-- `prompts/current/prompt.md` is never modified
-- New prompt versions (if user provides them) go to `prompts/v{new_version}/prompt.md` as separate immutable snapshots
+- `concepts/prompt_v5.0.md` is never modified
+- New prompt versions (if user provides them) go to `concepts/v{new_version}/prompt.md` as separate immutable snapshots

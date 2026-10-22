@@ -39,7 +39,7 @@ CURRENT_PRINCIPLES = f"{PRINCIPLES_DIR}/current/principles.md"
 INDEX_PATH = f"{PRINCIPLES_DIR}/INDEX.md"
 CHANGELOG_PATH = f"{PRINCIPLES_DIR}/CHANGELOG.md"
 DIALOG_LATEST = f"{REPO_PATH}/dialog/current/latest.md"
-PROMPT_FILE = f"{REPO_PATH}/prompts/current/prompt.md"
+PROMPT_FILE = f"{REPO_PATH}/concepts/prompt_v5.0.md"
 PROMPT_HASH_CACHE = f"{PRINCIPLES_DIR}/.prompt_hash_cache"
 
 # Keywords that indicate a user proposal might modify principles
@@ -322,7 +322,7 @@ def re_extract_initial_principles(new_prompt_version):
     new_section_lines = [
         f"## Initial Principles (from prompt v{new_prompt_version})",
         "",
-        f"**Source:** `prompts/current/prompt.md` (latest version v{new_prompt_version})",
+        f"**Source:** `concepts/prompt_v5.0.md` (latest version v{new_prompt_version})",
         "**Author:** User (system prompt, externally provided)",
         "**Re-extracted:** " + datetime.now(timezone.utc).isoformat(),
         "",
@@ -641,7 +641,7 @@ def main():
             f"\n### {today} — Initial rules source updated\n"
             f"Prompt file changed: v{prompt_version} (hash {old_hash[:8] if old_hash else 'None'}... → {new_hash[:8]}...)\n"
             f"NOTE: Principles don't duplicate prompt content — no re-extraction needed.\n"
-            f"See prompts/CHANGELOG.md for prompt revision details.\n"
+            f"See concepts/prompt_CHANGELOG.md for prompt revision details.\n"
         )
         with open(CHANGELOG_PATH, "a", encoding="utf-8") as f:
             f.write(prompt_change_entry)
