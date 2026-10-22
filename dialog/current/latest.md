@@ -1,15 +1,15 @@
 ---
 date: 2026-10-22
-iteration_number: 473
-captured_at: 2026-10-22T16:13:41.204338+00:00
+iteration_number: 474
+captured_at: 2026-10-22T16:20:06.259508+00:00
 ---
 
-# Iteration #473
+# Iteration #474
 
 ## User Request
 
-Проверь есть ли еще подобные случаи в архиве
+На какую версию 5 для Стирлинга ты постоянно ссылаешься
 
 ## AI Response
 
-Проверил — больше НЕТ evolution chains для регистрации. Поиск по 9 паттернам: (1) Components с version suffix — только comp182 fpse_stirling_v3_upgraded (в chain); (2) Components с usage_status=not_integrated — только comp047 (в chain); (3) Components упоминающие migrated/supersed — 28 первоначально, НО реальных evolution indicators только 2 (comp047 + comp182, оба в chain), остальные 26 = FALSE POSITIVES (упоминания в notes/comments); (4) Components с specialized.evolution_context — 1 (comp182, в chain); (5) Components с v3/v5 upgrade paths — 2 (comp047+comp182, оба в chain); (6) Materials с version pattern — 0; (7) Technologies с version pattern — 1 (tec028 ФЛ-4H v4, НО нет v1/v2/v3 — одиночная технология, не evolution); (8) design_phase с migration keywords — 2 (comp047+comp182, в chain); (9) reg_evolution_chains — 1 (stirling_engine). Другие cases: T-90 vs T-90_Stirling — НЕ эволюция, это ALTERNATIVE TIMELINES (T-90=ранняя_наземная_единица canonical, T-90_Stirling=гуманоидный Stirling novels, разные категории); V96 Skynet Plasma — просто обозначение модели; Rev9_Polyalloy — оружие без version pattern. СВЯЗАННЫЕ REGISTRIES: reg_evolution (167 records) — per-model TIMELINE evolution (version_history: v1 РИТЭГ → v2 ASRG → v3 fpse_stirling_v3_upgraded), все 167 моделей имеют v3_stirling_upgrade field который ссылается на comp182 через reg_evolution_chains. Это ДРУГАЯ концепция — per-model timeline vs component supersession chain. CONCLUSION: только stirling_engine — настоящая component evolution chain, уже зарегистрирована. Audit report: concepts/all_evolution_cases_audit.json. Коммит f18add2 запушен.
+v5 — это T-800 evolution timeline v5 'Пятиосевая оптимизация флексур' (5-axis flexure optimization). Это НЕ отдельная версия Stirling engine, а UPGRADE LAYER для оптимизации флексур Stirling engine. Я ссылаюсь на v5 в 4 местах: (1) reg_evolution[model_id=T-800].version_history[4] = v5 Пятиосевая оптимизация флексур — 5 методов (ECAP +60%, LSP +35%, USRP +7.5%, Geometric ×0.5 stress, TiN +5-10%); cumulative ×4.8; safety factor 9.2×; flexure lifetime 15-20y → >120y; next bottleneck = Ta-10W head oxidation (решается в v8 silicide coating). (2) comp047.v5_upgrade_available — upgrade path применимый к comp047, applies_after='v3 (MarM-247 hot head upgrade) + v4 (Ti-6Al-4V flexures from endoskeleton)'. (3) mat052 (Inconel 625).v5_upgrade_path — 5 методов с verification: ECAP VERIFIED +60%, LSP VERIFIED +35%, USRP VERIFIED +7.5%, Geometric VERIFIED ×0.5, TiN_coating PARTIALLY_VERIFIED_WITH_CAVEAT (Zhang 2023 + Zhu 2019 показывают что TiN может УМЕНЬШАТЬ fatigue). (4) reg_evolution_chains[stirling_engine].phases[3]=v5_future — planned, based_on comp182, component_id=null. T-800 имеет 27 versions в evolution timeline: v1 РИТЭГ (baseline Pu-238 RTG+TEG), v2 ASRG (Stirling+Pu-238 hybrid), v3 Кастум (= comp182, current Stirling version), v4 Эндоскелетные (8 материалов эндоскелета в конвертере), v5 Пятиосевая оптимизация флексур ← ЭТО v5, v6 Итеративное (30+y, $3.04M), v7 Pu-238→Am-241 (T½ 432y, 14→120+y), v8 Финальная (Ta-10W silicide coating 1000°C), v9-v25 (маскировка, сенсоры, оптика, финал). v5 = UPGRADE LAYER не отдельный component, применяется к comp182 (v3) после v4. Source: Alice v10.1 HTML 1-10.html v5 block. Отчёт: concepts/v5_stirling_explanation.json. Коммит f6e093b запушен.
