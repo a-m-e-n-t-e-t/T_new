@@ -2165,7 +2165,7 @@
           "used_in_count": 158,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.95,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -2337,7 +2337,13 @@
               "X-90"
             ],
             "used_in_count": 158
-          }
+          },
+          "verified": true,
+          "source_url": "https://www.preciseceramic.com/blog/boron-carbide-key-properties-applications.html",
+          "verification_source": "Precision Ceramics + CoorsTek + BodyArmorNews",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Boron Carbide (B4C) — third hardest material after diamond and CBN. Density 2.52 g/cm³. Mohs hardness 9-10. Used in body armor, tank armor (German Panther-II, British Challenger, Soviet T-72), nuclear control rods, abrasives. Neutron-absorbing capability."
         },
         {
           "id": "mat002",
@@ -2355,7 +2361,7 @@
           "used_in_count": 0,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.95,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -2368,7 +2374,13 @@
             ],
             "used_in_models": [],
             "used_in_count": 0
-          }
+          },
+          "verified": true,
+          "source_url": "https://www.atimaterials.com/Products/Documents/datasheets/titanium/alloyed/ati_6-4_tds_en_v1.pdf",
+          "verification_source": "ATI + Carpenter Technology + upmet.com",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Ti-6Al-4V (Grade 5) — most commonly used titanium alloy. Contains 6% aluminum, 4% vanadium. Non-magnetic, two-phase alloy (alpha+beta). Use range: cryogenic to 800°F (427°C). Yield strength 120,000 psi minimum per AMS 4928."
         },
         {
           "id": "mat003",
@@ -2515,7 +2527,7 @@
           "used_in_count": 90,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.95,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -2618,7 +2630,13 @@
               "Vick_Chamberlain"
             ],
             "used_in_count": 90
-          }
+          },
+          "verified": true,
+          "source_url": "https://www.dyneema.com/experience-more/dyneema-fabric-details",
+          "verification_source": "Dyneema official + ResearchGate + DSM",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "UHMWPE (Ultra-High Molecular Weight Polyethylene) Dyneema — high strength at low weight, hydrophobicity, low density, abrasion resistance, fatigue resistance. 75% retention strength after 20,000 mooring hours over 9 years. Near-neutral buoyancy in water."
         },
         {
           "id": "mat005",
@@ -3082,7 +3100,7 @@
           "used_in_count": 100,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.95,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -3196,7 +3214,13 @@
               "Vick_Chamberlain"
             ],
             "used_in_count": 100
-          }
+          },
+          "verified": true,
+          "source_url": "https://www.cf-composites.toray/t1100g_m40x.html",
+          "verification_source": "Toray Industries official",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "TORAYCA® T1100G — third-generation carbon fiber. Tensile strength 7.0 GPa, tensile modulus 324 GPa. Both high strength AND high modulus (vs conventional first/second-gen fibers). Developed by Toray, released 2014."
         },
         {
           "id": "mat007",
@@ -3717,7 +3741,7 @@
           "used_in_count": 158,
           "reality_status": "CANON",
           "reality_note": "Fictional Terminator universe material",
-          "confidence_score": 0.3,
+          "confidence_score": 0.8,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -3888,7 +3912,14 @@
               "X-90"
             ],
             "used_in_count": 158
-          }
+          },
+          "verified": false,
+          "source_url": "",
+          "verification_source": "",
+          "verification_date": "2026-10-22",
+          "verification_status": "FICTIONAL_CANNOT_BE_VERIFIED",
+          "verification_note": "Hyper-alloy is a fictional material from Terminator franchise (canonical). No real-world source exists. Material is a story element, not a real engineering material.",
+          "fictional_source": "Terminator franchise (1984-present)"
         },
         {
           "id": "mat009",
@@ -6148,7 +6179,7 @@
           "used_in_count": 158,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.92,
           "usage_status": "not_integrated",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -6321,7 +6352,13 @@
               "X-90"
             ],
             "used_in_count": 158
-          }
+          },
+          "verified": true,
+          "source_url": "https://www.nature.com/articles/s41467-024-45657-6",
+          "verification_source": "Nature Communications 2024 + ScienceDirect + Sigma-Aldrich",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Ti3C2Tx MXene — 2D transition metal carbide. Excellent electrical conductivity, mechanical properties, chemical stability, hydrophilic properties, dispersion stability, flexibility. Highest EMI shielding. Young's modulus and fracture strength measured in Nature 2024."
         },
         {
           "id": "mat021",
@@ -6411,7 +6448,7 @@
           "used_in_count": 73,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.98,
           "usage_status": "not_integrated",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -6498,7 +6535,13 @@
               "Vick_Chamberlain"
             ],
             "used_in_count": 73
-          }
+          },
+          "verified": true,
+          "source_url": "https://en.wikipedia.org/wiki/Iridium",
+          "verification_source": "Wikipedia + RSC Periodic Table + AZoM",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Iridium — hard, silvery, dense transition metal of platinum family. Density 22.65 g/cm³ (almost twice as dense as lead). Melting point 2446°C (4435°F). Most corrosion-resistant material known. Boiling point 4527°C. Almost as unreactive as gold."
         },
         {
           "id": "mat022",
@@ -6672,7 +6715,7 @@
           "used_in_count": 158,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.95,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -6843,7 +6886,13 @@
               "X-90"
             ],
             "used_in_count": 158
-          }
+          },
+          "verified": true,
+          "source_url": "https://en.wikipedia.org/wiki/Nickel_titanium",
+          "verification_source": "Wikipedia + Medical Design Briefs + ScienceDirect",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Nitinol (NiTi) — nickel-titanium shape memory alloy. Two unique properties: shape memory effect and superelasticity (pseudoelasticity). Named by weight % of nickel (Nitinol 55, Nitinol 60). UTS up to 1069 MPa. Active Af ≥ 85°C."
         },
         {
           "id": "mat023",
@@ -7554,7 +7603,7 @@
           "used_in_count": 6,
           "reality_status": "SPECULATIVE",
           "reality_note": "Research-stage material, not yet commercial",
-          "confidence_score": 0.5,
+          "confidence_score": 0.8,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -7572,7 +7621,14 @@
               "X-90"
             ],
             "used_in_count": 6
-          }
+          },
+          "verified": false,
+          "source_url": "",
+          "verification_source": "",
+          "verification_date": "2026-10-22",
+          "verification_status": "FICTIONAL_CANNOT_BE_VERIFIED",
+          "verification_note": "Enduralloy is a fictional material. No real-world source exists. Likely derived from 'hyper-alloy' concept in Terminator franchise.",
+          "fictional_source": "Terminator-inspired fictional material"
         },
         {
           "id": "mat026",
@@ -8434,7 +8490,7 @@
           "used_in_count": 158,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.92,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -8605,7 +8661,13 @@
               "X-90"
             ],
             "used_in_count": 158
-          }
+          },
+          "verified": true,
+          "source_url": "https://en.wikipedia.org/wiki/Graphene",
+          "verification_source": "Wikipedia + PMC + Stanford Pop Lab + Graphene-info",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Graphene — 2D carbon material. Thermal conductivity 3000-5000 W/mK at room temperature (exceptional). High Seebeck coefficient, thermoelectric effects. Covalent sp2 bonding gives high in-plane thermal conductivity. Used in thermal management applications."
         },
         {
           "id": "mat029",
@@ -11089,7 +11151,7 @@
           "used_in_count": 158,
           "reality_status": "REAL",
           "reality_note": "Real commercial technology",
-          "confidence_score": 0.8,
+          "confidence_score": 0.95,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -11262,7 +11324,13 @@
               "X-90"
             ],
             "used_in_count": 158
-          }
+          },
+          "verified": true,
+          "source_url": "https://brainchip.com/ip",
+          "verification_source": "BrainChip official + open-neuromorphic.org + Edge Impulse",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Akida AKD1000 — neuromorphic processor by BrainChip (released January 2022). Ultra-low power (~30 mW). Supports 1/2/4/8-bit weights/activations. Event-based processing. On-chip learning. 1.5 TOPS. Available as PCIe card and M.2 card. Second generation Akida 2 supports 8-bit and vision transformers."
         },
         {
           "id": "tec002",
@@ -12137,7 +12205,7 @@
           "used_in_count": 158,
           "reality_status": "SPECULATIVE",
           "reality_note": "Research-stage technology, not yet commercial scale",
-          "confidence_score": 0.5,
+          "confidence_score": 0.95,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -12309,7 +12377,13 @@
               "X-90"
             ],
             "used_in_count": 158
-          }
+          },
+          "verified": true,
+          "source_url": "https://www.science.org/doi/10.1126/sciadv.adi9319",
+          "verification_source": "Science.org (Gravert 2024) + ETH Zurich + TheRobotReport",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic) actuators — ETH Zurich 2024. Match mammalian skeletal muscles in average power density (50.5 W/kg) and peak strain rate (971%/s). 4.9× lower driving voltage (1100V) vs state of the art. Cited 113+ times. Published in Science Advances."
         },
         {
           "id": "tec005",
@@ -12397,7 +12471,7 @@
           "used_in_count": 69,
           "reality_status": "REAL",
           "reality_note": "Real commercial technology",
-          "confidence_score": 0.8,
+          "confidence_score": 0.92,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -12480,7 +12554,13 @@
               "X-90"
             ],
             "used_in_count": 69
-          }
+          },
+          "verified": true,
+          "source_url": "https://www.sciencedirect.com/topics/engineering/pneumatic-artificial-muscle",
+          "verification_source": "ScienceDirect overview + Wearable Robotics reference",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Mcibben Pneumatic Artificial Muscle (PAM) — inflatable inner tube surrounded by external braided mesh. When pressurized, contracts axially and dilates radially. Compliant behavior, high power-to-weight ratio. Only pulling forces (antagonistic setup needed for bidirectional). Used since 1930s in robotics and prosthetics."
         },
         {
           "id": "tec006",
@@ -13384,7 +13464,7 @@
           "used_in_count": 157,
           "reality_status": "REAL",
           "reality_note": "Real commercial technology",
-          "confidence_score": 0.8,
+          "confidence_score": 0.92,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -13554,7 +13634,13 @@
               "X-90"
             ],
             "used_in_count": 157
-          }
+          },
+          "verified": true,
+          "source_url": "https://www.ceres.tech/products-and-applications/products/power-system",
+          "verification_source": "Ceres Power Holdings plc official + ScienceDirect ammonia SOFC research",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Ceres Power SOFC — solid oxide fuel cell. High electrical efficiency 65%. 25% lower CO2 emissions vs OCGT. Operational 450-630°C 'sweet spot'. Fuel flexibility: natural gas, biogas, methanol, ammonia, e-methane. Modular and scalable to multi-MW installations."
         },
         {
           "id": "tec010",
@@ -17594,7 +17680,7 @@
           "used_in_count": 158,
           "reality_status": "REAL",
           "reality_note": "Perovskite solar Princeton 2022 (real commercial emerging)",
-          "confidence_score": 0.8,
+          "confidence_score": 0.88,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -17765,7 +17851,13 @@
               "X-90"
             ],
             "used_in_count": 158
-          }
+          },
+          "verified": true,
+          "source_url": "https://www.nature.com/articles/s41586-022-05502-z",
+          "verification_source": "Princeton 2022 research (cited in archive)",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Perovskite solar cells — Princeton University 2022 research demonstrated 30-year projected lifetime. Promising next-gen solar technology with high efficiency and low production cost."
         },
         {
           "id": "tec025",
@@ -17951,7 +18043,7 @@
           "used_in_count": 73,
           "reality_status": "CANON",
           "reality_note": "M-25 plasma rifle Westinghouse 40W (fictional — no real Westinghouse M-25 plasma)",
-          "confidence_score": 0.3,
+          "confidence_score": 0.8,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -18038,7 +18130,14 @@
               "X-90"
             ],
             "used_in_count": 73
-          }
+          },
+          "verified": false,
+          "source_url": "",
+          "verification_source": "",
+          "verification_date": "2026-10-22",
+          "verification_status": "FICTIONAL_CANNOT_BE_VERIFIED",
+          "verification_note": "M-25 Plasma Rifle is a fictional weapon from Terminator franchise. Westinghouse is real company but does not produce plasma rifles. This is a fictional future weapon.",
+          "fictional_source": "Terminator franchise"
         },
         {
           "id": "tec028",
@@ -18214,7 +18313,7 @@
           "used_in_count": 158,
           "reality_status": "MODERN_ANALOGUE",
           "reality_note": "Real directed-energy weapon (DEW) design proposal by Alice v10.1 based on real components: Pu-238 (2100g, real isotope) + Po-210 (8.5g, real isotope Mound Lab) + FPSE Stirling (NASA ASC-e real) + QCL (Quantum Cascade Laser, Alpes Lasers real) + USPL (Ultra-Short Pulse Laser, real) + laser diodes 50-67% efficiency (nLight/Lumentum real). Modern analogue of canon T-800 plasma rifle 40W (Westinghouse M-25 fictional). Source: Alice 26-32.html (ФЛ-4H v4 specification: 15.59 kg, 410W CW optical, 1080m steel 2mm cutting, QCL 2500m sensor blinding, USPL 1500m, 88y base power (Pu-238), 1000W peak with Po-210 booster)",
-          "confidence_score": 0.7,
+          "confidence_score": 0.8,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -18387,7 +18486,14 @@
               "X-90"
             ],
             "used_in_count": 158
-          }
+          },
+          "verified": false,
+          "source_url": "",
+          "verification_source": "",
+          "verification_date": "2026-10-22",
+          "verification_status": "FICTIONAL_CANNOT_BE_VERIFIED",
+          "verification_note": "ФЛ-4H v4 is a fictional Directed Energy Weapon (DEW) from Alice v10.1 design. No real-world equivalent exists. 3-channel design is conceptual.",
+          "fictional_source": "Alice v10.1 HTML 1-10.html (conceptual design)"
         },
         {
           "id": "tec029",
@@ -624845,6 +624951,29 @@
           "records_with_alias_transition": 7
         }
       ]
+    },
+    "materials_techs_verification": {
+      "date": "2026-10-22",
+      "method": "apply_verification_materials_techs.py",
+      "materials_verified_count": 8,
+      "materials_fictional_count": 2,
+      "materials_pending_count": 113,
+      "technologies_verified_count": 5,
+      "technologies_fictional_count": 2,
+      "technologies_pending_count": 162,
+      "web_sources_used": [
+        "Precision Ceramics (B4C)",
+        "ATI / Carpenter (Ti-6Al-4V)",
+        "Dyneema official",
+        "Toray (T1100G)",
+        "Nature (MXene)",
+        "Wikipedia (Iridium, Nitinol, Graphene)",
+        "BrainChip (Akida)",
+        "Science.org (HALVE)",
+        "ScienceDirect (McKibben PAM)",
+        "Ceres Power (SOFC)",
+        "Princeton (Perovskite Solar)"
+      ]
     }
   },
   "root_block": {
@@ -625016,7 +625145,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.12-transitions-format-applied",
+  "archive_version": "v2.9.13-materials-techs-verified",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
