@@ -1,15 +1,15 @@
 ---
 date: 2026-10-22
-iteration_number: 479
-captured_at: 2026-10-22T17:03:26.950630+00:00
+iteration_number: 480
+captured_at: 2026-10-22T17:09:35.278410+00:00
 ---
 
-# Iteration #479
+# Iteration #480
 
 ## User Request
 
-Да удали 47 компонент и преобразуй так все эволюции
+А что есть в других эволюциях
 
 ## AI Response
 
-Готово! comp047 удалён, comp182 теперь single source of truth. Действия: (1) comp047 удалён из reg_components.records — count 182→181; (2) comp182 помечен is_single_source_of_truth=True, merged_from=[{from_component_id='comp047', merge_date='2026-10-22', history_preserved_in='reg_evolution_chains[stirling_engine].transitions[0]', reconstruction_possible=True, reconstruction_method='reverse-apply evolution_diff v2_to_v3'}], merge_history_note объясняет merge; (3) Обновлено comp182.specialized.evolution_context.current_archive_uses: BEFORE 'comp051 rtg_capsule + comp047 fpse_stirling' → AFTER 'comp051 rtg_capsule + comp182 fpse_stirling_v3_upgraded'; (4) reg_evolution_chains[stirling_engine].phases[1] (v2_ASRG_hybrid) помечен: component_deleted=True, component_deleted_date='2026-10-22', component_reconstructable=True, reconstruction_via='evolution_diff v2_to_v3 (in transitions[0])', reconstruction_method='reverse-apply 17 field-level changes to comp182', original_component_data_preserved='in evolution_diff.changes (old_value/old_array fields)'; (5) Verified runtime registries (reg_rti, reg_sub_layout, reg_ext, reg_dgp, reg_typ, reg_evolution) уже clean of comp047 (from apply_evolution_supersession.py earlier). OTHER EVOLUTION CHAINS: None — stirling_engine единственная component evolution chain в архиве (per audit concepts/all_evolution_cases_audit.json). Так как других evolution chains нет — все преобразования завершены. FINAL STATE: reg_components 181 (was 182, -1); Stirling component=comp182 только (single source of truth); History preserved in 17 field-level changes evolution_diff; Reconstruction: reverse-apply evolution_diff to comp182; v5 upgrade path в comp182 (active), v5_future planned; TiN/AlN superlattice VERIFIED. Backup: archive.pre_comp047_deletion.bak.json. Archive version: v2.9.11-comp047-merged. Коммит 8e27fe6 запушен.
+В архиве 5 типов эволюций (5 registries с evolution-related fields): (1) reg_evolution (167 records, per-model timeline) — version_history 27 versions (v1 РИТЭГ→v25 Финал), 9 technology_replacements (Pu-238 RTG→ASRG Stirling etc.), 12 cross_model_improvements, 5 thermal_stealth_improvements, 6 optical_upgrades, 22 assembly_bottlenecks, has_full_evolution (26 True/141 False), predecessor/successor; (2) reg_evolution_chains (1 record, NEW — component supersession) — stirling_engine chain с 4 phases (v1_baseline historical → v2_ASRG_hybrid superseded+deleted → v3_upgraded_ASRG current → v5_future planned), 1 transition (v2_to_v3 с 17 field-level changes); (3) reg_sub_layout.evolution (167 records, per-model sub-layout) — дублирует reg_evolution version_history + audit_trail + restructuring history (_restructured, _restructure_date, _restructure_from_version, _restructure_to_version — T-800: v1.25→v2.0.0 на 2026-10-21); (4) reg_typ (68 records, type hierarchy) — parent_type, subfunction, status (production/experimental), superseded_by (поле есть, 0 records используют — reserved), component_count + component_ids (links to reg_components); (5) reg_ali (16 records, aliases/orphans) — alias_type (english_alias, variant, character_instance, weapon_system, canonical_standalone, generic_term), canonical_model_id mapping (HK-Aerial→HK-Воздушный, T-900_Heavy→T-900, Cameron→TOK715, Cromartie→T-888), 10/16 с canonical assigned, 6/16 orphans (weapon systems). TOTALS: 5 registries, 519 total records (167+1+167+68+16). RELATIONSHIPS: reg_evolution ↔ reg_sub_layout (both 167 records, version_history duplicates); reg_evolution.v3_stirling_upgrade.component_id ↔ reg_evolution_chains.phases[2].component_id (все 167 моделей ссылаются на comp182); reg_typ.component_ids → reg_components; reg_ali.canonical_model_id → models. Отчёт: concepts/all_evolutions_in_archive_overview.json. Коммит 198e654 запушен.
