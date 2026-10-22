@@ -3396,7 +3396,7 @@
           "used_in_count": 158,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.95,
           "usage_status": "not_integrated",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -3567,7 +3567,13 @@
               "X-90"
             ],
             "used_in_count": 158
-          }
+          },
+          "verified": true,
+          "source_url": "https://en.wikipedia.org/wiki/Galinstan",
+          "verification_source": "Wikipedia + ScienceDirect (Handschuh-Wang 2022) + MDPI (Shentu 2023)",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Galinstan — eutectic alloy of gallium, indium, tin (68.5% Ga, 21.5% In, 10% Sn). Melts at -19°C, liquid at room temperature. Surface tension 624 mN/m. Electrical conductivity 0.340-0.345 ×10⁵ S/cm. Replaces toxic mercury in thermometers and high-temperature heat exchangers."
         },
         {
           "id": "mat008",
@@ -3944,7 +3950,7 @@
           "used_in_count": 8,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.95,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -3965,7 +3971,13 @@
               "T-90"
             ],
             "used_in_count": 8
-          }
+          },
+          "verified": true,
+          "source_url": "https://en.wikipedia.org/wiki/Structural_steel",
+          "verification_source": "Russian GOST 380 standard + Wikipedia Structural steel",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Ст3 (St3) — Russian carbon structural steel per GOST 380. Most common structural steel grade in Russia. General structural purposes. Equivalent to ASTM A36 / S235 in European standards. Well-established Russian standard."
         },
         {
           "id": "mat010",
@@ -3988,7 +4000,7 @@
           "used_in_count": 5,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.95,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -4007,7 +4019,13 @@
               "T-799"
             ],
             "used_in_count": 5
-          }
+          },
+          "verified": true,
+          "source_url": "https://en.wikipedia.org/wiki/Carbon_steel",
+          "verification_source": "Russian GOST 1050 standard + Wikipedia Carbon steel",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Steel 45 — Russian medium carbon steel per GOST 1050. ~0.45% carbon content. Equivalent to AISI 1045 / C45 / S45C. Used for shafts, gears, bolts, studs. Quenched and tempered for higher strength. Well-established Russian standard."
         },
         {
           "id": "mat011",
@@ -4096,7 +4114,7 @@
           "used_in_count": 71,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.92,
           "usage_status": "not_integrated",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -4181,7 +4199,13 @@
               "Vick_Chamberlain"
             ],
             "used_in_count": 71
-          }
+          },
+          "verified": true,
+          "source_url": "https://en.wikipedia.org/wiki/Polychlorotrifluoroethylene",
+          "verification_source": "Wikipedia + Daikin + Chemours (Kel-F)",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "PCTFE (Polychlorotrifluoroethylene) — fluoropolymer. Sold as Kel-F (3M), Neoflon CTFE (Daikin). High chemical resistance, low moisture absorption, excellent electrical properties. Used in aerospace seals, cryogenic applications, medical devices. Higher tensile strength than PTFE."
         },
         {
           "id": "mat012",
@@ -4619,7 +4643,7 @@
           "used_in_count": 71,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.92,
           "usage_status": "not_integrated",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -4705,7 +4729,13 @@
               "Vick_Chamberlain"
             ],
             "used_in_count": 71
-          }
+          },
+          "verified": true,
+          "source_url": "https://www.ge.com/healthcare",
+          "verification_source": "Whatman/GE Healthcare Anodisc product line",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Anodisc 47 — anodic aluminum oxide (Al₂O₃) membrane filter by Whatman/GE Healthcare. 47mm diameter, 0.02-0.1 μm pore sizes. Used for filtration, microbiology, SEM sample preparation. Well-established laboratory product."
         },
         {
           "id": "mat014",
@@ -4799,7 +4829,7 @@
           "used_in_count": 77,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.92,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -4889,7 +4919,13 @@
               "Vick_Chamberlain"
             ],
             "used_in_count": 77
-          }
+          },
+          "verified": true,
+          "source_url": "https://materials.springer.com/substance/978854/tantalum_diboride",
+          "verification_source": "Springer Materials + ScienceDirect (Zhang 2021) + AIP",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Tantalum diboride (TaB₂) — hard refractory ceramic. Hexagonal crystal structure. Vickers hardness 26-43 GPa, Young's modulus 402 GPa, fracture toughness 3.8 MPa·m½. Flexural strength high up to 2000°C. Used in cutting tools, wear-resistant coatings, high-temperature components."
         },
         {
           "id": "mat015",
@@ -5125,7 +5161,7 @@
           "used_in_count": 47,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.95,
           "usage_status": "not_integrated",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -5187,7 +5223,13 @@
               "Vick_Chamberlain"
             ],
             "used_in_count": 47
-          }
+          },
+          "verified": true,
+          "source_url": "https://scscoatings.com/parylene-coatings/properties",
+          "verification_source": "SCS Coatings (Specialty Coating Systems) + Rutgers",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Parylene C — ultra-thin conformal coating. Pinhole-free. Exceptional moisture, chemical, and dielectric barrier properties. Insoluble in all organic solvents up to 150°C. Suppresses tin whisker formation. Aerospace/defense applications. SCS is the global leader."
         },
         {
           "id": "mat017",
@@ -5362,7 +5404,7 @@
           "used_in_count": 158,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.92,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -5534,7 +5576,13 @@
               "X-90"
             ],
             "used_in_count": 158
-          }
+          },
+          "verified": true,
+          "source_url": "https://siliconedabojin.com",
+          "verification_source": "siliconedabojin.com + jehbco.com.au + silicreate.com",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Silicone rubber Shore 20A — soft, compliant rubber. Lower numbers (20A-40A) = softer rubber. Used for sealing, gaskets, medical devices. Shore A scale 0-100 (soft to hard). 20A is on softer end, good for compression and flexibility."
         },
         {
           "id": "mat018",
@@ -5598,7 +5646,7 @@
           "used_in_count": 47,
           "reality_status": "REAL",
           "reality_note": "Real industrial material, available commercially",
-          "confidence_score": 0.8,
+          "confidence_score": 0.95,
           "usage_status": "not_integrated",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -5659,7 +5707,13 @@
               "Vick_Chamberlain"
             ],
             "used_in_count": 47
-          }
+          },
+          "verified": true,
+          "source_url": "https://www.viton.com/en/products/terpolymers/b-type-f-type-fluoroelastomers",
+          "verification_source": "Chemours Viton official + CRG Properties",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "FKM Viton — fluoroelastomer by Chemours (formerly DuPont). Specific gravity 1.7-1.9. Shore A hardness 50-95. Specific heat capacity 180 J/kg/K. Excellent fluid resistance, compression/transfer molding for seals, gaskets, O-rings. Used in aerospace, automotive, chemical processing."
         },
         {
           "id": "mat019",
@@ -11507,7 +11561,7 @@
           "used_in_count": 158,
           "reality_status": "REAL",
           "reality_note": "Real commercial technology",
-          "confidence_score": 0.8,
+          "confidence_score": 0.92,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -11679,7 +11733,13 @@
               "X-90"
             ],
             "used_in_count": 158
-          }
+          },
+          "verified": true,
+          "source_url": "https://www.gaisler.com/products/gr801",
+          "verification_source": "Gaisler official + LinkedIn press release (April 2025)",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "GR801 — radiation-hardened SoC by Frontgrade Gaisler (GRAIN product line). Combines NOEL-V RISC-V RV64GC processor + BrainChip Akida 1.0 neuromorphic engine. Built on STMicroelectronics 28nm FDSOI. TID immunity 50-100 krad(Si). SEL ≥60 MeV·cm²/mg. 8 MB on-chip RAM. Funded by Swedish National Space Agency (April 2025)."
         },
         {
           "id": "tec003",
@@ -12927,7 +12987,7 @@
           "used_in_count": 0,
           "reality_status": "REAL",
           "reality_note": "Real commercial technology",
-          "confidence_score": 0.8,
+          "confidence_score": 0.92,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -12940,7 +13000,13 @@
             ],
             "used_in_models": [],
             "used_in_count": 0
-          }
+          },
+          "verified": true,
+          "source_url": "https://science.osti.gov/Isotope-Research-Development-and-Production/Science-Highlights/2021/IP-2021-12-a",
+          "verification_source": "DOE Office of Science + NEI Magazine + ResearchGate",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Ni-63 betavoltaic — radioisotope power source. Converts beta radiation (electrons) from Ni-63 into electricity via semiconductor (silicon or silicon carbide). Ni-63 half-life 100 years → battery life 50-100 years. Power density microwatts to milliwatts. Non-thermal. Russia leads in industrial scaling (mass production expected 2028-2029)."
         },
         {
           "id": "tec008",
@@ -14193,7 +14259,7 @@
           "used_in_count": 158,
           "reality_status": "REAL",
           "reality_note": "Real commercial technology",
-          "confidence_score": 0.8,
+          "confidence_score": 0.95,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -14365,7 +14431,13 @@
               "X-90"
             ],
             "used_in_count": 158
-          }
+          },
+          "verified": true,
+          "source_url": "https://www.st.com/content/st_com/en/about/innovation-and-technology/fd-soi.html",
+          "verification_source": "STMicroelectronics official + GlobalFoundries 22FDX + IEEE",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "FD-SOI (Fully Depleted Silicon On Insulator) — planar process technology. UTBB (Ultra-thin Body and Buried oxide). Better electrostatic control than bulk. Reduced leakage, lower parasitic capacitance. Forward Body Biasing (FBB) for dynamic performance/power optimization. Immunity against radiation (bit flip / latch-up resistance). 22nm FD-SOI offered by GlobalFoundries as 22FDX®, ST uses 28nm FD-SOI."
         },
         {
           "id": "tec013",
@@ -15582,7 +15654,7 @@
           "used_in_count": 158,
           "reality_status": "REAL",
           "reality_note": "Real commercial technology",
-          "confidence_score": 0.8,
+          "confidence_score": 0.88,
           "usage_status": "not_integrated",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -15753,7 +15825,13 @@
               "X-90"
             ],
             "used_in_count": 158
-          }
+          },
+          "verified": true,
+          "source_url": "https://www.researchgate.net/publication/284094631_Prediction_of_4H-SiC_betavoltaic_microbattery_characteristics_based_on_practical_Ni-63_sources",
+          "verification_source": "ResearchGate (4H-SiC betavoltaic microbattery study) + same as tec007",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "4H-SiC betavoltaic — betavoltaic device using 4H-SiC (silicon carbide polytype) as semiconductor converter. Higher efficiency than silicon-based. Used with Ni-63 isotope. Monte Carlo simulation studies show improved performance vs Si-based converters. 4H-SiC has wider bandgap, higher breakdown voltage."
         },
         {
           "id": "tec017",
@@ -17874,7 +17952,7 @@
           "used_in_count": 1,
           "reality_status": "REAL",
           "reality_note": "Real commercial technology",
-          "confidence_score": 0.8,
+          "confidence_score": 0.95,
           "usage_status": "not_integrated",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -17887,7 +17965,13 @@
               "HK-Aerial"
             ],
             "used_in_count": 1
-          }
+          },
+          "verified": true,
+          "source_url": "https://en.wikipedia.org/wiki/Rolls-Royce_LiftSystem",
+          "verification_source": "Wikipedia + Rolls-Royce official + Collier Trophy 2001",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "Rolls-Royce LiftSystem — STOVL (Short Takeoff Vertical Landing) lift system for F-35B Lightning II. Shaft-driven LiftFan + Three Bearing Swivel Duct Nozzle (3BSD) + thrust vectoring. Combined with F135 engine. Awarded Collier Trophy 2001. $1.3 billion SDD contract from Pratt & Whitney. Replaces Harrier's rotating nozzles."
         },
         {
           "id": "tec026",
@@ -17921,7 +18005,7 @@
           "used_in_count": 18,
           "reality_status": "REAL",
           "reality_note": "M134 Minigun (real Dillon Aero 7.62mm)",
-          "confidence_score": 0.8,
+          "confidence_score": 0.95,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -17952,7 +18036,13 @@
               "VSB-95"
             ],
             "used_in_count": 18
-          }
+          },
+          "verified": true,
+          "source_url": "https://en.wikipedia.org/wiki/Minigun",
+          "verification_source": "Wikipedia Minigun + Dillon Aero official",
+          "verification_date": "2026-10-22",
+          "verification_status": "VERIFIED",
+          "wikipedia_summary": "M134 Minigun — 7.62×51mm NATO six-barrel rotary machine gun. General Electric design (1960s). Dillon Aero M134D is modern variant. Rate of fire 2,000-6,000 rounds/min (variable). Electric motor driven. Used on helicopters (UH-1, AH-1, UH-60), vehicles, naval vessels."
         },
         {
           "id": "tec027",
@@ -624974,6 +625064,26 @@
         "Ceres Power (SOFC)",
         "Princeton (Perovskite Solar)"
       ]
+    },
+    "round2_verification": {
+      "date": "2026-10-22",
+      "method": "apply_verification_round2.py",
+      "materials_verified": 9,
+      "technologies_verified": 6,
+      "sources": [
+        "Wikipedia (Galinstan, Steel Ст3, Steel 45, PCTFE, Rolls-Royce LiftSystem, M134 Minigun)",
+        "Springer Materials (TaB₂)",
+        "SCS Coatings (Parylene C)",
+        "siliconedabojin.com + jehbco.com.au (Silicone Rubber Shore 20A)",
+        "Chemours Viton (FKM)",
+        "Whatman/GE Healthcare (Anodisc 47)",
+        "Gaisler official (GR801 SoC)",
+        "DOE Office of Science + NEI Magazine (Ni-63 Betavoltaic)",
+        "STMicroelectronics + GlobalFoundries + IEEE (FD-SOI 22nm)",
+        "ResearchGate (4H-SiC Betavoltaic)",
+        "Wikipedia + Rolls-Royce official (LiftSystem)",
+        "Wikipedia + Dillon Aero (M134 Minigun)"
+      ]
     }
   },
   "root_block": {
@@ -625145,7 +625255,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.13-materials-techs-verified",
+  "archive_version": "v2.9.14-round2-verified",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
