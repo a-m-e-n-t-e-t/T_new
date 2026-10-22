@@ -462373,7 +462373,11 @@
                 "source": "Alice v10.1 HTML 1-10.html v5",
                 "cumulative_multiplier": 5.745,
                 "cumulative_multiplier_old": 4.992,
-                "upgrade_replacement_applied": "TiN_coating → TiN_AlN_superlattice (2026-10-22)"
+                "upgrade_replacement_applied": "TiN_coating → TiN_AlN_superlattice (2026-10-22)",
+                "applies_to_current_version": false,
+                "historical_reference_note": "This v5_upgrade_available field was originally in comp047 (v2 baseline). However, comp047 is now superseded by comp182 (v3 upgraded). v5 upgrade applies AFTER v3 (comp182) + v4 (endoskeleton flexures) per applies_after field. Therefore v5_upgrade_available has been MOVED to comp182 (current version). This field retained in comp047 as historical reference only.",
+                "moved_to": "comp182",
+                "moved_date": "2026-10-22"
               }
             }
           },
@@ -477055,6 +477059,22 @@
                 "start_cycles": 100000,
                 "power_output_per_unit_W": 175,
                 "maintenance": "none (eliminated)"
+              },
+              "v5_upgrade_available": {
+                "upgrade_name": "Пятиосевая оптимизация флексур",
+                "description": "5 methods to extend flexure life: ECAP (+60%), LSP (+35%), USRP (+7.5%), Geometric (×0.5 stress), TiN/AlN superlattice (+23.7%). Cumulative ×5.745 (was ×4.992 with single-layer TiN). Inconel 625 → 144y, Ti-6Al-4V → 86-115y.",
+                "lifetime_extension": "flexures 15-20y (Ti-6Al-4V) / 25y (Inconel 625) → 86-115y (Ti-6Al-4V) / 144y (Inconel 625)",
+                "applies_after": "v3 (MarM-247 hot head upgrade) + v4 (Ti-6Al-4V flexures from endoskeleton)",
+                "source": "Alice v10.1 HTML 1-10.html v5",
+                "cumulative_multiplier": 5.745,
+                "cumulative_multiplier_old": 4.992,
+                "upgrade_replacement_applied": "TiN_coating → TiN_AlN_superlattice (2026-10-22)",
+                "applies_to_current_version": true,
+                "moved_date": "2026-10-22",
+                "applies_to_component": "comp182",
+                "applies_to_evolution_phase": "v3_upgraded",
+                "moved_from": "comp047",
+                "active_upgrade_path": true
               }
             }
           },
@@ -598594,7 +598614,11 @@
                 "Source: comp047.v5_upgrade_available (TiN/AlN superlattice replaces TiN_coating as of 2026-10-22)"
               ],
               "update_date": "2026-10-22",
-              "replacement_applied": "TiN_coating → TiN_AlN_superlattice"
+              "replacement_applied": "TiN_coating → TiN_AlN_superlattice",
+              "applies_to_component": "comp182",
+              "applies_to_evolution_phase": "v3_upgraded",
+              "v5_upgrade_path_now_in": "comp182.evolution.layered_design.v5_upgrade_available",
+              "historical_reference_in": "comp047 (superseded)"
             }
           ]
         }
@@ -599956,6 +599980,15 @@
         "comp182.degradation.mitigations[3]",
         "reg_evolution_chains[stirling_engine].phases[v5_future]"
       ]
+    },
+    "v5_upgrade_moved": {
+      "date": "2026-10-22",
+      "method": "move_v5_upgrade_to_comp182.py",
+      "action": "Moved v5_upgrade_available from comp047 (superseded) to comp182 (current)",
+      "reason": "v5_upgrade_available.applies_after='v3 + v4' means v5 is applied AFTER v3 (=comp182). Therefore v5_upgrade_available logically belongs in comp182 (current version), not in comp047 (superseded baseline).",
+      "comp047_status": "v5 retained as historical_reference with applies_to_current_version=false",
+      "comp182_status": "v5 added as active_upgrade_path with applies_to_current_version=true",
+      "reg_evolution_chains_v5_future_updated": true
     }
   },
   "root_block": {
@@ -600127,7 +600160,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.8-TiN-AlN-superlattice",
+  "archive_version": "v2.9.9-v5-moved-to-comp182",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
