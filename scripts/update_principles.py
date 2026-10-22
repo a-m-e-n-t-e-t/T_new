@@ -277,8 +277,9 @@ def get_prompt_version():
 
 
 def detect_prompt_change():
-    """Check if prompt file has changed since last principles extraction.
-    Returns (changed, new_hash, old_hash, new_version)."""
+    """Check if prompt file has changed since last check.
+    Returns (changed, new_hash, old_hash, new_version).
+    NOTE: Principles don't duplicate prompt content — just detect change for CHANGELOG note."""
     new_hash = get_prompt_hash()
     old_hash = get_cached_prompt_hash()
     
@@ -570,30 +571,16 @@ def main():
         print(f"  ⚠ {CURRENT_PRINCIPLES} not found — skipping")
         return
     
-    # === Step 0: Check if prompt file changed → re-extract initial principles ===
-    print("  [0/4] Detect prompt file changes (initial principles may have evolved)")
+    # === Step 0: Check if prompt file changed → just note in CHANGELOG ===
+    print("  [0/4] Detect prompt file changes (initial rules source updated?)")
     prompt_changed, new_hash, old_hash, prompt_version = detect_prompt_change()
     
     if prompt_changed:
-        print(f"    ⚠ PROMPT CHANGED! (hash: {old_hash[:8] if old_hash else 'None'}... → {new_hash[:8]}...)")
-        print(f"    New prompt version: v{prompt_version}")
-        print(f"    Re-extracting initial principles...")
-        
-        if not check_only:
-            # Save current principles as historical first
-            content = read_current_principles()
-            fm, _ = parse_front_matter(content)
-            old_principles_version = fm.get("version", "1.2")
-            save_historical_version(old_principles_version)
-            print(f"    ✓ Saved historical: principles/v{old_principles_version}/principles.md")
-            
-            # Re-extract initial principles
-            success = re_extract_initial_principles(prompt_version)
-            if success:
-                print(f"    ✓ Re-extracted initial principles from prompt v{prompt_version}")
-                print(f"    ✓ Bumped principles version")
-            else:
-                print(f"    ⚠ Re-extraction failed")
+        print(f"    ⚠ PROMPT CHANGED! (v{prompt_version}, hash: {old_hash[:8] if old_hash else 'None'}... → {new_hash[:8]}...)")
+        print(f"    NOTE: Principles don't duplicate prompt content — no re-extraction needed")
+        print(f"    Just noting in CHANGELOG that initial rules source updated")
+        # Update cached hash
+        save_prompt_hash(new_hash)
     else:
         print(f"    ✓ Prompt unchanged (v{prompt_version}, hash: {new_hash[:8] if new_hash else 'N/A'}...)")
     
@@ -629,16 +616,15 @@ def main():
     
     # === Step 3: Update principles metadata (version bump if modification detected) ===
     print("\n  [3/4] Updating principles/current/principles.md metadata")
-    if modification_info and not prompt_changed:
-        # Only save historical + bump if prompt didn't already trigger it
+    if modification_info:
+        # Save historical + bump version
         content = read_current_principles()
         fm, _ = parse_front_matter(content)
-        old_version = fm.get("version", "1.2")
+        old_version = fm.get("version", "2.0")
         hist_path = save_historical_version(old_version)
         print(f"    ✓ Saved historical: principles/v{old_version}/principles.md")
     
-    if not prompt_changed:
-        update_principles_metadata(modification_info)
+    update_principles_metadata(modification_info)
     print(f"    ✓ Updated metadata (last_updated)")
     
     # === Step 4: Regenerate INDEX.md + update CHANGELOG.md ===
@@ -652,14 +638,14 @@ def main():
     if prompt_changed:
         today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         prompt_change_entry = (
-            f"\n### {today} — Prompt revision detected\n"
-            f"Prompt file changed: hash {old_hash[:8] if old_hash else 'None'}... → {new_hash[:8]}...\n"
-            f"New prompt version: v{prompt_version}\n"
-            f"Action: Re-extracted initial principles, bumped principles version\n"
+            f"\n### {today} — Initial rules source updated\n"
+            f"Prompt file changed: v{prompt_version} (hash {old_hash[:8] if old_hash else 'None'}... → {new_hash[:8]}...)\n"
+            f"NOTE: Principles don't duplicate prompt content — no re-extraction needed.\n"
+            f"See prompts/CHANGELOG.md for prompt revision details.\n"
         )
         with open(CHANGELOG_PATH, "a", encoding="utf-8") as f:
             f.write(prompt_change_entry)
-        print(f"    ✓ CHANGELOG.md updated with prompt change event")
+        print(f"    ✓ CHANGELOG.md updated with prompt source update note")
     elif scan_result and scan_result['files_with_matches'] > 0:
         today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         with open(CHANGELOG_PATH, "r", encoding="utf-8") as f:
