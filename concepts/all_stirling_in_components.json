@@ -1,0 +1,154 @@
+{
+  "query": "Найди все стирлинги в компонентах",
+  "archive_version": "v2.9.5-flexures-verified",
+  "search_date": "2026-10-22",
+  "components_with_stirling": [
+    {
+      "id": "comp047",
+      "name": "fpse_stirling",
+      "first_seen_in": "T-800",
+      "verified": true,
+      "status": "VERIFIED",
+      "confidence": 0.8,
+      "reality": "REAL"
+    },
+    {
+      "id": "comp048",
+      "name": "m_rgo_supercaps",
+      "first_seen_in": "T-800",
+      "verified": true,
+      "status": "VERIFIED_UNCONFIRMED",
+      "confidence": 0.5,
+      "reality": "SPECULATIVE",
+      "note": "Mentions Stirling in failure_modes"
+    },
+    {
+      "id": "comp049",
+      "name": "nh3_sofc",
+      "first_seen_in": "T-800",
+      "verified": true,
+      "status": "VERIFIED",
+      "confidence": 0.8,
+      "reality": "REAL",
+      "note": "Mentions Stirling in source"
+    },
+    {
+      "id": "comp050",
+      "name": "ni63_betavoltaic",
+      "first_seen_in": "T-800",
+      "verified": true,
+      "status": "VERIFIED_UNCONFIRMED",
+      "confidence": 0.5,
+      "reality": "SPECULATIVE",
+      "note": "Mentions Stirling in failure_modes"
+    },
+    {
+      "id": "comp051",
+      "name": "rtg_capsule",
+      "first_seen_in": "T-800",
+      "verified": true,
+      "status": "VERIFIED_UNCONFIRMED",
+      "confidence": 0.5,
+      "reality": "SPECULATIVE",
+      "note": "Mentions Stirling in failure_modes"
+    },
+    {
+      "id": "comp052",
+      "name": "teg_secondary",
+      "first_seen_in": "T-800",
+      "verified": true,
+      "status": "VERIFIED",
+      "confidence": 0.8,
+      "reality": "REAL",
+      "note": "Mentions Stirling in source"
+    },
+    {
+      "id": "comp053",
+      "name": "tpv_backup",
+      "first_seen_in": "T-800",
+      "verified": true,
+      "status": "VERIFIED_UNCONFIRMED",
+      "confidence": 0.5,
+      "reality": "SPECULATIVE",
+      "note": "Mentions Stirling in failure_modes"
+    },
+    {
+      "id": "comp182",
+      "name": "fpse_stirling_v3_upgraded",
+      "first_seen_in": "T-800 (Alice v10.1 expert design v3)",
+      "verified": true,
+      "status": "VERIFIED",
+      "confidence": 0.85,
+      "reality": "SPECULATIVE",
+      "note": "v3 upgrade replaces comp047"
+    }
+  ],
+  "materials_with_stirling_in_name": [
+    {
+      "id": "mat038",
+      "name": "FPSE (Free Piston Stirling Engine), 46% efficiency",
+      "verified": true,
+      "confidence": 0.8
+    }
+  ],
+  "technologies_with_stirling_in_name": [
+    {
+      "id": "tec003",
+      "name": "FPSE Stirling (NASA ASC-e/SRSC)",
+      "verified": null,
+      "note": "⚠️ НЕ верифицирована!"
+    },
+    {
+      "id": "tec044",
+      "name": "FPSE Stirling (NASA ASC-e)",
+      "verified": true,
+      "source": "Derived from component name"
+    },
+    {
+      "id": "tec056",
+      "name": "Advanced Stirling Radioisotope Generator (ASRG)",
+      "verified": true,
+      "source": "NASA ASRG documentation"
+    },
+    {
+      "id": "tec065",
+      "name": "Free Piston Stirling Engine (FPSE)",
+      "verified": true,
+      "source": "Sunpower ASC-e spec"
+    },
+    {
+      "id": "tec091",
+      "name": "Stirling Cycle (thermodynamic)",
+      "verified": true,
+      "source": "Wikipedia Stirling engine"
+    }
+  ],
+  "models_with_stirling": [
+    {
+      "id": "T-90_Stirling",
+      "name": "T-90 (Stirling novels)",
+      "verified": true,
+      "confidence": 0.88,
+      "source_url": "https://en.wikipedia.org/wiki/T2_Trilogy"
+    }
+  ],
+  "usage_of_T90_Stirling_model": {
+    "technologies_mentioning_T90_Stirling": 22,
+    "materials_mentioning_T90_Stirling": 17,
+    "components_with_first_seen_in_T90_Stirling": 0
+  },
+  "summary": {
+    "total_components_with_stirling": 8,
+    "total_materials_with_stirling_in_name": 1,
+    "total_technologies_with_stirling_in_name": 5,
+    "total_models_with_stirling": 1,
+    "total_elements_with_stirling": 15,
+    "verification_status": {
+      "components_verified": "8/8 (100%)",
+      "materials_verified": "1/1 (100%)",
+      "technologies_verified": "4/5 (80%) — tec003 NOT verified",
+      "models_verified": "1/1 (100%)"
+    },
+    "unverified_element": "tec003 (FPSE Stirling NASA ASC-e/SRSC) — verified=None"
+  }
+}
