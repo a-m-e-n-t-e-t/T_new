@@ -1,15 +1,15 @@
 ---
 date: 2026-10-22
-iteration_number: 464
-captured_at: 2026-10-22T09:02:43.747782+00:00
+iteration_number: 465
+captured_at: 2026-10-22T09:08:30.690916+00:00
 ---
 
-# Iteration #464
+# Iteration #465
 
 ## User Request
 
-откати комит из преведущего сообщения, ты перепутал направление наследования (ты сделал от большего к меньшим а нужно от меньших к большим)
+проверь верификацию элементов стирлинга и более вложенных
 
 ## AI Response
 
-Откатил предыдущий коммит 99ad0d5 через git revert (коммит 6ed932d). Создал новый скрипт inherit_verification_to_models.py с правильным направлением: ОТ компонентов (меньшие) К моделям (большие). Алгоритм: для каждой модели находим все компоненты где defaults.first_seen_in == model_id; если хотя бы один компонент имеет provenance.verified=true — модель наследует verified=true, confidence=max(component confidence), source_url, inherited_from_components=[comp_ids]. Результат: до — 6/167 verified (web), после — 16/167 verified (6 web + 10 inherited). 10 моделей унаследовали верификацию: GRACE-X (20 comps), GRACE-S (19), GRACE-H (15), GRACE-L (10), T-1 (3), T-900 family (2), T-800 with minigun (1), M-95/Self IS (1), HK-Tank (1, дубликат web), T-800 Alice v10.1 (1). 151 моделей не имеют компонентов в reg_components. Archive version: v2.9.3-inherited-to-models. Backup: archive.pre_inherit_v2.bak.json. Коммиты 6ed932d (revert) + 3ae6629 (fix) запушены.
+Проверка верификации всех Stirling-элементов и вложенных завершена. Найдено: 2 основных компонента (comp047 fpse_stirling, comp182 fpse_stirling_v3_upgraded — оба verified=true); 11 материалов (mat003 Ta-10W — НЕ verified, остальные 10 verified); 2 технологии (tec044 FPSE Stirling, tec162 Laser Surface Texturing — оба verified); 1 модель (T-90_Stirling — НЕ verified). Веб-поиск: ATI Ta10W datasheet (atimaterials.com) + Wikipedia T2 Trilogy. Применена верификация: mat003 Ta-10W — verified=true, confidence 0.8→0.92, source_url=ATI datasheet, verification_type=manufacturer_datasheet, reality_note о aerospace применениях (nozzles, inserts, structural); T-90_Stirling model — verified=true, confidence=0.88, source_url=Wikipedia T2 Trilogy, summary про S.M. Stirling novels (2001-2004: Infiltrator, Rising Storm, Future War), design_basis=John Connor tissue sample. Inheritance: reg_sub_layout для T-90_Stirling обновлён verified=true. Компонентов с first_seen_in=T-90_Stirling нет (это novels-only model). Backup: archive.pre_stirling_verify.bak.json. Archive version: v2.9.4-stirling-verified. Скрипт verify_stirling_elements.py сохранён. Коммит 74cc7c1 запушен.
