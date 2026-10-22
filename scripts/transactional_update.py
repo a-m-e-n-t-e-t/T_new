@@ -368,6 +368,26 @@ def main():
     else:
         print(f"  ⚠ update_readme.py not found — skipping README update")
     
+    # === Phase 5: Auto-update proposal tracking dirs ===
+    print(f"\n=== Phase 5: Auto-update proposal tracking (dialog/hypotheses/improvements) ===")
+    tracking_script = f"{REPO_PATH}/scripts/update_proposal_tracking.py"
+    if not os.path.exists(tracking_script):
+        tracking_script = "/home/z/my-project/scripts/update_proposal_tracking.py"
+    if os.path.exists(tracking_script):
+        result = subprocess.run(
+            ["python3", tracking_script],
+            capture_output=True, text=True, timeout=30
+        )
+        if result.returncode == 0:
+            # Print summary lines
+            for line in result.stdout.strip().split("\n"):
+                if line.strip():
+                    print(f"  {line}")
+        else:
+            print(f"  ⚠ Proposal tracking update failed: {result.stderr[:200]}")
+    else:
+        print(f"  ⚠ update_proposal_tracking.py not found — skipping")
+    
     # === Summary ===
     print(f"\n=== Summary ===")
     passed = sum(1 for r in results if r["success"])

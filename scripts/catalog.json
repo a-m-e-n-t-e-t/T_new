@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 72,
+    "total_scripts": 73,
     "categories": [
       "analysis",
       "audit",
@@ -23,7 +23,7 @@
     ],
     "last_updated": "2026-10-21T05:41:46.960367+00:00",
     "catalog_version": "v1.9.0",
-    "last_auto_update": "2026-10-22T03:45:46.774370+00:00",
+    "last_auto_update": "2026-10-22T04:00:54.822432+00:00",
     "last_cleanup": "2026-10-22T03:13:23.170131+00:00"
   },
   "scripts": [
@@ -756,6 +756,16 @@
       "category": "misc",
       "description": "Cleanup low-count registries — remove empty + duplicate, document under-filled.",
       "lines": 181,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "update_proposal_tracking.py",
+      "version": "auto",
+      "category": "docs",
+      "description": "Auto-update proposal tracking directories:",
+      "lines": 284,
       "status": "active",
       "depends_on": [],
       "auto_added_date": "2026-10-22"

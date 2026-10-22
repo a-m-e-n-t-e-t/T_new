@@ -2,133 +2,197 @@
 
 > Согласно AI-38 — каждое предложение пользователя трактуется как гипотеза, требующая проверки, доработки и оптимизации.
 
-## Статистика
+## Статистика (auto-updated)
 
-- **Total hypotheses:** 4 (на 2026-10-19 v1.0-f.8)
+- **Total hypotheses:** 61
+- **Accepted:** 61
 - **Pending:** 0
 - **Testing:** 0
-- **Accepted:** 4 (H1 + Meta_H2 + H3 + H4)
 - **Rejected:** 0
-- **Acceptance rate:** 100% (4/4)
-- **Meta-hypotheses:** 1 (Meta_H2 — предлагается пользователю для ручного включения в промт v5.1 per AI-N12)
+- **Acceptance rate:** 100.0% (61/61)
+- **Last updated:** 2026-10-22 04:00 UTC
 
-## Активные гипотезы
+## Accepted (61)
 
-### H4 (accepted 2026-10-19T20:00:00Z)
+### H10_grace_class_not_t800.md
+**H10: Это варианты по типу Грейс а не т800**
 
-**Название:** Детализация ВСЕХ моделей канона (не только T-800) по образцу Алисы v10.1
+### H11_full_dossier_grace_spectrum.md
+**H11: Да**
 
-**Кратко:** Пользователь: «общие фразы вместо конкретных подсистем/технологий/материалов — как Intel 4004 vs Intel Core i9, оба 'процессор'». Web-search: coltan (Ta+Nb), Sr-90 (28.8 года), Loihi 2 (128 нейро-ядер, 10x faster), Akida 2 (1.2M нейронов, 30 мВт). 26 high_confidence моделей детализированы с конкретными alloy (Ti-6Al-4V+Ta, Ta-10W, RHA), isotope (Am-241, Sr-90, Kilopower U-235), SoC (GR801, Loihi 2, Akida 2, Jetson Orin AGX, Neuralink N1), actuators (McKibben, SMA, HALVE, TCP PEEK, Rolls-Royce LiftSystem, Energica Ego+). Archive: 91KB→121KB.
+### H12_vick_carl_canon_correction.md
+**H12: Вик не может быть типом Грейс он т888. Также интегрируй все модели Грейс типов в...**
 
-**Файл:** [hypotheses/accepted/H4_detail_all_models_like_Alice.md](accepted/H4_detail_all_models_like_Alice.md)
+### H13_execute_all_steps.md
+**H13: Выполни все следующие шаги**
 
-**Применено:** 26 high_confidence моделей получили 4 новых поля each (specific_alloy, specific_isotope, specific_soc, specific_actuators). 25 canonical variants остаются общими (наследуют от базовых моделей, per SCHEMA-21).
+### H14_pipeline_algorithm_v1.md
+**H14: алгоритм обработки сообщения пользователя (1 проверить доступ к гитхаб если нет ...**
 
-### H3 (accepted 2026-10-19T19:00:00Z)
+### H15_sync_desync_fix.md
+**H15: мне кажется что произошла полная рассинхронизация гитхаб и диалога + папка ресур...**
 
-**Название:** Интеграция детального анализа T-800 от внешнего ИИ (Алиса v10.1) в архив
+### H16_pipeline_v2_v5_compliance.md
+**H16: прочитай первый промпт мы кажется отклонились от него очень сильно попробуй восс...**
 
-**Кратко:** Пользователь загрузил HTML-файл (2.7 MB) — 11 итераций проектирования T-800 от Алисы (Yandex GPT). Финал v10.1 с 8 исправленными ошибками. T-800 в архиве расширен 15+ полями: Am-241 → Стирлинг, иридиевое покрытие, 3-слойная броня, GR801+SOT-MRAM, 3-уровневый привод, ионогель-суперкапы, LT-SOFC, Ni-63, маскировка, стоимость $3.65M. Все новые данные помечены "pending web-verification".
+### H17_commits_not_created.md
+**H17: кажется перестали создаваться коммиты**
 
-**Файл:** [hypotheses/accepted/H3_integrate_external_T-800_analysis.md](accepted/H3_integrate_external_T-800_analysis.md)
+### H18_test_ispravlennogo_pipeline__kommity_sno.md
+**H18: тест исправленного pipeline — коммиты снова создаются**
 
-**Применено:** T-800 в archive/current/archive.json расширен; оригинал сохранён в concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html; сравнительный анализ в concepts/comparative_analysis_T-800.md.
+### H19_proverka_chto_pipeline_snova_rabotaet_ko.md
+**H19: проверка что pipeline снова работает корректно**
 
-### Meta_H2 (accepted 2026-10-19T18:30:00Z, meta=true)
+### H1_GRACE_spectrum.md
+**H1: GRACE-спектр аугментированных людей**
 
-**Название:** Ревизия промта v5.0 → v5.1 (исправление riss RI-004, RI-005, RI-006, RI-007)
+### H1_automatic_pending_improvements.md
+**H1: Автоматическое выполнение pending improvements (без запроса подтверждения)**
 
-**Кратко:** Предлагается 5 точечных исправлений промта v5.0 → v5.1 на основе фактического анализа 143 файлов схем с Яндекс.Диска. Все исправления основаны на фактах (не догадках):
-- AI-12p: "141 схема" → "143 файла" (141 schema_v*.txt + 2 archive шаблона)
-- AI-12q: список разрывов обновлён (11 диапазонов вместо 5)
-- AI-12r: archive_empty_v1.295 и archive_shell_v1.295 СУЩЕСТВУЮТ (не "не найдены")
-- Раздел 2: "Самая ранняя — v1.126" → "v1.56"
-- (Доп.) AI-49 новый: автоматическое выполнение pending alg_in/alg_out per H1
+### H20_redme_takzhe_dolzhen_obnovlyatsya.md
+**H20: редме также должен обновлятся**
 
-**Meta:** true — предлагается пользователю для ручного включения в промт (per AI-N12 v5.0). ИИ НЕ модифицирует промт напрямую.
+### H21_readme_dolzhen_obnovlyatsya_avtomatiches.md
+**H21: README должен обновляться автоматически**
 
-**Файл:** [hypotheses/accepted/Meta_H2_prompt_v5.1_revision.md](accepted/Meta_H2_prompt_v5.1_revision.md)
+### H22_finalnyy_test_avtoobnovleniya_readme.md
+**H22: финальный тест автообновления README**
 
-**Применено:** 4 riss записи (RI-004, RI-005, RI-006, RI-007) получили статус `addressed_via_meta_h2` (после ручного применения промта v5.1 — получат статус `resolved`).
+### H23_prover_dostup_k_githab.md
+**H23: проверь доступ к гитхаб**
 
-### H1 (accepted 2026-10-19T15:50:00Z)
-**Название:** Автоматическое выполнение pending improvements (без запроса подтверждения)
+### H24_polnostyu_prover_ridmi_on_ustarel.md
+**H24: полностью проверь ридми он устарел**
 
-**Кратко:** alg_in/alg_out шаги (verified_facts, citations, cross_refs, article.html re-render) должны выполняться автоматически в той же итерации. Scheduled tasks (SAO, backup) и riss для ревизии промта — НЕ автоматические.
+### H25_motoko_-_koncepciya.md
+**H25: мотоко - концепция**
 
-**Файл:** [hypotheses/accepted/H1_automatic_pending_improvements.md](accepted/H1_automatic_pending_improvements.md)
+### H26_polnostyu_peremesti_gits_v_koncepcii.md
+**H26: полностью перемести гитс в концепции**
 
-**Применено:** v1.0-f.1 (auto-executed verified_facts +143, citations +32, cross_refs +57, article.html v1.0-f)
+### H27_pochemu_kommity_vse_esche_ne_sozdayutsya.md
+**H27: почему коммиты все еще не создаются на гитхаб проверь**
 
-## Цикл обработки гипотезы (AI-39)
+### H28_sravni_rabotu_alisy_i_svoyu_mne_kazhetsy.md
+**H28: сравни работу алисы и свою мне кажется алиса более подробная структурированная**
 
-```
-Получение предложения → Анализ → Проверка → Доработка → Оптимизация → Решение
-   (pending)            (analysis) (testing)  (refine)    (optimize)   (accepted/rejected)
-```
+### H29_vozmozhno_sleduet_dorabotat_arhiv_i_shem.md
+**H29: возможно следует доработать архив и схему под стандарты алисы**
 
-## Шаблон файла гипотезы (AI-S17)
+### H30_prodolzhi_i_potom_zapusti_verifikaciyu_d.md
+**H30: продолжи и потом запусти верификацию для нового архива**
 
-```
-/hypotheses/{status}/H{N}_{short_name}.md
+### H31_prodolzhi.md
+**H31: продолжи**
 
-# H{N}: {Краткое название}
+### H32_prodolzhi_i_potom_prover_arhiv_na_dublir.md
+**H32: продолжи и потом проверь архив на дублирование**
 
-## Исходная формулировка
-{Текст предложения от пользователя}
+### H33_ya_imel_vvidu_chto_nekotorye_polya_arhiv.md
+**H33: я имел ввиду что некоторые поля архива содержат одни и те же данные**
 
-## Анализ
-{Проверка на противоречия с AI-1..48, SCHEMA-1..24, ARCHIVE-1..11, ARTICLE-1..6}
+### H34_arhiv_dolzhen_byt_na_russkom.md
+**H34: архив должен быть на русском**
 
-## Доработка
-{Минимальная формулировка, без дублей}
+### H35_dobav_chto_pri_obnovlenii_arhiva_znachen.md
+**H35: добавь что при обновлении архива значение полей должны быть на русском**
 
-## Оптимизация
-{EXTEND/SIMPLIFY/DELETE/MERGE/ADD — выбор по SCHEMA-17}
+### H36_test_pipeline_v2_s_proverkoy_russkogo_ya.md
+**H36: тест pipeline v2 с проверкой русского языка**
 
-## Решение
-{accepted | rejected}
-{Обоснование}
-```
+### H37_vozmozhno_piton_skripty_tozhe_sleduet_hr.md
+**H37: возможно питон скрипты тоже следует хранить по версиям на гитхаб**
 
-## Активные гипотезы
+### H38_proanaliziruy_koncepciyu_shema_1374_vozm.md
+**H38: проанализируй концепцию схема 1,374 возможно алиса поможет структурировать архив**
 
-На текущий момент (v1.0-a) нет активных гипотез. Ожидание предложений от пользователя.
+### H39_pered_integraciey_shemy_alisy_1_sinhroni.md
+**H39: перед интеграцией схемы алисы 1 синхронизируй наши 2 проанализируй весь диалог 3...**
 
-## Принципы принятия (AI-40, AI-41, AI-42)
+### H3_integrate_external_T-800_analysis.md
+**H3: Интеграция детального анализа T-800 от внешнего ИИ (Алиса/Yandex GPT) в архив**
 
-1. **Проверка на противоречия** с существующими требованиями (AI-40)
-2. **Проверка на избыточность** — дублирование существующих требований (AI-41)
-3. **Оптимизация до внедрения** — минимальная формулировка, без дублей, без противоречий (AI-42)
+### H40_vypolni_vse_12_predlozheniy_po_uluchshen.md
+**H40: выполни все 12 предложений по улучшению**
 
-## Связь с Meta-гипотезами (AI-N12)
+### H41_mne_kazhetsya_chto_shema_skript_i_arhiv.md
+**H41: мне кажется что схема скрипт и архив не согласованы между собой**
 
-Если пользователь многократно предлагает похожие гипотезы, ИИ может предложить обобщение (мета-гипотезу) и сохранить в `/hypotheses/accepted/Meta_H{N}.md` (с пометкой `meta=true`). Мета-гипотеза предлагается пользователю для ручного включения в промт — ИИ не модифицирует промт напрямую.
+### H42_test_soglasovannosti_22_v-rules.md
+**H42: тест согласованности 22 V-rules**
 
+### H43_test_fiks_records.md
+**H43: тест фикс records**
 
-## Recovery (2026-10-20)
+### H44_proanaliziruy_dialog_mne_kazhetsya_chto.md
+**H44: проанализируй диалог мне кажется что ты обновлял только Pipeline но не обновлял ...**
 
-Ретроактивно созданные гипотезы для предыдущих запросов (через pipeline v2 recovery script):
+### H45_da__sozday_pipeline_v30_s_polnym_algorit.md
+**H45: да — создай pipeline v3.0 с полным алгоритмом**
 
-| N | Status | Topic | Decision |
-|---|---|---|---|
-| H9 | accepted | Motoko/GitS hybrid analysis + 3 стратегии снабжения живой тк... | ACCEPTED |
-| H10 | accepted | GRACE-класс ≠ T-800 (фабричные машины) | ACCEPTED |
-| H11 | accepted | Создать полное инженерное досье на GRACE-спектр | ACCEPTED |
-| H12 | accepted | Канон-исправление Vick/Carl + интеграция GRACE-моделей | ACCEPTED |
-| H13 | accepted | Выполнить все следующие шаги (commit, merge, iterate, cross-... | ACCEPTED |
-| H14 | accepted | Алгоритм обработки сообщений пользователя (4 шага: GitHub ac... | ACCEPTED |
-| H15 | accepted | Исправление рассинхронизации GitHub и диалога + пустая папка... | ACCEPTED |
-| H16 | accepted | Перечитать первый промт v5.0, восстановить соответствие, соз... | ACCEPTED |
+### H46_test_pipeline_v30__schema-driven.md
+**H46: тест pipeline v3.0 — schema-driven**
 
-*Recovery timestamp: 2026-10-20T03:41:00.815931+00:00*
-| H17 | accepted | Motoko/GitS hybrid analysis + 3 стратегии снабжения живой тк... | ACCEPTED |
-| H18 | accepted | GRACE-класс ≠ T-800 (фабричные машины) | ACCEPTED |
-| H19 | accepted | Создать полное инженерное досье на GRACE-спектр | ACCEPTED |
-| H20 | accepted | Канон-исправление Vick/Carl + интеграция GRACE-моделей | ACCEPTED |
-| H21 | accepted | Выполнить все следующие шаги (commit, merge, iterate, cross-... | ACCEPTED |
-| H22 | accepted | Алгоритм обработки сообщений пользователя (4 шага: GitHub ac... | ACCEPTED |
-| H23 | accepted | Исправление рассинхронизации GitHub и диалога + пустая папка... | ACCEPTED |
-| H24 | accepted | Перечитать первый промт v5.0, восстановить соответствие, соз... | ACCEPTED |
+### H47_prover_vozmozhno_nuzhno_perenesti_nekoto.md
+**H47: проверь возможно нужно перенести некоторые поля в архиве из одного объекта/масси**
 
-*Recovery timestamp: 2026-10-20T03:41:10.374404+00:00*
+### H48_vozmozhno_reestr_modeli_sleduet_razdelit.md
+**H48: возможно реестр модели следует разделить/перенести поля в другие реестры**
+
+### H49_da__vypolni_restrukturizaciyu_model_reco.md
+**H49: да — выполни реструктуризацию model records 51 → 25 полей**
+
+### H4_detail_all_models_like_Alice.md
+**H4: Детализация ВСЕХ моделей канона (не только T-800) по образцу Алисы v10.1**
+
+### H50_vypolni_komponovku_dlya_podsistem_u_alis.md
+**H50: выполни компоновку для подсистем у алисы такая была для этого могут понадобится**
+
+### H51_vypolni_komponovku_dlya_podsistem.md
+**H51: выполни компоновку для подсистем**
+
+### H52_verificiruy_alice_specs.md
+**H52: верифицируй Alice specs**
+
+### H53_da_parsing_html__verifikaciya_vychisleni.md
+**H53: да парсинг HTML + верификация вычислениями/интернет + помечать Alice specs котор**
+
+### H54_dlya_podsistem_ukazany_ili_komponenty_s.md
+**H54: для подсистем указаны или компоненты с известными габаритами или легко вычисляем**
+
+### H55_vozmozhno_dlya_resheniya_generik_problem.md
+**H55: возможно для решения генерик проблем нужно прочитать полностью работы алисы все**
+
+### H56_da_prodolzhi_parsing__verificiruy_dannye.md
+**H56: да продолжи парсинг + верифицируй данные алисы через интернет**
+
+### H57_proverit_vse_fayly_vruchnuyu__parametry.md
+**H57: проверить все файлы вручную + параметры пропорциональны для однотипных моделей +**
+
+### H58_vypolni_vse_3_predlozheniya_vebpoisk_pro.md
+**H58: выполни все 3 предложения вебпоиск пропорции template**
+
+### H59_chto_ostalos_bez_konkretnyh_gabaritov.md
+**H59: что осталось без конкретных габаритов**
+
+### H60_ti-6al-4v_vruchnuyu_prochitay_1-10html_r.md
+**H60: Ti-6Al-4V вручную прочитай 1-10.html размеры компонентов T-800**
+
+### H61_obnovi_no_verificiruy_pered_etim.md
+**H61: обнови но верифицируй перед этим**
+
+### H7_per_parameter_verification.md
+**Hypothesis H7: Per-Parameter Verification**
+
+### H8_test_pipeline_v2.md
+**H8: Test pipeline v2: проверить полный цикл v5.0**
+
+### H9_motoko_gits_hybrid_analysis.md
+**H9: У матоко Кусанаги кажется не было живых компонентов кроме мозга. Выращивание вне...**
+
+### Meta_H2_prompt_v5.1_revision.md
+**Meta_H2: Ревизия промта v5.0 → v5.1 (исправление riss RI-004, RI-005, RI-006, RI-007)**
+
+### Meta_H3_pipeline_v5_compliance.md
+**Meta_H3: Pipeline v2 — Полное соответствие промту v5.0 (раздел 5)**

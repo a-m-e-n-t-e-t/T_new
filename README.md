@@ -7,7 +7,7 @@
 [![Models](https://img.shields.io/badge/models-167-brightgreen)]()
 [![Components](https://img.shields.io/badge/components-182-brightgreen)]()
 [![Materials](https://img.shields.io/badge/materials-123-brightgreen)]()
-[![Scripts](https://img.shields.io/badge/scripts-72-9cf)]()
+[![Scripts](https://img.shields.io/badge/scripts-73-9cf)]()
 [![Schema Primacy](https://img.shields.io/badge/schema--primacy-enforced-red)]()
 [![Transactional](https://img.shields.io/badge/commits-transactional-critical)]()
 
@@ -32,7 +32,7 @@
 | **Версия схемы** | v2.0.2 |
 | **Последнее обновление** | 2026-10-22 |
 | **Размер архива** | 17.06 MB |
-| **Скриптов в каталоге** | 72 |
+| **Скриптов в каталоге** | 73 |
 | **Моделей** | 167 |
 | **Компонентов** | 182 |
 | **Материалов** | 123 |
@@ -101,6 +101,7 @@
 ### Git commits (последние 10)
 
 ```
+80543d4 feat(schema-current): add schema/current/ for canonical schema (v3.12.2)
 74b117a cleanup(low-count-registries): remove 4 empty + 1 duplicate (v3.12.1, schema v2.0.2)
 e86dca9 feat(readme-auto-update): auto-update README.md on every commit (v3.12.0)
 c618ff1 fix(schema-primacy): enforce schema-first principle (schema is master)
@@ -110,7 +111,6 @@ cee0d6b feat(scripts-drift-detector): auto-detect + auto-add + cleanup scripts c
 6fbf829 feat(schema-auto-sync): add pre-commit hook + drift detector (v3.11.0, schema v2.0.1)
 f7d8cf4 feat(schema-v2.0.0): update schema to reflect all archive changes (v3.11.0)
 7212aa1 feat(field-inheritance): apply to 17+ fields with weakest-link/sum/union (v3.10.0)
-bc2b3cc feat(verification-inheritance): apply weakest-link to verification status (v3.9.0)
 ```
 
 ## Workflow (schema-first principle)
