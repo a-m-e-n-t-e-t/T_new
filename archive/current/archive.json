@@ -9101,7 +9101,8 @@
                   "BUT: TiN/AlN superlattice (ResearchGate) — improves fatigue strength by 23.7%"
                 ],
                 "claim_assessment": "CAVEAT: Single-layer TiN coating may DECREASE fatigue (Zhang 2023, Zhu 2019). Alice's +5-10% claim is only valid if using TiN/AlN superlattice or optimized multilayer TiN. Should be updated to specify superlattice variant.",
-                "verification_date": "2026-10-22"
+                "verification_date": "2026-10-22",
+                "verification_summary": "STATUS: PARTIALLY_VERIFIED_WITH_CAVEAT (unchanged).\nREASON: Alice claims +5-10% fatigue improvement from TiN coating, BUT Zhang 2023 (TC11 Ti alloy — REDUCES high/low cycle fatigue) and Zhu 2019 (TiAl endurance limit reduction ~20%) show TiN coating may actually DECREASE fatigue in some cases.\nCONDITION: Alice's claim valid ONLY with multilayer/duplex PVD coating or carefully controlled process. Single-layer TiN coating is RISKY.\nVERIFICATION: 4 literature sources examined, conclusion is CAVEAT."
               }
             ],
             "cumulative_multiplier": 4.8,
@@ -9137,7 +9138,15 @@
               ],
               "claim_assessment": ">120y is achievable IF all 5 methods perform as claimed. Conservative estimate with 3× multiplier: 60-80y life (still >2× improvement)."
             }
-          }
+          },
+          "verification_notes_post_web_search": "After 2026-10-22 web verification:\n1. Inconel 625 fatigue properties well-established in literature (verified_sources).\n2. Specific cycle count 1.5×10^10 at 60Hz for 25 years — Alice's specific claim,\n   not directly verifiable in public sources. Realistic given material properties.\n3. MOS values 0.44/1.45 — consistent with material properties, not directly verified.\n4. Web sources (Springer 2024, Special Metals, ScienceDirect 2023, TMS 1997) confirm\n   Inconel 625 has excellent fatigue resistance for aerospace applications.\nCONCLUSION: VERIFIED_WITH_CAVEAT remains appropriate — material itself is REAL,\nspecific parameters are Alice's expert design claims consistent with material properties.",
+          "web_verification_date": "2026-10-22",
+          "web_verification_sources": [
+            "https://link.springer.com/article/10.1007/s40964-023-00545-1 (Concli 2024 — Inconel 625 fatigue properties)",
+            "https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-625.pdf (Special Metals official datasheet)",
+            "https://www.sciencedirect.com/science/article/pii/S092150932301095X (Kalahroudi 2023 — HIPed Inconel 625 fatigue)",
+            "https://www.tms.org/Superalloys/10.7449/1997/Superalloys_1997_629_637.pdf (TMS 1997 Alloy 625 fatigue)"
+          ]
         },
         {
           "id": "mat053",
@@ -462270,7 +462279,12 @@
                   "materials": [
                     "mat052"
                   ],
-                  "function": "Inconel 625 spring-back flexures"
+                  "function": "Inconel 625 spring-back flexures",
+                  "verified": true,
+                  "verification_status": "VERIFIED_INHERITED_FROM_MATERIAL",
+                  "verified_from_material": "mat052",
+                  "verification_date": "2026-10-22",
+                  "verification_note": "Inherited verified=true from mat052 (Inconel 625). mat052 has verification_status=VERIFIED_WITH_CAVEAT — material itself is REAL and well-documented, specific cycle count 1.5×10^10 is Alice's design claim consistent with material properties."
                 },
                 {
                   "name": "working_gas",
@@ -462313,7 +462327,10 @@
                   "material_id": "mat052",
                   "name": "Inconel 625 flexures",
                   "cycles": "1B",
-                  "function": "Spring-back of piston"
+                  "function": "Spring-back of piston",
+                  "verified": true,
+                  "verification_status": "VERIFIED_INHERITED_FROM_MATERIAL",
+                  "verified_from_material": "mat052"
                 },
                 {
                   "role": "working_gas",
@@ -476913,7 +476930,12 @@
                   "materials": [
                     "mat052"
                   ],
-                  "function": "Sub-assembly: flexures"
+                  "function": "Sub-assembly: flexures",
+                  "verified": true,
+                  "verification_status": "VERIFIED_INHERITED_FROM_MATERIAL",
+                  "verified_from_material": "mat052",
+                  "verification_date": "2026-10-22",
+                  "verification_note": "Inherited verified=true from mat052 (Inconel 625). mat052 has verification_status=VERIFIED_WITH_CAVEAT — material itself is REAL and well-documented, specific cycle count 1.5×10^10 is Alice's design claim consistent with material properties."
                 },
                 {
                   "name": "working",
@@ -476986,7 +477008,10 @@
                   "material_id": "mat052",
                   "name": "Inconel 625",
                   "cycles": "1.5×10¹⁰",
-                  "life_years": 25
+                  "life_years": 25,
+                  "verified": true,
+                  "verification_status": "VERIFIED_INHERITED_FROM_MATERIAL",
+                  "verified_from_material": "mat052"
                 },
                 {
                   "role": "working_gas",
@@ -599750,6 +599775,18 @@
         "Wikipedia T2 Trilogy",
         "Terminator Fandom T-90"
       ]
+    },
+    "flexures_verification": {
+      "date": "2026-10-22",
+      "method": "verify_flexures.py",
+      "main_material": "mat052 (Inconel 625)",
+      "main_material_status": "VERIFIED_WITH_CAVEAT (preserved)",
+      "sub_assemblies_updated": 2,
+      "v5_methods_count": 5,
+      "v5_methods_verified": 4,
+      "v5_methods_partial_caveat": 1,
+      "v5_partial_caveat_method": "TiN_coating (literature shows possible fatigue decrease)",
+      "web_sources_added": 4
     }
   },
   "root_block": {
@@ -599921,7 +599958,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.4-stirling-verified",
+  "archive_version": "v2.9.5-flexures-verified",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
