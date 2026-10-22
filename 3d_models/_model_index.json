@@ -1,0 +1,1146 @@
+{
+  "models": [
+    {
+      "id": "T-800",
+      "name": "Кибердайн Systems Model 101 (T-800)",
+      "file": "T-800.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-1000",
+      "name": "T-1000 Mimetic Polyalloy",
+      "file": "T-1000.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-1",
+      "name": "T-1 Наземный Штурм Unit",
+      "file": "T-1.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "HK-Воздушный",
+      "name": "Охотник-Убийца Воздушный",
+      "file": "HK-Воздушный.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "HK-Tank",
+      "name": "Охотник-Убийца Tank",
+      "file": "HK-Tank.glb",
+      "meshes": 6,
+      "size_bytes": 5916
+    },
+    {
+      "id": "T-X",
+      "name": "T-X Terminatrix",
+      "file": "T-X.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Rev-9",
+      "name": "Rev-9",
+      "file": "Rev-9.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-70",
+      "name": "Кибердайн Systems T-70",
+      "file": "T-70.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-600",
+      "name": "Кибердайн Systems T-600 ( Ходок)",
+      "file": "T-600.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-700",
+      "name": "Кибердайн Series 700 Infiltration Unit (Dog-Killer)",
+      "file": "T-700.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-710",
+      "name": "T-710 (variant  T-700)",
+      "file": "T-710.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-720",
+      "name": "T-720 (Genisys timeline variant)",
+      "file": "T-720.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-799",
+      "name": "T-799 (Скайнет's World timeline variant)",
+      "file": "T-799.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-808",
+      "name": "T-808 (Flamethrower variant)",
+      "file": "T-808.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-810",
+      "name": "T-810 (T-800 variant)",
+      "file": "T-810.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-820",
+      "name": "T-820 (T-800 variant)",
+      "file": "T-820.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-831",
+      "name": "T-831 (T-800 variant)",
+      "file": "T-831.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-835",
+      "name": "T-835 (T-800 variant)",
+      "file": "T-835.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-850",
+      "name": "Кибердайн Systems Series 850 Terminator",
+      "file": "T-850.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-853",
+      "name": "T-853 (variant  T-850)",
+      "file": "T-853.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-870",
+      "name": "T-870 (T-800 variant)",
+      "file": "T-870.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-882",
+      "name": "T-882 (T-800 variant)",
+      "file": "T-882.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-888",
+      "name": "Кибердайн Systems Series 888 Terminator (T:SCC)",
+      "file": "T-888.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-900",
+      "name": "Кибердайн Systems Series 900 Terminator",
+      "file": "T-900.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-910",
+      "name": "T-910 (variant  T-900)",
+      "file": "T-910.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-920",
+      "name": "T-920 (variant  T-900)",
+      "file": "T-920.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-930",
+      "name": "T-930 (variant  T-900)",
+      "file": "T-930.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-940",
+      "name": "T-940 (variant  T-900)",
+      "file": "T-940.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-950",
+      "name": "T-950 (variant  T-900)",
+      "file": "T-950.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-1001",
+      "name": "T-1001 (Catherine Weaver variant)",
+      "file": "T-1001.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-1000000",
+      "name": "T-1000000 (T2 3-D: Battle Across Time)",
+      "file": "T-1000000.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "I-950",
+      "name": "I-950 (Скайнет Initiate, Гибрид Soldier)",
+      "file": "I-950.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-3000",
+      "name": "T-3000 (Джон Коннор, machine-phase matter)",
+      "file": "T-3000.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-5000",
+      "name": "T-5000 (Скайнет physical avatar, Alex)",
+      "file": "T-5000.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-7T",
+      "name": "T-7T Spider",
+      "file": "T-7T.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "HK-Drone",
+      "name": "HK-Drone (smaller автономный HK-Воздушный)",
+      "file": "HK-Drone.glb",
+      "meshes": 6,
+      "size_bytes": 12592
+    },
+    {
+      "id": "Aerostat",
+      "name": "Aerostat (разведка HK drone)",
+      "file": "Aerostat.glb",
+      "meshes": 6,
+      "size_bytes": 12728
+    },
+    {
+      "id": "Mini-Hunter",
+      "name": "Mini-Hunter (small HK-Воздушный variant)",
+      "file": "Mini-Hunter.glb",
+      "meshes": 7,
+      "size_bytes": 9480
+    },
+    {
+      "id": "Mototerminator",
+      "name": "Moto-Terminator (motorcycle HK)",
+      "file": "Mototerminator.glb",
+      "meshes": 7,
+      "size_bytes": 9456
+    },
+    {
+      "id": "Harvester",
+      "name": "Harvester (массаive HK для human collection)",
+      "file": "Harvester.glb",
+      "meshes": 8,
+      "size_bytes": 11080
+    },
+    {
+      "id": "Spider_tank",
+      "name": "Spider Tank (multi-legged HK)",
+      "file": "Spider_tank.glb",
+      "meshes": 8,
+      "size_bytes": 11080
+    },
+    {
+      "id": "Hydrobot",
+      "name": "Hydrobot (водный HK)",
+      "file": "Hydrobot.glb",
+      "meshes": 12,
+      "size_bytes": 14392
+    },
+    {
+      "id": "Serpent",
+      "name": "Serpent (large водный HK)",
+      "file": "Serpent.glb",
+      "meshes": 12,
+      "size_bytes": 14392
+    },
+    {
+      "id": "Rimbot",
+      "name": "Rimbot (прочее category)",
+      "file": "Rimbot.glb",
+      "meshes": 8,
+      "size_bytes": 11036
+    },
+    {
+      "id": "Rev-7",
+      "name": "Rev-7 (Легион predecessor  Rev-9)",
+      "file": "Rev-7.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-20",
+      "name": "T-20 (ранняя_наземная_единица variant)",
+      "file": "T-20.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-90",
+      "name": "T-90 (ранняя_наземная_единица variant)",
+      "file": "T-90.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-200",
+      "name": "T-200 (ранняя_наземная_единица)",
+      "file": "T-200.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-300",
+      "name": "T-300 (ранняя_наземная_единица)",
+      "file": "T-300.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-400",
+      "name": "T-400 (ранняя_наземная_единица)",
+      "file": "T-400.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-500",
+      "name": "T-500 (ранняя_наземная_единица)",
+      "file": "T-500.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "NHA-10",
+      "name": "NHA-10 «Typhoon» (canonical) / «Смерч» (Alice's translation)",
+      "file": "NHA-10.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "FK",
+      "name": "FK «Flyer Killer»",
+      "file": "FK.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-900_Green",
+      "name": "T-900 Green",
+      "file": "T-900_Green.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-900_Yellow",
+      "name": "T-900 Yellow",
+      "file": "T-900_Yellow.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-900_Red",
+      "name": "T-900 Red",
+      "file": "T-900_Red.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-900_Supply",
+      "name": "T-900 Supply",
+      "file": "T-900_Supply.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-900_Тяжёлый",
+      "name": "T-900 Тяжёлый",
+      "file": "T-900_Тяжёлый.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "T-900_Инфильтратор",
+      "name": "T-900 Инфильтратор (War   Machines)",
+      "file": "T-900_Инфильтратор.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "FK_Hover",
+      "name": "FK Hover",
+      "file": "FK_Hover.glb",
+      "meshes": 6,
+      "size_bytes": 12572
+    },
+    {
+      "id": "FK_Tank",
+      "name": "FK Tank",
+      "file": "FK_Tank.glb",
+      "meshes": 6,
+      "size_bytes": 5916
+    },
+    {
+      "id": "FK_Venom",
+      "name": "FK Venom",
+      "file": "FK_Venom.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "FK_Titan",
+      "name": "FK Titan",
+      "file": "FK_Titan.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "FK_Carrier",
+      "name": "FK Carrier",
+      "file": "FK_Carrier.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "FK_Bomber",
+      "name": "FK Bomber",
+      "file": "FK_Bomber.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-90_Stirling",
+      "name": "T-90 (Stirling novels)",
+      "file": "T-90_Stirling.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "I-950_Serena",
+      "name": "I-950 Серена Бёрнс",
+      "file": "I-950_Serena.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "Clea_Bennet",
+      "name": "Clea Bennet (I-950 clone)",
+      "file": "Clea_Bennet.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Alissa_clone",
+      "name": "Alissa (I-950 clone)",
+      "file": "Alissa_clone.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Кэмерон",
+      "name": "Кэмерон Phillips (unknown модель Terminatrix)",
+      "file": "Кэмерон.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Кромарти",
+      "name": "Кромарти (T-888 variant)",
+      "file": "Кромарти.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Vick_Chamberlain",
+      "name": "Вик Чемберлен (T-888 variant)",
+      "file": "Vick_Chamberlain.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Myron_Stark",
+      "name": "Myron Stark (T-888 variant)",
+      "file": "Myron_Stark.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Queeg",
+      "name": "Queeg (T-888 variant)",
+      "file": "Queeg.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "John_Henry",
+      "name": "John Henry (AI)",
+      "file": "John_Henry.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Goliath_FutureShock",
+      "name": "Goliath (Future Shock bipedal ходок)",
+      "file": "Goliath_FutureShock.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Rev-6",
+      "name": "Rev-6 (Легион foot soldier)",
+      "file": "Rev-6.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "T-000",
+      "name": "T-000 (upgraded T-70 с hyperalloy battle plate)",
+      "file": "T-000.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "HK-Ball",
+      "name": "HK-Ball",
+      "file": "HK-Ball.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "HK-Crawler",
+      "name": "HK-Crawler",
+      "file": "HK-Crawler.glb",
+      "meshes": 6,
+      "size_bytes": 5932
+    },
+    {
+      "id": "HK-Heat_Ray",
+      "name": "HK-Heat Ray",
+      "file": "HK-Heat_Ray.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "HK-Hovercraft",
+      "name": "HK-Hovercraft",
+      "file": "HK-Hovercraft.glb",
+      "meshes": 6,
+      "size_bytes": 12572
+    },
+    {
+      "id": "HK-Hydrofoil",
+      "name": "HK-Hydrofoil",
+      "file": "HK-Hydrofoil.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "HK-Jet",
+      "name": "HK-Jet",
+      "file": "HK-Jet.glb",
+      "meshes": 6,
+      "size_bytes": 12572
+    },
+    {
+      "id": "HK-Ходок",
+      "name": "HK-Ходок",
+      "file": "HK-Ходок.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "HK-Mini_Ходок",
+      "name": "HK-Mini Ходок",
+      "file": "HK-Mini_Ходок.glb",
+      "meshes": 7,
+      "size_bytes": 9480
+    },
+    {
+      "id": "HK-Satellite",
+      "name": "HK-Satellite",
+      "file": "HK-Satellite.glb",
+      "meshes": 6,
+      "size_bytes": 12572
+    },
+    {
+      "id": "MHK-Drone",
+      "name": "MHK-Drone",
+      "file": "MHK-Drone.glb",
+      "meshes": 6,
+      "size_bytes": 12592
+    },
+    {
+      "id": "RV-12_Dart",
+      "name": "RV-12 Dart",
+      "file": "RV-12_Dart.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Sea_Scorpion",
+      "name": "Sea Scorpion",
+      "file": "Sea_Scorpion.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "TQ-7",
+      "name": "TQ-7",
+      "file": "TQ-7.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "HK-003",
+      "name": "HK-003",
+      "file": "HK-003.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "G-22",
+      "name": "G-22",
+      "file": "G-22.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "NH-101",
+      "name": "NH-101 «Sycophant»",
+      "file": "NH-101.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "NH-107",
+      "name": "NH-107 «Demon»",
+      "file": "NH-107.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "NH-201",
+      "name": "NH-201 «Inquisitor»",
+      "file": "NH-201.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "NH-207",
+      "name": "NH-207 «Chaos»",
+      "file": "NH-207.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "NH-301",
+      "name": "NH-301 «Absolute»",
+      "file": "NH-301.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "LAV-11",
+      "name": "LAV-11 «Flea»",
+      "file": "LAV-11.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "LAV-21",
+      "name": "LAV-21 «Lycosa»",
+      "file": "LAV-21.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "LAV-31",
+      "name": "LAV-31 «Locust»",
+      "file": "LAV-31.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "LAV-41",
+      "name": "LAV-41 «Arachnid»",
+      "file": "LAV-41.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "LAV-51",
+      "name": "LAV-51 «Insect»",
+      "file": "LAV-51.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "AFJ-60",
+      "name": "AFJ-60 «Blaze»",
+      "file": "AFJ-60.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "AFJ-70",
+      "name": "AFJ-70 «Comet»",
+      "file": "AFJ-70.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "AFJ-80",
+      "name": "AFJ-80 «Curse»",
+      "file": "AFJ-80.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "AFJ-90",
+      "name": "AFJ-90 «Armageddon»",
+      "file": "AFJ-90.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "AFJ-100",
+      "name": "AFJ-100 «Quasar»",
+      "file": "AFJ-100.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "SD-50",
+      "name": "SD-50 «Vulture»",
+      "file": "SD-50.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "SD-60",
+      "name": "SD-60 «Xanthippe»",
+      "file": "SD-60.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "SD-70",
+      "name": "SD-70 «Phoenix»",
+      "file": "SD-70.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "SD-80",
+      "name": "SD-80 «Horus»",
+      "file": "SD-80.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "SD-90",
+      "name": "SD-90 «Orion»",
+      "file": "SD-90.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "NHA-17",
+      "name": "NHA-17 «Executioner»",
+      "file": "NHA-17.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "NHA-20",
+      "name": "NHA-20 «Moloch»",
+      "file": "NHA-20.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "NHA-27",
+      "name": "NHA-27 «Tyrant»",
+      "file": "NHA-27.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "NHA-30",
+      "name": "NHA-30 «Dictator»",
+      "file": "NHA-30.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "M-25",
+      "name": "Westinghouse M-25 40-watt Phased Plasma Pulse-Gun (WM-25)",
+      "file": "M-25.glb",
+      "meshes": 5,
+      "size_bytes": 7388
+    },
+    {
+      "id": "M-27",
+      "name": "Westinghouse M-27 Phased Plasma Pulse Rifle",
+      "file": "M-27.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "R95",
+      "name": "Скайнет Plasma R95",
+      "file": "R95.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "V96",
+      "name": "Скайнет Plasma V96",
+      "file": "V96.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "PLM40",
+      "name": "PLM40 Plasma Rifle",
+      "file": "PLM40.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "X-90",
+      "name": "X-90",
+      "file": "X-90.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "RBS-80",
+      "name": "RBS-80 Plasma Cannon",
+      "file": "RBS-80.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "RSB-80",
+      "name": "RSB-80 Plasma Миниган",
+      "file": "RSB-80.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "VSB-90",
+      "name": "VSB-90 Plasma Миниган",
+      "file": "VSB-90.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "VSB-95",
+      "name": "VSB-95",
+      "file": "VSB-95.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Скайнет_Штурм_Cannon",
+      "name": "Скайнет Штурм Cannon (Term Cannon)",
+      "file": "Скайнет_Штурм_Cannon.glb",
+      "meshes": 5,
+      "size_bytes": 7388
+    },
+    {
+      "id": "M-95",
+      "name": "Westinghouse M-95 Railgun",
+      "file": "M-95.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "TX_Plasma_Cannon",
+      "name": "T-X Built-в Plasma Cannon",
+      "file": "TX_Plasma_Cannon.glb",
+      "meshes": 5,
+      "size_bytes": 7388
+    },
+    {
+      "id": "TX_Flamethrower",
+      "name": "T-X Built-в Flamethrower",
+      "file": "TX_Flamethrower.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "TX_Grenade_Launcher",
+      "name": "T-X Built-в Grenade Launcher",
+      "file": "TX_Grenade_Launcher.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "TX_Circular_Saw",
+      "name": "T-X Built-в Circular Saw",
+      "file": "TX_Circular_Saw.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "TX_Nanotech_Injectors",
+      "name": "T-X Nanotechnological Injectors",
+      "file": "TX_Nanotech_Injectors.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "TX_Retractable_Claw",
+      "name": "T-X Retractable Claw",
+      "file": "TX_Retractable_Claw.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "HK_Plasma_Cannon_100kW",
+      "name": "HK-Tank Plasma Cannon (100 kW spheromak)",
+      "file": "HK_Plasma_Cannon_100kW.glb",
+      "meshes": 5,
+      "size_bytes": 7388
+    },
+    {
+      "id": "NHA_Plasma_Cannon_50kW",
+      "name": "NHA-10 Plasma Cannon (50 kW spheromak)",
+      "file": "NHA_Plasma_Cannon_50kW.glb",
+      "meshes": 5,
+      "size_bytes": 7388
+    },
+    {
+      "id": "Harvester_Plasma_Cannon",
+      "name": "Harvester Plasma Cannon",
+      "file": "Harvester_Plasma_Cannon.glb",
+      "meshes": 8,
+      "size_bytes": 11080
+    },
+    {
+      "id": "FLK_Cannon",
+      "name": "FLK Cannon (Flyer Killer Cannon)",
+      "file": "FLK_Cannon.glb",
+      "meshes": 5,
+      "size_bytes": 7388
+    },
+    {
+      "id": "LSA_Machine_Gun",
+      "name": "LSA Machine Gun",
+      "file": "LSA_Machine_Gun.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Mimetic_Polyalloy_Оружиеs",
+      "name": "Mimetic Polyalloy Melee Оружиеs (T-1000/T-1001)",
+      "file": "Mimetic_Polyalloy_Оружиеs.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Spider_Bomb",
+      "name": "Spider Bomb",
+      "file": "Spider_Bomb.glb",
+      "meshes": 8,
+      "size_bytes": 11036
+    },
+    {
+      "id": "Spider_Мина",
+      "name": "Spider Мина",
+      "file": "Spider_Мина.glb",
+      "meshes": 8,
+      "size_bytes": 11036
+    },
+    {
+      "id": "Seeker",
+      "name": "Seeker",
+      "file": "Seeker.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "ARTIE",
+      "name": "ARTIE",
+      "file": "ARTIE.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "IAD-ChemTech",
+      "name": "IAD-ChemTech",
+      "file": "IAD-ChemTech.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Toxin_Coated_Spike",
+      "name": "Toxin Coated Spike",
+      "file": "Toxin_Coated_Spike.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Nurse_Hobson",
+      "name": "Nurse Hobson",
+      "file": "Nurse_Hobson.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Скайнет_Turret",
+      "name": "Скайнет Turret",
+      "file": "Скайнет_Turret.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Arm_Mounted_Gatling_Gun",
+      "name": "Arm-Mounted Gatling Gun (T-835)",
+      "file": "Arm_Mounted_Gatling_Gun.glb",
+      "meshes": 5,
+      "size_bytes": 7388
+    },
+    {
+      "id": "FN_F2000",
+      "name": "FN F2000 (Скайнет-used prop)",
+      "file": "FN_F2000.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "Миниган_Скайнет",
+      "name": "Миниган (Скайнет variant)",
+      "file": "Миниган_Скайнет.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "FL-4H_v4",
+      "name": "ФЛ-4H v4 (Alice's современный directed-energy оружие)",
+      "file": "FL-4H_v4.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "M134_Миниган_Скайнет",
+      "name": "M134 Миниган (Скайнет-mounted)",
+      "file": "M134_Миниган_Скайнет.glb",
+      "meshes": 5,
+      "size_bytes": 7388
+    },
+    {
+      "id": "Gatling_600rpm_T70",
+      "name": "T-70 Gatling Gun (600 rpm с Motion-Tracking Laser Designator)",
+      "file": "Gatling_600rpm_T70.glb",
+      "meshes": 5,
+      "size_bytes": 7388
+    },
+    {
+      "id": "Rev9_Polyalloy_Оружиеs",
+      "name": "Rev-9 Polyalloy Оружиеs (endoskeleton half)",
+      "file": "Rev9_Polyalloy_Оружиеs.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "EMP_emitter_NHA10",
+      "name": "EMP Emitter (NHA-10 variant)",
+      "file": "EMP_emitter_NHA10.glb",
+      "meshes": 5,
+      "size_bytes": 7388
+    },
+    {
+      "id": "APKWS_Rockets",
+      "name": "APKWS Rockets (HK-Tank)",
+      "file": "APKWS_Rockets.glb",
+      "meshes": 5,
+      "size_bytes": 12828
+    },
+    {
+      "id": "GRACE-L",
+      "name": "GRACE-L Лёгкий Инфильтратор (augmented human)",
+      "file": "GRACE-L.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "GRACE-S",
+      "name": "GRACE-S Стандартный Аугмент (Грейс Харпер class)",
+      "file": "GRACE-S.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "GRACE-H",
+      "name": "GRACE-H Тяжёлый Штурм (augmented human)",
+      "file": "GRACE-H.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    },
+    {
+      "id": "GRACE-X",
+      "name": "GRACE-X Экстремальный Гибрид (T-950-class, Маркус Райт / I-950 canon)",
+      "file": "GRACE-X.glb",
+      "meshes": 16,
+      "size_bytes": 23356
+    }
+  ],
+  "format": "glb",
+  "layers": [
+    "skin",
+    "armor",
+    "chassis",
+    "internals",
+    "subsystems"
+  ]
+}
