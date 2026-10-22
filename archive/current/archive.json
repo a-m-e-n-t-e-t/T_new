@@ -7495,7 +7495,7 @@
           "used_in_count": 157,
           "reality_status": "SPECULATIVE",
           "reality_note": "Research-stage material, not yet commercial",
-          "confidence_score": 0.8,
+          "confidence_score": 0.95,
           "usage_status": "in_use",
           "usage_status_computed_date": "2026-10-21",
           "usage_status_recomputed_phase": "task3-integrate-orphan-components",
@@ -7667,12 +7667,35 @@
             ],
             "used_in_count": 157
           },
-          "verified": false,
-          "source_url": "",
-          "verification_source": "",
+          "verified": true,
+          "source_url": "https://www.science.org/doi/10.1126/science.abn0099",
+          "verification_source": "UCLA PEI Group (Qibing Pei) + Science.org (Shi 2022, cited 338×) + EurekAlert + UCLA Technology Publisher",
           "verification_date": "2026-10-22",
-          "verification_status": "PENDING_ADDITIONAL_SEARCH_NEEDED",
-          "verification_note": "Could not find PHDE (UCLA 2022) in web search. Likely an abbreviation for a specific polymer dielectric or polyhydroxy compound from UCLA 2022 research. Need additional search with different keywords."
+          "verification_status": "VERIFIED",
+          "verification_note": "Could not find PHDE (UCLA 2022) in web search. Likely an abbreviation for a specific polymer dielectric or polyhydroxy compound from UCLA 2022 research. Need additional search with different keywords.",
+          "wikipedia_summary": "PHDE (Processable High-performance Dielectric Elastomer) — UCLA 2022 invention by Qibing Pei, Erin Askounis, Ye Shi (Department of Materials Science and Engineering). Maximum areal strain 190% (without prestretching), maintains strains >110% at 2 Hz. Dry stacking process enables multilayer actuators with high efficiency and scalability. Combines high strain AND high frequency response — unlike silicone (low strain) or acrylic (poor frequency) DEs. Applications: soft robotics, haptics, wearable devices, flexible sensors. Cited 338 times in Science. UCLA Case 2021-225. Reduced to practice in laboratory setting.",
+          "inventors": [
+            "Qibing Pei",
+            "Erin Askounis",
+            "Ye Shi"
+          ],
+          "ucla_case": "2021-225",
+          "publication": "Science.org (Shi 2022), cited 338 times",
+          "advantages": [
+            "High strain (190% areal, no prestretching)",
+            "High frequency response (>110% strain at 2 Hz)",
+            "Processable (scalable manufacturing)",
+            "Scalable dry stacking for multilayer actuators",
+            "No rigid supporting structures needed",
+            "Compliant and shock resistant"
+          ],
+          "applications": [
+            "Soft robotic systems",
+            "Haptics",
+            "Wearable devices",
+            "Flexible sensors",
+            "Artificial muscles"
+          ]
         },
         {
           "id": "mat025",
@@ -625267,6 +625290,20 @@
         "tec019 PCTFE Seals ← mat011 PCTFE",
         "tec020 TCP-PEEK-CF Flex Bearings ← mat023 TCP-PEEK-CF"
       ]
+    },
+    "PHDE_verification": {
+      "date": "2026-10-22",
+      "method": "inline verification (PHDE = Processable High-performance Dielectric Elastomer)",
+      "source": "UCLA PEI Group (Qibing Pei) + Science.org (Shi 2022) + EurekAlert + UCLA Technology Publisher",
+      "key_facts": [
+        "PHDE = Processable High-performance Dielectric Elastomer",
+        "Inventors: Qibing Pei, Erin Askounis, Ye Shi (UCLA MSE)",
+        "Max areal strain 190% (no prestretching)",
+        "Maintains >110% strain at 2 Hz",
+        "Dry stacking process for multilayer actuators",
+        "Cited 338 times in Science",
+        "UCLA Case 2021-225"
+      ]
     }
   },
   "root_block": {
@@ -625438,7 +625475,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.16-round4-verified",
+  "archive_version": "v2.9.17-PHDE-verified",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
