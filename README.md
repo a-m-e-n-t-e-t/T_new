@@ -101,6 +101,7 @@
 ### Git commits (последние 10)
 
 ```
+5beb31a feat(proposal-tracking-auto): add Phase 5 for dialog/hypotheses/improvements (v3.12.3)
 80543d4 feat(schema-current): add schema/current/ for canonical schema (v3.12.2)
 74b117a cleanup(low-count-registries): remove 4 empty + 1 duplicate (v3.12.1, schema v2.0.2)
 e86dca9 feat(readme-auto-update): auto-update README.md on every commit (v3.12.0)
@@ -110,7 +111,6 @@ cee0d6b feat(scripts-drift-detector): auto-detect + auto-add + cleanup scripts c
 345b3b0 audit(scripts): comprehensive audit of 86 scripts for optimization
 6fbf829 feat(schema-auto-sync): add pre-commit hook + drift detector (v3.11.0, schema v2.0.1)
 f7d8cf4 feat(schema-v2.0.0): update schema to reflect all archive changes (v3.11.0)
-7212aa1 feat(field-inheritance): apply to 17+ fields with weakest-link/sum/union (v3.10.0)
 ```
 
 ## Workflow (schema-first principle)
