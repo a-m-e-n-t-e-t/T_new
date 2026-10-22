@@ -3,10 +3,9 @@
   "latest_timestamp": "09-41-27",
   "latest_dir": "dialog/2026-10-20/",
   "files_in_latest": [
-    "09-41-27_ai_response.md",
-    "09-41-27_user_request.md",
-    "09-41-27_summary.json"
+    "09-41-27.md"
   ],
-  "last_updated": "2026-10-22T04:05:22.977725+00:00",
+  "merged": true,
+  "last_updated": "2026-10-22T04:11:38.390338+00:00",
   "session_id": "auto-tracked"
 }

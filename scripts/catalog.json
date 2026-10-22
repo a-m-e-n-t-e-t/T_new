@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 73,
+    "total_scripts": 74,
     "categories": [
       "analysis",
       "audit",
@@ -23,7 +23,7 @@
     ],
     "last_updated": "2026-10-21T05:41:46.960367+00:00",
     "catalog_version": "v1.9.0",
-    "last_auto_update": "2026-10-22T04:00:54.822432+00:00",
+    "last_auto_update": "2026-10-22T04:11:37.676008+00:00",
     "last_cleanup": "2026-10-22T03:13:23.170131+00:00"
   },
   "scripts": [
@@ -766,6 +766,16 @@
       "category": "docs",
       "description": "Auto-update proposal tracking directories:",
       "lines": 284,
+      "status": "active",
+      "depends_on": [],
+      "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "optimize_dialog_storage.py",
+      "version": "auto",
+      "category": "misc",
+      "description": "Optimize dialog storage — eliminate redundancy + compress old iterations.",
+      "lines": 320,
       "status": "active",
       "depends_on": [],
       "auto_added_date": "2026-10-22"

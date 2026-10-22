@@ -7,7 +7,7 @@
 [![Models](https://img.shields.io/badge/models-167-brightgreen)]()
 [![Components](https://img.shields.io/badge/components-182-brightgreen)]()
 [![Materials](https://img.shields.io/badge/materials-123-brightgreen)]()
-[![Scripts](https://img.shields.io/badge/scripts-73-9cf)]()
+[![Scripts](https://img.shields.io/badge/scripts-74-9cf)]()
 [![Schema Primacy](https://img.shields.io/badge/schema--primacy-enforced-red)]()
 [![Transactional](https://img.shields.io/badge/commits-transactional-critical)]()
 
@@ -32,7 +32,7 @@
 | **Версия схемы** | v2.0.2 |
 | **Последнее обновление** | 2026-10-22 |
 | **Размер архива** | 17.06 MB |
-| **Скриптов в каталоге** | 73 |
+| **Скриптов в каталоге** | 74 |
 | **Моделей** | 167 |
 | **Компонентов** | 182 |
 | **Материалов** | 123 |
@@ -101,6 +101,7 @@
 ### Git commits (последние 10)
 
 ```
+71209ff fix(hypotheses-ai38): RESTORE user proposal → hypothesis auto-capture (v3.12.4)
 5beb31a feat(proposal-tracking-auto): add Phase 5 for dialog/hypotheses/improvements (v3.12.3)
 80543d4 feat(schema-current): add schema/current/ for canonical schema (v3.12.2)
 74b117a cleanup(low-count-registries): remove 4 empty + 1 duplicate (v3.12.1, schema v2.0.2)
@@ -110,7 +111,6 @@ c618ff1 fix(schema-primacy): enforce schema-first principle (schema is master)
 cee0d6b feat(scripts-drift-detector): auto-detect + auto-add + cleanup scripts catalog
 345b3b0 audit(scripts): comprehensive audit of 86 scripts for optimization
 6fbf829 feat(schema-auto-sync): add pre-commit hook + drift detector (v3.11.0, schema v2.0.1)
-f7d8cf4 feat(schema-v2.0.0): update schema to reflect all archive changes (v3.11.0)
 ```
 
 ## Workflow (schema-first principle)

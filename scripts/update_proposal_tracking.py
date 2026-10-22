@@ -36,7 +36,9 @@ IMPROVEMENTS_DIR = f"{REPO_PATH}/improvements"
 # === 1. DIALOG/CURRENT AUTO-UPDATE ===
 
 def find_latest_conversation():
-    """Find latest date-stamped dir + latest timestamped files in it."""
+    """Find latest date-stamped dir + latest timestamped merged .md file in it.
+    Supports BOTH old format (3 files: user_request.md, ai_response.md, summary.json)
+    AND new merged format (single {ts}.md file)."""
     if not os.path.exists(DIALOG_DIR):
         return None
     
@@ -52,7 +54,20 @@ def find_latest_conversation():
     date_dirs.sort(key=lambda x: x[0], reverse=True)
     latest_date, latest_dir = date_dirs[0]
     
-    # Group files by timestamp prefix
+    # NEW format: merged {ts}.md files (one per iteration)
+    merged_files = [f for f in os.listdir(latest_dir) if re.match(r"\d{2}-\d{2}-\d{2}\.md$", f)]
+    if merged_files:
+        # Use merged format
+        latest_ts = sorted(merged_files, reverse=True)[0].replace(".md", "")
+        return {
+            "date": latest_date,
+            "dir": latest_dir,
+            "timestamp": latest_ts,
+            "files": [latest_ts + ".md"],
+            "merged": True
+        }
+    
+    # OLD format: 3 files per iteration (user_request.md, ai_response.md, summary.json)
     by_ts = {}
     for f in os.listdir(latest_dir):
         m = re.match(r"(\d{2}-\d{2}-\d{2})_", f)
@@ -68,13 +83,16 @@ def find_latest_conversation():
         "date": latest_date,
         "dir": latest_dir,
         "timestamp": latest_ts,
-        "files": by_ts[latest_ts]
+        "files": by_ts[latest_ts],
+        "merged": False
     }
 
 
 def update_dialog_current():
-    """Update dialog/current/ with latest conversation files."""
-    print("  [1/3] dialog/current/ — copying latest conversation files")
+    """Update dialog/current/ with latest conversation file.
+    NEW format: copies merged {ts}.md → latest.md (single file)
+    OLD format: copies 3 files → latest_*.{md,json}"""
+    print("  [1/3] dialog/current/ — copying latest conversation")
     
     info = find_latest_conversation()
     if not info:
@@ -84,25 +102,33 @@ def update_dialog_current():
     current_dir = os.path.join(DIALOG_DIR, "current")
     os.makedirs(current_dir, exist_ok=True)
     
-    type_map = {
-        "user_request.md": "latest_user_request.md",
-        "ai_response.md": "latest_ai_response.md",
-        "summary.json": "latest_summary.json",
-    }
-    
-    copied = 0
-    for orig_file in info["files"]:
-        for src_suffix, dst_name in type_map.items():
-            if orig_file.endswith(src_suffix):
-                src_path = os.path.join(info["dir"], orig_file)
-                dst_path = os.path.join(current_dir, dst_name)
-                with open(src_path, "r", encoding="utf-8") as f_in:
-                    content = f_in.read()
-                with open(dst_path, "w", encoding="utf-8") as f_out:
-                    f_out.write(content)
-                copied += 1
-                print(f"    ✓ {dst_name} ← {info['date']}/{orig_file}")
-                break
+    if info.get("merged"):
+        # NEW merged format — copy single .md → latest.md
+        src_path = os.path.join(info["dir"], info["files"][0])
+        dst_path = os.path.join(current_dir, "latest.md")
+        with open(src_path, "r", encoding="utf-8") as f_in:
+            content = f_in.read()
+        with open(dst_path, "w", encoding="utf-8") as f_out:
+            f_out.write(content)
+        print(f"    ✓ latest.md ← {info['date']}/{info['files'][0]}")
+    else:
+        # OLD format — copy 3 files
+        type_map = {
+            "user_request.md": "latest_user_request.md",
+            "ai_response.md": "latest_ai_response.md",
+            "summary.json": "latest_summary.json",
+        }
+        for orig_file in info["files"]:
+            for src_suffix, dst_name in type_map.items():
+                if orig_file.endswith(src_suffix):
+                    src_path = os.path.join(info["dir"], orig_file)
+                    dst_path = os.path.join(current_dir, dst_name)
+                    with open(src_path, "r", encoding="utf-8") as f_in:
+                        content = f_in.read()
+                    with open(dst_path, "w", encoding="utf-8") as f_out:
+                        f_out.write(content)
+                    print(f"    ✓ {dst_name} ← {info['date']}/{orig_file}")
+                    break
     
     # Update session_context.json
     session_ctx = {
@@ -110,6 +136,7 @@ def update_dialog_current():
         "latest_timestamp": info["timestamp"],
         "latest_dir": f"dialog/{info['date']}/",
         "files_in_latest": info["files"],
+        "merged": info.get("merged", False),
         "last_updated": datetime.now(timezone.utc).isoformat(),
         "session_id": "auto-tracked"
     }
@@ -117,7 +144,7 @@ def update_dialog_current():
         json.dump(session_ctx, f, ensure_ascii=False, indent=2)
     print(f"    ✓ session_context.json updated")
     
-    return copied > 0
+    return True
 
 
 # === 2. HYPOTHESES — RESTORED AI-38 PRINCIPLE ===
@@ -137,7 +164,9 @@ def find_existing_hypothesis_numbers():
 
 
 def get_dialog_user_requests():
-    """Get all user_request.md files from all date-stamped dialog dirs."""
+    """Get all user_request entries from all date-stamped dialog dirs.
+    Supports BOTH old (3 files) and new (merged .md) formats.
+    Returns list of dicts with: date, timestamp, file, path, merged (bool)."""
     requests = []
     if not os.path.exists(DIALOG_DIR):
         return requests
@@ -146,22 +175,33 @@ def get_dialog_user_requests():
         full_dir = os.path.join(DIALOG_DIR, d)
         if not os.path.isdir(full_dir) or not re.match(r"\d{4}-\d{2}-\d{2}", d):
             continue
+        
+        # NEW merged format: {ts}.md files
         for fn in sorted(os.listdir(full_dir)):
-            m = re.match(r"(\d{2}-\d{2}-\d{2})_user_request\.md", fn)
+            m = re.match(r"(\d{2}-\d{2}-\d{2})\.md$", fn)
             if m:
                 ts = m.group(1)
                 requests.append({
-                    "date": d,
-                    "timestamp": ts,
-                    "file": fn,
-                    "path": os.path.join(full_dir, fn)
+                    "date": d, "timestamp": ts, "file": fn,
+                    "path": os.path.join(full_dir, fn), "merged": True
                 })
+                continue
+        
+        # OLD format: {ts}_user_request.md files
+        for fn in sorted(os.listdir(full_dir)):
+            m = re.match(r"(\d{2}-\d{2}-\d{2})_user_request\.md$", fn)
+            if m:
+                ts = m.group(1)
+                requests.append({
+                    "date": d, "timestamp": ts, "file": fn,
+                    "path": os.path.join(full_dir, fn), "merged": False
+                })
+    
     return requests
 
 
 def hypothesis_exists_for_dialog(date, timestamp, existing_hyps):
     """Check if a hypothesis file already references this dialog entry."""
-    # Hypothesis files contain "Source: dialog/{date}/{ts}_user_request.md"
     for status in ["pending", "testing", "accepted", "rejected"]:
         d = os.path.join(HYPOTHESES_DIR, status)
         if not os.path.isdir(d):
@@ -172,31 +212,50 @@ def hypothesis_exists_for_dialog(date, timestamp, existing_hyps):
             try:
                 with open(os.path.join(d, fn), "r", encoding="utf-8") as f:
                     content = f.read(3000)
-                if f"dialog/{date}/{timestamp}_" in content:
+                # Look for either merged {ts}.md or old {ts}_user_request.md reference
+                if f"dialog/{date}/{timestamp}_" in content or f"dialog/{date}/{timestamp}.md" in content:
                     return True
             except Exception:
                 continue
     return False
 
 
-def extract_user_request_brief(path, max_chars=200):
-    """Extract brief description from user_request.md."""
+def extract_user_request_brief(path, max_chars=200, merged=False):
+    """Extract brief description from user_request file.
+    For NEW merged format: extract from '## User Request' section.
+    For OLD format: extract from after H1 header."""
     try:
         with open(path, "r", encoding="utf-8") as f:
             content = f.read()
-        # Find "## Полный текст запроса" section
-        m = re.search(r"## Полный текст запроса\s*\n\s*(.+?)(?:\n##|\Z)", content, re.DOTALL)
-        if m:
-            brief = m.group(1).strip()
-            # First non-empty line
-            for line in brief.split("\n"):
+        
+        if merged:
+            # NEW format: find ## User Request section
+            m = re.search(r"## User Request\s*\n\s*(.+?)(?:\n##|\Z)", content, re.DOTALL)
+            if m:
+                brief = m.group(1).strip()
+                for line in brief.split("\n"):
+                    line = line.strip()
+                    if line:
+                        return line[:max_chars]
+        else:
+            # OLD format: find content after H1 header
+            m = re.search(r"## Полный текст запроса\s*\n\s*(.+?)(?:\n##|\Z)", content, re.DOTALL)
+            if m:
+                brief = m.group(1).strip()
+                for line in brief.split("\n"):
+                    line = line.strip()
+                    if line:
+                        return line[:max_chars]
+            # Fallback: first non-empty non-header line
+            for line in content.split("\n"):
                 line = line.strip()
-                if line:
+                if line and not line.startswith("#") and not line.startswith("---"):
                     return line[:max_chars]
-        # Fallback: first non-empty non-header line
+        
+        # Generic fallback
         for line in content.split("\n"):
             line = line.strip()
-            if line and not line.startswith("#"):
+            if line and not line.startswith("#") and not line.startswith("---"):
                 return line[:max_chars]
     except Exception:
         pass
@@ -219,7 +278,7 @@ def transliterate(text):
 
 def create_hypothesis_from_dialog(dialog_info, hyp_num):
     """Create a hypothesis file in hypotheses/pending/ from a dialog user_request."""
-    brief = extract_user_request_brief(dialog_info["path"])
+    brief = extract_user_request_brief(dialog_info["path"], merged=dialog_info.get("merged", False))
     short_name = transliterate(brief)
     
     hyp_filename = f"H{hyp_num}_{short_name}.md"
@@ -227,16 +286,23 @@ def create_hypothesis_from_dialog(dialog_info, hyp_num):
     
     os.makedirs(os.path.dirname(hyp_path), exist_ok=True)
     
+    # Source filename depends on format
+    if dialog_info.get("merged"):
+        source_file = f"{dialog_info['timestamp']}.md"
+    else:
+        source_file = f"{dialog_info['timestamp']}_user_request.md"
+    
     content = f"""# Hypothesis H{hyp_num} (auto-captured from dialog)
 
 > **AI-38 principle:** Каждое предложение пользователя = гипотеза, требующая проверки, доработки и оптимизации.
 
 ## Source
 
-- **Dialog:** dialog/{dialog_info['date']}/{dialog_info['timestamp']}_user_request.md
+- **Dialog:** dialog/{dialog_info['date']}/{source_file}
 - **Date:** {dialog_info['date']}
 - **Time:** {dialog_info['timestamp'].replace('-', ':')} UTC
 - **Status:** pending (auto-captured)
+- **Format:** {"merged" if dialog_info.get("merged") else "legacy 3-file"}
 
 ## Brief
 

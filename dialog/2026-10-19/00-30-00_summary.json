@@ -1,7 +1,0 @@
-{
-  "time": "00-30-00",
-  "date": "2026-10-19",
-  "user_request": "Gas leakage через уплотнения — медленная потеря He (через 30-50 лет) Linear alternator insulation — электромиграция обмоток (15-30 лет) Working gas contamination — outgassing материалов (после 20-30 лет) Hot-end material creep при 850°C — ползучесть Ta-10W головки (50+ лет) Flexure bearing fatigue — в некоторых конструкциях (5-15 лет, но заменяется) кажется проблемы стирлинга тоже решались",
-  "ai_summary": "User: Alice also solved Stirling's 5 specific problems. Found ALL 5 solutions (PCTFE seals, SACNT-SF insulation, Anodisc 47 membrane, Ta-10W+Belleville washers, TCP-PEEK-CF+PHDE).",
-  "saved_at": "2026-10-19T23:55:00+08:00"
-}
