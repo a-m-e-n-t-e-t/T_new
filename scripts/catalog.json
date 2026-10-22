@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 76,
+    "total_scripts": 77,
     "categories": [
       "analysis",
       "audit",
@@ -814,6 +814,15 @@
       "category": "schema_upgrade",
       "description": "Apply 9 evolution directions to all 167 models (v3 Stirling + tech replacements + thermal + optical + cross-model + assembly)",
       "lines": 420,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "merge_reg_dgp_back.py",
+      "version": "v3.5.0",
+      "category": "migration",
+      "description": "Merge reg_dgp_data.json back into archive.json (single-file archive)",
+      "lines": 130,
       "status": "active",
       "depends_on": []
     }
