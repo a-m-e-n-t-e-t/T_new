@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 79,
+    "total_scripts": 80,
     "categories": [
       "analysis",
       "audit",
@@ -847,6 +847,15 @@
       "depends_on": [
         "migrate_dgp_to_components.py"
       ]
+    },
+    {
+      "filename": "fix_v5_flexure_optimization.py",
+      "version": "v3.8.0",
+      "category": "canon_fix",
+      "description": "Fix Alice v1-v9 version_history — add missing v5 Пятиосевая оптимизация флексур",
+      "lines": 220,
+      "status": "active",
+      "depends_on": []
     }
   ]
 }
