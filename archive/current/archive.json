@@ -40115,7 +40115,7 @@
           ],
           "component_count": 8,
           "component_ids": [
-            "comp047",
+            "comp182",
             "comp048",
             "comp049",
             "comp050",
@@ -40519,7 +40519,7 @@
           "typical_degradation": [],
           "component_count": 2,
           "component_ids": [
-            "comp047",
+            "comp182",
             "comp182"
           ]
         },
@@ -159531,7 +159531,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -162056,7 +162056,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -163417,7 +163417,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -165831,7 +165831,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -166763,7 +166763,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -167243,7 +167243,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -167821,7 +167821,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -168566,7 +168566,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -169205,7 +169205,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -169769,7 +169769,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -170376,7 +170376,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -171243,7 +171243,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -171823,7 +171823,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -172520,7 +172520,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -173225,7 +173225,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -175588,7 +175588,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -176616,7 +176616,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -178944,7 +178944,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -179986,7 +179986,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -182399,7 +182399,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -190814,7 +190814,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -193603,7 +193603,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -194876,7 +194876,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -197759,7 +197759,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -199025,7 +199025,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -201908,7 +201908,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -203174,7 +203174,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -206057,7 +206057,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -207339,7 +207339,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -210123,7 +210123,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -211381,7 +211381,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -213897,7 +213897,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -215170,7 +215170,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -218053,7 +218053,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -219326,7 +219326,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -222209,7 +222209,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -223475,7 +223475,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -226358,7 +226358,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -227614,7 +227614,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -230130,7 +230130,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -231404,7 +231404,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -233576,7 +233576,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -248441,7 +248441,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -250600,7 +250600,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -251636,7 +251636,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -253734,7 +253734,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -254716,7 +254716,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -256814,7 +256814,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -257681,7 +257681,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -258308,7 +258308,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -259913,7 +259913,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -260448,7 +260448,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -261854,7 +261854,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -262400,7 +262400,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -263001,7 +263001,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -263545,7 +263545,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -264142,7 +264142,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -264711,7 +264711,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -265326,7 +265326,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -265890,7 +265890,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -266505,7 +266505,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -267060,7 +267060,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -267655,7 +267655,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -268185,7 +268185,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -268791,7 +268791,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -269307,7 +269307,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -270608,7 +270608,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -271082,7 +271082,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -277986,7 +277986,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -280163,7 +280163,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -395360,7 +395360,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -395849,7 +395849,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -436462,7 +436462,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -438925,7 +438925,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -440007,7 +440007,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -442550,7 +442550,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -443722,7 +443722,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -446225,7 +446225,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -447352,7 +447352,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -450120,7 +450120,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -451406,7 +451406,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -453578,7 +453578,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -454619,7 +454619,7 @@
                   "scale_factor": 1.0,
                   "migration_source": "v3_stirling_upgrade_applied",
                   "migration_date": "2026-10-21",
-                  "replaced_from": "comp047"
+                  "replaced_from": "comp182"
                 },
                 {
                   "component_id": "comp052",
@@ -456791,7 +456791,7 @@
                 },
                 {
                   "subsystem": "power_source",
-                  "component_id": "comp047",
+                  "component_id": "comp182",
                   "name": "fpse_stirling",
                   "count": 2,
                   "mass_kg_each": 1.3,
@@ -462389,7 +462389,13 @@
             "bottleneck": "Power source is the canonical 14y bottleneck → Alice's v3 + Am-241 extends to 120+y",
             "source": "reg_dgp.subsystem_lifetimes.power_source (migrated 2026-10-22)",
             "lifetime_years_numeric": 14.0
-          }
+          },
+          "superseded_by": "comp182",
+          "is_current_version": false,
+          "superseded_date": "2026-10-22",
+          "evolution_chain_id": "stirling_engine",
+          "evolution_phase": "v2_baseline",
+          "superseded_reason": "v3 upgrade (comp182) provides: hot_temp +100°C, real_eff +5.5pp, service_life +93% (14y→27y), power +59% (110W→175W). comp047 retained in reg_components for history + v5_upgrade_path."
         },
         {
           "identity": {
@@ -477090,7 +477096,11 @@
             "v5_upgrade_path_available": true,
             "v5_upgrade_extends_flexures_to_years": 120,
             "bottleneck_after_v5": "Ta-10W hot head oxidation (with silicide coating, 1000-1125°C limit)"
-          }
+          },
+          "supersedes": "comp047",
+          "is_current_version": true,
+          "evolution_chain_id": "stirling_engine",
+          "evolution_phase": "v3_upgraded"
         }
       ],
       "description": "Catalog of unique component types across all models. Each component has FK to reg_materials (material_id) and reg_technologies (technology_id).",
@@ -484545,7 +484555,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model T-710 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model T-710 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -485415,7 +485425,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model T-720 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model T-720 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -486285,7 +486295,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model T-799 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model T-799 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -502333,7 +502343,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model T-5000 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model T-5000 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -503815,7 +503825,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model HK-Drone does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model HK-Drone does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -509736,7 +509746,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Rimbot does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Rimbot does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -511347,7 +511357,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model T-20 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model T-20 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -511996,7 +512006,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model T-90 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model T-90 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -512645,7 +512655,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model T-200 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model T-200 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -513294,7 +513304,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model T-300 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model T-300 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -513943,7 +513953,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model T-400 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model T-400 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -514592,7 +514602,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model T-500 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model T-500 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -515634,7 +515644,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model FK does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model FK does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -518113,7 +518123,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model FK_Hover does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model FK_Hover does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -518834,7 +518844,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model FK_Tank does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model FK_Tank does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -519555,7 +519565,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model FK_Venom does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model FK_Venom does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -520276,7 +520286,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model FK_Titan does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model FK_Titan does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -520997,7 +521007,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model FK_Carrier does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model FK_Carrier does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -521718,7 +521728,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model FK_Bomber does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model FK_Bomber does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -523180,7 +523190,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model I-950_Serena does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model I-950_Serena does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -524050,7 +524060,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Clea_Bennet does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Clea_Bennet does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -524920,7 +524930,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Alissa_clone does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Alissa_clone does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -525790,7 +525800,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Кэмерон does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Кэмерон does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -526588,7 +526598,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Кромарти does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Кромарти does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -527458,7 +527468,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Vick_Chamberlain does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Vick_Chamberlain does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -528328,7 +528338,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Myron_Stark does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Myron_Stark does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -529198,7 +529208,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Queeg does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Queeg does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -530068,7 +530078,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model John_Henry does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model John_Henry does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -530717,7 +530727,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Goliath_FutureShock does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Goliath_FutureShock does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -531438,7 +531448,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Rev-6 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Rev-6 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -532087,7 +532097,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model T-000 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model T-000 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -532808,7 +532818,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model HK-Ball does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model HK-Ball does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -533529,7 +533539,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model HK-Crawler does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model HK-Crawler does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -534250,7 +534260,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model HK-Heat_Ray does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model HK-Heat_Ray does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -534971,7 +534981,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model HK-Hovercraft does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model HK-Hovercraft does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -535692,7 +535702,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model HK-Hydrofoil does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model HK-Hydrofoil does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -536413,7 +536423,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model HK-Jet does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model HK-Jet does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -537134,7 +537144,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model HK-Ходок does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model HK-Ходок does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -537855,7 +537865,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model HK-Mini_Ходок does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model HK-Mini_Ходок does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -538576,7 +538586,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model HK-Satellite does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model HK-Satellite does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -538806,7 +538816,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model MHK-Drone does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model MHK-Drone does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -539547,7 +539557,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model RV-12_Dart does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model RV-12_Dart does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -540288,7 +540298,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Sea_Scorpion does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Sea_Scorpion does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -541009,7 +541019,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model TQ-7 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model TQ-7 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -541730,7 +541740,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model HK-003 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model HK-003 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -542451,7 +542461,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model G-22 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model G-22 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -543172,7 +543182,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model NH-101 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model NH-101 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -543893,7 +543903,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model NH-107 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model NH-107 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -544614,7 +544624,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model NH-201 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model NH-201 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -545335,7 +545345,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model NH-207 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model NH-207 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -546056,7 +546066,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model NH-301 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model NH-301 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -546777,7 +546787,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model LAV-11 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model LAV-11 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -547498,7 +547508,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model LAV-21 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model LAV-21 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -548219,7 +548229,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model LAV-31 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model LAV-31 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -548940,7 +548950,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model LAV-41 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model LAV-41 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -549661,7 +549671,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model LAV-51 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model LAV-51 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -550382,7 +550392,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model AFJ-60 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model AFJ-60 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -551031,7 +551041,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model AFJ-70 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model AFJ-70 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -551680,7 +551690,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model AFJ-80 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model AFJ-80 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -552329,7 +552339,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model AFJ-90 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model AFJ-90 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -552978,7 +552988,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model AFJ-100 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model AFJ-100 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -553627,7 +553637,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model SD-50 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model SD-50 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -554348,7 +554358,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model SD-60 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model SD-60 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -555069,7 +555079,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model SD-70 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model SD-70 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -555790,7 +555800,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model SD-80 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model SD-80 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -556511,7 +556521,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model SD-90 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model SD-90 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -557232,7 +557242,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model NHA-17 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model NHA-17 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -557953,7 +557963,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model NHA-20 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model NHA-20 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -558674,7 +558684,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model NHA-27 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model NHA-27 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -559395,7 +559405,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model NHA-30 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model NHA-30 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -560929,7 +560939,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model M-27 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model M-27 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -561578,7 +561588,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model R95 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model R95 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -562227,7 +562237,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model V96 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model V96 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -562876,7 +562886,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model PLM40 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model PLM40 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -563525,7 +563535,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model X-90 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model X-90 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -564174,7 +564184,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model RBS-80 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model RBS-80 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -564823,7 +564833,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model RSB-80 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model RSB-80 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -565472,7 +565482,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model VSB-90 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model VSB-90 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -566121,7 +566131,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model VSB-95 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model VSB-95 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -566770,7 +566780,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Скайнет_Штурм_Cannon does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Скайнет_Штурм_Cannon does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -567419,7 +567429,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model M-95 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model M-95 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -568079,7 +568089,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model TX_Plasma_Cannon does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model TX_Plasma_Cannon does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -568877,7 +568887,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model TX_Flamethrower does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model TX_Flamethrower does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -569675,7 +569685,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model TX_Grenade_Launcher does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model TX_Grenade_Launcher does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -570324,7 +570334,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model TX_Circular_Saw does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model TX_Circular_Saw does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -570973,7 +570983,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model TX_Nanotech_Injectors does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model TX_Nanotech_Injectors does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -571622,7 +571632,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model TX_Retractable_Claw does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model TX_Retractable_Claw does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -572271,7 +572281,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model HK_Plasma_Cannon_100kW does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model HK_Plasma_Cannon_100kW does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -572920,7 +572930,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model NHA_Plasma_Cannon_50kW does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model NHA_Plasma_Cannon_50kW does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -573569,7 +573579,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Harvester_Plasma_Cannon does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Harvester_Plasma_Cannon does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -574218,7 +574228,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model FLK_Cannon does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model FLK_Cannon does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -574867,7 +574877,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model LSA_Machine_Gun does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model LSA_Machine_Gun does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -575516,7 +575526,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Mimetic_Polyalloy_Оружиеs does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Mimetic_Polyalloy_Оружиеs does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -576314,7 +576324,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Spider_Bomb does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Spider_Bomb does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -576963,7 +576973,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Spider_Мина does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Spider_Мина does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -577612,7 +577622,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Seeker does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Seeker does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -578261,7 +578271,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model ARTIE does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model ARTIE does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -578910,7 +578920,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model IAD-ChemTech does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model IAD-ChemTech does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -579559,7 +579569,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Toxin_Coated_Spike does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Toxin_Coated_Spike does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -580208,7 +580218,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Nurse_Hobson does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Nurse_Hobson does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -580857,7 +580867,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Скайнет_Turret does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Скайнет_Turret does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -581506,7 +581516,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Arm_Mounted_Gatling_Gun does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Arm_Mounted_Gatling_Gun does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -582155,7 +582165,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model FN_F2000 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model FN_F2000 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -582804,7 +582814,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Миниган_Скайнет does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Миниган_Скайнет does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -583453,7 +583463,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model FL-4H_v4 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model FL-4H_v4 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -584113,7 +584123,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model M134_Миниган_Скайнет does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model M134_Миниган_Скайнет does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -584762,7 +584772,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Gatling_600rpm_T70 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Gatling_600rpm_T70 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -585411,7 +585421,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Rev9_Polyalloy_Оружиеs does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Rev9_Polyalloy_Оружиеs does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -586209,7 +586219,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model EMP_emitter_NHA10 does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model EMP_emitter_NHA10 does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -586869,7 +586879,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model APKWS_Rockets does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model APKWS_Rockets does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -589349,7 +589359,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model HK-Walker does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model HK-Walker does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -589554,7 +589564,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model Spider_Mine does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model Spider_Mine does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -589759,7 +589769,7 @@
             }
           ],
           "v3_stirling_upgrade": {
-            "not_applicable_reason": "Model HK-Mini_Walker does not use Stirling power source (no comp047/comp182 in layout)",
+            "not_applicable_reason": "Model HK-Mini_Walker does not use Stirling power source (no comp182/comp182 in layout)",
             "alternative_power": "battery-only or non-Pu-238 RTG"
           },
           "assembly_bottlenecks": {
@@ -599787,6 +599797,38 @@
       "v5_methods_partial_caveat": 1,
       "v5_partial_caveat_method": "TiN_coating (literature shows possible fatigue decrease)",
       "web_sources_added": 4
+    },
+    "evolution_supersession": {
+      "date": "2026-10-22",
+      "method": "apply_evolution_supersession.py",
+      "rule": "Каждая модель ссылается только на is_current_version=true компонент из эволюционной линии",
+      "comp047_status": "superseded (retained in reg_components for history + v5_upgrade_path)",
+      "comp182_status": "current (only version referenced in reg_rti, reg_sub_layout, reg_ext, etc.)",
+      "registries_modified": {
+        "reg_rti": 0,
+        "reg_sub_layout": 42,
+        "reg_typ": 2,
+        "reg_evolution": 113
+      },
+      "evolution_chain_id": "stirling_engine",
+      "chain_phases": [
+        {
+          "phase": "v2_baseline",
+          "component_id": "comp047",
+          "status": "superseded"
+        },
+        {
+          "phase": "v3_upgraded",
+          "component_id": "comp182",
+          "status": "current"
+        },
+        {
+          "phase": "v5_future",
+          "component_id": null,
+          "status": "planned",
+          "based_on": "comp182"
+        }
+      ]
     }
   },
   "root_block": {
@@ -599958,7 +600000,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.5-flexures-verified",
+  "archive_version": "v2.9.6-evolution-supersession",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",

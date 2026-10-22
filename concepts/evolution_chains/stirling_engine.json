@@ -1,0 +1,54 @@
+{
+  "chain_id": "stirling_engine",
+  "description": "Evolution chain of Stirling engine components in Skynet Archive",
+  "created_date": "2026-10-22",
+  "phases": [
+    {
+      "phase": "v1_baseline",
+      "component_id": null,
+      "description": "Pu-238 RTG + TEG (6× 0.8kg capsules, 456W, 88y, $6.05M)",
+      "status": "historical_reference",
+      "source": "comp182.specialized.evolution_context"
+    },
+    {
+      "phase": "v2_ASRG_hybrid",
+      "component_id": "comp047",
+      "description": "4× ASRG + TEG + SOFC + Ni-63 (690W, 14y, $3.04M)",
+      "status": "superseded",
+      "superseded_by": "comp182",
+      "superseded_date": "2026-10-22",
+      "key_fields_preserved": [
+        "v5_upgrade_path (5 flexure optimization methods)",
+        "REAL reality_status (NASA ASC-e space-qualified)",
+        "verified_sources (4 references)",
+        "web_verification_sources (4 references)"
+      ]
+    },
+    {
+      "phase": "v3_upgraded_ASRG",
+      "component_id": "comp182",
+      "description": "4× ASRG with MarM-247/SiC/DLC + TEG + SOFC + Ni-63 (810W, 25-30y, $3.18M)",
+      "status": "current",
+      "is_current_version": true,
+      "supersedes": "comp047",
+      "key_improvements": {
+        "hot_temp": "750°C → 850°C (+100°C)",
+        "real_efficiency": "30% → 35.5% (+5.5pp)",
+        "service_life": "14y → 27y (+93%)",
+        "power_per_unit": "110W → 175W (+59%)"
+      }
+    },
+    {
+      "phase": "v5_future",
+      "component_id": null,
+      "status": "planned",
+      "based_on": "comp182",
+      "planned_improvements": [
+        "5-axis flexure optimization (ECAP, LSP, USRP, Geometric, TiN_coating)",
+        "Flexure lifetime 15-20y → >120y",
+        "Source: comp047.v5_upgrade_available"
+      ]
+    }
+  ],
+  "rule_applied": "Каждая модель ссылается только на is_current_version=true компонент (comp182). comp047 сохранён в reg_components для history + v5_upgrade_path, но удалён из reg_rti, reg_sub_layout и других runtime registries."
+}
