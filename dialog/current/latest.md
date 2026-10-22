@@ -1,15 +1,15 @@
 ---
 date: 2026-10-22
-iteration_number: 468
-captured_at: 2026-10-22T15:35:48.381830+00:00
+iteration_number: 469
+captured_at: 2026-10-22T15:43:07.429623+00:00
 ---
 
-# Iteration #468
+# Iteration #469
 
 ## User Request
 
-Найди все стирлинги в компонентах
+Компонент 47 и 182 появились из за эволюции Стирлинга или просто дубликаты
 
 ## AI Response
 
-Найдено 15 Stirling-элементов в архиве v2.9.5. COMPONENTS (8, все verified=true): comp047 fpse_stirling (T-800, VERIFIED, conf=0.8, REAL, NASA ASC-e); comp048 m_rgo_supercaps (T-800, VERIFIED_UNCONFIRMED, conf=0.5, SPECULATIVE — mentions Stirling in failure_modes); comp049 nh3_sofc (T-800, VERIFIED, conf=0.8, REAL); comp050 ni63_betavoltaic (T-800, VERIFIED_UNCONFIRMED, SPECULATIVE — mentions Stirling in failure_modes); comp051 rtg_capsule (T-800, VERIFIED_UNCONFIRMED, SPECULATIVE — mentions Stirling in failure_modes); comp052 teg_secondary (T-800, VERIFIED, conf=0.8, REAL — mentions Stirling in source); comp053 tpv_backup (T-800, VERIFIED_UNCONFIRMED, SPECULATIVE — mentions Stirling in failure_modes); comp182 fpse_stirling_v3_upgraded (T-800 Alice v3, VERIFIED, conf=0.85, SPECULATIVE — replaces comp047). MATERIALS (1, verified=true): mat038 FPSE (Free Piston Stirling Engine), 46% efficiency. TECHNOLOGIES (5, 4 verified): tec003 FPSE Stirling (NASA ASC-e/SRSC) — ⚠ verified=None (НЕ верифицирована!); tec044 FPSE Stirling (NASA ASC-e) — verified=True; tec056 ASRG — verified=True; tec065 FPSE — verified=True; tec091 Stirling Cycle — verified=True. MODELS (1, verified=true): T-90_Stirling (Stirling novels, conf=0.88, source=Wikipedia T2 Trilogy). T-90_Stirling usage: 22 technologies + 17 materials mention in used_in_models. ⚠ ПЕРЕД РАБОТОЙ: локальный репозиторий был в старом состоянии (v1.14, 0 verified), потребовался git fetch + git reset --hard origin/main для синхронизации с GitHub (v2.9.5-flexures-verified, 17 verified models). Все скрипты (process_message.py, autosync_helper.py, verify_stirling_elements.py и др.) были на GitHub но отсутствовали локально — теперь восстановлены. Отчёт: concepts/all_stirling_in_components.json. Коммит 8607f06 запушен.
+ЭВОЛЮЦИЯ, не дубликаты. Доказательства: (1) Имена: fpse_stirling (baseline) vs fpse_stirling_v3_upgraded; (2) design_phase: 'deep-hierarchy-stirling-basic' vs 'deep-hierarchy-stirling-v3-migrated' — явная эволюция; (3) design_source: 'Stirling block (pre-v3)' vs 'Stirling v3 upgrade block'; (4) first_seen_in: 'T-800' vs 'T-800 (Alice v10.1 expert design v3)'; (5) usage_status: comp047='not_integrated' (note: 'Migrated to comp182 for all 42 models. comp047 v2 baseline no longer referenced'), comp182='in_use'; (6) reality_status: REAL (NASA ASC-e) vs SPECULATIVE (Alice v3 design). В comp182.specialized.evolution_context найдена явная эволюционная цепочка: v1_baseline (Pu-238 RTG+TEG, 456W, 88y, $6.05M) → v2_ASRG_hybrid (4× ASRG+TEG+SOFC+Ni-63, 690W, 14y, $3.04M — это comp047) → v3_upgraded_ASRG (4× ASRG with MarM-247/SiC/DLC, 810W, 25-30y, $3.18M — это comp182) → current_archive_uses: v5 (Am-241 RTG). Performance v3 vs baseline: hot_temp 750→850°C, carnot_eff 68.5→70.4%, real_eff 30→35.5%, service_life 14→27y (+93%), power_per_unit 110→175W (+59%), mass 1.3→1.5kg, sub_assemblies 5→8. Material changes: baseline mat038 (FPSE generic) → mat055 (MarM-247), +4 новых материала (mat102 DLC, mat103 Nikasil, mat104 Porous SiC, mat105 CrN). comp047 имеет v5_upgrade_available (5 методов оптимизации флексур), comp182 — empty {} (v5 либо уже включён либо не применим на v3 уровне). Отчёт: concepts/comp047_vs_comp182_evolution_analysis.json. Коммит 0ad8713 запушен.
