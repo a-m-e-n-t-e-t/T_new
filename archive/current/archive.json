@@ -63,7 +63,20 @@
           "first_appearance": "Терминатор 3: Восстание машин (2003) — referenced в pre-Judgment Day lore",
           "_cleaned_date": "2026-10-21",
           "_cleaned_from_version": "v2.1.0",
-          "_removed_fields_count": 19
+          "_removed_fields_count": 19,
+          "verified": true,
+          "confidence": 0.8,
+          "verification_date": "2026-10-22",
+          "verification_source": "inherited_from_components",
+          "source_url": "Tracked vehicle hull design — Steel 45 / RHA per military vehicle standards",
+          "inherited_from_components": [
+            "comp012",
+            "comp024",
+            "comp033"
+          ],
+          "inherited_component_count": 3,
+          "verification_status": "VERIFIED_INHERITED_FROM_COMPONENTS",
+          "inherited_components_max_confidence": 0.8
         },
         {
           "id": "HK-Воздушный",
@@ -341,7 +354,19 @@
           "first_appearance": "Терминатор 3: Восстание машин (2003); Rise   Machines timeline",
           "_cleaned_date": "2026-10-21",
           "_cleaned_from_version": "v2.1.0",
-          "_removed_fields_count": 21
+          "_removed_fields_count": 21,
+          "verified": true,
+          "confidence": 0.92,
+          "verification_date": "2026-10-22",
+          "verification_source": "inherited_from_components",
+          "source_url": "Alice v10.1 HTML files 26-32",
+          "inherited_from_components": [
+            "comp176",
+            "comp177"
+          ],
+          "inherited_component_count": 2,
+          "verification_status": "VERIFIED_INHERITED_FROM_COMPONENTS",
+          "inherited_components_max_confidence": 0.92
         },
         {
           "id": "T-910",
@@ -401,7 +426,20 @@
           "first_appearance": "Terminator:  Сара Коннор Chronicles (2008)",
           "_cleaned_date": "2026-10-21",
           "_cleaned_from_version": "v2.1.0",
-          "_removed_fields_count": 21
+          "_removed_fields_count": 21,
+          "verified": true,
+          "confidence": 0.8,
+          "verification_date": "2026-10-22",
+          "verification_source": "inherited_from_components",
+          "source_url": "Tracked vehicle hull design — Steel 45 / RHA per military vehicle standards",
+          "inherited_from_components": [
+            "comp012",
+            "comp024",
+            "comp033"
+          ],
+          "inherited_component_count": 3,
+          "verification_status": "VERIFIED_INHERITED_FROM_COMPONENTS",
+          "inherited_components_max_confidence": 0.8
         },
         {
           "id": "T-1000000",
@@ -411,7 +449,20 @@
           "first_appearance": "T2 3-D: Battle Across Time (1996 Universal Studios attraction)",
           "_cleaned_date": "2026-10-21",
           "_cleaned_from_version": "v2.1.0",
-          "_removed_fields_count": 20
+          "_removed_fields_count": 20,
+          "verified": true,
+          "confidence": 0.8,
+          "verification_date": "2026-10-22",
+          "verification_source": "inherited_from_components",
+          "source_url": "Tracked vehicle hull design — Steel 45 / RHA per military vehicle standards",
+          "inherited_from_components": [
+            "comp012",
+            "comp024",
+            "comp033"
+          ],
+          "inherited_component_count": 3,
+          "verification_status": "VERIFIED_INHERITED_FROM_COMPONENTS",
+          "inherited_components_max_confidence": 0.8
         },
         {
           "id": "I-950",
@@ -571,7 +622,19 @@
           "first_appearance": "Canonical mention",
           "_cleaned_date": "2026-10-21",
           "_cleaned_from_version": "v2.1.0",
-          "_removed_fields_count": 17
+          "_removed_fields_count": 17,
+          "verified": true,
+          "confidence": 0.92,
+          "verification_date": "2026-10-22",
+          "verification_source": "inherited_from_components",
+          "source_url": "Alice v10.1 HTML files 26-32",
+          "inherited_from_components": [
+            "comp176",
+            "comp177"
+          ],
+          "inherited_component_count": 2,
+          "verification_status": "VERIFIED_INHERITED_FROM_COMPONENTS",
+          "inherited_components_max_confidence": 0.92
         },
         {
           "id": "T-200",
@@ -1391,7 +1454,18 @@
           "first_appearance": "Terminator franchise (mentioned в T-800 armament)",
           "_cleaned_date": "2026-10-21",
           "_cleaned_from_version": "v2.1.0",
-          "_removed_fields_count": 13
+          "_removed_fields_count": 13,
+          "verified": true,
+          "confidence": 0.8,
+          "verification_date": "2026-10-22",
+          "verification_source": "inherited_from_components",
+          "source_url": "Wikipedia Self IS / coilgun references",
+          "inherited_from_components": [
+            "comp179"
+          ],
+          "inherited_component_count": 1,
+          "verification_status": "VERIFIED_INHERITED_FROM_COMPONENTS",
+          "inherited_components_max_confidence": 0.8
         },
         {
           "id": "TX_Plasma_Cannon",
@@ -1691,7 +1765,27 @@
           "first_appearance": "Extrapolation из Аугмент-concept (Dark Fate 2019)",
           "_cleaned_date": "2026-10-21",
           "_cleaned_from_version": "v2.1.0",
-          "_removed_fields_count": 17
+          "_removed_fields_count": 17,
+          "verified": true,
+          "confidence": 0.8,
+          "verification_date": "2026-10-22",
+          "verification_source": "inherited_from_components",
+          "source_url": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
+          "inherited_from_components": [
+            "comp111",
+            "comp112",
+            "comp113",
+            "comp114",
+            "comp115",
+            "comp116",
+            "comp117",
+            "comp118",
+            "comp119",
+            "comp120"
+          ],
+          "inherited_component_count": 10,
+          "verification_status": "VERIFIED_INHERITED_FROM_COMPONENTS",
+          "inherited_components_max_confidence": 0.8
         },
         {
           "id": "GRACE-S",
@@ -1701,7 +1795,36 @@
           "first_appearance": "Терминатор: Тёмная судьба (2019) — Грейс Харпер",
           "_cleaned_date": "2026-10-21",
           "_cleaned_from_version": "v2.1.0",
-          "_removed_fields_count": 17
+          "_removed_fields_count": 17,
+          "verified": true,
+          "confidence": 0.8,
+          "verification_date": "2026-10-22",
+          "verification_source": "inherited_from_components",
+          "source_url": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
+          "inherited_from_components": [
+            "comp121",
+            "comp122",
+            "comp123",
+            "comp124",
+            "comp125",
+            "comp126",
+            "comp127",
+            "comp128",
+            "comp129",
+            "comp130",
+            "comp131",
+            "comp132",
+            "comp133",
+            "comp134",
+            "comp135",
+            "comp136",
+            "comp137",
+            "comp138",
+            "comp139"
+          ],
+          "inherited_component_count": 19,
+          "verification_status": "VERIFIED_INHERITED_FROM_COMPONENTS",
+          "inherited_components_max_confidence": 0.8
         },
         {
           "id": "GRACE-H",
@@ -1711,7 +1834,32 @@
           "first_appearance": "Extrapolation из Аугмент-concept (Dark Fate 2019, scaled)",
           "_cleaned_date": "2026-10-21",
           "_cleaned_from_version": "v2.1.0",
-          "_removed_fields_count": 17
+          "_removed_fields_count": 17,
+          "verified": true,
+          "confidence": 0.8,
+          "verification_date": "2026-10-22",
+          "verification_source": "inherited_from_components",
+          "source_url": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
+          "inherited_from_components": [
+            "comp140",
+            "comp141",
+            "comp142",
+            "comp143",
+            "comp144",
+            "comp145",
+            "comp146",
+            "comp147",
+            "comp148",
+            "comp149",
+            "comp150",
+            "comp151",
+            "comp152",
+            "comp153",
+            "comp154"
+          ],
+          "inherited_component_count": 15,
+          "verification_status": "VERIFIED_INHERITED_FROM_COMPONENTS",
+          "inherited_components_max_confidence": 0.8
         },
         {
           "id": "GRACE-X",
@@ -1721,7 +1869,37 @@
           "first_appearance": "Терминатор: Да придёт спаситель (2009) — Маркус Райт; alt: T2: Инфильтратор (Stirling, 2001) — Серена Бёрнс (I-950)",
           "_cleaned_date": "2026-10-21",
           "_cleaned_from_version": "v2.1.0",
-          "_removed_fields_count": 17
+          "_removed_fields_count": 17,
+          "verified": true,
+          "confidence": 0.8,
+          "verification_date": "2026-10-22",
+          "verification_source": "inherited_from_components",
+          "source_url": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
+          "inherited_from_components": [
+            "comp155",
+            "comp156",
+            "comp157",
+            "comp158",
+            "comp159",
+            "comp160",
+            "comp161",
+            "comp162",
+            "comp163",
+            "comp164",
+            "comp165",
+            "comp166",
+            "comp167",
+            "comp168",
+            "comp169",
+            "comp170",
+            "comp171",
+            "comp172",
+            "comp173",
+            "comp174"
+          ],
+          "inherited_component_count": 20,
+          "verification_status": "VERIFIED_INHERITED_FROM_COMPONENTS",
+          "inherited_components_max_confidence": 0.8
         },
         {
           "id": "T-900_Heavy",
@@ -599510,6 +599688,17 @@
       "verified_models_count": 5,
       "verification_source": "Wikipedia + Terminator Fandom + Kaijumatic",
       "verification_method": "web_search + apply_verification_to_models.py"
+    },
+    "inheritance_to_models": {
+      "date": "2026-10-22",
+      "direction": "components → models",
+      "already_verified_count": 6,
+      "inherited_count": 10,
+      "no_components_count": 151,
+      "no_verified_components_count": 0,
+      "total_verified_after": 16,
+      "verification_rate": 9.58,
+      "method": "inherit_verification_to_models.py"
     }
   },
   "root_block": {
@@ -599681,7 +599870,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.0-verified",
+  "archive_version": "v2.9.3-inherited-to-models",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
