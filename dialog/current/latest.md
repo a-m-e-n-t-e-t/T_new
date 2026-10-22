@@ -1,15 +1,15 @@
 ---
 date: 2026-10-22
-iteration_number: 477
-captured_at: 2026-10-22T16:39:56.978267+00:00
+iteration_number: 478
+captured_at: 2026-10-22T16:57:02.954578+00:00
 ---
 
-# Iteration #477
+# Iteration #478
 
 ## User Request
 
-Но также эволюция должна применятся к компоненту 182 или нет
+Возможно эволюцию стоит сделать более конкретной (ид компонента, поле, старое значение, новое значение, или старый массив, новый массив)чтобы можно было восстановить состав компонента до эволюции и все таки провести слияние стирлингов (иначе возникает путаница)
 
 ## AI Response
 
-Применено к comp182! Проблема: comp047 (v2 baseline, SUPERSEDED) имел v5_upgrade_available, comp182 (v3 upgraded, CURRENT) имел ПУСТОЙ v5_upgrade_available ({}). НО v5.applies_after='v3 (MarM-247 hot head upgrade) + v4' — значит v5 применяется ПОСЛЕ v3 (=comp182), значит v5_upgrade_available логически должен быть в comp182 (current), не в comp047 (superseded). Исправление: (1) Скопирован v5_upgrade_available из comp047 в comp182 с полями applies_to_current_version=true, applies_to_component=comp182, applies_to_evolution_phase=v3_upgraded, active_upgrade_path=true, moved_from=comp047; (2) В comp047 v5 помечен как historical_reference: applies_to_current_version=false, added historical_reference_note ('v5 was originally in comp047 but moved to comp182 because v5 applies AFTER v3=comp182, retained here as historical reference only'), moved_to=comp182; (3) reg_evolution_chains[stirling_engine].phases[v5_future] обновлён: applies_to_component=comp182, applies_to_evolution_phase=v3_upgraded, v5_upgrade_path_now_in=comp182.evolution.layered_design.v5_upgrade_available, historical_reference_in=comp047. Verification: comp047 v5 — applies_to_current_version=False, historical_reference_note present, moved_to=comp182; comp182 v5 — present=True, applies_to_current_version=True, applies_to_component=comp182, active_upgrade_path=True, cumulative_multiplier=×5.745. ЛОГИКА: v5 = UPGRADE LAYER applied AFTER v3 (comp182) + v4 (endoskeleton flexures), поэтому v5_upgrade_available должен быть в comp182 (current), а в comp047 сохранён как historical reference. Backup: archive.pre_v5_move_to_comp182.bak.json. Archive version: v2.9.9-v5-moved-to-comp182. Коммит 1e204ae запушен.
+Создано evolution_diff structure с 17 field-level changes для stirling_engine v2→v3 transition (comp047 → comp182). Структура: {transition_id='v2_to_v3', transition_name='v2_ASRG_hybrid → v3_upgraded_ASRG', applied_date='2026-10-22', from_phase='v2_ASRG_hybrid', from_component_id='comp047', to_phase='v3_upgraded_ASRG', to_component_id='comp182', changes_count=17, changes=[...], reconstruction_possible=true, merge_eligible=true}. 17 changes документированы (sample): identity.name 'fpse_stirling'→'fpse_stirling_v3_upgraded'; defaults.default_dims_mm 'Ø80×70mm'→'ASRG v3: MarM-247...'; default_mass 1.3→1.5; first_seen_in 'T-800'→'T-800 (Alice v10.1 expert design v3)'; fk_references.material_id 'mat038'→'mat055'; fk_references.additional_material_ids (array) +4 added [mat102,mat103,mat104,mat105] -1 removed [mat100]; classification.reality_status REAL→SPECULATIVE; confidence 0.8→0.85; usage_status not_integrated→in_use; evolution.layered_design.sub_assemblies (array) +8 added -5 removed; design_phase 'basic'→'v3-migrated'. Stored: reg_evolution_chains[stirling_engine].transitions[0]; phases[v2_ASRG_hybrid].transition_to_next='v2_to_v3'; phases[v3_upgraded_ASRG].transition_from_previous='v2_to_v3'; comp182.evolution_diffs=[{transition_id, from_component_id, ...}]; comp047.merge_eligible=true, merge_into='comp182'. RECONSTRUCTION: reverse-apply all 17 changes to comp182 (replace new_value with old_value, replace new_array with old_array) — comp047 полностью реконструируется. MERGE: comp047 теперь можно безопасно УДАЛИТЬ из reg_components.records (comp047 полностью реконструируется из comp182 + reverse-applying evolution_diff). Next step: user confirms merge → delete comp047 → only comp182 remains → путаница устранена (single source of truth). Backup: archive.pre_evolution_diffs.bak.json. Archive version: v2.9.10-evolution-diffs. Коммит bfe857f запушен.
