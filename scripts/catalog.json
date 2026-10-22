@@ -1,7 +1,7 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 81,
+    "total_scripts": 82,
     "categories": [
       "analysis",
       "audit",
@@ -866,6 +866,17 @@
       "status": "active",
       "depends_on": [
         "fix_v5_flexure_optimization.py"
+      ]
+    },
+    {
+      "filename": "apply_weakest_link_verification.py",
+      "version": "v3.9.0",
+      "category": "schema_upgrade",
+      "description": "Apply weakest-link verification inheritance — subsystem=WEAKEST component, model=WEAKEST subsystem",
+      "lines": 290,
+      "status": "active",
+      "depends_on": [
+        "apply_weakest_link_lifetime.py"
       ]
     }
   ]
