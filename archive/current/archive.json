@@ -462202,224 +462202,6 @@
         },
         {
           "identity": {
-            "id": "comp047",
-            "name": "fpse_stirling",
-            "subsystem_type": "power_source"
-          },
-          "defaults": {
-            "default_dims_mm": "Ø80×70mm",
-            "default_mass_kg_each": 1.3,
-            "default_material_str": "FPSE (Free Piston Stirling Engine), 46% efficiency",
-            "scaling": "uniform",
-            "instance_count": 40,
-            "first_seen_in": "T-800"
-          },
-          "fk_references": {
-            "material_id": "mat038",
-            "technology_id": "tec044",
-            "additional_material_ids": [
-              "mat100",
-              "mat055",
-              "mat099",
-              "mat052",
-              "mat101",
-              "mat003"
-            ],
-            "evolution_chain_id": "evo_chain_stirling_engine",
-            "evolution_phase": "v2_baseline"
-          },
-          "classification": {
-            "reality_status": "REAL",
-            "reality_note": "NASA ASC-e FPSE Stirling converter (real, space-qualified)",
-            "confidence_score": 0.8,
-            "usage_status": "not_integrated",
-            "usage_status_computed_date": "2026-10-21",
-            "usage_status_recomputed_phase": "task3-integrate-orphan-components",
-            "usage_status_note": "Migrated to comp182 (v3 upgraded) for all 42 models. comp047 (v2 baseline) no longer referenced.",
-            "parameters_complete": true,
-            "parameters_complete_rule": "v2_intrinsic_only (FK tracked separately as fk_complete)",
-            "parameters_complete_recomputed_date": "2026-10-21",
-            "fk_complete": true,
-            "fk_complete_recomputed_date": "2026-10-22"
-          },
-          "provenance": {
-            "source": "Manufacturer + research: NASA ASC-e Stirling (nasa.gov), NH3 SOFC research (DOE), TEG SnSe cascade research",
-            "source_added_date": "2026-10-21",
-            "source_added_phase": "task1-fill-source",
-            "verified": true,
-            "verification_type": "category_specific",
-            "verification_status": "VERIFIED",
-            "verification_date": "2026-10-22"
-          },
-          "specialized": {
-            "baseline_hot_head_material": "mat100 Inconel 718 (650°C, replaced by MarM-247 in v3)"
-          },
-          "_restructured": true,
-          "_restructure_date": "2026-10-21",
-          "evolution": {
-            "layered_design": {
-              "design_source": "Alice v10.1 HTML 1-10.html — Stirling block (pre-v3)",
-              "design_phase": "deep-hierarchy-stirling-basic",
-              "design_date": "2026-10-22",
-              "sub_assemblies": [
-                {
-                  "name": "hot_head",
-                  "materials": [
-                    "mat055",
-                    "mat003"
-                  ],
-                  "function": "Heat receiver from Pu-238 RTG (alt: Ta-10W for >1125°C)"
-                },
-                {
-                  "name": "heater",
-                  "materials": [
-                    "mat099"
-                  ],
-                  "function": "SiC ceramic heat transfer to gas"
-                },
-                {
-                  "name": "piston_cylinder",
-                  "materials": [
-                    "mat099"
-                  ],
-                  "function": "SiC monocrystalline piston + cylinder (free-piston design)"
-                },
-                {
-                  "name": "flexures",
-                  "materials": [
-                    "mat052"
-                  ],
-                  "function": "Inconel 625 spring-back flexures",
-                  "verified": true,
-                  "verification_status": "VERIFIED_INHERITED_FROM_MATERIAL",
-                  "verified_from_material": "mat052",
-                  "verification_date": "2026-10-22",
-                  "verification_note": "Inherited verified=true from mat052 (Inconel 625). mat052 has verification_status=VERIFIED_WITH_CAVEAT — material itself is REAL and well-documented, specific cycle count 1.5×10^10 is Alice's design claim consistent with material properties."
-                },
-                {
-                  "name": "working_gas",
-                  "materials": [
-                    "mat101"
-                  ],
-                  "function": "Helium working fluid, 5-10 MPa"
-                }
-              ],
-              "upgrade_materials": [
-                {
-                  "role": "hot_head",
-                  "material_id": "mat055",
-                  "name": "MarM-247 hot head",
-                  "temp_c": 750,
-                  "function": "Heat receiver from Pu-238 RTG"
-                },
-                {
-                  "role": "heater",
-                  "material_id": "mat099",
-                  "name": "SiC ceramic heater",
-                  "temp_c": 850,
-                  "function": "Transfer heat to working gas"
-                },
-                {
-                  "role": "piston",
-                  "material_id": "mat099",
-                  "name": "SiC monocrystalline piston",
-                  "hardness_hv": 2500,
-                  "function": "Free-piston oscillating mass"
-                },
-                {
-                  "role": "cylinder",
-                  "material_id": "mat099",
-                  "name": "SiC cylinder base",
-                  "function": "Piston bore"
-                },
-                {
-                  "role": "flexures",
-                  "material_id": "mat052",
-                  "name": "Inconel 625 flexures",
-                  "cycles": "1B",
-                  "function": "Spring-back of piston",
-                  "verified": true,
-                  "verification_status": "VERIFIED_INHERITED_FROM_MATERIAL",
-                  "verified_from_material": "mat052"
-                },
-                {
-                  "role": "working_gas",
-                  "material_id": "mat101",
-                  "name": "Helium",
-                  "pressure_MPa": "5-10",
-                  "function": "Working fluid"
-                },
-                {
-                  "role": "alt_hot_head",
-                  "material_id": "mat003",
-                  "name": "Ta-10W alt for >1125°C",
-                  "function": "Higher-temp alternative"
-                }
-              ],
-              "performance": {
-                "hot_temp_c": 750,
-                "cold_temp_c": 60,
-                "carnot_efficiency_pct": 68.5,
-                "real_efficiency_pct": 30,
-                "service_life_years": 14,
-                "power_per_unit_W": 110,
-                "maintenance": "rebuild at 14y"
-              },
-              "v5_upgrade_available": {
-                "upgrade_name": "Пятиосевая оптимизация флексур",
-                "description": "5 methods to extend flexure life: ECAP (+60%), LSP (+35%), USRP (+7.5%), Geometric (×0.5 stress), TiN/AlN superlattice (+23.7%). Cumulative ×5.745 (was ×4.992 with single-layer TiN). Inconel 625 → 144y, Ti-6Al-4V → 86-115y.",
-                "lifetime_extension": "flexures 15-20y (Ti-6Al-4V) / 25y (Inconel 625) → 86-115y (Ti-6Al-4V) / 144y (Inconel 625)",
-                "applies_after": "v3 (MarM-247 hot head upgrade) + v4 (Ti-6Al-4V flexures from endoskeleton)",
-                "source": "Alice v10.1 HTML 1-10.html v5",
-                "cumulative_multiplier": 5.745,
-                "cumulative_multiplier_old": 4.992,
-                "upgrade_replacement_applied": "TiN_coating → TiN_AlN_superlattice (2026-10-22)",
-                "applies_to_current_version": false,
-                "historical_reference_note": "This v5_upgrade_available field was originally in comp047 (v2 baseline). However, comp047 is now superseded by comp182 (v3 upgraded). v5 upgrade applies AFTER v3 (comp182) + v4 (endoskeleton flexures) per applies_after field. Therefore v5_upgrade_available has been MOVED to comp182 (current version). This field retained in comp047 as historical reference only.",
-                "moved_to": "comp182",
-                "moved_date": "2026-10-22"
-              }
-            }
-          },
-          "degradation": {
-            "lifetime_years": "14y (basic) → 27y (v3 upgrade)",
-            "failure_modes": [
-              "Fuel depletion (radioisotope decay)",
-              "Mechanical wear (Stirling engine only)",
-              "Thermal stress fatigue",
-              "Radiation damage to semiconductors"
-            ],
-            "mitigations": [
-              {
-                "name": "v3 Stirling upgrade",
-                "mechanism": "MarM-247 hot head + SiC + DLC + Nikasil",
-                "effective_lifetime": "27y",
-                "applied_to": "Stirling engine"
-              },
-              {
-                "name": "Am-241 isotope",
-                "mechanism": "T½ 432y vs Pu-238 87.7y",
-                "effective_lifetime": "120+y",
-                "applied_to": "RTG fuel"
-              }
-            ],
-            "bottleneck": "Power source is the canonical 14y bottleneck → Alice's v3 + Am-241 extends to 120+y",
-            "source": "reg_dgp.subsystem_lifetimes.power_source (migrated 2026-10-22)",
-            "lifetime_years_numeric": 14.0
-          },
-          "superseded_by": "comp182",
-          "is_current_version": false,
-          "superseded_date": "2026-10-22",
-          "evolution_chain_id": "stirling_engine",
-          "evolution_phase": "v2_baseline",
-          "superseded_reason": "v3 upgrade (comp182) provides: hot_temp +100°C, real_eff +5.5pp, service_life +93% (14y→27y), power +59% (110W→175W). comp047 retained in reg_components for history + v5_upgrade_path.",
-          "merge_eligible": true,
-          "merge_into": "comp182",
-          "merge_note": "comp047 can be merged into comp182. Full v2→v3 transition is stored in reg_evolution_chains[stirling_engine].transitions[0] as evolution_diff with field-level changes (old_value/new_value, old_array/new_array). comp047 can be RECONSTRUCTED from comp182 + reverse-applying evolution_diff when needed.",
-          "merge_date_planned": "2026-10-22 (or later when user confirms)"
-        },
-        {
-          "identity": {
             "id": "comp048",
             "name": "m_rgo_supercaps",
             "subsystem_type": "power_source"
@@ -477087,7 +476869,8 @@
               "v1_baseline": "Pu-238 RTG + TEG (6× 0.8kg capsules, 456W, 88y, $6.05M)",
               "v2_ASRG_hybrid": "4× ASRG + TEG + SOFC + Ni-63 (690W, 14y, $3.04M)",
               "v3_upgraded_ASRG": "4× ASRG with MarM-247/SiC/DLC + TEG + SOFC + Ni-63 (810W, 25-30y, $3.18M)",
-              "current_archive_uses": "v5 (Am-241 RTG instead of Pu-238) — comp051 rtg_capsule + comp047 fpse_stirling"
+              "current_archive_uses": "v5 (Am-241 RTG instead of Pu-238) — comp051 rtg_capsule + comp182 fpse_stirling_v3_upgraded",
+              "current_archive_uses_updated": "2026-10-22 (comp047 deleted, replaced with comp182)"
             },
             "verification_report_path": "/home/z/my-project/scripts/v3_stirling_verification_report.json",
             "verification_summary": "All 12 upgrade_materials[] FK references verified via WebSearch. 11 of 12 claims fully VERIFIED by external sources (NASA NTRS, MDPI, Wikipedia, Schunk, MM Science, etc.). 3 claims verified WITH CAVEATS (porous SiC, Inconel 625 specific cycles, TUHH attribution). 0 claims UNVERIFIED. Carnot efficiency calculations match exactly."
@@ -477150,11 +476933,23 @@
               "stored_in": "reg_evolution_chains[stirling_engine].transitions[0]",
               "reconstructable": true
             }
-          ]
+          ],
+          "is_single_source_of_truth": true,
+          "merged_from": [
+            {
+              "from_component_id": "comp047",
+              "merge_date": "2026-10-22",
+              "history_preserved_in": "reg_evolution_chains[stirling_engine].transitions[0]",
+              "reconstruction_possible": true,
+              "reconstruction_method": "reverse-apply evolution_diff v2_to_v3"
+            }
+          ],
+          "merge_history_note": "comp182 is now the SINGLE Stirling component in reg_components. comp047 (v2 baseline) was merged into comp182 on 2026-10-22. Full v2→v3 transition preserved as evolution_diff in reg_evolution_chains[stirling_engine].transitions[0] with 17 field-level changes. comp047 can be reconstructed by reverse-applying the evolution_diff to comp182."
         }
       ],
       "description": "Catalog of unique component types across all models. Each component has FK to reg_materials (material_id) and reg_technologies (technology_id).",
-      "record_count": 182
+      "record_count": 182,
+      "count": 181
     },
     "reg_ali": {
       "registry_name": "aliases",
@@ -598600,7 +598395,13 @@
                 "verified_sources (4 references)",
                 "web_verification_sources (4 references)"
               ],
-              "transition_to_next": "v2_to_v3"
+              "transition_to_next": "v2_to_v3",
+              "component_deleted": true,
+              "component_deleted_date": "2026-10-22",
+              "component_reconstructable": true,
+              "reconstruction_via": "evolution_diff v2_to_v3 (in transitions[0])",
+              "reconstruction_method": "reverse-apply 17 field-level changes to comp182",
+              "original_component_data_preserved": "in evolution_diff.changes (old_value/old_array fields)"
             },
             {
               "phase": "v3_upgraded_ASRG",
@@ -600363,6 +600164,18 @@
       "merge_eligible": true,
       "reconstruction_possible": true,
       "next_step": "Merge comp047 into comp182 (delete comp047 from reg_components.records), history preserved in evolution_diff"
+    },
+    "comp047_merged_into_comp182": {
+      "date": "2026-10-22",
+      "method": "delete_comp047_and_finalize_evolution.py",
+      "action": "Deleted comp047 from reg_components.records, merged into comp182",
+      "history_preserved_in": "reg_evolution_chains[stirling_engine].transitions[0] (evolution_diff with 17 changes)",
+      "comp047_reconstructable": true,
+      "reconstruction_method": "reverse-apply evolution_diff v2_to_v3 to comp182",
+      "comp182_status": "is_single_source_of_truth=True, merged_from=[comp047]",
+      "reg_components_count_before": 182,
+      "reg_components_count_after": 181,
+      "other_evolution_chains": "None — stirling_engine is the only component evolution chain in archive"
     }
   },
   "root_block": {
@@ -600534,7 +600347,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.10-evolution-diffs",
+  "archive_version": "v2.9.11-comp047-merged",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
