@@ -11098,7 +11098,7 @@
       "registry_name": "technologies",
       "schema_field": "reg_tec",
       "prefix": "tec",
-      "count": 169,
+      "count": 170,
       "records": [
         {
           "id": "tec001",
@@ -22506,6 +22506,66 @@
           },
           "metadata": {
             "mention_count_in_alice_docs": 1
+          }
+        },
+        {
+          "id": "tec269",
+          "name": "NextGen RTG (L3Harris)",
+          "category": "converter",
+          "developer": "L3Harris Technologies / NASA Glenn / Idaho National Laboratory",
+          "year": 2026,
+          "description": "Next-Generation Radioisotope Thermoelectric Generator. SiGe unicouple solid-state thermoelectric converter. CDR passed April 2, 2026. Heritage: GPHS-RTG (Cassini, New Horizons). Optimized for deep space vacuum. Flight units early 2030s (Uranus orbiter).",
+          "efficiency_pct": 8,
+          "lifetime_years": "50+",
+          "sources": [
+            "L3Harris",
+            "NASA NTRS",
+            "DOE INL"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.92,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "source_url": "https://www.l3harris.com/newsroom/editorial/2026/05/getting-space-nuclear-power-game-next-generation-technology",
+          "verification_source": "L3Harris official + NEI Magazine + NASA NTRS (Tofil 2023) + IEEE (Weaver 2023)",
+          "wikipedia_summary": "NextGen RTG — Next-Generation Radioisotope Thermoelectric Generator by L3Harris Technologies. SiGe (silicon germanium) unicouple solid-state thermoelectric converter. CDR passed April 2, 2026. Heritage: GPHS-RTG (Cassini Saturn orbiter, New Horizons Pluto flyby). Optimized for deep space vacuum (not planetary surface like MMRTG). Higher power density and longer life than heritage systems. Fuel: Pu-238. Flight units: early 2030s. Application: Uranus orbiter (2 NextGen RTGs for power + thermal). Production readiness review: 2027. No moving parts (solid-state Seebeck effect) → extreme reliability. Voyager 1/2 RTGs still working after 47+ years.",
+          "specifications": {
+            "technology": "SiGe thermoelectric (solid-state)",
+            "moving_parts": false,
+            "efficiency_pct": 8,
+            "power_per_unit_W": "110-300 (estimated from GPHS-RTG heritage)",
+            "mass_per_unit_kg": 55.9,
+            "power_density_W_per_kg": "2-5",
+            "service_life_years": "50+",
+            "hot_temp_c": 1000,
+            "fuel": "Pu-238",
+            "heritage": "GPHS-RTG (Cassini, New Horizons, Voyager 1/2)",
+            "optimized_for": "deep space vacuum",
+            "cdr_date": "2026-04-02",
+            "flight_ready": "early 2030s",
+            "production_readiness_review": 2027,
+            "manufacturer": "L3Harris Technologies",
+            "contractor": "DOE Idaho National Laboratory (INL)",
+            "reality_status": "REAL"
+          },
+          "comparison_with_stirling": {
+            "stirling_comp_id": "comp182",
+            "stirling_efficiency_pct": 35.5,
+            "nextgen_efficiency_pct": 8,
+            "efficiency_ratio": "Stirling 4.5x better",
+            "stirling_power_density_W_per_kg": 117,
+            "nextgen_power_density_W_per_kg": "2-5",
+            "power_density_ratio": "Stirling 23-58x better",
+            "stirling_mass_kg": 1.5,
+            "nextgen_mass_kg": 55.9,
+            "mass_ratio": "Stirling 37x lighter",
+            "stirling_service_life_years": 27,
+            "nextgen_service_life_years": "50+",
+            "service_life_winner": "NextGen RTG (solid-state, no moving parts)",
+            "stirling_reality": "SPECULATIVE (Alice v10.1)",
+            "nextgen_reality": "REAL (CDR passed, L3Harris)",
+            "overall_verdict": "Stirling theoretically superior but speculative; NextGen RTG practically superior (proven, real)"
           }
         }
       ],
@@ -490577,11 +490637,78 @@
             }
           ],
           "merge_history_note": "comp182 is now the SINGLE Stirling component in reg_components. comp047 (v2 baseline) was merged into comp182 on 2026-10-22. Full v2→v3 transition preserved as evolution_diff in reg_evolution_chains[stirling_engine].transitions[0] with 17 field-level changes. comp047 can be reconstructed by reverse-applying the evolution_diff to comp182."
+        },
+        {
+          "identity": {
+            "id": "comp183",
+            "name": "nextgen_rtg",
+            "subsystem_type": "power_source"
+          },
+          "defaults": {
+            "default_dims_mm": "Ø420×1140mm (GPHS-RTG heritage)",
+            "default_mass_kg_each": 55.9,
+            "default_material_str": "SiGe unicouple thermoelectric converter (solid-state, no moving parts)",
+            "scaling": "uniform",
+            "instance_count": 1,
+            "first_seen_in": "T-800 (real-world alternative)"
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec269",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "L3Harris NextGen RTG — CDR passed April 2, 2026. Real flight-qualified design for NASA deep space missions.",
+            "confidence_score": 0.92,
+            "usage_status": "planned",
+            "usage_status_note": "Flight units expected early 2030s. Uranus orbiter mission proposed (2 NextGen RTGs).",
+            "parameters_complete": true,
+            "fk_complete": true
+          },
+          "provenance": {
+            "source": "L3Harris Technologies + NASA NTRS (Tofil 2023) + IEEE (Weaver 2023) + NEI Magazine",
+            "source_added_date": "2026-10-23",
+            "verified": true,
+            "verification_type": "manufacturer_datasheet",
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23",
+            "source_url": "https://www.l3harris.com/newsroom/editorial/2026/05/getting-space-nuclear-power-game-next-generation-technology"
+          },
+          "is_current_version": true,
+          "is_single_source_of_truth": false,
+          "is_alternative_to": "comp182 (fpse_stirling_v3_upgraded)",
+          "alternative_comparison": {
+            "vs_comp182_stirling": {
+              "efficiency": "8% vs 35.5% (Stirling 4.5x better)",
+              "power_density": "2-5 W/kg vs 117 W/kg (Stirling 23-58x better)",
+              "mass": "55.9 kg vs 1.5 kg (Stirling 37x lighter)",
+              "service_life": "50+ years vs 27y (NextGen better — solid-state)",
+              "moving_parts": "NO (solid-state) vs YES (piston, flexures)",
+              "reality": "REAL (CDR passed) vs SPECULATIVE (Alice v10.1)",
+              "manufacturer": "L3Harris (0B+) vs Alice v10.1 (conceptual)"
+            }
+          },
+          "specifications": {
+            "technology": "SiGe thermoelectric (solid-state)",
+            "efficiency_pct": 8,
+            "power_per_unit_W": 110,
+            "mass_per_unit_kg": 55.9,
+            "power_density_W_per_kg": 2.0,
+            "service_life_years": 50,
+            "hot_temp_c": 1000,
+            "fuel": "Pu-238",
+            "moving_parts": false,
+            "heritage": "GPHS-RTG (Cassini, New Horizons, Voyager)",
+            "cdr_date": "2026-04-02",
+            "flight_ready": "early 2030s",
+            "manufacturer": "L3Harris Technologies"
+          }
         }
       ],
       "description": "Catalog of unique component types across all models. Each component has FK to reg_materials (material_id) and reg_technologies (technology_id).",
       "record_count": 182,
-      "count": 181
+      "count": 182
     },
     "reg_ali": {
       "registry_name": "aliases",
@@ -623390,7 +623517,7 @@
       "registry_name": "evolution_chains",
       "schema_field": "evolution_chains",
       "prefix": "evo_chain_",
-      "count": 1,
+      "count": 2,
       "description": "Registry of component evolution chains. Each chain tracks supersession history of components (e.g., v2 baseline → v3 upgraded → v5 future). Used to determine is_current_version and superseded_by fields in reg_components.",
       "records": [
         {
@@ -623812,6 +623939,49 @@
               "merge_note": "After this evolution_diff is stored in reg_evolution_chains, comp047 can be deleted from reg_components.records. comp047 can be RECONSTRUCTED from comp182 + reverse-applying this evolution_diff when needed. This eliminates confusion between comp047 and comp182 — only one component (comp182) is current, history is in evolution_diff."
             }
           ]
+        },
+        {
+          "id": "evo_chain_rtg_solid_state",
+          "name": "rtg_solid_state",
+          "description": "Evolution chain of solid-state RTG (thermoelectric) technology — alternative to stirling_engine chain",
+          "created_date": "2026-10-23",
+          "phases": [
+            {
+              "phase": "v1_heritage",
+              "component_id": null,
+              "description": "GPHS-RTG (Cassini, New Horizons, Voyager 1/2) — SiGe thermoelectric, 60+ year heritage",
+              "status": "historical_reference",
+              "heritage": "Voyager 1/2 (1977), Cassini (1997), New Horizons (2006)"
+            },
+            {
+              "phase": "v2_mmrtg",
+              "component_id": null,
+              "description": "MMRTG (Multi-Mission RTG) — Curiosity/Perseverance Mars rovers, ~110W, ~6% efficiency",
+              "status": "historical_reference",
+              "heritage": "Curiosity (2011), Perseverance (2020)"
+            },
+            {
+              "phase": "v3_nextgen_rtg",
+              "component_id": "comp183",
+              "description": "NextGen RTG (L3Harris) — CDR passed Apr 2, 2026, SiGe, ~8% efficiency, optimized for deep space vacuum, flight 2030s",
+              "status": "current",
+              "is_current_version": true,
+              "manufacturer": "L3Harris Technologies",
+              "cdr_date": "2026-04-02"
+            }
+          ],
+          "transitions": [],
+          "comparison_with_stirling_chain": {
+            "stirling_chain_id": "evo_chain_stirling_engine",
+            "stirling_current": "comp182 (fpse_stirling_v3_upgraded)",
+            "rtg_current": "comp183 (nextgen_rtg)",
+            "efficiency": "Stirling 35.5% vs RTG 8% (Stirling 4.5x better)",
+            "power_density": "Stirling 117 W/kg vs RTG 2-5 W/kg (Stirling 23-58x better)",
+            "reliability": "RTG NO moving parts (50+ years) vs Stirling moving parts (27y)",
+            "reality": "RTG REAL (CDR passed) vs Stirling SPECULATIVE (Alice v10.1)",
+            "verdict": "Stirling theoretically superior; RTG practically superior (proven, reliable, available)"
+          },
+          "rule_applied": "Each chain tracks its own evolution. Stirling and RTG are ALTERNATIVES — Stirling for maximum efficiency, RTG for maximum reliability."
         }
       ]
     }
@@ -625317,6 +625487,21 @@
       "materials_verified": 27,
       "technologies_direct_verified": 27,
       "technologies_inherited_verified": 4
+    },
+    "nextgen_rtg_added": {
+      "date": "2026-10-23",
+      "action": "Added L3Harris NextGen RTG to archive",
+      "technology_id": "tec269",
+      "component_id": "comp183",
+      "evolution_chain_id": "evo_chain_rtg_solid_state",
+      "sources": [
+        "L3Harris official",
+        "NASA NTRS",
+        "NEI Magazine",
+        "IEEE"
+      ],
+      "cdr_date": "2026-04-02",
+      "flight_ready": "early 2030s"
     }
   },
   "root_block": {
@@ -625488,7 +625673,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.18-unified-verify-applied",
+  "archive_version": "v2.9.19-nextgen-rtg-added",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
