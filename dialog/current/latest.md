@@ -1,15 +1,15 @@
 ---
 date: 2026-10-23
-iteration_number: 492
-captured_at: 2026-10-23T02:50:27.319978+00:00
+iteration_number: 493
+captured_at: 2026-10-23T03:48:02.176195+00:00
 ---
 
-# Iteration #492
+# Iteration #493
 
 ## User Request
 
-реализуй все предложения по улучшению скриптов
+(L3Harris NextGen RTG (CDR Apr 2, 2026)) проверь лучше ли он нашего стирлинга
 
 ## AI Response
 
-ВСЕ предложения реализованы! Создано 7 unified scripts + 23 legacy moves + 3 DEPRECATED headers + README. HIGH PRIORITY (3 merges): (1) verify.py — merged 4 target scripts → --target models|stirling|flexures|v5_flexures|all (replaced verify_all_models, verify_stirling_elements, verify_flexures, verify_v5_flexure_methods); (2) check_unverified.py — merged 2 → --mode ascending|components|all (replaced check_ascending_inheritance_unverified, find_unverified_components); (3) inherit_verification.py — merged 3 → --direction ascending|weakest_link|weakest_link_lifetime|all (replaced inherit_verification_to_models, apply_weakest_link_verification, apply_weakest_link_lifetime). MEDIUM PRIORITY (2 merges): (4) evolution_manager.py — merged 7 → --action supersede|transitions|diffs|move_to_archive|move_v5|delete_comp|replace_TiN|all; (5) sync.py — merged 7 → --mode full|scripts_github|scripts_repo|conversation|dialog_worklog|autosync|article|all. LOW PRIORITY (2 actions): (6) dialog_manager.py — merged 4 → --action optimize|scan_principles|sync_worklog|migrate_to_counter|all; (7) Marked 3 pipeline scripts as DEPRECATED (pipeline_v2.py, message_pipeline.py, recovery_pipeline_v2.py — use pipeline_v3.py). ADDITIONAL: should_i_create_new_script.py (helper, prevents duplication); scripts/README.md with unified entry points table; 23 old scripts moved to scripts/legacy/ (still functional, called by unified scripts via subprocess). TESTS: ✅ all 7 unified scripts verified — apply_verification --list shows 4 rounds, check_unverified --mode ascending shows 486/640 (75.94%), verify --target models cross-checks with sources, should_i_create_new_script scans 86 scripts, evolution_manager/sync/dialog_manager --help shows all actions/modes. REDUCTION: 59 → 36 active scripts (-39%), 28+ individual scripts → 7 unified entry points. Коммит 2872755 запушен.
+Сравнение выполнено! L3Harris NextGen RTG vs наш comp182 (fpse_stirling_v3_upgraded). L3HARRIS NEXTGEN RTG: SiGe thermoelectric (solid-state, NO moving parts), CDR passed April 2 2026, flight ready early 2030s (Uranus orbiter), heritage GPHS-RTG (Cassini, New Horizons), efficiency ~8%, power ~110-300W, mass ~55.9 kg, power density ~2-5 W/kg, service life 50+ years (solid-state), fuel Pu-238, REAL (L3Harris, production readiness 2027). НАШ STIRLING comp182: FPSE Stirling (moving parts: piston, flexures), CDR NOT passed (Alice v10.1 conceptual), heritage NASA ASC-e/ASRG (cancelled 2013), efficiency 35.5% (70.4% Carnot), power 175W, mass 1.5 kg, power density ~117 W/kg, service life 27y (144y with v5), fuel Pu-238/Am-241, SPECULATIVE. СРАВНЕНИЕ: Efficiency — Stirling 4.5× лучше (35.5% vs 8%); Power density — Stirling 23-58× лучше (117 vs 2-5 W/kg); Mass — Stirling 37× легче (1.5 kg vs 55.9 kg); Service life — RTG лучше (50+ years solid-state vs 27y moving parts); Reliability — RTG лучше (NO moving parts, 60+ year heritage Voyager 1/2 still working); Reality status — RTG лучше (REAL CDR passed vs SPECULATIVE design); Moving parts — RTG лучше (solid-state vs piston/flexures); Manufacturer — RTG лучше (L3Harris real $20B+ vs Alice v10.1 conceptual). VERDICT: Наш Stirling ТЕОРЕТИЧЕСКИ превосходит (4.5× efficiency, 23-58× power density, 37× lighter) но SPECULATIVE (Alice v10.1 design, не построен). NextGen RTG — REAL (CDR passed, L3Harris building flight units for 2030s). Key risk: ASRG (Stirling RTG) был cancelled DOE в 2013 ($260M+ потрачено, power fluctuations после 175 hr тестирования). Для actual T-800 deployment: NextGen RTG — PRACTICAL choice (proven, reliable, available). Наш Stirling — THEORETICAL optimum if it could be built. Отчёт: concepts/nextgen_rtg_vs_stirling_comparison.json. Коммит c23e72e запушен.
