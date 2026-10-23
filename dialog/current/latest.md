@@ -1,15 +1,15 @@
 ---
 date: 2026-10-23
-iteration_number: 510
-captured_at: 2026-10-23T07:52:45.488460+00:00
+iteration_number: 511
+captured_at: 2026-10-23T07:58:32.803617+00:00
 ---
 
-# Iteration #510
+# Iteration #511
 
 ## User Request
 
-мне кажется тяжелое вооружение должно интегрироваться только в hk модели
+новый компонент power_source маштабируется
 
 ## AI Response
 
-Исправлено! Вы абсолютно правы — тяжёлое вооружение (IPG 10kW 270kg, Coherent 300kg, AFS 150kg, Sandia 500kg, Lockheed HPM 230kg, US Navy railgun 33600kg) было ошибочно добавлено ВСЕМ 167 моделям включая T-800. Удалено из 99 non-HK моделей (164 heavy weapon opportunities removed). 68 HK моделей (HK-Tank, HK-Aerial, FK_*, Harvester, Spider_tank, Goliath, etc.) СОХРАНИЛИ тяжёлое вооружение (правильно — это vehicle-mounted). T-800 ДО: armament delta=+570kg final=578.5kg (абсурд для гуманоида). T-800 ПОСЛЕ: armament delta=0kg final=8.5kg (R=0 S=0) ✓. T-800 total mass: 790→220 kg. T-800 Subsystem breakdown (исправлено): chassis=33.3, cooling=3.54, communication=1.94(+1.79 Silvus+Starlink), power_source=86.0(+55.9 NextGen RTG), actuators=11.96, cpu=4.07(+4.0 BAE RAD5545), sensors=5.04(+4.82 Ouster+Innoviz+NG), covering=4.5(+0.2 metasurface), armor=54.0, armament=8.5(БЕЗ тяжёлых лазеров). HK-Tank сохранил: delta=+631.70kg (правильно для машины). Backup: archive.pre_fix_heavy_weapons.bak.json. Archive version: v2.9.32-heavy-weapons-hk-only. Коммит b24a33f запушен.
+Исправлено! NextGen RTG (comp183) теперь масштабируется пропорционально массе модели. БЫЛО: scaling='uniform', 55.9 kg для ВСЕХ моделей (T-1000 72kg получал 55.9kg RTG = 78% массы — абсурд; HK-Tank 12798kg получал 55.9kg = 0.4% — слишком мало). СТАЛО: scaling='proportional', формула: rtg_mass = 55.9 × (model_mass / 153.4). Базелин: T-800 (153.4 kg → 55.9 kg RTG). 42 модели обновлены: T-800=55.9kg(×1.0), T-1000=26.1kg(×0.47), T-X=48.6kg(×0.87), T-900=48.8kg(×0.87), T-888=54.3kg(×0.97), T-850=59.4kg(×1.06), T-870=64.1kg(×1.15), Rev-9=171.5kg(×3.07), GRACE=200.0kg(×3.58), HK-Воздушный=1092.6kg(×19.56), HK-Tank=4664.5kg(×83.42), Harvester=3324.5kg(×59.47). comp183 обновлён: scaling='proportional', scaling_base_model='T-800', scaling_base_mass_kg=153.4, scaling_base_rtg_mass_kg=55.9, scaling_formula='rtg_mass = 55.9 × (model_mass / 153.4)'. Каждый компонент RTG теперь имеет: mass_kg=scaled, power_W=scaled(110×factor), scale_factor, scaling_note. Backup: archive.pre_rtg_scaling.bak.json. Archive version: v2.9.33-rtg-scaled. Коммит dfea455 запушен.
