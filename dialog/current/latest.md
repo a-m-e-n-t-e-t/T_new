@@ -1,15 +1,15 @@
 ---
 date: 2026-10-23
-iteration_number: 511
-captured_at: 2026-10-23T07:58:32.803617+00:00
+iteration_number: 512
+captured_at: 2026-10-23T08:05:09.580758+00:00
 ---
 
-# Iteration #511
+# Iteration #512
 
 ## User Request
 
-новый компонент power_source маштабируется
+(NextGen RTG) возможно даже для базовой модели должен маштабироваться
 
 ## AI Response
 
-Исправлено! NextGen RTG (comp183) теперь масштабируется пропорционально массе модели. БЫЛО: scaling='uniform', 55.9 kg для ВСЕХ моделей (T-1000 72kg получал 55.9kg RTG = 78% массы — абсурд; HK-Tank 12798kg получал 55.9kg = 0.4% — слишком мало). СТАЛО: scaling='proportional', формула: rtg_mass = 55.9 × (model_mass / 153.4). Базелин: T-800 (153.4 kg → 55.9 kg RTG). 42 модели обновлены: T-800=55.9kg(×1.0), T-1000=26.1kg(×0.47), T-X=48.6kg(×0.87), T-900=48.8kg(×0.87), T-888=54.3kg(×0.97), T-850=59.4kg(×1.06), T-870=64.1kg(×1.15), Rev-9=171.5kg(×3.07), GRACE=200.0kg(×3.58), HK-Воздушный=1092.6kg(×19.56), HK-Tank=4664.5kg(×83.42), Harvester=3324.5kg(×59.47). comp183 обновлён: scaling='proportional', scaling_base_model='T-800', scaling_base_mass_kg=153.4, scaling_base_rtg_mass_kg=55.9, scaling_formula='rtg_mass = 55.9 × (model_mass / 153.4)'. Каждый компонент RTG теперь имеет: mass_kg=scaled, power_W=scaled(110×factor), scale_factor, scaling_note. Backup: archive.pre_rtg_scaling.bak.json. Archive version: v2.9.33-rtg-scaled. Коммит dfea455 запушен.
+Исправлено! Вы правы — даже T-800 (базелин) не должен получать 55.9 kg RTG. 55.9 kg — это реальная масса GPHS-RTG для космических аппаратов (Cassini ~5700 kg), а не для гуманоидного робота (~153 kg). НОВЫЙ ПОДХОД: rtg_mass = model_mass × 10% (10% от массы модели). rtg_power = rtg_mass × 0.72 W/kg. 42 модели обновлены ВКЛЮЧАЯ T-800: T-800=153.4kg→RTG=15.34kg power=11.0W (было 55.9kg!); T-1000=71.6kg→7.16kg 5.2W; T-X=133.3kg→13.33kg 9.6W; T-700=88.9kg→8.89kg 6.4W; T-600=178.6kg→17.86kg 12.9W; Rev-9=470.4kg→47.04kg 33.9W; GRACE=548.8kg→54.88kg 39.5W; Harvester=9122.9kg→912.29kg 656.9W; HK-Tank=12797.9kg→1279.79kg 921.5W. comp183 обновлён: scaling='proportional_model_mass', scaling_ratio=0.10, scaling_formula='rtg_mass = model_mass × 0.10', default_mass_kg_each=None (no fixed mass — scales per model). T-800 power_source: base=30.1kg, delta=+15.34kg, final=45.44kg (было 86.0kg с 55.9kg RTG). Backup: archive.pre_rtg_scale_v2.bak.json. Archive version: v2.9.34-rtg-scaled-v2. Коммит a2cb4ea запушен.
