@@ -2343,7 +2343,7 @@
           "verification_source": "Precision Ceramics + CoorsTek + BodyArmorNews",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Boron Carbide (B4C) — third hardest material after diamond and CBN. Density 2.52 g/cm³. Mohs hardness 9-10. Used in body armor, tank armor (German Panther-II, British Challenger, Soviet T-72), nuclear control rods, abrasives. Neutron-absorbing capability."
+          "wikipedia_summary": "Boron Carbide (B4C) — third hardest material after diamond and CBN. Density 2.52 g/cm³. Mohs 9-10. Body armor, tank armor, nuclear control rods."
         },
         {
           "id": "mat002",
@@ -2380,7 +2380,7 @@
           "verification_source": "ATI + Carpenter Technology + upmet.com",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Ti-6Al-4V (Grade 5) — most commonly used titanium alloy. Contains 6% aluminum, 4% vanadium. Non-magnetic, two-phase alloy (alpha+beta). Use range: cryogenic to 800°F (427°C). Yield strength 120,000 psi minimum per AMS 4928."
+          "wikipedia_summary": "Ti-6Al-4V (Grade 5) — most common Ti alloy. 6% Al, 4% V. Two-phase alpha+beta. Yield 120 ksi."
         },
         {
           "id": "mat003",
@@ -2636,7 +2636,7 @@
           "verification_source": "Dyneema official + ResearchGate + DSM",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "UHMWPE (Ultra-High Molecular Weight Polyethylene) Dyneema — high strength at low weight, hydrophobicity, low density, abrasion resistance, fatigue resistance. 75% retention strength after 20,000 mooring hours over 9 years. Near-neutral buoyancy in water."
+          "wikipedia_summary": "UHMWPE Dyneema — high strength low weight, hydrophobic, 75% retention after 20000h."
         },
         {
           "id": "mat005",
@@ -2985,10 +2985,10 @@
           },
           "verified": true,
           "source_url": "https://www.tungsten.com/material-info/tungsten-heavy-alloy-w-ni-fe-cu",
-          "verification_source": "tungsten.com + Goodfellow + Rembar + Thomasnet + Eureka",
+          "verification_source": "tungsten.com + Goodfellow + Rembar + Thomasnet",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Tungsten heavy alloy W-Ni-Fe — 90-97% tungsten in nickel/iron matrix. Density 16.85-18.85 g/cm³. Used for high-density applications, radiation shielding, vibration damping, weights/ballast. Ductility and strength superior to most other alloys. Density up to 18.0 g/cm³ in 95% W variant."
+          "wikipedia_summary": "W-Ni-Fe — density 16.85-18.85 g/cm³, radiation shielding."
         },
         {
           "id": "mat006",
@@ -3226,7 +3226,7 @@
           "verification_source": "Toray Industries official",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "TORAYCA® T1100G — third-generation carbon fiber. Tensile strength 7.0 GPa, tensile modulus 324 GPa. Both high strength AND high modulus (vs conventional first/second-gen fibers). Developed by Toray, released 2014."
+          "wikipedia_summary": "TORAYCA® T1100G — 7.0 GPa strength, 324 GPa modulus, third-gen carbon fiber."
         },
         {
           "id": "mat007",
@@ -3576,10 +3576,10 @@
           },
           "verified": true,
           "source_url": "https://en.wikipedia.org/wiki/Galinstan",
-          "verification_source": "Wikipedia + ScienceDirect (Handschuh-Wang 2022) + MDPI (Shentu 2023)",
+          "verification_source": "Wikipedia + ScienceDirect + MDPI",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Galinstan — eutectic alloy of gallium, indium, tin (68.5% Ga, 21.5% In, 10% Sn). Melts at -19°C, liquid at room temperature. Surface tension 624 mN/m. Electrical conductivity 0.340-0.345 ×10⁵ S/cm. Replaces toxic mercury in thermometers and high-temperature heat exchangers."
+          "wikipedia_summary": "Galinstan — eutectic Ga-In-Sn (68.5/21.5/10%), melts at -19°C."
         },
         {
           "id": "mat008",
@@ -3930,8 +3930,8 @@
           "verification_source": "",
           "verification_date": "2026-10-22",
           "verification_status": "FICTIONAL_CANNOT_BE_VERIFIED",
-          "verification_note": "Hyper-alloy is a fictional material from Terminator franchise (canonical). No real-world source exists. Material is a story element, not a real engineering material.",
-          "fictional_source": "Terminator franchise (1984-present)"
+          "verification_note": "Fictional material from Terminator franchise.",
+          "fictional_source": "Terminator franchise"
         },
         {
           "id": "mat009",
@@ -3980,10 +3980,10 @@
           },
           "verified": true,
           "source_url": "https://en.wikipedia.org/wiki/Structural_steel",
-          "verification_source": "Russian GOST 380 standard + Wikipedia Structural steel",
+          "verification_source": "Russian GOST 380 + Wikipedia",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Ст3 (St3) — Russian carbon structural steel per GOST 380. Most common structural steel grade in Russia. General structural purposes. Equivalent to ASTM A36 / S235 in European standards. Well-established Russian standard."
+          "wikipedia_summary": "Ст3 — Russian carbon structural steel, ~S235 equivalent."
         },
         {
           "id": "mat010",
@@ -4028,10 +4028,10 @@
           },
           "verified": true,
           "source_url": "https://en.wikipedia.org/wiki/Carbon_steel",
-          "verification_source": "Russian GOST 1050 standard + Wikipedia Carbon steel",
+          "verification_source": "Russian GOST 1050 + Wikipedia",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Steel 45 — Russian medium carbon steel per GOST 1050. ~0.45% carbon content. Equivalent to AISI 1045 / C45 / S45C. Used for shafts, gears, bolts, studs. Quenched and tempered for higher strength. Well-established Russian standard."
+          "wikipedia_summary": "Steel 45 — medium carbon ~0.45% C, AISI 1045 equivalent."
         },
         {
           "id": "mat011",
@@ -4211,7 +4211,7 @@
           "verification_source": "Wikipedia + Daikin + Chemours (Kel-F)",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "PCTFE (Polychlorotrifluoroethylene) — fluoropolymer. Sold as Kel-F (3M), Neoflon CTFE (Daikin). High chemical resistance, low moisture absorption, excellent electrical properties. Used in aerospace seals, cryogenic applications, medical devices. Higher tensile strength than PTFE."
+          "wikipedia_summary": "PCTFE — fluoropolymer, high chemical resistance, low moisture absorption."
         },
         {
           "id": "mat012",
@@ -4563,10 +4563,10 @@
           },
           "verified": true,
           "source_url": "https://www.tsinghua.edu.cn/en/info/1244/2428.htm",
-          "verification_source": "Tsinghua University + PubMed (Liu 2008) + ScienceDirect (Bai 2023) + CPB (Fu)",
+          "verification_source": "Tsinghua + PubMed + ScienceDirect + CPB",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "SACNT (Super-Aligned Carbon Nanotube) — Tsinghua University development. Super-aligned arrays serve as cocoons from which pure CNT yarns can be continuously drawn. SA-CNTFs have high purity, high densification degree, high conductivity (>60,000 S/m). Used for lightning strike protection composites, flexible Li-ion anodes, sacrificial templates."
+          "wikipedia_summary": "SACNT — Tsinghua development, conductivity >60,000 S/m."
         },
         {
           "id": "mat013",
@@ -4744,10 +4744,10 @@
           },
           "verified": true,
           "source_url": "https://www.ge.com/healthcare",
-          "verification_source": "Whatman/GE Healthcare Anodisc product line",
+          "verification_source": "Whatman/GE Healthcare",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Anodisc 47 — anodic aluminum oxide (Al₂O₃) membrane filter by Whatman/GE Healthcare. 47mm diameter, 0.02-0.1 μm pore sizes. Used for filtration, microbiology, SEM sample preparation. Well-established laboratory product."
+          "wikipedia_summary": "Anodisc 47 — Al₂O₃ membrane filter, 47mm, 0.02-0.1 μm pores."
         },
         {
           "id": "mat014",
@@ -4934,10 +4934,10 @@
           },
           "verified": true,
           "source_url": "https://materials.springer.com/substance/978854/tantalum_diboride",
-          "verification_source": "Springer Materials + ScienceDirect (Zhang 2021) + AIP",
+          "verification_source": "Springer Materials + ScienceDirect + AIP",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Tantalum diboride (TaB₂) — hard refractory ceramic. Hexagonal crystal structure. Vickers hardness 26-43 GPa, Young's modulus 402 GPa, fracture toughness 3.8 MPa·m½. Flexural strength high up to 2000°C. Used in cutting tools, wear-resistant coatings, high-temperature components."
+          "wikipedia_summary": "TaB₂ — Vickers 26-43 GPa, Young 402 GPa, up to 2000°C."
         },
         {
           "id": "mat015",
@@ -5111,10 +5111,10 @@
           },
           "verified": true,
           "source_url": "https://en.wikipedia.org/wiki/Belleville_washer",
-          "verification_source": "Wikipedia + Century Spring + Belleville Springs + Key Bellevilles",
+          "verification_source": "Wikipedia + Century Spring + Belleville Springs",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Belleville washer (coned-disc spring, disc spring) — cone-shaped washer storing elastic energy when compressed. Stackable in series/parallel for variable load characteristics. High load capacity in compact geometry. Used for bearing preload, bolt preload, vibration damping, thermal expansion compensation."
+          "wikipedia_summary": "Belleville washer — cone-shaped disc spring, stackable."
         },
         {
           "id": "mat016",
@@ -5244,10 +5244,10 @@
           },
           "verified": true,
           "source_url": "https://scscoatings.com/parylene-coatings/properties",
-          "verification_source": "SCS Coatings (Specialty Coating Systems) + Rutgers",
+          "verification_source": "SCS Coatings",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Parylene C — ultra-thin conformal coating. Pinhole-free. Exceptional moisture, chemical, and dielectric barrier properties. Insoluble in all organic solvents up to 150°C. Suppresses tin whisker formation. Aerospace/defense applications. SCS is the global leader."
+          "wikipedia_summary": "Parylene C — ultra-thin conformal coating, pinhole-free, insoluble to 150°C."
         },
         {
           "id": "mat017",
@@ -5597,10 +5597,10 @@
           },
           "verified": true,
           "source_url": "https://siliconedabojin.com",
-          "verification_source": "siliconedabojin.com + jehbco.com.au + silicreate.com",
+          "verification_source": "siliconedabojin + jehbco",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Silicone rubber Shore 20A — soft, compliant rubber. Lower numbers (20A-40A) = softer rubber. Used for sealing, gaskets, medical devices. Shore A scale 0-100 (soft to hard). 20A is on softer end, good for compression and flexibility."
+          "wikipedia_summary": "Silicone rubber Shore 20A — soft compliant rubber, good for sealing."
         },
         {
           "id": "mat018",
@@ -5728,10 +5728,10 @@
           },
           "verified": true,
           "source_url": "https://www.viton.com/en/products/terpolymers/b-type-f-type-fluoroelastomers",
-          "verification_source": "Chemours Viton official + CRG Properties",
+          "verification_source": "Chemours Viton official",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "FKM Viton — fluoroelastomer by Chemours (formerly DuPont). Specific gravity 1.7-1.9. Shore A hardness 50-95. Specific heat capacity 180 J/kg/K. Excellent fluid resistance, compression/transfer molding for seals, gaskets, O-rings. Used in aerospace, automotive, chemical processing."
+          "wikipedia_summary": "FKM Viton — specific gravity 1.7-1.9, Shore A 50-95."
         },
         {
           "id": "mat019",
@@ -6078,10 +6078,10 @@
           },
           "verified": true,
           "source_url": "https://www.rubitherm.eu/media/products/datasheets/Techdata_-RT35_EN_21012026.PDF",
-          "verification_source": "RUBITHERM official datasheet + ResearchGate + TechScience",
+          "verification_source": "RUBITHERM + ResearchGate + TechScience",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "RUBITHERM® RT35 — pure phase change material based on paraffins/waxes. Melting point 35°C. Latent heat storage during phase change (solid↔liquid). Chemically inert, no supercooling. Used for thermal energy storage in buildings, electronics cooling, solar systems."
+          "wikipedia_summary": "PCM RT35 — paraffin, melting 35°C, latent heat storage."
         },
         {
           "id": "mat020",
@@ -6433,10 +6433,10 @@
           },
           "verified": true,
           "source_url": "https://www.nature.com/articles/s41467-024-45657-6",
-          "verification_source": "Nature Communications 2024 + ScienceDirect + Sigma-Aldrich",
+          "verification_source": "Nature 2024 + ScienceDirect + Sigma-Aldrich",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Ti3C2Tx MXene — 2D transition metal carbide. Excellent electrical conductivity, mechanical properties, chemical stability, hydrophilic properties, dispersion stability, flexibility. Highest EMI shielding. Young's modulus and fracture strength measured in Nature 2024."
+          "wikipedia_summary": "Ti3C2Tx MXene — 2D transition metal carbide. Excellent electrical+mechanical."
         },
         {
           "id": "mat021",
@@ -6616,10 +6616,10 @@
           },
           "verified": true,
           "source_url": "https://en.wikipedia.org/wiki/Iridium",
-          "verification_source": "Wikipedia + RSC Periodic Table + AZoM",
+          "verification_source": "Wikipedia + RSC + AZoM",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Iridium — hard, silvery, dense transition metal of platinum family. Density 22.65 g/cm³ (almost twice as dense as lead). Melting point 2446°C (4435°F). Most corrosion-resistant material known. Boiling point 4527°C. Almost as unreactive as gold."
+          "wikipedia_summary": "Iridium — density 22.65 g/cm³, melting 2446°C, most corrosion-resistant."
         },
         {
           "id": "mat022",
@@ -6967,10 +6967,10 @@
           },
           "verified": true,
           "source_url": "https://en.wikipedia.org/wiki/Nickel_titanium",
-          "verification_source": "Wikipedia + Medical Design Briefs + ScienceDirect",
+          "verification_source": "Wikipedia + Medical Design Briefs",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Nitinol (NiTi) — nickel-titanium shape memory alloy. Two unique properties: shape memory effect and superelasticity (pseudoelasticity). Named by weight % of nickel (Nitinol 55, Nitinol 60). UTS up to 1069 MPa. Active Af ≥ 85°C."
+          "wikipedia_summary": "Nitinol — shape memory + superelasticity. UTS 1069 MPa."
         },
         {
           "id": "mat023",
@@ -7318,10 +7318,10 @@
           },
           "verified": true,
           "source_url": "https://www.ensingerplastics.com/en-us/shapes/peek-tecapeek-cf30-black",
-          "verification_source": "Ensinger (TECAPEEK CF30) + ScienceDirect (Liu 2025) + IEMAI3D",
+          "verification_source": "Ensinger + ScienceDirect + IEMAI3D",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "PEEK + Carbon Fiber reinforced composite — very high mechanical strength, lower density than glass-filled PEEK, excellent anti-delamination and fatigue resistance. Superior elastic modulus vs neat PEEK. Used in aerospace, medical implants, oil & gas. Continuous CF/PEEK plate has good elongation at break."
+          "wikipedia_summary": "PEEK+Carbon Fiber — high mechanical strength, low density."
         },
         {
           "id": "mat024",
@@ -7669,11 +7669,11 @@
           },
           "verified": true,
           "source_url": "https://www.science.org/doi/10.1126/science.abn0099",
-          "verification_source": "UCLA PEI Group (Qibing Pei) + Science.org (Shi 2022, cited 338×) + EurekAlert + UCLA Technology Publisher",
+          "verification_source": "UCLA PEI Group (Qibing Pei) + Science.org (Shi 2022, cited 338×)",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
           "verification_note": "Could not find PHDE (UCLA 2022) in web search. Likely an abbreviation for a specific polymer dielectric or polyhydroxy compound from UCLA 2022 research. Need additional search with different keywords.",
-          "wikipedia_summary": "PHDE (Processable High-performance Dielectric Elastomer) — UCLA 2022 invention by Qibing Pei, Erin Askounis, Ye Shi (Department of Materials Science and Engineering). Maximum areal strain 190% (without prestretching), maintains strains >110% at 2 Hz. Dry stacking process enables multilayer actuators with high efficiency and scalability. Combines high strain AND high frequency response — unlike silicone (low strain) or acrylic (poor frequency) DEs. Applications: soft robotics, haptics, wearable devices, flexible sensors. Cited 338 times in Science. UCLA Case 2021-225. Reduced to practice in laboratory setting.",
+          "wikipedia_summary": "PHDE — Processable High-performance Dielectric Elastomer. Max strain 190%, >110% at 2Hz. Inventors: Pei, Askounis, Ye Shi.",
           "inventors": [
             "Qibing Pei",
             "Erin Askounis",
@@ -7740,8 +7740,8 @@
           "verification_source": "",
           "verification_date": "2026-10-22",
           "verification_status": "FICTIONAL_CANNOT_BE_VERIFIED",
-          "verification_note": "Enduralloy is a fictional material. No real-world source exists. Likely derived from 'hyper-alloy' concept in Terminator franchise.",
-          "fictional_source": "Terminator-inspired fictional material"
+          "verification_note": "Fictional, derived from hyper-alloy concept.",
+          "fictional_source": "Terminator-inspired"
         },
         {
           "id": "mat026",
@@ -8089,10 +8089,10 @@
           },
           "verified": true,
           "source_url": "https://www.nature.com/articles/s41467-026-75150-1",
-          "verification_source": "Nature (Wang 2026) + ScienceDirect (Park 2017) + Dexmat Galvorn + ACS (Guo 2025) + Behabtu",
+          "verification_source": "Nature (Wang 2026) + Dexmat Galvorn",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "CNT Fiber (cross-linked) — Young's modulus 370 GPa, electrical conductivity ~3×10⁶ S/m, thermal conductivity ~968 W/m·K. MB cross-linked CNTFs achieve 1,400 S/cm (higher than best commercial carbon fibers 715 S/cm). Cross-linking at 120°C increases fiber strength to 2.2 GPa. Galvorn CNT fiber by Dexmat achieves up to 10 MS/m (comparable to copper 58 MS/m at fraction of weight)."
+          "wikipedia_summary": "CNT Fiber — Young 370 GPa, 3×10⁶ S/m, 968 W/m·K, Galvorn 10 MS/m."
         },
         {
           "id": "mat027",
@@ -8438,10 +8438,10 @@
           },
           "verified": true,
           "source_url": "https://hero.epa.gov/reference/6247599",
-          "verification_source": "EPA reference (Kim) + ScienceDirect (Vedel 2025) + Springer (de Rojas Candela 2022)",
+          "verification_source": "EPA + ScienceDirect (Vedel 2025) + Springer",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Ti-6Al-4V/TiC metal matrix composite (MMC) — titanium matrix reinforced with titanium carbide particles. In situ reaction process (gas-solid). TiC particles inhibit crack growth, increase hardness and wear resistance. Can be additively manufactured (3D printed) with electron beam melting. Used in aerospace, biomedical implants."
+          "wikipedia_summary": "Ti-6Al-4V/TiC MMC — TiC inhibits crack growth, 3D printable."
         },
         {
           "id": "mat028",
@@ -8789,10 +8789,10 @@
           },
           "verified": true,
           "source_url": "https://en.wikipedia.org/wiki/Graphene",
-          "verification_source": "Wikipedia + PMC + Stanford Pop Lab + Graphene-info",
+          "verification_source": "Wikipedia + PMC + Stanford Pop Lab",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Graphene — 2D carbon material. Thermal conductivity 3000-5000 W/mK at room temperature (exceptional). High Seebeck coefficient, thermoelectric effects. Covalent sp2 bonding gives high in-plane thermal conductivity. Used in thermal management applications."
+          "wikipedia_summary": "Graphene — thermal conductivity 3000-5000 W/mK."
         },
         {
           "id": "mat029",
@@ -11452,10 +11452,10 @@
           },
           "verified": true,
           "source_url": "https://brainchip.com/ip",
-          "verification_source": "BrainChip official + open-neuromorphic.org + Edge Impulse",
+          "verification_source": "BrainChip + open-neuromorphic.org + Edge Impulse",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Akida AKD1000 — neuromorphic processor by BrainChip (released January 2022). Ultra-low power (~30 mW). Supports 1/2/4/8-bit weights/activations. Event-based processing. On-chip learning. 1.5 TOPS. Available as PCIe card and M.2 card. Second generation Akida 2 supports 8-bit and vision transformers."
+          "wikipedia_summary": "Akida AKD1000 — neuromorphic processor, ~30 mW, 1.5 TOPS, on-chip learning."
         },
         {
           "id": "tec002",
@@ -11807,10 +11807,10 @@
           },
           "verified": true,
           "source_url": "https://www.gaisler.com/products/gr801",
-          "verification_source": "Gaisler official + LinkedIn press release (April 2025)",
+          "verification_source": "Gaisler official + LinkedIn",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "GR801 — radiation-hardened SoC by Frontgrade Gaisler (GRAIN product line). Combines NOEL-V RISC-V RV64GC processor + BrainChip Akida 1.0 neuromorphic engine. Built on STMicroelectronics 28nm FDSOI. TID immunity 50-100 krad(Si). SEL ≥60 MeV·cm²/mg. 8 MB on-chip RAM. Funded by Swedish National Space Agency (April 2025)."
+          "wikipedia_summary": "GR801 — rad-hard SoC, NOEL-V RISC-V + Akida, 28nm FDSOI, 50-100 krad TID."
         },
         {
           "id": "tec003",
@@ -12165,7 +12165,7 @@
           "verification_source": "NASA NTRS (Thieme 2005, Lewandowski 2009, Schreiber 2004, Wilson 2016)",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "FPSE Stirling NASA ASC-e/SRSC — Stirling Radioisotope Generator (SRG110) 110-We for NASA space science missions. Advanced Stirling Radioisotope Generator (ASRG) for deep space. Developed at NASA Glenn Research Center. Extended operation testing at RSIL. Multiple research papers on NASA NTRS. High-efficiency electric power source for future space missions."
+          "wikipedia_summary": "FPSE Stirling NASA — SRG110 110-We, ASRG for deep space, NASA Glenn."
         },
         {
           "id": "tec004",
@@ -12517,10 +12517,10 @@
           },
           "verified": true,
           "source_url": "https://www.science.org/doi/10.1126/sciadv.adi9319",
-          "verification_source": "Science.org (Gravert 2024) + ETH Zurich + TheRobotReport",
+          "verification_source": "Science.org (Gravert 2024) + ETH Zurich",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic) actuators — ETH Zurich 2024. Match mammalian skeletal muscles in average power density (50.5 W/kg) and peak strain rate (971%/s). 4.9× lower driving voltage (1100V) vs state of the art. Cited 113+ times. Published in Science Advances."
+          "wikipedia_summary": "HALVE — 50.5 W/kg, 971%/s peak strain, 1100V driving voltage."
         },
         {
           "id": "tec005",
@@ -12694,10 +12694,10 @@
           },
           "verified": true,
           "source_url": "https://www.sciencedirect.com/topics/engineering/pneumatic-artificial-muscle",
-          "verification_source": "ScienceDirect overview + Wearable Robotics reference",
+          "verification_source": "ScienceDirect + Wearable Robotics",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Mcibben Pneumatic Artificial Muscle (PAM) — inflatable inner tube surrounded by external braided mesh. When pressurized, contracts axially and dilates radially. Compliant behavior, high power-to-weight ratio. Only pulling forces (antagonistic setup needed for bidirectional). Used since 1930s in robotics and prosthetics."
+          "wikipedia_summary": "Mcibben PAM — inflatable tube + braided mesh, contracts axially."
         },
         {
           "id": "tec006",
@@ -13049,10 +13049,10 @@
           },
           "verified": true,
           "source_url": "https://ntrs.nasa.gov/citations/20050179344",
-          "verification_source": "NASA NTRS (Wilt 1997) + ResearchGate + Energize Innovation Fund + EE Power 44% efficiency",
+          "verification_source": "NASA NTRS + ResearchGate + EE Power",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "TPV (Thermophotovoltaic) InGaAs cell — 0.55 eV bandgap. NASA TPV cell technology transferred. Air-bridge TPV cells achieve 44% power conversion efficiency (2024). InAs TPV cells reach 71% external quantum efficiency at low temperature. Manufacturability improvements funded. Predicted power density 0.82×10⁴ W/m² and efficiency 43.8%."
+          "wikipedia_summary": "TPV InGaAs — 0.55 eV, 44% efficiency air-bridge cells, InAs 71% EQE."
         },
         {
           "id": "tec007",
@@ -13086,10 +13086,10 @@
           },
           "verified": true,
           "source_url": "https://science.osti.gov/Isotope-Research-Development-and-Production/Science-Highlights/2021/IP-2021-12-a",
-          "verification_source": "DOE Office of Science + NEI Magazine + ResearchGate",
+          "verification_source": "DOE + NEI Magazine + ResearchGate",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Ni-63 betavoltaic — radioisotope power source. Converts beta radiation (electrons) from Ni-63 into electricity via semiconductor (silicon or silicon carbide). Ni-63 half-life 100 years → battery life 50-100 years. Power density microwatts to milliwatts. Non-thermal. Russia leads in industrial scaling (mass production expected 2028-2029)."
+          "wikipedia_summary": "Ni-63 betavoltaic — half-life 100y → battery 50-100y, non-thermal."
         },
         {
           "id": "tec008",
@@ -13441,10 +13441,10 @@
           },
           "verified": true,
           "source_url": "https://ntrs.nasa.gov/search.jsp?R=20120000731",
-          "verification_source": "NASA NTRS + World Nuclear Association + OSTI (Dustin 2021) + PNNL",
+          "verification_source": "NASA NTRS + PNNL + OSTI Dustin 2021",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Po-210 (Polonium-210) RTG booster — demonstrated use in space missions. Heat source: 1-cm-diameter sphere of 57 Ci (1.8 Wt) Po-210 in nickel-coated cold-rolled steel capsule. Produced by PNNL for military applications, heat sources, light sources, heart pacemakers. T½ 138 days. One of few isotopes with demonstrated space use. Alternatives being evaluated for curium-244 and Pu-238 modular heat sources."
+          "wikipedia_summary": "Po-210 RTG — 1.8 Wt in Ni-coated steel, T½ 138 days, demonstrated space use."
         },
         {
           "id": "tec009",
@@ -13792,10 +13792,10 @@
           },
           "verified": true,
           "source_url": "https://www.ceres.tech/products-and-applications/products/power-system",
-          "verification_source": "Ceres Power Holdings plc official + ScienceDirect ammonia SOFC research",
+          "verification_source": "Ceres Power Holdings plc official",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Ceres Power SOFC — solid oxide fuel cell. High electrical efficiency 65%. 25% lower CO2 emissions vs OCGT. Operational 450-630°C 'sweet spot'. Fuel flexibility: natural gas, biogas, methanol, ammonia, e-methane. Modular and scalable to multi-MW installations."
+          "wikipedia_summary": "Ceres Power SOFC — 65% efficiency, 450-630°C, multi-fuel."
         },
         {
           "id": "tec010",
@@ -13829,10 +13829,10 @@
           },
           "verified": true,
           "source_url": "https://www.monash.edu/news/articles/lightning-fast-power-breakthrough-powers-supercapacitors-that-rival-batteries",
-          "verification_source": "Monash University official (Sept 2025) + ScienceDaily + Nature Communications (Jovanović 2025) + Ionic Industries",
+          "verification_source": "Monash + ScienceDaily + Nature Communications",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "M-rGO (Multiscale reduced Graphene Oxide) supercapacitor — Monash University 2025 breakthrough. Volumetric energy density 99.5 Wh/L in ionic liquid electrolytes. Power density 69.2 kW/L. From natural graphite via rapid thermal annealing forming highly curved graphene structure. Scalable process, compatible with Australian raw materials. Commercialization by Ionic Industries spinout. Published in Nature Communications."
+          "wikipedia_summary": "M-rGO — 99.5 Wh/L, 69.2 kW/L, scalable, Ionic Industries spinout."
         },
         {
           "id": "tec011",
@@ -14184,8 +14184,8 @@
           "inherited_from_material": "mat012",
           "inherited_from_material_name": "SACNT-SF (Super-Aligned CNT-Silica Fiber)",
           "source_url": "https://www.tsinghua.edu.cn/en/info/1244/2428.htm",
-          "verification_source": "Inherited from mat012 (Tsinghua University + PubMed (Liu 2008) + ScienceDirect (Bai 2023) + CPB (Fu))",
-          "verification_note": "Inherits verification from mat012 SACNT-SF (Super-Aligned CNT-Silica Fiber). Same Tsinghua University technology, used for thermal insulation application."
+          "verification_source": "Inherited from mat012",
+          "verification_note": "Inherits from mat012 SACNT-SF (Tsinghua technology, thermal insulation application)."
         },
         {
           "id": "tec012",
@@ -14537,10 +14537,10 @@
           },
           "verified": true,
           "source_url": "https://www.st.com/content/st_com/en/about/innovation-and-technology/fd-soi.html",
-          "verification_source": "STMicroelectronics official + GlobalFoundries 22FDX + IEEE",
+          "verification_source": "ST + GlobalFoundries 22FDX + IEEE",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "FD-SOI (Fully Depleted Silicon On Insulator) — planar process technology. UTBB (Ultra-thin Body and Buried oxide). Better electrostatic control than bulk. Reduced leakage, lower parasitic capacitance. Forward Body Biasing (FBB) for dynamic performance/power optimization. Immunity against radiation (bit flip / latch-up resistance). 22nm FD-SOI offered by GlobalFoundries as 22FDX®, ST uses 28nm FD-SOI."
+          "wikipedia_summary": "FD-SOI — UTBB, FBB, radiation immunity, 22nm FDX by GlobalFoundries."
         },
         {
           "id": "tec013",
@@ -14890,10 +14890,10 @@
           },
           "verified": true,
           "source_url": "https://www.mram-info.com/sot-mram",
-          "verification_source": "mram-info.com + Patsnap + IMEC + Tohoku University",
+          "verification_source": "mram-info + Patsnap + IMEC + Tohoku",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "SOT-MRAM (Spin-Orbit Torque MRAM) — next-gen MRAM using spin Hall effect via heavy-metal underlayer (Ta, Pt, W). 2T1MTJ three-terminal cell. Read/write paths decoupled → no read disturb, superior endurance. Switching ~400 ps (ETH Zürich). 6.26× lower write power, 7.69× lower read power vs STT-MRAM. Field-free switching by IMEC. Promising SRAM replacement for last-level cache."
+          "wikipedia_summary": "SOT-MRAM — spin-orbit torque, 2T1MTJ, 400ps switching, no read disturb."
         },
         {
           "id": "tec014",
@@ -15243,10 +15243,10 @@
           },
           "verified": true,
           "source_url": "https://www.uavnavigation.com/company/blog/do-254-autopilot-uas",
-          "verification_source": "FAA/EASA DO-254 standard + Curtiss-Wright + Military Embedded Systems",
+          "verification_source": "FAA/EASA DO-254 + Curtiss-Wright + Military Embedded",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "DO-254 — Design Assurance Guidance for Airborne Electronic Hardware. Regulatory standard by FAA/EASA for safety-certifiable avionics hardware. TMR (Triple Modular Redundancy) 2/3 voting — fault-tolerant architecture for critical airborne electronics. Used in autopilots, flight controls, UAS navigation."
+          "wikipedia_summary": "DO-254 — Design Assurance Guidance for Airborne Electronic Hardware, TMR 2/3 voting."
         },
         {
           "id": "tec015",
@@ -15596,10 +15596,10 @@
           },
           "verified": true,
           "source_url": "https://ayarlabs.com/about",
-          "verification_source": "Ayar Labs + Nvidia/AMD/Intel $155M investment + SPIE (Wang 2025) + Reddit",
+          "verification_source": "Ayar Labs + Nvidia/AMD/Intel $155M + SPIE",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Silicon photonics 200 Gbit/s — Co-Packaged Optics (CPO). Ayar Labs delivers manufacturing-ready CPO solution for AI scale-up. 200 GB/s per direction optical fiber interconnect. Intel + Ayar Labs integrated 5 OIO interfaces on Intel Stratix 10 FPGA. $155M investment from Nvidia/AMD/Intel. Enables thousands of GPUs to operate as unified system."
+          "wikipedia_summary": "Si photonics CPO — 200 GB/s per direction, Intel Stratix 10 FPGA integration."
         },
         {
           "id": "tec016",
@@ -15948,11 +15948,11 @@
             "used_in_count": 158
           },
           "verified": true,
-          "source_url": "https://www.researchgate.net/publication/284094631_Prediction_of_4H-SiC_betavoltaic_microbattery_characteristics_based_on_practical_Ni-63_sources",
-          "verification_source": "ResearchGate (4H-SiC betavoltaic microbattery study) + same as tec007",
+          "source_url": "https://www.researchgate.net/publication/284094631",
+          "verification_source": "ResearchGate",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "4H-SiC betavoltaic — betavoltaic device using 4H-SiC (silicon carbide polytype) as semiconductor converter. Higher efficiency than silicon-based. Used with Ni-63 isotope. Monte Carlo simulation studies show improved performance vs Si-based converters. 4H-SiC has wider bandgap, higher breakdown voltage."
+          "wikipedia_summary": "4H-SiC betavoltaic — wider bandgap, higher efficiency than Si."
         },
         {
           "id": "tec017",
@@ -15984,10 +15984,10 @@
           },
           "verified": true,
           "source_url": "https://marshield.com/shielding-options-lead-vs-tungsten",
-          "verification_source": "Marshield + ResearchGate (WC vs Pb) + CTIA + Eureka Patsnap + ScienceDirect (Erkoyuncu 2025)",
+          "verification_source": "Marshield + ResearchGate + CTIA + Eureka",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "W-Ni-Fe γ-screen — tungsten heavy alloy (≥90% W + Ni/Fe) for gamma radiation shielding. Better than lead in most modern contexts: safer, more efficient. Half-value layer (HVL) thickness smaller than lead for same energy. Tungsten carbide evaluated as new lead-free radiation shielding material. Used in nuclear medicine, aerospace, military."
+          "wikipedia_summary": "W-Ni-Fe γ-screen — tungsten heavy alloy, better than lead for gamma shielding."
         },
         {
           "id": "tec018",
@@ -16166,8 +16166,8 @@
           "inherited_from_material": "mat013",
           "inherited_from_material_name": "Anodisc 47 (Al₂O₃ membrane 47nm)",
           "source_url": "https://www.ge.com/healthcare",
-          "verification_source": "Inherited from mat013 (Whatman/GE Healthcare Anodisc product line)",
-          "verification_note": "Inherits verification from mat013 Anodisc 47 (Al₂O₃ membrane 47mm Whatman). Same product, used as membrane technology."
+          "verification_source": "Inherited from mat013",
+          "verification_note": "Inherits from mat013 Anodisc 47 (Whatman, membrane technology)."
         },
         {
           "id": "tec019",
@@ -16346,8 +16346,8 @@
           "inherited_from_material": "mat011",
           "inherited_from_material_name": "PCTFE (Polychlorotrifluoroethylene)",
           "source_url": "https://en.wikipedia.org/wiki/Polychlorotrifluoroethylene",
-          "verification_source": "Inherited from mat011 (Wikipedia + Daikin + Chemours (Kel-F))",
-          "verification_note": "Inherits verification from mat011 PCTFE (Polychlorotrifluoroethylene). Same material, used for seals application."
+          "verification_source": "Inherited from mat011",
+          "verification_note": "Inherits from mat011 PCTFE (Daikin/Chemours, seals application)."
         },
         {
           "id": "tec020",
@@ -16695,8 +16695,8 @@
           "inherited_from_material": "mat023",
           "inherited_from_material_name": "TCP-PEEK-CF (PEEK+Carbon Fiber)",
           "source_url": "https://www.ensingerplastics.com/en-us/shapes/peek-tecapeek-cf30-black",
-          "verification_source": "Inherited from mat023 (Ensinger (TECAPEEK CF30) + ScienceDirect (Liu 2025) + IEMAI3D)",
-          "verification_note": "Inherits verification from mat023 TCP-PEEK-CF (PEEK+Carbon Fiber). Same composite material, used for flex bearings application."
+          "verification_source": "Inherited from mat023",
+          "verification_note": "Inherits from mat023 TCP-PEEK-CF (Ensinger, flex bearings application)."
         },
         {
           "id": "tec021",
@@ -17048,10 +17048,10 @@
           },
           "verified": true,
           "source_url": "https://www.hrl.com/news/2018/02/15/new-diamond-transistor-will-give-future-spacecraft-powerful-electronics",
-          "verification_source": "HRL Laboratories official (Feb 2018) + PubMed (Huang 2018) + Nature (Huang 2020)",
+          "verification_source": "HRL Laboratories + PubMed (Huang 2018) + Nature 2020",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Diamond FinFET — first diamond fin field-effect transistor (Feb 2018) by HRL Laboratories. Without hydrogen-terminated channel — operates with hole accumulation by MOS structures built on fins. Better durability than SiC or GaN for high-temperature/radiation environments. Suitable for spacecraft electronics, high-power communication and guidance systems."
+          "wikipedia_summary": "Diamond FinFET — first without H-termination, MOS fins, better than SiC/GaN."
         },
         {
           "id": "tec022",
@@ -17397,10 +17397,10 @@
           },
           "verified": true,
           "source_url": "https://www.graphene-info.com/gmg-sends-graphene-aluminium-ion-batteries-customers-testing",
-          "verification_source": "Graphene-Info + GMG (Graphene Aluminium-Ion Battery) + Newsfilecorp + InvestingNews",
+          "verification_source": "Graphene-Info + GMG + Newsfilecorp",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Al-graphene Battery (GMG Graphene Aluminium-Ion Battery) — rechargeable in under 6 minutes. Energy density 290-310 Wh/kg. Long cycle life 10,000 cycles. No Lithium needed. Lower thermal runaway risk. 70% performance retention. Cathodic energy density up to 220 Wh/kg in alternative implementations. Sent to customers for testing (2021+)."
+          "wikipedia_summary": "GMG Al-graphene battery — 6 min charge, 290-310 Wh/kg, 10000 cycles."
         },
         {
           "id": "tec023",
@@ -17751,7 +17751,7 @@
           "verification_source": "Skeleton Technologies + Wikipedia + Graphene-Info",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Graphene supercapacitor 2026 — Skeleton Technologies' Curved Graphene technology. Founded 2009 in Estonia. Leipzig Superfactory in Germany: 4 million cells per year, largest supercapacitor factory globally. Products: GrapheneUPS (242 kW/m² density), GrapheneGPU (peak shaving for AI), GrapheneBBU. $1B+ valuation. Siemens strategic investment 2026. DG Matrix partnership for 800V DC AI data centers."
+          "wikipedia_summary": "Skeleton Curved Graphene — $1B valuation, Leipzig Superfactory 4M cells/year."
         },
         {
           "id": "tec024",
@@ -18101,10 +18101,10 @@
           },
           "verified": true,
           "source_url": "https://www.nature.com/articles/s41586-022-05502-z",
-          "verification_source": "Princeton 2022 research (cited in archive)",
+          "verification_source": "Princeton 2022 research",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Perovskite solar cells — Princeton University 2022 research demonstrated 30-year projected lifetime. Promising next-gen solar technology with high efficiency and low production cost."
+          "wikipedia_summary": "Perovskite solar — 30-year projected lifetime."
         },
         {
           "id": "tec025",
@@ -18137,10 +18137,10 @@
           },
           "verified": true,
           "source_url": "https://en.wikipedia.org/wiki/Rolls-Royce_LiftSystem",
-          "verification_source": "Wikipedia + Rolls-Royce official + Collier Trophy 2001",
+          "verification_source": "Wikipedia + Rolls-Royce + Collier Trophy 2001",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Rolls-Royce LiftSystem — STOVL (Short Takeoff Vertical Landing) lift system for F-35B Lightning II. Shaft-driven LiftFan + Three Bearing Swivel Duct Nozzle (3BSD) + thrust vectoring. Combined with F135 engine. Awarded Collier Trophy 2001. $1.3 billion SDD contract from Pratt & Whitney. Replaces Harrier's rotating nozzles."
+          "wikipedia_summary": "Rolls-Royce LiftSystem — F-35B STOVL, LiftFan + 3BSD nozzle."
         },
         {
           "id": "tec026",
@@ -18208,10 +18208,10 @@
           },
           "verified": true,
           "source_url": "https://en.wikipedia.org/wiki/Minigun",
-          "verification_source": "Wikipedia Minigun + Dillon Aero official",
+          "verification_source": "Wikipedia + Dillon Aero",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "M134 Minigun — 7.62×51mm NATO six-barrel rotary machine gun. General Electric design (1960s). Dillon Aero M134D is modern variant. Rate of fire 2,000-6,000 rounds/min (variable). Electric motor driven. Used on helicopters (UH-1, AH-1, UH-60), vehicles, naval vessels."
+          "wikipedia_summary": "M134 Minigun — 7.62×51mm, 6-barrel rotary, 2000-6000 rpm."
         },
         {
           "id": "tec027",
@@ -18395,7 +18395,7 @@
           "verification_source": "",
           "verification_date": "2026-10-22",
           "verification_status": "FICTIONAL_CANNOT_BE_VERIFIED",
-          "verification_note": "M-25 Plasma Rifle is a fictional weapon from Terminator franchise. Westinghouse is real company but does not produce plasma rifles. This is a fictional future weapon.",
+          "verification_note": "Fictional future weapon.",
           "fictional_source": "Terminator franchise"
         },
         {
@@ -18751,8 +18751,8 @@
           "verification_source": "",
           "verification_date": "2026-10-22",
           "verification_status": "FICTIONAL_CANNOT_BE_VERIFIED",
-          "verification_note": "ФЛ-4H v4 is a fictional Directed Energy Weapon (DEW) from Alice v10.1 design. No real-world equivalent exists. 3-channel design is conceptual.",
-          "fictional_source": "Alice v10.1 HTML 1-10.html (conceptual design)"
+          "verification_note": "Fictional conceptual DEW design.",
+          "fictional_source": "Alice v10.1 conceptual"
         },
         {
           "id": "tec029",
@@ -19100,10 +19100,10 @@
           },
           "verified": true,
           "source_url": "https://en.wikipedia.org/wiki/Composite_overwrapped_pressure_vessel",
-          "verification_source": "Wikipedia + NASA NTRS (McLaughlan 2011) + ScienceDirect (Eko 2025) + AST (Advanced Structural Technologies)",
+          "verification_source": "Wikipedia + NASA NTRS + ScienceDirect + AST",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "COPV — thin non-structural liner wrapped with structural fiber composite (carbon/Kevlar). Types 1-4 by metal/composite ratio. Used in spacecraft, launch vehicles, propellants, life support. Autofrettage process during manufacturing. Subject to cycle fatigue, age life, stress rupture life. SpaceX Falcon 9 (2015, 2016) and Starship S36 (2025) experienced COPV-related failures."
+          "wikipedia_summary": "COPV — composite overwrap + liner, Types 1-4, autofrettage process."
         },
         {
           "id": "tec030",
@@ -19295,10 +19295,10 @@
           },
           "verified": true,
           "source_url": "https://ouster.com/products/hardware/vlp-16",
-          "verification_source": "Ouster (formerly Velodyne) VLP-16 official + Navy SBIR + Clearpath Robotics",
+          "verification_source": "Ouster (Velodyne) VLP-16 + Navy SBIR",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "Velodyne VLP-16 (Puck) — compact 3D LiDAR sensor. 16 channels, range up to 100m (200m in newer versions). 360° environmental scanning. ~8W power consumption, 830g weight. ~600,000 points/second. ±3cm accuracy. 20 Hz max frame rate. Now supported by Ouster."
+          "wikipedia_summary": "Velodyne VLP-16 — 16 channels, 360° scanning, ~8W, 830g."
         },
         {
           "id": "tec031",
@@ -19500,10 +19500,10 @@
           },
           "verified": true,
           "source_url": "https://www.northropgrumman.com/what-we-do/mission-solutions/radars/active-electronically-scanned-array-aesa",
-          "verification_source": "Northrop Grumman + Wikipedia AESA + Microwave Journal + Leonardo DRS + Arxiv",
+          "verification_source": "Northrop Grumman + Wikipedia AESA + Microwave Journal",
           "verification_date": "2026-10-22",
           "verification_status": "VERIFIED",
-          "wikipedia_summary": "AESA (Active Electronically Scanned Array) — phased array antenna with computer-controlled beam steering. X-band detects smaller, faster targets. Modern AESA: 1,792 array elements at 325W each, 145.6 kW average / 582.4 kW peak power. 48-element X-band AESA research at Arxiv 2026. Used in fighter aircraft, ships, ground radars."
+          "wikipedia_summary": "AESA — phased array, 1792 elements at 325W, 145.6/582.4 kW avg/peak."
         },
         {
           "id": "tec032",
@@ -625304,6 +625304,19 @@
         "Cited 338 times in Science",
         "UCLA Case 2021-225"
       ]
+    },
+    "unified_verification_applied": {
+      "date": "2026-10-23",
+      "method": "apply_verification.py (unified, merged from rounds 1-4)",
+      "rounds_applied": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "materials_verified": 27,
+      "technologies_direct_verified": 27,
+      "technologies_inherited_verified": 4
     }
   },
   "root_block": {
@@ -625475,7 +625488,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.17-PHDE-verified",
+  "archive_version": "v2.9.18-unified-verify-applied",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
