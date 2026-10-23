@@ -1988,7 +1988,7 @@
       "registry_name": "materials",
       "schema_field": "reg_mat",
       "prefix": "mat",
-      "count": 118,
+      "count": 124,
       "records": [
         {
           "id": "mat001",
@@ -11084,6 +11084,29 @@
             "Wikipedia Carbon nanotube fibers as strain sensors",
             "MIT smart textiles research"
           ]
+        },
+        {
+          "id": "mat124",
+          "name": "Ac-227 (Actinium-227)",
+          "category": "radioisotope",
+          "isotope": "Ac-227",
+          "half_life_years": 21.8,
+          "specific_power_W_per_g": 14,
+          "description": "Actinium-227. Half-life 21.8 years, 14 W/g specific power. Alternative to Po-210 booster (longer duration). Real, not previously in archive.",
+          "sources": [
+            "User-provided list (2026-10-23)",
+            "Research"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real",
+          "replaces": null,
+          "type": "Дополнение к Po-210 бустеру (длительный)",
+          "reality_note": "Actinium-227 isotope. T½ 21.8 years, 14 W/g. Longer duration than Po-210 (T½ 138 days). Alternative for RTG booster applications."
         }
       ],
       "verification": {
@@ -11098,7 +11121,7 @@
       "registry_name": "technologies",
       "schema_field": "reg_tec",
       "prefix": "tec",
-      "count": 176,
+      "count": 175,
       "records": [
         {
           "id": "tec001",
@@ -22587,26 +22610,6 @@
           "verification_date": "2026-10-23",
           "verification_source": "User-provided status: real_not_confirmed_commercial",
           "user_provided_status": "real_not_confirmed_commercial"
-        },
-        {
-          "id": "tec171",
-          "name": "Ac-227 (T½ 21.8y, 14 W/g)",
-          "category": "isotope",
-          "developer": "Research",
-          "year": 2026,
-          "description": "Actinium-227. Half-life 21.8 years, 14 W/g. Alternative to Po-210 booster (longer duration).",
-          "replaces": null,
-          "type": "Дополнение к Po-210 бустеру",
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real"
         },
         {
           "id": "tec172",
@@ -625630,6 +625633,13 @@
       "found_in_archive": 42,
       "added_new": 6,
       "user_provided_list": "User provided ~50 technologies across 14 systems (CPU, chassis, armor, isotopes, converters, buffer, actuators, sensors, camouflage, weapons, cooling, radiation, communication, sealing, TEG, memory)"
+    },
+    "ac227_fix": {
+      "date": "2026-10-23",
+      "action": "Moved Ac-227 from technologies (tec171) to materials (matXXX) — isotope is a material, not technology",
+      "removed_tec_id": "tec171",
+      "added_mat_id": "mat124",
+      "reason": "User correctly noted: Ac-227 is an isotope/material, not a technology"
     }
   },
   "root_block": {
@@ -625801,7 +625811,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.20-batch-technologies-added",
+  "archive_version": "v2.9.21-ac227-moved-to-materials",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
