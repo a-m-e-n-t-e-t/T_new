@@ -526371,7 +526371,9 @@
             "default_material_str": "3D-printed micro-hydraulics for hand joints.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 0.2,
+            "default_dims_mm": "~30×20×10mm"
           },
           "provenance": {
             "source": "User-provided list (2026-10-23)",
@@ -526383,7 +526385,9 @@
           "classification": {
             "reality_status": "REAL",
             "confidence_score": 0.85,
-            "usage_status": "in_use"
+            "usage_status": "in_use",
+            "power_W": 1,
+            "param_source": "Empa micro-hydraulics"
           },
           "user_provided_status": "real",
           "replaces": null,
@@ -526403,7 +526407,9 @@
             "default_material_str": "HASEL actuators for leg locomotion (new application).",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 0.3,
+            "default_dims_mm": "~50×30×20mm"
           },
           "provenance": {
             "source": "User-provided list (2026-10-23)",
@@ -526415,7 +526421,9 @@
           "classification": {
             "reality_status": "REAL",
             "confidence_score": 0.85,
-            "usage_status": "in_use"
+            "usage_status": "in_use",
+            "power_W": 5,
+            "param_source": "HASEL legs"
           },
           "user_provided_status": "real",
           "replaces": null,
@@ -526435,7 +526443,9 @@
             "default_material_str": "HASEL Donut actuator for medium joints. 5-10 kN average force.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 0.5,
+            "default_dims_mm": "Ø30×100mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526446,7 +526456,9 @@
             "reality_status": "REAL",
             "reality_note": "HASEL Donut actuator for medium joints. 5-10 kN average force.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 50,
+            "param_source": "Artimus Robotics HASEL"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526468,7 +526480,9 @@
             "default_material_str": "30 MJ electromagnetic railgun. Revived May 2026. x3 muzzle energy for HK-Tank.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 33600,
+            "default_dims_mm": "~10m barrel"
           },
           "fk_references": {
             "material_id": null,
@@ -526479,7 +526493,9 @@
             "reality_status": "REAL",
             "reality_note": "30 MJ electromagnetic railgun. Revived May 2026. x3 muzzle energy for HK-Tank.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 30000000,
+            "param_source": "US Navy railgun (33,600 kg with pulsed alternators)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526501,7 +526517,9 @@
             "default_material_str": "Radiation-hardened SoC with TMR.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 2.0,
+            "default_dims_mm": "6U-220 format"
           },
           "fk_references": {
             "material_id": null,
@@ -526512,7 +526530,9 @@
             "reality_status": "REAL",
             "reality_note": "Radiation-hardened SoC with TMR.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 20,
+            "param_source": "BAE RAD5545 SpaceVPX (20W, 4-core, 100 krad)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526534,7 +526554,9 @@
             "default_material_str": "Magnetorheological pump. -90% pulsation vs piezo.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 1.5,
+            "default_dims_mm": "Ø40×60mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526545,7 +526567,9 @@
             "reality_status": "REAL",
             "reality_note": "Magnetorheological pump. -90% pulsation vs piezo.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 10,
+            "param_source": "Stanford/SLAC MR pump"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526567,7 +526591,9 @@
             "default_material_str": "Long-range cooled MWIR camera.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 2.3,
+            "default_dims_mm": "249×157×147mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526578,7 +526604,9 @@
             "reality_status": "REAL",
             "reality_note": "Long-range cooled MWIR camera.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 24,
+            "param_source": "FLIR X6900sc MWIR (2.3 kg, 24VDC <50W)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526600,7 +526628,9 @@
             "default_material_str": "LiDAR+camera fusion module. -40% mass.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 0.6,
+            "default_dims_mm": "~100×60×40mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526611,7 +526641,9 @@
             "reality_status": "REAL",
             "reality_note": "LiDAR+camera fusion module. -40% mass.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 13,
+            "param_source": "InnovizThree (600g, 13W, 250m range)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526633,7 +526665,9 @@
             "default_material_str": "Hemispheric LiDAR, 700g, solid-state.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 0.47,
+            "default_dims_mm": "Ø70×50mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526644,7 +526678,9 @@
             "reality_status": "REAL",
             "reality_note": "Hemispheric LiDAR, 700g, solid-state.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 8,
+            "param_source": "Ouster OSDome (470g, 128 channels, 20m)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526666,7 +526702,9 @@
             "default_material_str": "4-chip cascade imaging radar. +12 dB SNR, <5 cm resolution.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 0.05,
+            "default_dims_mm": "~10×10×1mm chip"
           },
           "fk_references": {
             "material_id": null,
@@ -526677,7 +526715,9 @@
             "reality_status": "REAL",
             "reality_note": "4-chip cascade imaging radar. +12 dB SNR, <5 cm resolution.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 3,
+            "param_source": "TI AWR1243 (76-81 GHz FMCW, 45nm RFCMOS)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526699,7 +526739,9 @@
             "default_material_str": "28 GHz GaN AESA for miniaturized radar.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 3.0,
+            "default_dims_mm": "264×142×69mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526710,7 +526752,9 @@
             "reality_status": "REAL",
             "reality_note": "28 GHz GaN AESA for miniaturized radar.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 47,
+            "param_source": "Anokiwave AWA-0134 (3 kg, 47W DC, 256-element)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526732,7 +526776,9 @@
             "default_material_str": "Cold atom IMU. x100 stability vs HG9900.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 0.5,
+            "default_dims_mm": "~80×80×50mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526743,7 +526789,9 @@
             "reality_status": "REAL",
             "reality_note": "Cold atom IMU. x100 stability vs HG9900.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 5,
+            "param_source": "NG SIENS cold atom IMU"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526765,7 +526813,9 @@
             "default_material_str": "Programmable optical metasurface for active color mimicry.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 0.1,
+            "default_dims_mm": "~30×30×2mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526776,7 +526826,9 @@
             "reality_status": "REAL",
             "reality_note": "Programmable optical metasurface for active color mimicry.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 1,
+            "param_source": "Caltech metasurface (thin film)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526798,7 +526850,9 @@
             "default_material_str": "10 kW single-mode fiber laser.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 270,
+            "default_dims_mm": "~800×600×400mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526809,7 +526863,9 @@
             "reality_status": "REAL",
             "reality_note": "10 kW single-mode fiber laser.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 10000,
+            "param_source": "IPG YLS-10000 (270 kg, 10kW)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526831,7 +526887,9 @@
             "default_material_str": "Coherent combined 10.4 kW fiber laser.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 300,
+            "default_dims_mm": "~1000×600×400mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526842,7 +526900,9 @@
             "reality_status": "REAL",
             "reality_note": "Coherent combined 10.4 kW fiber laser.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 10400,
+            "param_source": "Coherent combined 10.4 kW"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526864,7 +526924,9 @@
             "default_material_str": "Ultra-short pulse laser: 1 mJ, 30 fs, 1 kW avg.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 150,
+            "default_dims_mm": "~600×400×300mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526875,7 +526937,9 @@
             "reality_status": "REAL",
             "reality_note": "Ultra-short pulse laser: 1 mJ, 30 fs, 1 kW avg.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 1000,
+            "param_source": "Active Fiber Systems (1 kW avg)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526897,7 +526961,9 @@
             "default_material_str": "100 kJ pulsed power supply for coilgun.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 500,
+            "default_dims_mm": "~2000×1000×800mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526908,7 +526974,9 @@
             "reality_status": "REAL",
             "reality_note": "100 kJ pulsed power supply for coilgun.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 100000,
+            "param_source": "Sandia 100 kJ pulsed power"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526930,7 +526998,9 @@
             "default_material_str": "Compact High Power Microwave weapon.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 230,
+            "default_dims_mm": "~1500×800×600mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526941,7 +527011,9 @@
             "reality_status": "REAL",
             "reality_note": "Compact High Power Microwave weapon.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 5000,
+            "param_source": "Lockheed MORFIUS HPM"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526963,7 +527035,9 @@
             "default_material_str": "Mobile ad-hoc mesh network radio.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 0.295,
+            "default_dims_mm": "114×89×25mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526974,7 +527048,9 @@
             "reality_status": "REAL",
             "reality_note": "Mobile ad-hoc mesh network radio.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 4,
+            "param_source": "Silvus SC3822 (295g, 4.5×3.5×1.0 in)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526996,7 +527072,9 @@
             "default_material_str": "Satellite communication: Starlink + Iridium PTT.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 1.5,
+            "default_dims_mm": "~200×150×50mm"
           },
           "fk_references": {
             "material_id": null,
@@ -527007,7 +527085,9 @@
             "reality_status": "REAL",
             "reality_note": "Satellite communication: Starlink + Iridium PTT.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 10,
+            "param_source": "Starlink+Iridium combined"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -527029,7 +527109,9 @@
             "default_material_str": "Free-space optical communication, 100 Gbit/s, 50 km.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
-            "instance_count": 1
+            "instance_count": 1,
+            "default_mass_kg_each": 2.0,
+            "default_dims_mm": "~150×100×50mm"
           },
           "fk_references": {
             "material_id": null,
@@ -527040,7 +527122,9 @@
             "reality_status": "REAL",
             "reality_note": "Free-space optical communication, 100 Gbit/s, 50 km.",
             "confidence_score": 0.85,
-            "usage_status": "planned"
+            "usage_status": "planned",
+            "power_W": 15,
+            "param_source": "XMind free-space optical"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -661964,6 +662048,24 @@
       "fix": "REPLACE: delta=new-old, SUPPLEMENT: delta=+new. Both affect mass.",
       "total_replaced": 334,
       "total_supplemented": 1149
+    },
+    "web_params_filled": {
+      "date": "2026-10-23",
+      "components_updated": 21,
+      "sources": [
+        "FLIR",
+        "Ouster",
+        "IPG",
+        "BAE",
+        "Wikipedia",
+        "Innoviz",
+        "TI",
+        "Anokiwave",
+        "NG",
+        "Lockheed",
+        "Silvus",
+        "Artimus"
+      ]
     }
   },
   "root_block": {
@@ -662135,7 +662237,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.29-params-recalculated-v3",
+  "archive_version": "v2.9.30-web-params-filled",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
