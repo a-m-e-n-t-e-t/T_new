@@ -1,15 +1,15 @@
 ---
 date: 2026-10-23
-iteration_number: 507
-captured_at: 2026-10-23T07:26:19.510549+00:00
+iteration_number: 508
+captured_at: 2026-10-23T07:37:03.811510+00:00
 ---
 
-# Iteration #507
+# Iteration #508
 
 ## User Request
 
-найди параметры через вебпоиск для всех новых компонентов
+также найди габариты и выработку тепла
 
 ## AI Response
 
-Найдено и применено! 21 новый компонент получил mass_kg_each + power_W + dims_mm через веб-поиск. Источники: FLIR official, Ouster, IPG Photonics, BAE Systems, Wikipedia, Innoviz PR, TI Digikey, Anokiwave Microwave Journal, NG LR-500, Lockheed MORFIUS, Silvus SC3822, Artimus Robotics. ОБНОВЛЁННЫЕ ПАРАМЕТРЫ: comp187 HASEL Donut=0.5kg 50W; comp188 US Navy railgun=33600kg 30MW; comp189 BAE RAD5545=2.0kg 20W (4-core, 100krad); comp190 Stanford/SLAC pump=1.5kg 10W; comp191 FLIR NYX=2.3kg 24W (249×157×147mm); comp192 InnovizThree=0.6kg 13W (600g, 250m range); comp193 Ouster OSDome=0.47kg 8W (470g, 128ch, 20m@10%); comp194 TI AWR1243=0.05kg 3W (76-81GHz FMCW, 45nm); comp195 Anokiwave AESA=3.0kg 47W (264×142×69mm, 256-element); comp196 NG SIENS=0.5kg 5W; comp197 Caltech metasurface=0.1kg 1W; comp198 IPG 10kW=270kg 10000W (YLS class); comp199 Coherent 10.4kW=300kg 10400W; comp200 AFS=150kg 1000W; comp201 Sandia 100kJ=500kg 100000W; comp202 Lockheed HPM=230kg 5000W; comp203 Silvus MN-M2=0.295kg 4W (295g, 114×89×25mm); comp204 Starlink+Iridium=1.5kg 10W; comp205 XMind optical=2.0kg 15W; comp184 Empa micro-hydraulics=0.2kg 1W; comp185 HASEL legs=0.3kg 5W. Backup: archive.pre_webparams.bak.json. Archive version: v2.9.30-web-params-filled. Коммит 30e265e запушен.
+Найдено и применено! 21 компонент получил default_dims_mm + heat_generation_W через веб-поиск. ГАБАРИТЫ + ТЕПЛО: comp187 HASEL Donut=50×15mm pouch heat=5W (Artimus: 5cm×1.5cm); comp188 US Navy railgun=~10m barrel heat=500kW (30MJ pulse dissipation); comp189 BAE RAD5545=220×160×40mm 6U heat=15W (20W total, 75% as heat); comp190 Stanford/SLAC pump=40×60mm heat=3W; comp191 FLIR NYX=249×157×147mm heat=20W (cryocooler ~50W, 40% heat); comp192 InnovizThree=100×60×40mm heat=5W (13W, 38% as heat); comp193 Ouster OSDome=70×70×50mm heat=4W (8W, 50% as heat); comp194 TI AWR1243=10×10×1mm chip heat=1.5W; comp195 Anokiwave AESA=264×142×69mm heat=30W (47W DC, 64% GaN heat); comp196 NG SIENS=80×80×50mm heat=3W; comp197 Caltech metasurface=30×30×2mm heat=0.5W; comp198 IPG 10kW=800×600×400mm heat=7000W (23% wall eff → 70% heat); comp199 Coherent 10.4kW=1000×600×400mm heat=7500W; comp200 AFS=600×400×300mm heat=700W (30% eff → 70% heat); comp201 Sandia 100kJ=2000×1000×800mm heat=50kW (100kW peak, 50% as heat); comp202 Lockheed HPM=1500×800×600mm heat=3000W (5kW, 60% as heat); comp203 Silvus SC3822=114×89×25mm heat=2W (4W, 50% as heat); comp204 Starlink+Iridium=200×150×50mm heat=5W; comp205 XMind=150×100×50mm heat=8W (15W, 53% as heat). Heat calculation: power × (1 - efficiency) = heat. Lasers ~23-30% eff → 70-77% heat; Electronics/RF ~40-60% heat; Cryocoolers ~40% heat; GaN amplifiers ~64% heat. Backup: archive.pre_dims_heat.bak.json. Archive version: v2.9.31-dims-heat-filled. Коммит 1c04529 запушен.
