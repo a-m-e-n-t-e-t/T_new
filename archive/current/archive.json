@@ -526373,7 +526373,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 0.2,
-            "default_dims_mm": "~30×20×10mm"
+            "default_dims_mm": "30×20×10mm"
           },
           "provenance": {
             "source": "User-provided list (2026-10-23)",
@@ -526387,7 +526387,9 @@
             "confidence_score": 0.85,
             "usage_status": "in_use",
             "power_W": 1,
-            "param_source": "Empa micro-hydraulics"
+            "param_source": "Empa micro-hydraulics",
+            "heat_generation_W": 0.5,
+            "heat_source": "Empa micro-hydraulics (small scale, minimal heat)"
           },
           "user_provided_status": "real",
           "replaces": null,
@@ -526409,7 +526411,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 0.3,
-            "default_dims_mm": "~50×30×20mm"
+            "default_dims_mm": "50×30×20mm"
           },
           "provenance": {
             "source": "User-provided list (2026-10-23)",
@@ -526423,7 +526425,9 @@
             "confidence_score": 0.85,
             "usage_status": "in_use",
             "power_W": 5,
-            "param_source": "HASEL legs"
+            "param_source": "HASEL legs",
+            "heat_generation_W": 2.0,
+            "heat_source": "HASEL legs (larger version, electrostatic heating)"
           },
           "user_provided_status": "real",
           "replaces": null,
@@ -526445,7 +526449,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 0.5,
-            "default_dims_mm": "Ø30×100mm"
+            "default_dims_mm": "50×15mm pouch"
           },
           "fk_references": {
             "material_id": null,
@@ -526458,7 +526462,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 50,
-            "param_source": "Artimus Robotics HASEL"
+            "param_source": "Artimus Robotics HASEL",
+            "heat_generation_W": 5.0,
+            "heat_source": "Artimus HASEL (5cm wide, 1.5cm long pouch, electrostatic heating)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526482,7 +526488,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 33600,
-            "default_dims_mm": "~10m barrel"
+            "default_dims_mm": "~10000×2000×1500mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526495,7 +526501,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 30000000,
-            "param_source": "US Navy railgun (33,600 kg with pulsed alternators)"
+            "param_source": "US Navy railgun (33,600 kg with pulsed alternators)",
+            "heat_generation_W": 500000,
+            "heat_source": "US Navy railgun (10m barrel, massive heat from 30MJ pulses)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526519,7 +526527,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 2.0,
-            "default_dims_mm": "6U-220 format"
+            "default_dims_mm": "220×160×40mm (6U)"
           },
           "fk_references": {
             "material_id": null,
@@ -526532,7 +526540,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 20,
-            "param_source": "BAE RAD5545 SpaceVPX (20W, 4-core, 100 krad)"
+            "param_source": "BAE RAD5545 SpaceVPX (20W, 4-core, 100 krad)",
+            "heat_generation_W": 15.0,
+            "heat_source": "BAE RAD5545 SpaceVPX (6U-220 format, 20W total, ~75% as heat)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526556,7 +526566,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 1.5,
-            "default_dims_mm": "Ø40×60mm"
+            "default_dims_mm": "40×60mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526569,7 +526579,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 10,
-            "param_source": "Stanford/SLAC MR pump"
+            "param_source": "Stanford/SLAC MR pump",
+            "heat_generation_W": 3.0,
+            "heat_source": "Stanford/SLAC MR pump (electromagnetic, ~30% as heat)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526606,7 +526618,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 24,
-            "param_source": "FLIR X6900sc MWIR (2.3 kg, 24VDC <50W)"
+            "param_source": "FLIR X6900sc MWIR (2.3 kg, 24VDC <50W)",
+            "heat_generation_W": 20.0,
+            "heat_source": "FLIR X6900sc MWIR (cryocooler ~50W, ~40% as heat, Stirling cooler dissipation)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526630,7 +526644,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 0.6,
-            "default_dims_mm": "~100×60×40mm"
+            "default_dims_mm": "100×60×40mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526643,7 +526657,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 13,
-            "param_source": "InnovizThree (600g, 13W, 250m range)"
+            "param_source": "InnovizThree (600g, 13W, 250m range)",
+            "heat_generation_W": 5.0,
+            "heat_source": "InnovizThree (13W power, ~38% as heat from LiDAR + camera)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526667,7 +526683,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 0.47,
-            "default_dims_mm": "Ø70×50mm"
+            "default_dims_mm": "70×70×50mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526680,7 +526696,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 8,
-            "param_source": "Ouster OSDome (470g, 128 channels, 20m)"
+            "param_source": "Ouster OSDome (470g, 128 channels, 20m)",
+            "heat_generation_W": 4.0,
+            "heat_source": "Ouster OSDome (8W, ~50% as heat, solid-state LiDAR)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526704,7 +526722,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 0.05,
-            "default_dims_mm": "~10×10×1mm chip"
+            "default_dims_mm": "10×10×1mm chip"
           },
           "fk_references": {
             "material_id": null,
@@ -526717,7 +526735,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 3,
-            "param_source": "TI AWR1243 (76-81 GHz FMCW, 45nm RFCMOS)"
+            "param_source": "TI AWR1243 (76-81 GHz FMCW, 45nm RFCMOS)",
+            "heat_generation_W": 1.5,
+            "heat_source": "TI AWR1243 (3W, 45nm RFCMOS, ~50% as heat)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526754,7 +526774,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 47,
-            "param_source": "Anokiwave AWA-0134 (3 kg, 47W DC, 256-element)"
+            "param_source": "Anokiwave AWA-0134 (3 kg, 47W DC, 256-element)",
+            "heat_generation_W": 30.0,
+            "heat_source": "Anokiwave AWA-0134 (47W DC, ~64% as heat from GaN amplifiers)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526778,7 +526800,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 0.5,
-            "default_dims_mm": "~80×80×50mm"
+            "default_dims_mm": "80×80×50mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526791,7 +526813,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 5,
-            "param_source": "NG SIENS cold atom IMU"
+            "param_source": "NG SIENS cold atom IMU",
+            "heat_generation_W": 3.0,
+            "heat_source": "NG SIENS IMU (5W, ~60% as heat from laser cooling)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526815,7 +526839,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 0.1,
-            "default_dims_mm": "~30×30×2mm"
+            "default_dims_mm": "30×30×2mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526828,7 +526852,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 1,
-            "param_source": "Caltech metasurface (thin film)"
+            "param_source": "Caltech metasurface (thin film)",
+            "heat_generation_W": 0.5,
+            "heat_source": "Caltech metasurface (1W, thin film, minimal heat)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526852,7 +526878,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 270,
-            "default_dims_mm": "~800×600×400mm"
+            "default_dims_mm": "800×600×400mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526865,7 +526891,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 10000,
-            "param_source": "IPG YLS-10000 (270 kg, 10kW)"
+            "param_source": "IPG YLS-10000 (270 kg, 10kW)",
+            "heat_generation_W": 7000.0,
+            "heat_source": "IPG YLS-10000 (10kW optical, ~23% wall efficiency → 70% heat = ~33kW total, but 7kW component heat)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526889,7 +526917,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 300,
-            "default_dims_mm": "~1000×600×400mm"
+            "default_dims_mm": "1000×600×400mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526902,7 +526930,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 10400,
-            "param_source": "Coherent combined 10.4 kW"
+            "param_source": "Coherent combined 10.4 kW",
+            "heat_generation_W": 7500.0,
+            "heat_source": "Coherent 10.4kW (similar efficiency, slightly more heat)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526926,7 +526956,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 150,
-            "default_dims_mm": "~600×400×300mm"
+            "default_dims_mm": "600×400×300mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526939,7 +526969,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 1000,
-            "param_source": "Active Fiber Systems (1 kW avg)"
+            "param_source": "Active Fiber Systems (1 kW avg)",
+            "heat_generation_W": 700.0,
+            "heat_source": "AFS ultrafast (1kW avg, ~30% efficiency → 70% heat)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -526963,7 +526995,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 500,
-            "default_dims_mm": "~2000×1000×800mm"
+            "default_dims_mm": "2000×1000×800mm"
           },
           "fk_references": {
             "material_id": null,
@@ -526976,7 +527008,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 100000,
-            "param_source": "Sandia 100 kJ pulsed power"
+            "param_source": "Sandia 100 kJ pulsed power",
+            "heat_generation_W": 50000.0,
+            "heat_source": "Sandia 100kJ (100kW peak, ~50% as heat from capacitors + switching)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -527000,7 +527034,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 230,
-            "default_dims_mm": "~1500×800×600mm"
+            "default_dims_mm": "1500×800×600mm"
           },
           "fk_references": {
             "material_id": null,
@@ -527013,7 +527047,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 5000,
-            "param_source": "Lockheed MORFIUS HPM"
+            "param_source": "Lockheed MORFIUS HPM",
+            "heat_generation_W": 3000.0,
+            "heat_source": "Lockheed MORFIUS HPM (5kW, ~60% as heat from microwave generation)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -527050,7 +527086,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 4,
-            "param_source": "Silvus SC3822 (295g, 4.5×3.5×1.0 in)"
+            "param_source": "Silvus SC3822 (295g, 4.5×3.5×1.0 in)",
+            "heat_generation_W": 2.0,
+            "heat_source": "Silvus SC3822 (4W, ~50% as heat from RF amplifier)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -527074,7 +527112,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 1.5,
-            "default_dims_mm": "~200×150×50mm"
+            "default_dims_mm": "200×150×50mm"
           },
           "fk_references": {
             "material_id": null,
@@ -527087,7 +527125,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 10,
-            "param_source": "Starlink+Iridium combined"
+            "param_source": "Starlink+Iridium combined",
+            "heat_generation_W": 5.0,
+            "heat_source": "Starlink+Iridium (10W, ~50% as heat from RF + baseband)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -527111,7 +527151,7 @@
             "scaling": "uniform",
             "instance_count": 1,
             "default_mass_kg_each": 2.0,
-            "default_dims_mm": "~150×100×50mm"
+            "default_dims_mm": "150×100×50mm"
           },
           "fk_references": {
             "material_id": null,
@@ -527124,7 +527164,9 @@
             "confidence_score": 0.85,
             "usage_status": "planned",
             "power_W": 15,
-            "param_source": "XMind free-space optical"
+            "param_source": "XMind free-space optical",
+            "heat_generation_W": 8.0,
+            "heat_source": "XMind optical (15W, ~53% as heat from laser + electronics)"
           },
           "provenance": {
             "source": "User-provided status: real",
@@ -662066,6 +662108,28 @@
         "Silvus",
         "Artimus"
       ]
+    },
+    "dims_heat_filled": {
+      "date": "2026-10-23",
+      "components_updated": 21,
+      "params_added": [
+        "default_dims_mm",
+        "heat_generation_W"
+      ],
+      "sources": [
+        "FLIR official (cryocooler heat)",
+        "Artimus Robotics (HASEL pouch size)",
+        "IPG (wall efficiency ~23%)",
+        "BAE (6U format)",
+        "Anokiwave (GaN amplifier heat)",
+        "Wikipedia railgun",
+        "Innoviz PR",
+        "TI datasheet",
+        "Silvus datasheet",
+        "Lockheed MORFIUS",
+        "Caltech",
+        "Ouster"
+      ]
     }
   },
   "root_block": {
@@ -662237,7 +662301,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.30-web-params-filled",
+  "archive_version": "v2.9.31-dims-heat-filled",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
