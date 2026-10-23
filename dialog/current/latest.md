@@ -1,15 +1,15 @@
 ---
 date: 2026-10-23
-iteration_number: 501
-captured_at: 2026-10-23T06:41:45.919077+00:00
+iteration_number: 502
+captured_at: 2026-10-23T06:49:29.681635+00:00
 ---
 
-# Iteration #501
+# Iteration #502
 
 ## User Request
 
-проанализируй все компоненты/материалы/технологии и прими решение об их интеграции в модели и просчитай все параметры для компонентов из моделей
+реализуй новый поиск по subsystem_type + position
 
 ## AI Response
 
-Анализ выполнен! 167 моделей проанализированы через reg_sub_layout. Все 167 имеют 10 subsystems (chassis, armor, weapons, sensors, etc.) и 85 components каждая. Total mass=144.14 kg (T-800 baseline shared across variants). INTEGRATION OPPORTUNITIES: 0 найдено — проблема в том что reg_sub_layout components используют generic anatomical names (spine, ribcage, skull) а не specific tech names (FLIR Boson, EVK4). Integration rules (INTEGRATION_RULES dict с 11 правилами) не сматчились по именам. Нужен другой подход — match by subsystem_type + position, не по имени. COMPONENT PARAMETER CALCULATION: Total components=203, с mass=168 (83%), с power=10 (5%), с dimensions=182 (90%), без mass AND power=35 (17%, в основном grace_specific biological components). RECOMMENDATIONS (10 integration decisions): (1) Replace FLIR Boson 1024→FLIR NYX comp191; (2) Replace EVK4→Prophesee GenX320 comp194; (3) Replace HG9900→NG SIENS comp196; (4) Replace Avesta USPL→Active Fiber Systems comp200; (5) Replace ЭМИ Marx→Lockheed HPM comp202; (6) Supplement W-Ni-Fe→Tungsten-polymer mat033 (-20% mass); (7) Replace PCTFE+MoS2→Kalrez 7090 mat036 (+50% life); (8) Replace Ni-63→C-14 Bristol Diamond mat035 (T½ 5730y); (9) Replace LHP→Two-phase microchannel tec191; (10) Replace Anokiwave 28 GHz→Raytheon GaN-on-SiC tec193. KEY FINDING: для actual integration нужен более sophisticated matching algorithm — по subsystem_type+position, не по имени. Report: /home/z/my-project/download/integration_analysis.json. Коммит 9ca549e запушен.
+Реализован новый поиск по subsystem_type + position! 1483 integration opportunities найдены для 167/167 моделей (100%). Алгоритм: для каждой модели → пройти по subsystem_layout[], для каждого subsystem → match subsystem_type к SUBSYSTEM_INTEGRATION rules, для каждого component → substring match против rule.match_component. 41 integration rules across 10 subsystems: sensors(6), cpu(3), power_source(5), armor(4), cooling(4), communication(4), armament(7), covering(2), actuators(4), chassis(2). RESULTS: Total=1483, supplement=1149, replace=334. By subsystem: cooling=385, communication=331, armament=231, power_source=213, cpu=129, sensors=98, chassis=51, covering=44, actuators=1. T-800 SAMPLE (23 opportunities): chassis spine→supplement mat029 CNT bundles 80+ GPa; cooling radiator→supplement mat037 Diamond heat spreader 2000 W/m·K + tec192 V-Groove radiator ε=0.85; cooling pcm→supplement mat034 Hydrogen-rich PCL; communication xbee→replace comp203 Silvus MN-M2 mesh; communication iridium→supplement comp204 Starlink+Iridium PTT; power_source rtg→supplement mat124 Ac-227 T½ 21.8y; power_source stirling→supplement comp183 NextGen RTG (solid-state, 50+y); power_source teg→supplement tec172 AMTEC (no moving parts); power_source sofc→replace tec198 U Maryland LT-SOFC x4 density; power_source ni63→replace mat035 C-14 Bristol Diamond T½ 5730y; cpu akida→supplement tec170 SpiNNaker 2; cpu gr801→supplement comp189 BAE RAD5545 (rad-hardened); sensors lidar→replace comp193 Ouster OSDome (solid-state); и ещё 8. Applied integration_opportunities field to all 167 models in reg_sub_layout. Archive version: v2.9.25-subsystem-integration. Коммит 23d664e запушен.
