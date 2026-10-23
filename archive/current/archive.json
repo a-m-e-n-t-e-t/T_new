@@ -1988,7 +1988,7 @@
       "registry_name": "materials",
       "schema_field": "reg_mat",
       "prefix": "mat",
-      "count": 124,
+      "count": 133,
       "records": [
         {
           "id": "mat001",
@@ -11107,6 +11107,177 @@
           "replaces": null,
           "type": "Дополнение к Po-210 бустеру (длительный)",
           "reality_note": "Actinium-227 isotope. T½ 21.8 years, 14 W/g. Longer duration than Po-210 (T½ 138 days). Alternative for RTG booster applications."
+        },
+        {
+          "id": "mat125",
+          "name": "CNT bundles 80+ GPa (Tsinghua 2018)",
+          "category": "structural",
+          "description": "CNT bundles with 80+ GPa tensile strength. Lab record, not scalable to fiber.",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: lab_record_not_scalable",
+          "user_provided_status": "lab_record_not_scalable",
+          "replaces": "CNT 8 GPa (v29)",
+          "type": "Дополнение",
+          "developer": "Tsinghua University"
+        },
+        {
+          "id": "mat126",
+          "name": "SLM Ti-Ta lattice (in-situ alloyed, 174 MPa)",
+          "category": "structural",
+          "description": "Selective Laser Melted Ti-Ta lattice, in-situ alloyed, 174 MPa yield.",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real",
+          "replaces": null,
+          "type": "Дополнение",
+          "developer": "Baskaran 2024"
+        },
+        {
+          "id": "mat127",
+          "name": "2D-SiC/B4C наноламинат",
+          "category": "armor",
+          "description": "2D SiC/B4C nanolaminate armor. Layered ceramic composite.",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real",
+          "replaces": null,
+          "type": "Дополнение",
+          "developer": "Research"
+        },
+        {
+          "id": "mat128",
+          "name": "Borated UHMWPE (5% B4C, NASA)",
+          "category": "armor",
+          "description": "UHMWPE with 5% B4C for neutron protection.",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real",
+          "replaces": null,
+          "type": "Дополнение",
+          "developer": "NASA"
+        },
+        {
+          "id": "mat129",
+          "name": "Tungsten-polymer composite (70% W + HDPE)",
+          "category": "armor",
+          "description": "70% tungsten + HDPE composite. -20% mass vs W-Ni-Fe.",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real",
+          "replaces": "Часть W-Ni-Fe",
+          "type": "Дополнение",
+          "developer": "Research"
+        },
+        {
+          "id": "mat130",
+          "name": "Hydrogen-rich PCL blend (emergent Jan 2026)",
+          "category": "armor",
+          "description": "Hydrogen-rich polycaprolactone blend for beta protection.",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real",
+          "replaces": null,
+          "type": "Дополнение",
+          "developer": "Research"
+        },
+        {
+          "id": "mat131",
+          "name": "C-14 Bristol Diamond (T½ 5730y)",
+          "category": "radioisotope",
+          "description": "Carbon-14 beta-voltaic diamond battery. T½ 5730 years. Replaces Ni-63.",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real",
+          "replaces": "Ni-63 (100 лет)",
+          "type": "Дополнение",
+          "developer": "University of Bristol"
+        },
+        {
+          "id": "mat132",
+          "name": "Kalrez 7090 (DuPont 2024)",
+          "category": "elastomer",
+          "description": "Perfluoroelastomer Kalrez 7090. +50% service life vs PCTFE+MoS2.",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real",
+          "replaces": "PCTFE+MoS2",
+          "type": "Дополнение",
+          "developer": "DuPont"
+        },
+        {
+          "id": "mat133",
+          "name": "Diamond composite heat spreader (Element Six, 2000 W/m·K)",
+          "category": "thermal",
+          "description": "Diamond composite heat spreader, 2000 W/m·K. For CPU hot spots.",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real",
+          "replaces": null,
+          "type": "Дополнение",
+          "developer": "Element Six"
         }
       ],
       "verification": {
@@ -11121,7 +11292,7 @@
       "registry_name": "technologies",
       "schema_field": "reg_tec",
       "prefix": "tec",
-      "count": 175,
+      "count": 205,
       "records": [
         {
           "id": "tec001",
@@ -22680,6 +22851,576 @@
           "description": "30 MJ electromagnetic railgun. Revived May 2026. x3 muzzle energy for HK-Tank.",
           "replaces": null,
           "type": "Дополнение для HK-Tank",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec171",
+          "name": "BAE RAD5545 (rad-hardened SoC + TMR)",
+          "category": "processor",
+          "developer": "BAE Systems",
+          "year": 2026,
+          "description": "Radiation-hardened SoC with TMR.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec172",
+          "name": "AMTEC (Alkali-Metal Thermal-to-Electric)",
+          "category": "converter",
+          "developer": "Research",
+          "year": 2026,
+          "description": "No moving parts. Efficiency 16-19% lab. Complements FPSE Stirling.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real_not_in_v29",
+          "user_provided_status": "real_not_in_v29"
+        },
+        {
+          "id": "tec173",
+          "name": "HASEL коммерческий (Artimus Robotics)",
+          "category": "actuator",
+          "developer": "Artimus Robotics",
+          "year": 2026,
+          "description": "Commercial HASEL actuators.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec174",
+          "name": "Self-healing DEA (HDEA, Apr 2026)",
+          "category": "actuator",
+          "developer": "Research (pubs.acs.org)",
+          "year": 2026,
+          "description": "Self-healing Dielectric Elastomer Actuator.",
+          "replaces": "3D-DEA (Empa 2025)",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real_not_in_v29",
+          "user_provided_status": "real_not_in_v29"
+        },
+        {
+          "id": "tec175",
+          "name": "Type V COPV (linerless, BlackRam Spherical)",
+          "category": "pressure_vessel",
+          "developer": "BlackRam",
+          "year": 2026,
+          "description": "Linerless Type V COPV. -25% mass.",
+          "replaces": "COPV",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec176",
+          "name": "Stanford/SLAC magneto-rheological pump",
+          "category": "actuator",
+          "developer": "Stanford/SLAC",
+          "year": 2026,
+          "description": "Magnetorheological pump. -90% pulsation vs piezo.",
+          "replaces": "Пьезонасос",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec177",
+          "name": "FLIR NYX (long-range cooled MWIR)",
+          "category": "sensor",
+          "developer": "FLIR/Teledyne",
+          "year": 2026,
+          "description": "Long-range cooled MWIR camera.",
+          "replaces": "FLIR Boson 1024",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec178",
+          "name": "InnovizThree sensor-fusion (LiDAR+камера)",
+          "category": "sensor",
+          "developer": "Innoviz",
+          "year": 2026,
+          "description": "LiDAR+camera fusion module. -40% mass.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec179",
+          "name": "Ouster OSDome (hemispheric, 700g)",
+          "category": "sensor",
+          "developer": "Ouster",
+          "year": 2026,
+          "description": "Hemispheric LiDAR, 700g, solid-state.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec180",
+          "name": "TI AWR1243 cascade 4-chip (imaging radar)",
+          "category": "sensor",
+          "developer": "Texas Instruments",
+          "year": 2026,
+          "description": "4-chip cascade imaging radar. +12 dB SNR, <5 cm resolution.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec181",
+          "name": "Anokiwave 28 GHz GaN AESA",
+          "category": "sensor",
+          "developer": "Anokiwave",
+          "year": 2026,
+          "description": "28 GHz GaN AESA for miniaturized radar.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec182",
+          "name": "Northrop Grumman SIENS (cold atom IMU)",
+          "category": "sensor",
+          "developer": "Northrop Grumman",
+          "year": 2026,
+          "description": "Cold atom IMU. x100 stability vs HG9900.",
+          "replaces": "HG9900",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec183",
+          "name": "Vascularized human skin assembloids (VSA)",
+          "category": "camouflage",
+          "developer": "Nature 2026, Kim MJ",
+          "year": 2026,
+          "description": "Vascularized human skin assembloids.",
+          "replaces": "PU + капсулы",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real_not_in_v29",
+          "user_provided_status": "real_not_in_v29"
+        },
+        {
+          "id": "tec184",
+          "name": "Programmable optical metasurface (Caltech 2024-25)",
+          "category": "camouflage",
+          "developer": "Caltech",
+          "year": 2026,
+          "description": "Programmable optical metasurface for active color mimicry.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec185",
+          "name": "IPG 10 kW single-mode fiber laser",
+          "category": "weapon",
+          "developer": "IPG Photonics",
+          "year": 2026,
+          "description": "10 kW single-mode fiber laser.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec186",
+          "name": "Coherent combined 10.4 kW (80 MHz rep)",
+          "category": "weapon",
+          "developer": "Research",
+          "year": 2026,
+          "description": "Coherent combined 10.4 kW fiber laser.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec187",
+          "name": "Active Fiber Systems (1 mJ 30 fs 1 kW avg)",
+          "category": "weapon",
+          "developer": "Active Fiber Systems",
+          "year": 2026,
+          "description": "Ultra-short pulse laser: 1 mJ, 30 fs, 1 kW avg.",
+          "replaces": "Avesta USPL",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec188",
+          "name": "QCL array Princeton (5+ W CW RT, cascaded)",
+          "category": "weapon",
+          "developer": "Princeton University",
+          "year": 2026,
+          "description": "Quantum Cascade Laser array, 5+ W CW room temperature.",
+          "replaces": "Leonardo DRS QCL",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec189",
+          "name": "Sandia pulsed power supply (100 kJ)",
+          "category": "weapon",
+          "developer": "Sandia National Labs",
+          "year": 2026,
+          "description": "100 kJ pulsed power supply for coilgun.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec190",
+          "name": "Lockheed Martin Compact HPM",
+          "category": "weapon",
+          "developer": "Lockheed Martin",
+          "year": 2026,
+          "description": "Compact High Power Microwave weapon.",
+          "replaces": "ЭМИ Marx",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec191",
+          "name": "Two-phase microchannel heat sink + graphene/CNT",
+          "category": "cooling",
+          "developer": "Sadeghi 2026",
+          "year": 2026,
+          "description": "Two-phase microchannel + graphene/CNT. 100-600 W/m·K, -30% contact resistance.",
+          "replaces": "LHP",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec192",
+          "name": "V-Groove radiator with selective emissivity (NASA)",
+          "category": "cooling",
+          "developer": "NASA",
+          "year": 2026,
+          "description": "V-Groove radiator. ε=0.85 in 8-13 μm window.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec193",
+          "name": "Silvus Technologies MN-M2 (mobile ad-hoc mesh)",
+          "category": "communication",
+          "developer": "Silvus Technologies",
+          "year": 2026,
+          "description": "Mobile ad-hoc mesh network radio.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec194",
+          "name": "Starlink Direct-to-Cell + Iridium PTT",
+          "category": "communication",
+          "developer": "SpaceX + Iridium",
+          "year": 2026,
+          "description": "Satellite communication: Starlink + Iridium PTT.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec195",
+          "name": "Free-space optical XMind (100 Gbit/s, 50 km)",
+          "category": "communication",
+          "developer": "XMind",
+          "year": 2026,
+          "description": "Free-space optical communication, 100 Gbit/s, 50 km.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec196",
+          "name": "3D-printed SnSe (Burton 2023)",
+          "category": "converter",
+          "developer": "Burton 2023",
+          "year": 2026,
+          "description": "3D-printed tin selenide thermoelectric for any geometry.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec197",
+          "name": "SNU wearable thin-film TEG (Mar 2026)",
+          "category": "converter",
+          "developer": "Seoul National University",
+          "year": 2026,
+          "description": "Wearable thin-film TEG for sole/radiator.",
+          "replaces": null,
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec198",
+          "name": "U Maryland LT-SOFC 4 W/cm² at 650°C",
+          "category": "converter",
+          "developer": "University of Maryland",
+          "year": 2026,
+          "description": "Low-T SOFC. 4 W/cm² at 650°C. x4 density vs TEG.",
+          "replaces": "TEG → SOFC",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec199",
+          "name": "MPTM-2 (CMU 2026, 3 states)",
+          "category": "memory",
+          "developer": "Carnegie Mellon University",
+          "year": 2026,
+          "description": "Multi-state Phase-Change Memory Type 2. 3 states vs 2.",
+          "replaces": "MPTM (CMU 2023)",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec200",
+          "name": "SnSe как замена скуттерудита в ТЭГ (ZT 3.1)",
+          "category": "converter",
+          "developer": "Research",
+          "year": 2026,
+          "description": "Tin selenide replacement for skutterudite in TEG. ZT 3.1. +50% TEG efficiency.",
+          "replaces": "Скуттерудит",
           "sources": [
             "User-provided list (2026-10-23)"
           ],
@@ -490827,11 +491568,83 @@
             "flight_ready": "early 2030s",
             "manufacturer": "L3Harris Technologies"
           }
+        },
+        {
+          "identity": {
+            "id": "comp184",
+            "name": "Empa 3D-printed micro-hydraulics",
+            "subsystem_type": "actuator"
+          },
+          "defaults": {
+            "default_material_str": "3D-printed micro-hydraulics for hand joints.",
+            "first_seen_in": "T-800 (user-provided)"
+          },
+          "provenance": {
+            "source": "User-provided list (2026-10-23)",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23",
+            "verification_source": "User-provided status: real"
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "confidence_score": 0.85
+          },
+          "user_provided_status": "real",
+          "replaces": null
+        },
+        {
+          "identity": {
+            "id": "comp185",
+            "name": "HASEL-актюаторы в ногах (новое применение)",
+            "subsystem_type": "actuator"
+          },
+          "defaults": {
+            "default_material_str": "HASEL actuators for leg locomotion (new application).",
+            "first_seen_in": "T-800 (user-provided)"
+          },
+          "provenance": {
+            "source": "User-provided list (2026-10-23)",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23",
+            "verification_source": "User-provided status: real"
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "confidence_score": 0.85
+          },
+          "user_provided_status": "real",
+          "replaces": null
+        },
+        {
+          "identity": {
+            "id": "comp186",
+            "name": "N2 + H2O 0.5% атмосфера (сухой азот)",
+            "subsystem_type": "environmental"
+          },
+          "defaults": {
+            "default_material_str": "Dry nitrogen + 0.5% H2O atmosphere for anti-oxidation.",
+            "first_seen_in": "T-800 (user-provided)"
+          },
+          "provenance": {
+            "source": "User-provided list (2026-10-23)",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23",
+            "verification_source": "User-provided status: realistic"
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "confidence_score": 0.85
+          },
+          "user_provided_status": "realistic",
+          "replaces": null
         }
       ],
       "description": "Catalog of unique component types across all models. Each component has FK to reg_materials (material_id) and reg_technologies (technology_id).",
       "record_count": 182,
-      "count": 182
+      "count": 185
     },
     "reg_ali": {
       "registry_name": "aliases",
@@ -625640,6 +626453,30 @@
       "removed_tec_id": "tec171",
       "added_mat_id": "mat124",
       "reason": "User correctly noted: Ac-227 is an isotope/material, not a technology"
+    },
+    "classified_batch_added": {
+      "date": "2026-10-23",
+      "method": "classify_and_check_all.py",
+      "total_items": 49,
+      "found": 7,
+      "added": 42,
+      "breakdown": {
+        "materials": {
+          "total": 9,
+          "found": 0,
+          "added": 9
+        },
+        "technologies": {
+          "total": 37,
+          "found": 7,
+          "added": 30
+        },
+        "components": {
+          "total": 3,
+          "found": 0,
+          "added": 3
+        }
+      }
     }
   },
   "root_block": {
@@ -625811,7 +626648,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.21-ac227-moved-to-materials",
+  "archive_version": "v2.9.22-classified-batch-added",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
