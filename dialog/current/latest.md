@@ -1,15 +1,15 @@
 ---
 date: 2026-10-23
-iteration_number: 499
-captured_at: 2026-10-23T04:35:45.283139+00:00
+iteration_number: 500
+captured_at: 2026-10-23T04:42:24.014939+00:00
 ---
 
-# Iteration #499
+# Iteration #500
 
 ## User Request
 
-проверь и дозаполни все параметры компонентов/технологий/материалов
+кажется что технологии и компоненты путаются между собой
 
 ## AI Response
 
-Дозаполнение выполнено! Проверены все 523 записи (133 materials + 205 technologies + 185 components), заполнено 447 записей (85%), всего 1895 полей дозаполнено. MATERIALS: 133/133 (100%): заполнены year(133), replaces(129), description(121), developer(118), verification_source(97), used_in_models(95), sources(90), verification_status(83), verification_date(17), reality_status(10), power_per_unit_W(8), efficiency_pct(1), mass_kg(1), half_life_years(1), thermal_conductivity(1). TECHNOLOGIES: 193/205 (94%): заполнены replaces(191), verification_source(140), sources(138), used_in_models(138), verification_status(134), description(31), verification_date(23), power_per_unit_W(21), year(13), melting_point_c(10), developer(9), thermal_conductivity(3), efficiency_pct(3), mass_kg(3), half_life_years(2). COMPONENTS: 121/185 (65%): заполнены provenance.verification_date(116), defaults.instance_count(5), defaults.scaling(3), classification.usage_status(3), fk_references(3). СПЕЦИФИЧНЫЕ ПАРАМЕТРЫ ИЗВЛЕЧЕНЫ из descriptions: Materials — 79 с параметрами (mat001 B4C density=2520, mat002 Ti-6Al-4V density=4430, mat003 Ta-10W density=16700, mat006 CFRP density=1800, mat007 Gallinstan density=6440 melting=-19°C, и т.д.); Technologies — 33 с параметрами (tec003 FPSE Stirling eff=46%, tec006 TPV InGaAs eff=38.8%, tec024 Perovskite Solar eff=20%, tec046 Am-241 RTG power=0.115W T½=432y, и т.д.). Архив: v2.9.23-params-filled. Коммит 955d29c запушен.
+Исправлено! Проведена полная реклассификация. ПРИНЦИП: Technology = метод/стандарт/алгоритм (FD-SOI, AMTEC, AESA); Component = физическое изделие (лазер, сенсор, насос); Material = вещество (B4C, Ti-6Al-4V). ИЗМЕНЕНИЯ: (1) Удалено 4 дубликата technology IDs (tec172-175 появлялись дважды из-за batch adds); (2) Перемещено 19 физических продуктов из technologies в components: tec171 BAE RAD5545→comp189 (rad-hardened SoC chip), tec173 HASEL Donut→comp187 (physical actuator), tec175 Type V COPV→comp188 (physical vessel) + US Navy railgun, tec176 Stanford/SLAC pump→comp190, tec177 FLIR NYX→comp191 (camera), tec178 InnovizThree→comp192 (sensor), tec179 Ouster OSDome→comp193 (LiDAR), tec180 TI AWR1243→comp194 (radar chip), tec181 Anokiwave AESA→comp195, tec182 NG SIENS→comp196 (IMU), tec184 optical metasurface→comp197, tec185 IPG 10kW→comp198, tec186 Coherent 10.4kW→comp199, tec187 AFS→comp200, tec189 Sandia power→comp201, tec190 Lockheed HPM→comp202, tec193 Silvus→comp203, tec194 Starlink+Iridium→comp204, tec195 XMind→comp205; (3) Перемещён 1 gas mixture из components в materials: comp186 N2+H2O atmosphere→mat134 (gas = material). ОСТАЮТСЯ TECHNOLOGIES (правильно классифицированы): tec170 SpiNNaker 2, tec172 Welion SSB + AMTEC, tec174 Self-healing DEA, tec183 VSA skin, tec188 QCL Princeton, tec191 Two-phase microchannel, tec192 V-Groove radiator, tec196-200 SnSe/SNU TEG/U Maryland SOFC/MPTM-2. FINAL COUNTS: Materials 133→134 (+1), Technologies 205→182 (-23: 4 dedup + 19 moved), Components 185→203 (+18: 19 from tech - 1 to materials). Archive version: v2.9.24-reclassified. Коммит db4d365 запушен.
