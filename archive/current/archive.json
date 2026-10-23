@@ -163028,12 +163028,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 55.9,
-                  "power_W": 110.0,
+                  "mass_kg": 15.34,
+                  "power_W": 11.04,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 1.0,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 1.0)"
+                  "scaling_note": "Scaled: 153.4 kg × 10% = 15.34 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -167140,10 +167140,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 55.9,
-              "scaled_power_W": 110.0,
+              "scaled_mass_kg": 15.34,
+              "scaled_power_W": 11.04,
               "scale_factor": 1.0,
-              "scaling_note": "RTG scaled: 55.9 × (153.4/153.4) = 55.9 kg"
+              "scaling_note": "RTG = 153.4 × 10% = 15.34 kg"
             },
             {
               "model_id": "T-800",
@@ -167683,12 +167683,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 26.09,
-                  "power_W": 51.34,
+                  "mass_kg": 7.16,
+                  "power_W": 5.16,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 0.467,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 0.467)"
+                  "scaling_note": "Scaled: 71.6 kg × 10% = 7.16 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -171049,10 +171049,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 26.09,
-              "scaled_power_W": 51.34,
+              "scaled_mass_kg": 7.16,
+              "scaled_power_W": 5.16,
               "scale_factor": 0.467,
-              "scaling_note": "RTG scaled: 55.9 × (71.6/153.4) = 26.09 kg"
+              "scaling_note": "RTG = 71.6 × 10% = 7.16 kg"
             },
             {
               "model_id": "T-1000",
@@ -171440,12 +171440,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 54.19,
-                  "power_W": 106.63,
+                  "mass_kg": 14.87,
+                  "power_W": 10.71,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 0.969,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 0.969)"
+                  "scaling_note": "Scaled: 148.7 kg × 10% = 14.87 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -172494,10 +172494,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 54.19,
-              "scaled_power_W": 106.63,
+              "scaled_mass_kg": 14.87,
+              "scaled_power_W": 10.71,
               "scale_factor": 0.969,
-              "scaling_note": "RTG scaled: 55.9 × (148.7/153.4) = 54.19 kg"
+              "scaling_note": "RTG = 148.7 × 10% = 14.87 kg"
             },
             {
               "model_id": "T-1",
@@ -172844,12 +172844,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 1093.22,
-                  "power_W": 2151.24,
+                  "mass_kg": 300.0,
+                  "power_W": 216.0,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 19.557,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 19.557)"
+                  "scaling_note": "Scaled: 3000.0 kg × 10% = 300.0 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -174221,10 +174221,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 1093.22,
-              "scaled_power_W": 2151.24,
+              "scaled_mass_kg": 300.0,
+              "scaled_power_W": 216.0,
               "scale_factor": 19.557,
-              "scaling_note": "RTG scaled: 55.9 × (3000.0/153.4) = 1093.22 kg"
+              "scaling_note": "RTG = 3000.0 × 10% = 300.0 kg"
             },
             {
               "model_id": "HK-Воздушный",
@@ -174591,12 +174591,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 4663.64,
-                  "power_W": 9177.11,
+                  "mass_kg": 1279.79,
+                  "power_W": 921.45,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 83.428,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 83.428)"
+                  "scaling_note": "Scaled: 12797.9 kg × 10% = 1279.79 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -175765,10 +175765,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 4663.64,
-              "scaled_power_W": 9177.11,
+              "scaled_mass_kg": 1279.79,
+              "scaled_power_W": 921.45,
               "scale_factor": 83.428,
-              "scaling_note": "RTG scaled: 55.9 × (12797.9/153.4) = 4663.64 kg"
+              "scaling_note": "RTG = 12797.9 × 10% = 1279.79 kg"
             },
             {
               "model_id": "HK-Tank",
@@ -176117,12 +176117,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 48.58,
-                  "power_W": 95.59,
+                  "mass_kg": 13.33,
+                  "power_W": 9.6,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 0.869,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 0.869)"
+                  "scaling_note": "Scaled: 133.3 kg × 10% = 13.33 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -177554,10 +177554,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 48.58,
-              "scaled_power_W": 95.59,
+              "scaled_mass_kg": 13.33,
+              "scaled_power_W": 9.6,
               "scale_factor": 0.869,
-              "scaling_note": "RTG scaled: 55.9 × (133.3/153.4) = 48.58 kg"
+              "scaling_note": "RTG = 133.3 × 10% = 13.33 kg"
             },
             {
               "model_id": "T-X",
@@ -177885,12 +177885,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 171.42,
-                  "power_W": 337.31,
+                  "mass_kg": 47.04,
+                  "power_W": 33.87,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 3.066,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 3.066)"
+                  "scaling_note": "Scaled: 470.4 kg × 10% = 47.04 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -179150,10 +179150,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 171.42,
-              "scaled_power_W": 337.31,
+              "scaled_mass_kg": 47.04,
+              "scaled_power_W": 33.87,
               "scale_factor": 3.066,
-              "scaling_note": "RTG scaled: 55.9 × (470.4/153.4) = 171.42 kg"
+              "scaling_note": "RTG = 470.4 × 10% = 47.04 kg"
             },
             {
               "model_id": "Rev-9",
@@ -179624,12 +179624,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 53.2,
-                  "power_W": 104.69,
+                  "mass_kg": 14.6,
+                  "power_W": 10.51,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 0.952,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 0.952)"
+                  "scaling_note": "Scaled: 146.0 kg × 10% = 14.6 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -182914,10 +182914,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 53.2,
-              "scaled_power_W": 104.69,
+              "scaled_mass_kg": 14.6,
+              "scaled_power_W": 10.51,
               "scale_factor": 0.952,
-              "scaling_note": "RTG scaled: 55.9 × (146.0/153.4) = 53.2 kg"
+              "scaling_note": "RTG = 146.0 × 10% = 14.6 kg"
             },
             {
               "model_id": "T-70",
@@ -183378,12 +183378,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 65.08,
-                  "power_W": 128.07,
+                  "mass_kg": 17.86,
+                  "power_W": 12.86,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 1.164,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 1.164)"
+                  "scaling_note": "Scaled: 178.6 kg × 10% = 17.86 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -186646,10 +186646,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 65.08,
-              "scaled_power_W": 128.07,
+              "scaled_mass_kg": 17.86,
+              "scaled_power_W": 12.86,
               "scale_factor": 1.164,
-              "scaling_note": "RTG scaled: 55.9 × (178.6/153.4) = 65.08 kg"
+              "scaling_note": "RTG = 178.6 × 10% = 17.86 kg"
             },
             {
               "model_id": "T-600",
@@ -187138,12 +187138,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 32.4,
-                  "power_W": 63.75,
+                  "mass_kg": 8.89,
+                  "power_W": 6.4,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 0.58,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 0.58)"
+                  "scaling_note": "Scaled: 88.9 kg × 10% = 8.89 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -190586,10 +190586,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 32.4,
-              "scaled_power_W": 63.75,
+              "scaled_mass_kg": 8.89,
+              "scaled_power_W": 6.4,
               "scale_factor": 0.58,
-              "scaling_note": "RTG scaled: 55.9 × (88.9/153.4) = 32.4 kg"
+              "scaling_note": "RTG = 88.9 × 10% = 8.89 kg"
             },
             {
               "model_id": "T-700",
@@ -199034,12 +199034,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 56.23,
-                  "power_W": 110.65,
+                  "mass_kg": 15.43,
+                  "power_W": 11.11,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 1.006,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 1.006)"
+                  "scaling_note": "Scaled: 154.3 kg × 10% = 15.43 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -203334,10 +203334,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 56.23,
-              "scaled_power_W": 110.65,
+              "scaled_mass_kg": 15.43,
+              "scaled_power_W": 11.11,
               "scale_factor": 1.006,
-              "scaling_note": "RTG scaled: 55.9 × (154.3/153.4) = 56.23 kg"
+              "scaling_note": "RTG = 154.3 × 10% = 15.43 kg"
             },
             {
               "model_id": "T-808",
@@ -203865,12 +203865,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 64.14,
-                  "power_W": 126.21,
+                  "mass_kg": 17.6,
+                  "power_W": 12.67,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 1.147,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 1.147)"
+                  "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -208252,10 +208252,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 64.14,
-              "scaled_power_W": 126.21,
+              "scaled_mass_kg": 17.6,
+              "scaled_power_W": 12.67,
               "scale_factor": 1.147,
-              "scaling_note": "RTG scaled: 55.9 × (176.0/153.4) = 64.14 kg"
+              "scaling_note": "RTG = 176.0 × 10% = 17.6 kg"
             },
             {
               "model_id": "T-810",
@@ -208783,12 +208783,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 64.14,
-                  "power_W": 126.21,
+                  "mass_kg": 17.6,
+                  "power_W": 12.67,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 1.147,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 1.147)"
+                  "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -213170,10 +213170,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 64.14,
-              "scaled_power_W": 126.21,
+              "scaled_mass_kg": 17.6,
+              "scaled_power_W": 12.67,
               "scale_factor": 1.147,
-              "scaling_note": "RTG scaled: 55.9 × (176.0/153.4) = 64.14 kg"
+              "scaling_note": "RTG = 176.0 × 10% = 17.6 kg"
             },
             {
               "model_id": "T-820",
@@ -213701,12 +213701,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 64.14,
-                  "power_W": 126.21,
+                  "mass_kg": 17.6,
+                  "power_W": 12.67,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 1.147,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 1.147)"
+                  "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -218088,10 +218088,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 64.14,
-              "scaled_power_W": 126.21,
+              "scaled_mass_kg": 17.6,
+              "scaled_power_W": 12.67,
               "scale_factor": 1.147,
-              "scaling_note": "RTG scaled: 55.9 × (176.0/153.4) = 64.14 kg"
+              "scaling_note": "RTG = 176.0 × 10% = 17.6 kg"
             },
             {
               "model_id": "T-831",
@@ -218635,12 +218635,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 64.14,
-                  "power_W": 126.21,
+                  "mass_kg": 17.6,
+                  "power_W": 12.67,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 1.147,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 1.147)"
+                  "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -222925,10 +222925,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 64.14,
-              "scaled_power_W": 126.21,
+              "scaled_mass_kg": 17.6,
+              "scaled_power_W": 12.67,
               "scale_factor": 1.147,
-              "scaling_note": "RTG scaled: 55.9 × (176.0/153.4) = 64.14 kg"
+              "scaling_note": "RTG = 176.0 × 10% = 17.6 kg"
             },
             {
               "model_id": "T-835",
@@ -223446,12 +223446,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 59.4,
-                  "power_W": 116.88,
+                  "mass_kg": 16.3,
+                  "power_W": 11.74,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 1.063,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 1.063)"
+                  "scaling_note": "Scaled: 163.0 kg × 10% = 16.3 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -227473,10 +227473,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 59.4,
-              "scaled_power_W": 116.88,
+              "scaled_mass_kg": 16.3,
+              "scaled_power_W": 11.74,
               "scale_factor": 1.063,
-              "scaling_note": "RTG scaled: 55.9 × (163.0/153.4) = 59.4 kg"
+              "scaling_note": "RTG = 163.0 × 10% = 16.3 kg"
             },
             {
               "model_id": "T-850",
@@ -228004,12 +228004,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 66.39,
-                  "power_W": 130.65,
+                  "mass_kg": 18.22,
+                  "power_W": 13.12,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 1.188,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 1.188)"
+                  "scaling_note": "Scaled: 182.2 kg × 10% = 18.22 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -232398,10 +232398,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 66.39,
-              "scaled_power_W": 130.65,
+              "scaled_mass_kg": 18.22,
+              "scaled_power_W": 13.12,
               "scale_factor": 1.188,
-              "scaling_note": "RTG scaled: 55.9 × (182.2/153.4) = 66.39 kg"
+              "scaling_note": "RTG = 182.2 × 10% = 18.22 kg"
             },
             {
               "model_id": "T-853",
@@ -232929,12 +232929,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 64.14,
-                  "power_W": 126.21,
+                  "mass_kg": 17.6,
+                  "power_W": 12.67,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 1.147,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 1.147)"
+                  "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -237316,10 +237316,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 64.14,
-              "scaled_power_W": 126.21,
+              "scaled_mass_kg": 17.6,
+              "scaled_power_W": 12.67,
               "scale_factor": 1.147,
-              "scaling_note": "RTG scaled: 55.9 × (176.0/153.4) = 64.14 kg"
+              "scaling_note": "RTG = 176.0 × 10% = 17.6 kg"
             },
             {
               "model_id": "T-870",
@@ -237847,12 +237847,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 64.14,
-                  "power_W": 126.21,
+                  "mass_kg": 17.6,
+                  "power_W": 12.67,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 1.147,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 1.147)"
+                  "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -242234,10 +242234,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 64.14,
-              "scaled_power_W": 126.21,
+              "scaled_mass_kg": 17.6,
+              "scaled_power_W": 12.67,
               "scale_factor": 1.147,
-              "scaling_note": "RTG scaled: 55.9 × (176.0/153.4) = 64.14 kg"
+              "scaling_note": "RTG = 176.0 × 10% = 17.6 kg"
             },
             {
               "model_id": "T-882",
@@ -242755,12 +242755,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 54.3,
-                  "power_W": 106.84,
+                  "mass_kg": 14.9,
+                  "power_W": 10.73,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 0.971,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 0.971)"
+                  "scaling_note": "Scaled: 149.0 kg × 10% = 14.9 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -246782,10 +246782,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 54.3,
-              "scaled_power_W": 106.84,
+              "scaled_mass_kg": 14.9,
+              "scaled_power_W": 10.73,
               "scale_factor": 0.971,
-              "scaling_note": "RTG scaled: 55.9 × (149.0/153.4) = 54.3 kg"
+              "scaling_note": "RTG = 149.0 × 10% = 14.9 kg"
             },
             {
               "model_id": "T-888",
@@ -247314,12 +247314,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 48.76,
-                  "power_W": 95.95,
+                  "mass_kg": 13.38,
+                  "power_W": 9.63,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 0.872,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 0.872)"
+                  "scaling_note": "Scaled: 133.8 kg × 10% = 13.38 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -250831,10 +250831,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 48.76,
-              "scaled_power_W": 95.95,
+              "scaled_mass_kg": 13.38,
+              "scaled_power_W": 9.63,
               "scale_factor": 0.872,
-              "scaling_note": "RTG scaled: 55.9 × (133.8/153.4) = 48.76 kg"
+              "scaling_note": "RTG = 133.8 × 10% = 13.38 kg"
             },
             {
               "model_id": "T-900",
@@ -266322,12 +266322,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 26.09,
-                  "power_W": 51.34,
+                  "mass_kg": 7.16,
+                  "power_W": 5.16,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 0.467,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 0.467)"
+                  "scaling_note": "Scaled: 71.6 kg × 10% = 7.16 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -269414,10 +269414,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 26.09,
-              "scaled_power_W": 51.34,
+              "scaled_mass_kg": 7.16,
+              "scaled_power_W": 5.16,
               "scale_factor": 0.467,
-              "scaling_note": "RTG scaled: 55.9 × (71.6/153.4) = 26.09 kg"
+              "scaling_note": "RTG = 71.6 × 10% = 7.16 kg"
             },
             {
               "model_id": "T-1001",
@@ -269907,12 +269907,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 654.4,
-                  "power_W": 1287.73,
+                  "mass_kg": 179.58,
+                  "power_W": 129.3,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 11.707,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 11.707)"
+                  "scaling_note": "Scaled: 1795.8 kg × 10% = 179.58 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -272874,10 +272874,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 654.4,
-              "scaled_power_W": 1287.73,
+              "scaled_mass_kg": 179.58,
+              "scaled_power_W": 129.3,
               "scale_factor": 11.707,
-              "scaling_note": "RTG scaled: 55.9 × (1795.8/153.4) = 654.4 kg"
+              "scaling_note": "RTG = 1795.8 × 10% = 179.58 kg"
             },
             {
               "model_id": "T-1000000",
@@ -273342,12 +273342,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 27.37,
-                  "power_W": 53.85,
+                  "mass_kg": 7.51,
+                  "power_W": 5.41,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 0.49,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 0.49)"
+                  "scaling_note": "Scaled: 75.1 kg × 10% = 7.51 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -276309,10 +276309,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 27.37,
-              "scaled_power_W": 53.85,
+              "scaled_mass_kg": 7.51,
+              "scaled_power_W": 5.41,
               "scale_factor": 0.49,
-              "scaling_note": "RTG scaled: 55.9 × (75.1/153.4) = 27.37 kg"
+              "scaling_note": "RTG = 75.1 × 10% = 7.51 kg"
             },
             {
               "model_id": "I-950",
@@ -276646,12 +276646,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 192.81,
-                  "power_W": 379.41,
+                  "mass_kg": 52.91,
+                  "power_W": 38.1,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 3.449,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 3.449)"
+                  "scaling_note": "Scaled: 529.1 kg × 10% = 52.91 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -277964,10 +277964,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 192.81,
-              "scaled_power_W": 379.41,
+              "scaled_mass_kg": 52.91,
+              "scaled_power_W": 38.1,
               "scale_factor": 3.449,
-              "scaling_note": "RTG scaled: 55.9 × (529.1/153.4) = 192.81 kg"
+              "scaling_note": "RTG = 529.1 × 10% = 52.91 kg"
             },
             {
               "model_id": "T-3000",
@@ -279513,12 +279513,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 190.26,
-                  "power_W": 374.39,
+                  "mass_kg": 52.21,
+                  "power_W": 37.59,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 3.404,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 3.404)"
+                  "scaling_note": "Scaled: 522.1 kg × 10% = 52.21 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -280645,10 +280645,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 190.26,
-              "scaled_power_W": 374.39,
+              "scaled_mass_kg": 52.21,
+              "scaled_power_W": 37.59,
               "scale_factor": 3.404,
-              "scaling_note": "RTG scaled: 55.9 × (522.1/153.4) = 190.26 kg"
+              "scaling_note": "RTG = 522.1 × 10% = 52.21 kg"
             },
             {
               "model_id": "T-7T",
@@ -282020,12 +282020,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 412.76,
-                  "power_W": 812.24,
+                  "mass_kg": 113.27,
+                  "power_W": 81.55,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 7.384,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 7.384)"
+                  "scaling_note": "Scaled: 1132.7 kg × 10% = 113.27 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -283167,10 +283167,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 412.76,
-              "scaled_power_W": 812.24,
+              "scaled_mass_kg": 113.27,
+              "scaled_power_W": 81.55,
               "scale_factor": 7.384,
-              "scaling_note": "RTG scaled: 55.9 × (1132.7/153.4) = 412.76 kg"
+              "scaling_note": "RTG = 1132.7 × 10% = 113.27 kg"
             },
             {
               "model_id": "Aerostat",
@@ -283522,12 +283522,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 421.0,
-                  "power_W": 828.44,
+                  "mass_kg": 115.53,
+                  "power_W": 83.18,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 7.531,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 7.531)"
+                  "scaling_note": "Scaled: 1155.3 kg × 10% = 115.53 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -284658,10 +284658,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 421.0,
-              "scaled_power_W": 828.44,
+              "scaled_mass_kg": 115.53,
+              "scaled_power_W": 83.18,
               "scale_factor": 7.531,
-              "scaling_note": "RTG scaled: 55.9 × (1155.3/153.4) = 421.0 kg"
+              "scaling_note": "RTG = 1155.3 × 10% = 115.53 kg"
             },
             {
               "model_id": "Mini-Hunter",
@@ -285018,12 +285018,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 2760.6,
-                  "power_W": 5432.31,
+                  "mass_kg": 757.56,
+                  "power_W": 545.44,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 49.385,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 49.385)"
+                  "scaling_note": "Scaled: 7575.6 kg × 10% = 757.56 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -286197,10 +286197,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 2760.6,
-              "scaled_power_W": 5432.31,
+              "scaled_mass_kg": 757.56,
+              "scaled_power_W": 545.44,
               "scale_factor": 49.385,
-              "scaling_note": "RTG scaled: 55.9 × (7575.6/153.4) = 2760.6 kg"
+              "scaling_note": "RTG = 7575.6 × 10% = 757.56 kg"
             },
             {
               "model_id": "Mototerminator",
@@ -286557,12 +286557,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 3324.45,
-                  "power_W": 6541.84,
+                  "mass_kg": 912.29,
+                  "power_W": 656.85,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 59.471,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 59.471)"
+                  "scaling_note": "Scaled: 9122.9 kg × 10% = 912.29 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -287731,10 +287731,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 3324.45,
-              "scaled_power_W": 6541.84,
+              "scaled_mass_kg": 912.29,
+              "scaled_power_W": 656.85,
               "scale_factor": 59.471,
-              "scaling_note": "RTG scaled: 55.9 × (9122.9/153.4) = 3324.45 kg"
+              "scaling_note": "RTG = 9122.9 × 10% = 912.29 kg"
             },
             {
               "model_id": "Harvester",
@@ -288091,12 +288091,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 2918.86,
-                  "power_W": 5743.74,
+                  "mass_kg": 800.99,
+                  "power_W": 576.71,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 52.216,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 52.216)"
+                  "scaling_note": "Scaled: 8009.9 kg × 10% = 800.99 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -289238,10 +289238,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 2918.86,
-              "scaled_power_W": 5743.74,
+              "scaled_mass_kg": 800.99,
+              "scaled_power_W": 576.71,
               "scale_factor": 52.216,
-              "scaling_note": "RTG scaled: 55.9 × (8009.9/153.4) = 2918.86 kg"
+              "scaling_note": "RTG = 8009.9 × 10% = 800.99 kg"
             },
             {
               "model_id": "Spider_tank",
@@ -289596,12 +289596,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 182.2,
-                  "power_W": 358.54,
+                  "mass_kg": 50.0,
+                  "power_W": 36.0,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 3.259,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 3.259)"
+                  "scaling_note": "Scaled: 500.0 kg × 10% = 50.0 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -290729,10 +290729,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 182.2,
-              "scaled_power_W": 358.54,
+              "scaled_mass_kg": 50.0,
+              "scaled_power_W": 36.0,
               "scale_factor": 3.259,
-              "scaling_note": "RTG scaled: 55.9 × (500.0/153.4) = 182.2 kg"
+              "scaling_note": "RTG = 500.0 × 10% = 50.0 kg"
             },
             {
               "model_id": "Hydrobot",
@@ -291087,12 +291087,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 243.86,
-                  "power_W": 479.87,
+                  "mass_kg": 66.92,
+                  "power_W": 48.18,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 4.362,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 4.362)"
+                  "scaling_note": "Scaled: 669.2 kg × 10% = 66.92 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -292196,10 +292196,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 243.86,
-              "scaled_power_W": 479.87,
+              "scaled_mass_kg": 66.92,
+              "scaled_power_W": 48.18,
               "scale_factor": 4.362,
-              "scaling_note": "RTG scaled: 55.9 × (669.2/153.4) = 243.86 kg"
+              "scaling_note": "RTG = 669.2 × 10% = 66.92 kg"
             },
             {
               "model_id": "Serpent",
@@ -293437,12 +293437,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 167.41,
-                  "power_W": 329.43,
+                  "mass_kg": 45.94,
+                  "power_W": 33.08,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 2.995,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 2.995)"
+                  "scaling_note": "Scaled: 459.4 kg × 10% = 45.94 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -294479,10 +294479,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 167.41,
-              "scaled_power_W": 329.43,
+              "scaled_mass_kg": 45.94,
+              "scaled_power_W": 33.08,
               "scale_factor": 2.995,
-              "scaling_note": "RTG scaled: 55.9 × (459.4/153.4) = 167.41 kg"
+              "scaling_note": "RTG = 459.4 × 10% = 45.94 kg"
             },
             {
               "model_id": "Rev-7",
@@ -302348,12 +302348,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 3830327.76,
-                  "power_W": 7537317.6,
+                  "mass_kg": 1051113.2,
+                  "power_W": 756801.5,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 68521.069,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 68521.069)"
+                  "scaling_note": "Scaled: 10511132.0 kg × 10% = 1051113.2 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -305601,10 +305601,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 3830327.76,
-              "scaled_power_W": 7537317.6,
+              "scaled_mass_kg": 1051113.2,
+              "scaled_power_W": 756801.5,
               "scale_factor": 68521.069,
-              "scaling_note": "RTG scaled: 55.9 × (10511132.0/153.4) = 3830327.76 kg"
+              "scaling_note": "RTG = 10511132.0 × 10% = 1051113.2 kg"
             },
             {
               "model_id": "NHA-10",
@@ -431812,12 +431812,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 165.84,
-                  "power_W": 326.34,
+                  "mass_kg": 45.51,
+                  "power_W": 32.77,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 2.967,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 2.967)"
+                  "scaling_note": "Scaled: 455.1 kg × 10% = 45.51 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -432899,10 +432899,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 165.84,
-              "scaled_power_W": 326.34,
+              "scaled_mass_kg": 45.51,
+              "scaled_power_W": 32.77,
               "scale_factor": 2.967,
-              "scaling_note": "RTG scaled: 55.9 × (455.1/153.4) = 165.84 kg"
+              "scaling_note": "RTG = 455.1 × 10% = 45.51 kg"
             },
             {
               "model_id": "M-25",
@@ -480138,12 +480138,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 199.99,
-                  "power_W": 393.53,
+                  "mass_kg": 54.88,
+                  "power_W": 39.51,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 3.578,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 3.578)"
+                  "scaling_note": "Scaled: 548.8 kg × 10% = 54.88 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -483708,10 +483708,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 199.99,
-              "scaled_power_W": 393.53,
+              "scaled_mass_kg": 54.88,
+              "scaled_power_W": 39.51,
               "scale_factor": 3.578,
-              "scaling_note": "RTG scaled: 55.9 × (548.8/153.4) = 199.99 kg"
+              "scaling_note": "RTG = 548.8 × 10% = 54.88 kg"
             },
             {
               "model_id": "GRACE-L",
@@ -484119,12 +484119,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 199.99,
-                  "power_W": 393.53,
+                  "mass_kg": 54.88,
+                  "power_W": 39.51,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 3.578,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 3.578)"
+                  "scaling_note": "Scaled: 548.8 kg × 10% = 54.88 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -487859,10 +487859,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 199.99,
-              "scaled_power_W": 393.53,
+              "scaled_mass_kg": 54.88,
+              "scaled_power_W": 39.51,
               "scale_factor": 3.578,
-              "scaling_note": "RTG scaled: 55.9 × (548.8/153.4) = 199.99 kg"
+              "scaling_note": "RTG = 548.8 × 10% = 54.88 kg"
             },
             {
               "model_id": "GRACE-S",
@@ -488270,12 +488270,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 199.99,
-                  "power_W": 393.53,
+                  "mass_kg": 54.88,
+                  "power_W": 39.51,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 3.578,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 3.578)"
+                  "scaling_note": "Scaled: 548.8 kg × 10% = 54.88 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -491925,10 +491925,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 199.99,
-              "scaled_power_W": 393.53,
+              "scaled_mass_kg": 54.88,
+              "scaled_power_W": 39.51,
               "scale_factor": 3.578,
-              "scaling_note": "RTG scaled: 55.9 × (548.8/153.4) = 199.99 kg"
+              "scaling_note": "RTG = 548.8 × 10% = 54.88 kg"
             },
             {
               "model_id": "GRACE-H",
@@ -492336,12 +492336,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 199.99,
-                  "power_W": 393.53,
+                  "mass_kg": 54.88,
+                  "power_W": 39.51,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 3.578,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 3.578)"
+                  "scaling_note": "Scaled: 548.8 kg × 10% = 54.88 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -496310,10 +496310,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 199.99,
-              "scaled_power_W": 393.53,
+              "scaled_mass_kg": 54.88,
+              "scaled_power_W": 39.51,
               "scale_factor": 3.578,
-              "scaling_note": "RTG scaled: 55.9 × (548.8/153.4) = 199.99 kg"
+              "scaling_note": "RTG = 548.8 × 10% = 54.88 kg"
             },
             {
               "model_id": "GRACE-X",
@@ -496842,12 +496842,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 48.76,
-                  "power_W": 95.95,
+                  "mass_kg": 13.38,
+                  "power_W": 9.63,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 0.872,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 0.872)"
+                  "scaling_note": "Scaled: 133.8 kg × 10% = 13.38 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -499949,10 +499949,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 48.76,
-              "scaled_power_W": 95.95,
+              "scaled_mass_kg": 13.38,
+              "scaled_power_W": 9.63,
               "scale_factor": 0.872,
-              "scaling_note": "RTG scaled: 55.9 × (133.8/153.4) = 48.76 kg"
+              "scaling_note": "RTG = 133.8 × 10% = 13.38 kg"
             },
             {
               "model_id": "T-900_Heavy",
@@ -500418,12 +500418,12 @@
                 {
                   "name": "comp183 NextGen RTG",
                   "supplements": "fpse_stirling_v3_upgraded",
-                  "mass_kg": 48.76,
-                  "power_W": 95.95,
+                  "mass_kg": 13.38,
+                  "power_W": 9.63,
                   "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
                   "integration_date": "2026-10-23",
                   "scale_factor": 0.872,
-                  "scaling_note": "Scaled from T-800 baseline (55.9 kg × 0.872)"
+                  "scaling_note": "Scaled: 133.8 kg × 10% = 13.38 kg"
                 },
                 {
                   "name": "tec172 AMTEC",
@@ -503525,10 +503525,10 @@
               "action": "supplement",
               "new": "comp183 NextGen RTG",
               "reason": "Solid-state alternative (no moving parts, 50+ y)",
-              "scaled_mass_kg": 48.76,
-              "scaled_power_W": 95.95,
+              "scaled_mass_kg": 13.38,
+              "scaled_power_W": 9.63,
               "scale_factor": 0.872,
-              "scaling_note": "RTG scaled: 55.9 × (133.8/153.4) = 48.76 kg"
+              "scaling_note": "RTG = 133.8 × 10% = 13.38 kg"
             },
             {
               "model_id": "T-900_Infiltrator",
@@ -523766,15 +523766,15 @@
           },
           "defaults": {
             "default_dims_mm": "Ø420×1140mm (GPHS-RTG heritage)",
-            "default_mass_kg_each": 55.9,
-            "default_material_str": "SiGe unicouple thermoelectric converter (solid-state, no moving parts)",
-            "scaling": "proportional",
+            "default_mass_kg_each": null,
+            "default_material_str": "SiGe thermoelectric (solid-state, scales with model mass × 10%)",
+            "scaling": "proportional_model_mass",
             "instance_count": 1,
             "first_seen_in": "T-800 (real-world alternative)",
-            "scaling_base_model": "T-800",
-            "scaling_base_mass_kg": 153.4,
-            "scaling_base_rtg_mass_kg": 55.9,
-            "scaling_formula": "rtg_mass = 55.9 × (model_mass / 153.4)"
+            "scaling_ratio": 0.1,
+            "scaling_power_formula": "rtg_power = rtg_mass × 0.72 W/kg",
+            "scaling_reference": "Cassini GPHS-RTG: 55.9 kg for 5700 kg spacecraft (~1%), but robots need 10% (higher power density requirement)",
+            "scaling_formula": "rtg_mass = model_mass × 0.1"
           },
           "fk_references": {
             "material_id": null,
@@ -659620,6 +659620,14 @@
       "baseline": "T-800: 153.4 kg model → 55.9 kg RTG",
       "formula": "rtg_mass = 55.9 × (model_mass / 153.4)",
       "models_updated": 42
+    },
+    "rtg_scaling_v2": {
+      "date": "2026-10-23",
+      "action": "Scaled NextGen RTG = model_mass × 10% (including T-800 baseline)",
+      "formula": "rtg_mass = model_mass × 0.10",
+      "power_formula": "rtg_power = rtg_mass × 0.72 W/kg",
+      "reference": "GPHS-RTG 55.9 kg was for spacecraft — for robots, RTG = 10% of model mass",
+      "models_updated": 42
     }
   },
   "root_block": {
@@ -659791,7 +659799,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.33-rtg-scaled",
+  "archive_version": "v2.9.34-rtg-scaled-v2",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
