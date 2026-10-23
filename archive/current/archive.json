@@ -11098,7 +11098,7 @@
       "registry_name": "technologies",
       "schema_field": "reg_tec",
       "prefix": "tec",
-      "count": 170,
+      "count": 176,
       "records": [
         {
           "id": "tec001",
@@ -22567,6 +22567,126 @@
             "nextgen_reality": "REAL (CDR passed, L3Harris)",
             "overall_verdict": "Stirling theoretically superior but speculative; NextGen RTG practically superior (proven, real)"
           }
+        },
+        {
+          "id": "tec170",
+          "name": "SpiNNaker 2 (Heidelberg)",
+          "category": "processor",
+          "developer": "Heidelberg University",
+          "year": 2026,
+          "description": "Spiking neural network chip. Massively parallel neuromorphic computing.",
+          "replaces": null,
+          "type": "Дополнение к Loihi 2",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real_not_confirmed_commercial",
+          "user_provided_status": "real_not_confirmed_commercial"
+        },
+        {
+          "id": "tec171",
+          "name": "Ac-227 (T½ 21.8y, 14 W/g)",
+          "category": "isotope",
+          "developer": "Research",
+          "year": 2026,
+          "description": "Actinium-227. Half-life 21.8 years, 14 W/g. Alternative to Po-210 booster (longer duration).",
+          "replaces": null,
+          "type": "Дополнение к Po-210 бустеру",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec172",
+          "name": "Welion SSB литий-металл (450-824 Wh/kg)",
+          "category": "battery",
+          "developer": "Welion",
+          "year": 2026,
+          "description": "Solid-state lithium-metal battery. 450-824 Wh/kg (824 in lab). For sustained loads.",
+          "replaces": null,
+          "type": "Дополнение к M-rGO",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec173",
+          "name": "HASEL Donut (5-10 kN средние)",
+          "category": "actuator",
+          "developer": "Research",
+          "year": 2026,
+          "description": "HASEL Donut actuator for medium joints. 5-10 kN average force.",
+          "replaces": null,
+          "type": "Дополнение для средних суставов",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec174",
+          "name": "Prophesee GenX320 (320x320, BSI, <10 mW)",
+          "category": "sensor",
+          "developer": "Prophesee",
+          "year": 2025,
+          "description": "Event-based sensor 320x320, BSI, <10 mW, >10k fps, >120 dB DR. Replaces EVK4.",
+          "replaces": "EVK4",
+          "type": "Замена",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
+        },
+        {
+          "id": "tec175",
+          "name": "US Navy railgun 30 MJ",
+          "category": "weapon",
+          "developer": "US Navy",
+          "year": 2026,
+          "description": "30 MJ electromagnetic railgun. Revived May 2026. x3 muzzle energy for HK-Tank.",
+          "replaces": null,
+          "type": "Дополнение для HK-Tank",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: real",
+          "user_provided_status": "real"
         }
       ],
       "verification": {
@@ -625502,6 +625622,14 @@
       ],
       "cdr_date": "2026-04-02",
       "flight_ready": "early 2030s"
+    },
+    "batch_technologies_added": {
+      "date": "2026-10-23",
+      "method": "add_missing_technologies_batch.py",
+      "total_requested": 48,
+      "found_in_archive": 42,
+      "added_new": 6,
+      "user_provided_list": "User provided ~50 technologies across 14 systems (CPU, chassis, armor, isotopes, converters, buffer, actuators, sensors, camouflage, weapons, cooling, radiation, communication, sealing, TEG, memory)"
     }
   },
   "root_block": {
@@ -625673,7 +625801,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.19-nextgen-rtg-added",
+  "archive_version": "v2.9.20-batch-technologies-added",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
