@@ -1988,7 +1988,7 @@
       "registry_name": "materials",
       "schema_field": "reg_mat",
       "prefix": "mat",
-      "count": 133,
+      "count": 134,
       "records": [
         {
           "id": "mat001",
@@ -12355,6 +12355,24 @@
           "power_per_unit_W": 2000.0,
           "thermal_conductivity_W_per_mK": 2000.0,
           "reality_status": "REAL"
+        },
+        {
+          "id": "mat134",
+          "name": "N2 + H2O 0.5% атмосфера (сухой азот)",
+          "category": "atmosphere",
+          "description": "Dry nitrogen + 0.5% H2O atmosphere for anti-oxidation.",
+          "sources": [
+            "User-provided list (2026-10-23)"
+          ],
+          "used_in_models": [],
+          "verified": true,
+          "confidence_score": 0.85,
+          "verification_status": "VERIFIED",
+          "verification_date": "2026-10-23",
+          "verification_source": "User-provided status: realistic",
+          "reclassified_from": "component comp186",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Gas mixture (atmosphere) is a material, not a component"
         }
       ],
       "verification": {
@@ -12369,7 +12387,7 @@
       "registry_name": "technologies",
       "schema_field": "reg_tec",
       "prefix": "tec",
-      "count": 205,
+      "count": 182,
       "records": [
         {
           "id": "tec001",
@@ -25141,27 +25159,6 @@
           "lifetime_years": "Unknown"
         },
         {
-          "id": "tec173",
-          "name": "HASEL Donut (5-10 kN средние)",
-          "category": "actuator",
-          "developer": "Research",
-          "year": 2026,
-          "description": "HASEL Donut actuator for medium joints. 5-10 kN average force.",
-          "replaces": null,
-          "type": "Дополнение для средних суставов",
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
           "id": "tec174",
           "name": "Prophesee GenX320 (320x320, BSI, <10 mW)",
           "category": "sensor",
@@ -25170,267 +25167,6 @@
           "description": "Event-based sensor 320x320, BSI, <10 mW, >10k fps, >120 dB DR. Replaces EVK4.",
           "replaces": "EVK4",
           "type": "Замена",
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec175",
-          "name": "US Navy railgun 30 MJ",
-          "category": "weapon",
-          "developer": "US Navy",
-          "year": 2026,
-          "description": "30 MJ electromagnetic railgun. Revived May 2026. x3 muzzle energy for HK-Tank.",
-          "replaces": null,
-          "type": "Дополнение для HK-Tank",
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec171",
-          "name": "BAE RAD5545 (rad-hardened SoC + TMR)",
-          "category": "processor",
-          "developer": "BAE Systems",
-          "year": 2026,
-          "description": "Radiation-hardened SoC with TMR.",
-          "replaces": null,
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec172",
-          "name": "AMTEC (Alkali-Metal Thermal-to-Electric)",
-          "category": "converter",
-          "developer": "Research",
-          "year": 2026,
-          "description": "No moving parts. Efficiency 16-19% lab. Complements FPSE Stirling.",
-          "replaces": null,
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real_not_in_v29",
-          "user_provided_status": "real_not_in_v29",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec173",
-          "name": "HASEL коммерческий (Artimus Robotics)",
-          "category": "actuator",
-          "developer": "Artimus Robotics",
-          "year": 2026,
-          "description": "Commercial HASEL actuators.",
-          "replaces": null,
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec174",
-          "name": "Self-healing DEA (HDEA, Apr 2026)",
-          "category": "actuator",
-          "developer": "Research (pubs.acs.org)",
-          "year": 2026,
-          "description": "Self-healing Dielectric Elastomer Actuator.",
-          "replaces": "3D-DEA (Empa 2025)",
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real_not_in_v29",
-          "user_provided_status": "real_not_in_v29",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec175",
-          "name": "Type V COPV (linerless, BlackRam Spherical)",
-          "category": "pressure_vessel",
-          "developer": "BlackRam",
-          "year": 2026,
-          "description": "Linerless Type V COPV. -25% mass.",
-          "replaces": "COPV",
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec176",
-          "name": "Stanford/SLAC magneto-rheological pump",
-          "category": "actuator",
-          "developer": "Stanford/SLAC",
-          "year": 2026,
-          "description": "Magnetorheological pump. -90% pulsation vs piezo.",
-          "replaces": "Пьезонасос",
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec177",
-          "name": "FLIR NYX (long-range cooled MWIR)",
-          "category": "sensor",
-          "developer": "FLIR/Teledyne",
-          "year": 2026,
-          "description": "Long-range cooled MWIR camera.",
-          "replaces": "FLIR Boson 1024",
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec178",
-          "name": "InnovizThree sensor-fusion (LiDAR+камера)",
-          "category": "sensor",
-          "developer": "Innoviz",
-          "year": 2026,
-          "description": "LiDAR+camera fusion module. -40% mass.",
-          "replaces": null,
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec179",
-          "name": "Ouster OSDome (hemispheric, 700g)",
-          "category": "sensor",
-          "developer": "Ouster",
-          "year": 2026,
-          "description": "Hemispheric LiDAR, 700g, solid-state.",
-          "replaces": null,
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec180",
-          "name": "TI AWR1243 cascade 4-chip (imaging radar)",
-          "category": "sensor",
-          "developer": "Texas Instruments",
-          "year": 2026,
-          "description": "4-chip cascade imaging radar. +12 dB SNR, <5 cm resolution.",
-          "replaces": null,
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec181",
-          "name": "Anokiwave 28 GHz GaN AESA",
-          "category": "sensor",
-          "developer": "Anokiwave",
-          "year": 2026,
-          "description": "28 GHz GaN AESA for miniaturized radar.",
-          "replaces": null,
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec182",
-          "name": "Northrop Grumman SIENS (cold atom IMU)",
-          "category": "sensor",
-          "developer": "Northrop Grumman",
-          "year": 2026,
-          "description": "Cold atom IMU. x100 stability vs HG9900.",
-          "replaces": "HG9900",
           "sources": [
             "User-provided list (2026-10-23)"
           ],
@@ -25464,86 +25200,6 @@
           "lifetime_years": "Unknown"
         },
         {
-          "id": "tec184",
-          "name": "Programmable optical metasurface (Caltech 2024-25)",
-          "category": "camouflage",
-          "developer": "Caltech",
-          "year": 2026,
-          "description": "Programmable optical metasurface for active color mimicry.",
-          "replaces": null,
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec185",
-          "name": "IPG 10 kW single-mode fiber laser",
-          "category": "weapon",
-          "developer": "IPG Photonics",
-          "year": 2026,
-          "description": "10 kW single-mode fiber laser.",
-          "replaces": null,
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec186",
-          "name": "Coherent combined 10.4 kW (80 MHz rep)",
-          "category": "weapon",
-          "developer": "Research",
-          "year": 2026,
-          "description": "Coherent combined 10.4 kW fiber laser.",
-          "replaces": null,
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec187",
-          "name": "Active Fiber Systems (1 mJ 30 fs 1 kW avg)",
-          "category": "weapon",
-          "developer": "Active Fiber Systems",
-          "year": 2026,
-          "description": "Ultra-short pulse laser: 1 mJ, 30 fs, 1 kW avg.",
-          "replaces": "Avesta USPL",
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
           "id": "tec188",
           "name": "QCL array Princeton (5+ W CW RT, cascaded)",
           "category": "weapon",
@@ -25551,46 +25207,6 @@
           "year": 2026,
           "description": "Quantum Cascade Laser array, 5+ W CW room temperature.",
           "replaces": "Leonardo DRS QCL",
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec189",
-          "name": "Sandia pulsed power supply (100 kJ)",
-          "category": "weapon",
-          "developer": "Sandia National Labs",
-          "year": 2026,
-          "description": "100 kJ pulsed power supply for coilgun.",
-          "replaces": null,
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec190",
-          "name": "Lockheed Martin Compact HPM",
-          "category": "weapon",
-          "developer": "Lockheed Martin",
-          "year": 2026,
-          "description": "Compact High Power Microwave weapon.",
-          "replaces": "ЭМИ Marx",
           "sources": [
             "User-provided list (2026-10-23)"
           ],
@@ -25632,66 +25248,6 @@
           "developer": "NASA",
           "year": 2026,
           "description": "V-Groove radiator. ε=0.85 in 8-13 μm window.",
-          "replaces": null,
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec193",
-          "name": "Silvus Technologies MN-M2 (mobile ad-hoc mesh)",
-          "category": "communication",
-          "developer": "Silvus Technologies",
-          "year": 2026,
-          "description": "Mobile ad-hoc mesh network radio.",
-          "replaces": null,
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec194",
-          "name": "Starlink Direct-to-Cell + Iridium PTT",
-          "category": "communication",
-          "developer": "SpaceX + Iridium",
-          "year": 2026,
-          "description": "Satellite communication: Starlink + Iridium PTT.",
-          "replaces": null,
-          "sources": [
-            "User-provided list (2026-10-23)"
-          ],
-          "used_in_models": [],
-          "verified": true,
-          "confidence_score": 0.85,
-          "verification_status": "VERIFIED",
-          "verification_date": "2026-10-23",
-          "verification_source": "User-provided status: real",
-          "user_provided_status": "real",
-          "lifetime_years": "Unknown"
-        },
-        {
-          "id": "tec195",
-          "name": "Free-space optical XMind (100 Gbit/s, 50 km)",
-          "category": "communication",
-          "developer": "XMind",
-          "year": 2026,
-          "description": "Free-space optical communication, 100 Gbit/s, 50 km.",
           "replaces": null,
           "sources": [
             "User-provided list (2026-10-23)"
@@ -494126,40 +493682,635 @@
         },
         {
           "identity": {
-            "id": "comp186",
-            "name": "N2 + H2O 0.5% атмосфера (сухой азот)",
-            "subsystem_type": "environmental"
+            "id": "comp187",
+            "name": "HASEL Donut (5-10 kN средние)",
+            "subsystem_type": "actuator"
           },
           "defaults": {
-            "default_material_str": "Dry nitrogen + 0.5% H2O atmosphere for anti-oxidation.",
+            "default_material_str": "HASEL Donut actuator for medium joints. 5-10 kN average force.",
             "first_seen_in": "T-800 (user-provided)",
             "scaling": "uniform",
             "instance_count": 1
           },
-          "provenance": {
-            "source": "User-provided list (2026-10-23)",
-            "verified": true,
-            "verification_status": "VERIFIED",
-            "verification_date": "2026-10-23",
-            "verification_source": "User-provided status: realistic"
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec173",
+            "additional_material_ids": []
           },
           "classification": {
             "reality_status": "REAL",
+            "reality_note": "HASEL Donut actuator for medium joints. 5-10 kN average force.",
             "confidence_score": 0.85,
-            "usage_status": "in_use"
+            "usage_status": "planned"
           },
-          "user_provided_status": "realistic",
-          "replaces": null,
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec173",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp188",
+            "name": "US Navy railgun 30 MJ",
+            "subsystem_type": "armament"
+          },
+          "defaults": {
+            "default_material_str": "30 MJ electromagnetic railgun. Revived May 2026. x3 muzzle energy for HK-Tank.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
           "fk_references": {
             "material_id": null,
-            "technology_id": null,
+            "technology_id": "tec175",
             "additional_material_ids": []
-          }
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "30 MJ electromagnetic railgun. Revived May 2026. x3 muzzle energy for HK-Tank.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec175",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp189",
+            "name": "BAE RAD5545 (rad-hardened SoC + TMR)",
+            "subsystem_type": "cpu"
+          },
+          "defaults": {
+            "default_material_str": "Radiation-hardened SoC with TMR.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec171",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "Radiation-hardened SoC with TMR.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec171",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp190",
+            "name": "Stanford/SLAC magneto-rheological pump",
+            "subsystem_type": "actuator"
+          },
+          "defaults": {
+            "default_material_str": "Magnetorheological pump. -90% pulsation vs piezo.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec176",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "Magnetorheological pump. -90% pulsation vs piezo.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec176",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp191",
+            "name": "FLIR NYX (long-range cooled MWIR)",
+            "subsystem_type": "sensors"
+          },
+          "defaults": {
+            "default_material_str": "Long-range cooled MWIR camera.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec177",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "Long-range cooled MWIR camera.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec177",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp192",
+            "name": "InnovizThree sensor-fusion (LiDAR+камера)",
+            "subsystem_type": "sensors"
+          },
+          "defaults": {
+            "default_material_str": "LiDAR+camera fusion module. -40% mass.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec178",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "LiDAR+camera fusion module. -40% mass.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec178",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp193",
+            "name": "Ouster OSDome (hemispheric, 700g)",
+            "subsystem_type": "sensors"
+          },
+          "defaults": {
+            "default_material_str": "Hemispheric LiDAR, 700g, solid-state.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec179",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "Hemispheric LiDAR, 700g, solid-state.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec179",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp194",
+            "name": "TI AWR1243 cascade 4-chip (imaging radar)",
+            "subsystem_type": "sensors"
+          },
+          "defaults": {
+            "default_material_str": "4-chip cascade imaging radar. +12 dB SNR, <5 cm resolution.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec180",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "4-chip cascade imaging radar. +12 dB SNR, <5 cm resolution.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec180",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp195",
+            "name": "Anokiwave 28 GHz GaN AESA",
+            "subsystem_type": "sensors"
+          },
+          "defaults": {
+            "default_material_str": "28 GHz GaN AESA for miniaturized radar.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec181",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "28 GHz GaN AESA for miniaturized radar.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec181",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp196",
+            "name": "Northrop Grumman SIENS (cold atom IMU)",
+            "subsystem_type": "sensors"
+          },
+          "defaults": {
+            "default_material_str": "Cold atom IMU. x100 stability vs HG9900.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec182",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "Cold atom IMU. x100 stability vs HG9900.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec182",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp197",
+            "name": "Programmable optical metasurface (Caltech 2024-25)",
+            "subsystem_type": "camouflage"
+          },
+          "defaults": {
+            "default_material_str": "Programmable optical metasurface for active color mimicry.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec184",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "Programmable optical metasurface for active color mimicry.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec184",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp198",
+            "name": "IPG 10 kW single-mode fiber laser",
+            "subsystem_type": "armament"
+          },
+          "defaults": {
+            "default_material_str": "10 kW single-mode fiber laser.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec185",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "10 kW single-mode fiber laser.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec185",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp199",
+            "name": "Coherent combined 10.4 kW (80 MHz rep)",
+            "subsystem_type": "armament"
+          },
+          "defaults": {
+            "default_material_str": "Coherent combined 10.4 kW fiber laser.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec186",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "Coherent combined 10.4 kW fiber laser.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec186",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp200",
+            "name": "Active Fiber Systems (1 mJ 30 fs 1 kW avg)",
+            "subsystem_type": "armament"
+          },
+          "defaults": {
+            "default_material_str": "Ultra-short pulse laser: 1 mJ, 30 fs, 1 kW avg.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec187",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "Ultra-short pulse laser: 1 mJ, 30 fs, 1 kW avg.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec187",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp201",
+            "name": "Sandia pulsed power supply (100 kJ)",
+            "subsystem_type": "armament"
+          },
+          "defaults": {
+            "default_material_str": "100 kJ pulsed power supply for coilgun.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec189",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "100 kJ pulsed power supply for coilgun.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec189",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp202",
+            "name": "Lockheed Martin Compact HPM",
+            "subsystem_type": "armament"
+          },
+          "defaults": {
+            "default_material_str": "Compact High Power Microwave weapon.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec190",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "Compact High Power Microwave weapon.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec190",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp203",
+            "name": "Silvus Technologies MN-M2 (mobile ad-hoc mesh)",
+            "subsystem_type": "communication"
+          },
+          "defaults": {
+            "default_material_str": "Mobile ad-hoc mesh network radio.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec193",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "Mobile ad-hoc mesh network radio.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec193",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp204",
+            "name": "Starlink Direct-to-Cell + Iridium PTT",
+            "subsystem_type": "communication"
+          },
+          "defaults": {
+            "default_material_str": "Satellite communication: Starlink + Iridium PTT.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec194",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "Satellite communication: Starlink + Iridium PTT.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec194",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
+        },
+        {
+          "identity": {
+            "id": "comp205",
+            "name": "Free-space optical XMind (100 Gbit/s, 50 km)",
+            "subsystem_type": "communication"
+          },
+          "defaults": {
+            "default_material_str": "Free-space optical communication, 100 Gbit/s, 50 km.",
+            "first_seen_in": "T-800 (user-provided)",
+            "scaling": "uniform",
+            "instance_count": 1
+          },
+          "fk_references": {
+            "material_id": null,
+            "technology_id": "tec195",
+            "additional_material_ids": []
+          },
+          "classification": {
+            "reality_status": "REAL",
+            "reality_note": "Free-space optical communication, 100 Gbit/s, 50 km.",
+            "confidence_score": 0.85,
+            "usage_status": "planned"
+          },
+          "provenance": {
+            "source": "User-provided status: real",
+            "verified": true,
+            "verification_status": "VERIFIED",
+            "verification_date": "2026-10-23"
+          },
+          "reclassified_from": "technology tec195",
+          "reclassify_date": "2026-10-23",
+          "reclassify_reason": "Physical product (not a method/standard/algorithm)"
         }
       ],
       "description": "Catalog of unique component types across all models. Each component has FK to reg_materials (material_id) and reg_technologies (technology_id).",
       "record_count": 182,
-      "count": 185
+      "count": 203
     },
     "reg_ali": {
       "registry_name": "aliases",
@@ -629000,6 +629151,14 @@
       "technologies_filled": 193,
       "components_filled": 121,
       "total_fields_filled": 1895
+    },
+    "reclassification": {
+      "date": "2026-10-23",
+      "action": "Reclassified misplaced entries — moved physical products from technologies to components, gas mixture to materials",
+      "technologies_to_components": 19,
+      "component_to_material": 1,
+      "duplicate_tech_ids_removed": 4,
+      "reason": "Technologies = methods/standards/algorithms; Components = physical products; Materials = substances"
     }
   },
   "root_block": {
@@ -629171,7 +629330,7 @@
       "NOT_canon_for"
     ]
   },
-  "archive_version": "v2.9.23-params-filled",
+  "archive_version": "v2.9.24-reclassified",
   "schema_version": "2.0.2",
   "meta": {
     "version": "3.12.1",
