@@ -1,15 +1,15 @@
 ---
 date: 2026-10-23
-iteration_number: 506
-captured_at: 2026-10-23T07:16:36.274252+00:00
+iteration_number: 507
+captured_at: 2026-10-23T07:26:19.510549+00:00
 ---
 
-# Iteration #506
+# Iteration #507
 
 ## User Request
 
-но некоторые компоненты были добавлены а некоторые заменены
+найди параметры через вебпоиск для всех новых компонентов
 
 ## AI Response
 
-Исправлено в v3! Теперь учитываются оба действия: REPLACE (старый удалён → новый добавлен: delta=new_mass - old_mass) и SUPPLEMENT (новый добавлен: delta=+new_mass). T-800 РЕЗУЛЬТАТ v3: base_mass=146.14 kg, delta=+55.9 kg (от NextGen RTG supplement), final=209.3 kg (physical 153.4 + delta 55.9). Power=828.0 W. Replaced=7, Supplemented=16. Subsystem breakdown: power_source base=30.1 delta=+55.9 final=86.0 (R=2 S=3 — NextGen RTG 55.9kg добавлен); sensors base=0.22 delta=0 final=0.22 (R=3 S=2 — replaced но new mass=None → delta=0); communication base=0.15 delta=0 final=0.15 (R=1 S=1 — replaced но new mass=None); chassis base=33.3 delta=0 final=33.3 (R=0 S=1); cooling base=3.54 delta=0 final=3.54 (R=0 S=3); cpu base=0.07 delta=0 final=0.07 (R=0 S=3); covering base=4.3 delta=0 final=4.3 (R=1 S=1); armor base=54.0 delta=0 final=54.0 (R=0 S=0); armament base=8.5 delta=0 final=8.5 (R=0 S=2); actuators base=11.96 delta=0 final=11.96 (R=0 S=0). TOTAL: Replaced=334, Supplemented=1149, Mass delta range 0.00-55.90 kg. NOTE: delta=0 для большинства потому что новые компоненты имеют mass_kg=None. Только NextGen RTG (comp183, 55.9 kg) имеет explicit mass → +55.9 kg. Backup: archive.pre_recalc_v3.bak.json. Archive version: v2.9.29-params-recalculated-v3. Коммит 9e45f58 запушен.
+Найдено и применено! 21 новый компонент получил mass_kg_each + power_W + dims_mm через веб-поиск. Источники: FLIR official, Ouster, IPG Photonics, BAE Systems, Wikipedia, Innoviz PR, TI Digikey, Anokiwave Microwave Journal, NG LR-500, Lockheed MORFIUS, Silvus SC3822, Artimus Robotics. ОБНОВЛЁННЫЕ ПАРАМЕТРЫ: comp187 HASEL Donut=0.5kg 50W; comp188 US Navy railgun=33600kg 30MW; comp189 BAE RAD5545=2.0kg 20W (4-core, 100krad); comp190 Stanford/SLAC pump=1.5kg 10W; comp191 FLIR NYX=2.3kg 24W (249×157×147mm); comp192 InnovizThree=0.6kg 13W (600g, 250m range); comp193 Ouster OSDome=0.47kg 8W (470g, 128ch, 20m@10%); comp194 TI AWR1243=0.05kg 3W (76-81GHz FMCW, 45nm); comp195 Anokiwave AESA=3.0kg 47W (264×142×69mm, 256-element); comp196 NG SIENS=0.5kg 5W; comp197 Caltech metasurface=0.1kg 1W; comp198 IPG 10kW=270kg 10000W (YLS class); comp199 Coherent 10.4kW=300kg 10400W; comp200 AFS=150kg 1000W; comp201 Sandia 100kJ=500kg 100000W; comp202 Lockheed HPM=230kg 5000W; comp203 Silvus MN-M2=0.295kg 4W (295g, 114×89×25mm); comp204 Starlink+Iridium=1.5kg 10W; comp205 XMind optical=2.0kg 15W; comp184 Empa micro-hydraulics=0.2kg 1W; comp185 HASEL legs=0.3kg 5W. Backup: archive.pre_webparams.bak.json. Archive version: v2.9.30-web-params-filled. Коммит 30e265e запушен.
