@@ -1,20 +1,16 @@
 {
   "_meta": {
     "generated": "2026-10-21T17:24:38.992869+00:00",
-    "total_scripts": 85,
-    "categories": [
-      "analysis",
-      "audit",
-      "canon_fix",
-      "docs",
-      "grace",
-      "initial_setup",
-      "main_pipeline",
-      "migration",
-      "misc",
-      "recovery",
-      "schema_upgrade"
-    ],
+    "total_scripts": 102,
+    "categories": {
+      "CORE_PIPELINE": 4,
+      "ACTIVE_UTILITY": 25,
+      "ACTIVE_CHECKERS": 17,
+      "ONE_TIME_APPLY": 10,
+      "META": 1,
+      "DEPRECATED_LEGACY": 0,
+      "UNCLASSIFIED": 45
+    },
     "versions": [
       "v1",
       "v1.7.0",
@@ -1008,6 +1004,326 @@
       "category": "pipeline_engine",
       "description": "Engine полного pipeline (11 фаз, schema-driven) — вызывается pipeline.py",
       "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "autosync_helper.py",
+      "version": "v3",
+      "category": "core_pipeline",
+      "description": "autosync_helper.py — Проверка расхождения между latest_iteration и реальным состоянием.",
+      "lines": 123,
+      "status": "active",
+      "last_modified": "2026-10-22",
+      "depends_on": []
+    },
+    {
+      "filename": "dialog_manager.py",
+      "version": "v3",
+      "category": "active_utility",
+      "description": "dialog_manager.py — УНИФИЦИРОВАННЫЙ скрипт управления диалогом.",
+      "lines": 63,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "evolution_manager.py",
+      "version": "v3",
+      "category": "active_utility",
+      "description": "evolution_manager.py — УНИФИЦИРОВАННЫЙ скрипт управления эволюцией.",
+      "lines": 67,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "fill_missing_params.py",
+      "version": "v3",
+      "category": "active_utility",
+      "description": "fill_missing_params.py — Проверить и дозаполнить недостающие параметры",
+      "lines": 334,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "recalculate_params.py",
+      "version": "v3",
+      "category": "active_utility",
+      "description": "recalculate_params.py — Пересчитать все параметры компонентов и моделей",
+      "lines": 226,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "recalculate_params_v2.py",
+      "version": "v3",
+      "category": "active_utility",
+      "description": "recalculate_params_v2.py — ИСПРАВЛЕННЫЙ пересчёт параметров.",
+      "lines": 218,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "recalculate_params_v3.py",
+      "version": "v3",
+      "category": "active_utility",
+      "description": "recalculate_params_v3.py — Правильный пересчёт с учётом replaced AND supplemented.",
+      "lines": 307,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "sync.py",
+      "version": "v3",
+      "category": "active_utility",
+      "description": "sync.py — УНИФИЦИРОВАННЫЙ скрипт синхронизации.",
+      "lines": 75,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "verify.py",
+      "version": "v3",
+      "category": "active_utility",
+      "description": "verify.py — УНИФИЦИРОВАННЫЙ скрипт верификации (merged 4 target scripts).",
+      "lines": 115,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "analyze_and_integrate.py",
+      "version": "various",
+      "category": "active_checkers",
+      "description": "analyze_and_integrate.py — Проанализировать все компоненты/материалы/технологии,",
+      "lines": 336,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "check_unverified.py",
+      "version": "various",
+      "category": "active_checkers",
+      "description": "check_unverified.py — УНИФИЦИРОВАННЫЙ скрипт проверки неверифицированных элементов.",
+      "lines": 122,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "classify_and_check_all.py",
+      "version": "various",
+      "category": "active_checkers",
+      "description": "classify_and_check_all.py — Разделить список на materials/technologies/components,",
+      "lines": 296,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "find_all_evolution_cases.py",
+      "version": "various",
+      "category": "active_checkers",
+      "description": "find_all_evolution_cases.py — Найти ВСЕ потенциальные evolution chains в архиве.",
+      "lines": 261,
+      "status": "active",
+      "last_modified": "2026-10-22",
+      "depends_on": []
+    },
+    {
+      "filename": "inherit_verification.py",
+      "version": "various",
+      "category": "active_checkers",
+      "description": "inherit_verification.py — УНИФИЦИРОВАННЫЙ скрипт наследования верификации.",
+      "lines": 65,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "integrate_by_subsystem.py",
+      "version": "various",
+      "category": "active_checkers",
+      "description": "integrate_by_subsystem.py — Новый поиск по subsystem_type + position.",
+      "lines": 278,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "add_missing_technologies_batch.py",
+      "version": "various",
+      "category": "one_time_apply",
+      "description": "add_missing_technologies_batch.py — Проверить и добавить ~50 технологий из списка пользователя.",
+      "lines": 310,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "apply_integration.py",
+      "version": "various",
+      "category": "one_time_apply",
+      "description": "apply_integration.py — Применить все 1483 integration opportunities к архиву.",
+      "lines": 204,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "apply_verification.py",
+      "version": "various",
+      "category": "one_time_apply",
+      "description": "apply_verification.py — УНИФИЦИРОВАННЫЙ скрипт веб-верификации.",
+      "lines": 496,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "should_i_create_new_script.py",
+      "version": "v3",
+      "category": "engineering_meta",
+      "description": "META: check if new script should be created or existing extended (run by engineer before creating new code)",
+      "lines": 208,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "apply_TiN_AlN_superlattice_replacement.py",
+      "version": "various",
+      "category": "unclassified",
+      "description": "apply_TiN_AlN_superlattice_replacement.py — Заменить TiN_coating на TiN/AlN superlattice",
+      "lines": 359,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "apply_evolution_supersession.py",
+      "version": "various",
+      "category": "unclassified",
+      "description": "apply_evolution_supersession.py — Применить правило: каждая модель должна иметь",
+      "lines": 332,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "apply_transitions_format_to_reg_evolution.py",
+      "version": "various",
+      "category": "unclassified",
+      "description": "apply_transitions_format_to_reg_evolution.py — Применить формат transitions[]",
+      "lines": 393,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "check_ascending_inheritance_unverified.py",
+      "version": "various",
+      "category": "unclassified",
+      "description": "check_ascending_inheritance_unverified.py — Проверить что осталось неверифицированным",
+      "lines": 276,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "create_evolution_diffs.py",
+      "version": "various",
+      "category": "unclassified",
+      "description": "create_evolution_diffs.py — Создать детальные evolution_diffs для stirling_engine",
+      "lines": 338,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "delete_comp047_and_finalize_evolution.py",
+      "version": "various",
+      "category": "unclassified",
+      "description": "delete_comp047_and_finalize_evolution.py — Удалить comp047 из reg_components.records",
+      "lines": 301,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "find_unverified_components.py",
+      "version": "various",
+      "category": "unclassified",
+      "description": "find_unverified_components.py — Найти все неверифицированные компоненты в архиве.",
+      "lines": 187,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "inherit_verification_to_models.py",
+      "version": "various",
+      "category": "unclassified",
+      "description": "inherit_verification_to_models.py — Наследование верификации ОТ компонентов К моделям.",
+      "lines": 244,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "move_evolution_chains_to_archive.py",
+      "version": "various",
+      "category": "unclassified",
+      "description": "move_evolution_chains_to_archive.py — Перенести evolution_chains из concepts/",
+      "lines": 232,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "move_v5_upgrade_to_comp182.py",
+      "version": "various",
+      "category": "unclassified",
+      "description": "move_v5_upgrade_to_comp182.py — Перенести v5_upgrade_available из comp047 в comp182.",
+      "lines": 208,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "verify_all_models.py",
+      "version": "various",
+      "category": "unclassified",
+      "description": "verify_all_models.py — Полная верификация всех моделей в архиве.",
+      "lines": 220,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "verify_flexures.py",
+      "version": "various",
+      "category": "unclassified",
+      "description": "verify_flexures.py — Уточнение верификации флексур (mat052 + sub_assemblies + v5 methods).",
+      "lines": 261,
+      "status": "active",
+      "last_modified": "2026-10-23",
+      "depends_on": []
+    },
+    {
+      "filename": "verify_stirling_elements.py",
+      "version": "various",
+      "category": "unclassified",
+      "description": "verify_stirling_elements.py — Верификация элементов Stirling и вложенных.",
+      "lines": 246,
+      "status": "active",
+      "last_modified": "2026-10-23",
       "depends_on": []
     }
   ]
