@@ -23340,7 +23340,10 @@
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Braided sleeve + bladder, contracts under pressure",
      "used_in_count": 0,
-     "note": "Pneumatic variant of McKibben PAM (0.7 MPa, ~600 N). Hydraulic variant: tec005 (4 MPa, 28 kN)."
+     "note": "Pneumatic variant of McKibben PAM (0.7 MPa, ~600 N). Hydraulic variant: tec005 (4 MPa, 28 kN).",
+     "_deprecated": true,
+     "_deprecated_reason": "Pneumatic variant superseded by tec005 (McKibben PAM hydraulic). All FK references remapped to hydraulic variant per user request 2026-10-25.",
+     "replaced_by": "tec005"
     },
     {
      "id": "tec077",
@@ -24600,7 +24603,10 @@
      "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Industrial McKibben Pneumatic Artificial Muscle series. DMSP (contractile) + MAS (pull/push). Used i",
-     "used_in_count": 0
+     "used_in_count": 0,
+     "_deprecated": true,
+     "_deprecated_reason": "Pneumatic variant superseded by tec005 (McKibben PAM hydraulic). All FK references remapped to hydraulic variant per user request 2026-10-25.",
+     "replaced_by": "tec005"
     },
     {
      "name": "HeartMate 3 (Abbott LVAD)",
@@ -31686,7 +31692,7 @@
      "power_source": "Pu-238 RTG (variant: 400-500g × 0.56 = 224-280W thermal, FPSE 42% КПД, 110-118W electric)",
      "armor": "Ti 5mm + B4C 3mm + UHMWPE 4mm (Level III, T-700 standard)",
      "cpu": "Jetson Orin Nano (T-700 platform)",
-     "actuators": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+     "actuators": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
      "sensors": "Basic FLIR + acoustic (T-700 standard)",
      "armament": "M-25 plasma rifle (inherited from T-700)",
      "estimated_cost": "$1.2-1.4M (T-700 variant, similar platform)",
@@ -31703,7 +31709,7 @@
      "power_source": "Pu-238 RTG (variant: 400-500g × 0.56 = 224-280W thermal, FPSE 42% КПД, 110-118W electric)",
      "armor": "Ti 5mm + B4C 3mm + UHMWPE 4mm (Level III, T-700 standard)",
      "cpu": "Jetson Orin Nano (T-700 platform)",
-     "actuators": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+     "actuators": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
      "sensors": "Basic FLIR + acoustic (T-700 standard)",
      "armament": "M-25 plasma rifle (inherited from T-700)",
      "estimated_cost": "$1.2-1.4M (T-700 variant, similar platform)",
@@ -31720,7 +31726,7 @@
      "power_source": "Pu-238 RTG (variant: 400-500g × 0.56 = 224-280W thermal, FPSE 42% КПД, 110-118W electric)",
      "armor": "Ti 5mm + B4C 3mm + UHMWPE 4mm (Level III, T-700 standard)",
      "cpu": "Jetson Orin Nano (T-700 platform)",
-     "actuators": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+     "actuators": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
      "sensors": "Basic FLIR + acoustic (T-700 standard)",
      "armament": "M-25 plasma rifle (inherited from T-700)",
      "estimated_cost": "$1.2-1.4M (T-700 variant, similar platform)",
@@ -41435,7 +41441,7 @@
        "power_source": "Pu-238 RTG (variant: 400-500g × 0.56 = 224-280W thermal, FPSE 42% КПД, 110-118W electric)",
        "armor": "Ti 5mm + B4C 3mm + UHMWPE 4mm (Level III, T-700 standard)",
        "cpu": "Jetson Orin Nano (T-700 platform)",
-       "actuators": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+       "actuators": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
        "sensors": "Basic FLIR + acoustic (T-700 standard)",
        "armament": "M-25 plasma rifle (inherited from T-700)"
       },
@@ -41463,7 +41469,7 @@
        "power_source": "Pu-238 RTG (variant: 400-500g × 0.56 = 224-280W thermal, FPSE 42% КПД, 110-118W electric)",
        "armor": "Ti 5mm + B4C 3mm + UHMWPE 4mm (Level III, T-700 standard)",
        "cpu": "Jetson Orin Nano (T-700 platform)",
-       "actuators": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+       "actuators": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
        "sensors": "Basic FLIR + acoustic (T-700 standard)",
        "armament": "M-25 plasma rifle (inherited from T-700)"
       },
@@ -41491,7 +41497,7 @@
        "power_source": "Pu-238 RTG (variant: 400-500g × 0.56 = 224-280W thermal, FPSE 42% КПД, 110-118W electric)",
        "armor": "Ti 5mm + B4C 3mm + UHMWPE 4mm (Level III, T-700 standard)",
        "cpu": "Jetson Orin Nano (T-700 platform)",
-       "actuators": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+       "actuators": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
        "sensors": "Basic FLIR + acoustic (T-700 standard)",
        "armament": "M-25 plasma rifle (inherited from T-700)"
       },
@@ -199939,7 +199945,7 @@
          "technology_id": "tec005",
          "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "pam",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -199947,10 +199953,10 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "pam",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -199958,10 +199964,10 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "pam",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -199972,7 +199978,7 @@
          "technology_id": "tec142",
          "technology_name": "Shadow Robot (McKibben PAM Alternative)",
          "matched_keyword": "pam",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -200117,7 +200123,7 @@
          "material_id": "mat027",
          "material_name": "Ti-MMC (Ti-6Al-4V + 10% TiC)",
          "matched_keyword": "tic",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -200128,7 +200134,7 @@
          "material_id": "mat030",
          "material_name": "Ti-6Al-4V/TiC MMC",
          "matched_keyword": "tic",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -200139,7 +200145,7 @@
          "material_id": "mat063",
          "material_name": "TiC (Titanium Carbide)",
          "matched_keyword": "tic",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -202781,7 +202787,7 @@
          "technology_id": "tec005",
          "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "pam",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -202789,10 +202795,10 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "pam",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -202800,10 +202806,10 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "pam",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -202814,7 +202820,7 @@
          "technology_id": "tec142",
          "technology_name": "Shadow Robot (McKibben PAM Alternative)",
          "matched_keyword": "pam",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -202959,7 +202965,7 @@
          "material_id": "mat027",
          "material_name": "Ti-MMC (Ti-6Al-4V + 10% TiC)",
          "matched_keyword": "tic",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -202970,7 +202976,7 @@
          "material_id": "mat030",
          "material_name": "Ti-6Al-4V/TiC MMC",
          "matched_keyword": "tic",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -202981,7 +202987,7 @@
          "material_id": "mat063",
          "material_name": "TiC (Titanium Carbide)",
          "matched_keyword": "tic",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -205623,7 +205629,7 @@
          "technology_id": "tec005",
          "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "pam",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -205631,10 +205637,10 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "pam",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -205642,10 +205648,10 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "pam",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -205656,7 +205662,7 @@
          "technology_id": "tec142",
          "technology_name": "Shadow Robot (McKibben PAM Alternative)",
          "matched_keyword": "pam",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -205801,7 +205807,7 @@
          "material_id": "mat027",
          "material_name": "Ti-MMC (Ti-6Al-4V + 10% TiC)",
          "matched_keyword": "tic",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -205812,7 +205818,7 @@
          "material_id": "mat030",
          "material_name": "Ti-6Al-4V/TiC MMC",
          "matched_keyword": "tic",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -205823,7 +205829,7 @@
          "material_id": "mat063",
          "material_name": "TiC (Titanium Carbide)",
          "matched_keyword": "tic",
-         "source_tan_value": "McKibben PAM (pneumatic 0.7 MPa, basic bipedal motion)",
+         "source_tan_value": "McKibben PAM (hydraulic, 7 MPa oil, basic bipedal motion)",
          "source_tan_field": "actuators",
          "target_subsystem": "actuators",
          "storage_location": "model_top_level",
@@ -207117,15 +207123,15 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (3-level hybrid, T-800 platform)",
          "migration_phase": "2.4",
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (3-level hybrid, T-800 platform)",
@@ -212466,15 +212472,15 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (3-level hybrid)",
          "migration_phase": "2.4",
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (3-level hybrid)",
@@ -217854,15 +217860,15 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (3-level hybrid)",
          "migration_phase": "2.4",
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (3-level hybrid)",
@@ -223242,15 +223248,15 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (3-level hybrid)",
          "migration_phase": "2.4",
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (3-level hybrid)",
@@ -228639,8 +228645,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "Tracked drivetrain (electric motors) + McKibben upper body",
          "source_tan_field": "actuators",
@@ -228648,7 +228654,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "Tracked drivetrain (electric motors) + McKibben upper body",
@@ -238955,15 +238961,15 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (3-level hybrid)",
          "migration_phase": "2.4",
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (3-level hybrid)",
@@ -244350,15 +244356,15 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (3-level hybrid)",
          "migration_phase": "2.4",
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (3-level hybrid)",
@@ -249738,15 +249744,15 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (3-level hybrid)",
          "migration_phase": "2.4",
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (3-level hybrid)",
@@ -265916,8 +265922,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol + 3D-printed DEA (Empa 2025)",
          "source_tan_field": "actuators",
@@ -265927,7 +265933,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol + 3D-printed DEA (Empa 2025)",
@@ -269038,8 +269044,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol + 3D-printed DEA (Empa 2025)",
          "source_tan_field": "actuators",
@@ -269049,7 +269055,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol + 3D-printed DEA (Empa 2025)",
@@ -272160,8 +272166,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol + 3D-printed DEA (Empa 2025)",
          "source_tan_field": "actuators",
@@ -272171,7 +272177,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol + 3D-printed DEA (Empa 2025)",
@@ -275282,8 +275288,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol + 3D-printed DEA (Empa 2025)",
          "source_tan_field": "actuators",
@@ -275293,7 +275299,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol + 3D-printed DEA (Empa 2025)",
@@ -278521,8 +278527,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol + 3D-printed DEA (Empa 2025)",
          "source_tan_field": "actuators",
@@ -278532,7 +278538,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol + 3D-printed DEA (Empa 2025)",
@@ -331935,8 +331941,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE (T-900 platform actuators)",
          "source_tan_field": "actuators",
@@ -331946,7 +331952,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE (T-900 platform actuators)",
@@ -335184,8 +335190,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE (T-900 platform actuators)",
          "source_tan_field": "actuators",
@@ -335195,7 +335201,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE (T-900 platform actuators)",
@@ -338433,8 +338439,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE (T-900 platform actuators)",
          "source_tan_field": "actuators",
@@ -338444,7 +338450,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE (T-900 platform actuators)",
@@ -341700,8 +341706,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE (T-900 platform actuators)",
          "source_tan_field": "actuators",
@@ -341711,7 +341717,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE (T-900 platform actuators)",
@@ -362970,8 +362976,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "muscle",
          "source_tan_value": "Enhanced human musculature (genetically engineered) → modern: CRISPR-edited fast-twitch muscle fibers + exoskeleton assist",
          "source_tan_field": "actuators",
@@ -366062,8 +366068,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "muscle",
          "source_tan_value": "Enhanced human musculature (genetically engineered) → modern: CRISPR-edited fast-twitch muscle fibers + exoskeleton assist",
          "source_tan_field": "actuators",
@@ -369158,8 +369164,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "muscle",
          "source_tan_value": "Enhanced human musculature (genetically engineered) → modern: CRISPR-edited fast-twitch muscle fibers + exoskeleton assist",
          "source_tan_field": "actuators",
@@ -376671,8 +376677,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (T-888 platform actuators, similar to T-800)",
          "source_tan_field": "actuators",
@@ -376682,7 +376688,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (T-888 platform actuators, similar to T-800)",
@@ -379693,8 +379699,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (T-888 platform actuators, similar to T-800)",
          "source_tan_field": "actuators",
@@ -379704,7 +379710,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (T-888 platform actuators, similar to T-800)",
@@ -382715,8 +382721,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (T-888 platform actuators, similar to T-800)",
          "source_tan_field": "actuators",
@@ -382726,7 +382732,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (T-888 platform actuators, similar to T-800)",
@@ -388848,8 +388854,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE (similar to T-series, Legion adopted Skynet tech)",
          "source_tan_field": "actuators",
@@ -388859,7 +388865,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE (similar to T-series, Legion adopted Skynet tech)",
@@ -391687,8 +391693,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + Nitinol (T-70 platform actuators)",
          "source_tan_field": "actuators",
@@ -391698,7 +391704,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + Nitinol (T-70 platform actuators)",
@@ -417754,8 +417760,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (humanoid platform, scaled per tier)",
          "source_tan_field": "actuators",
@@ -417765,7 +417771,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (humanoid platform, scaled per tier)",
@@ -420791,8 +420797,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (humanoid platform, scaled per tier)",
          "source_tan_field": "actuators",
@@ -420802,7 +420808,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (humanoid platform, scaled per tier)",
@@ -423828,8 +423834,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (humanoid platform, scaled per tier)",
          "source_tan_field": "actuators",
@@ -423839,7 +423845,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (humanoid platform, scaled per tier)",
@@ -426865,8 +426871,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (humanoid platform, scaled per tier)",
          "source_tan_field": "actuators",
@@ -426876,7 +426882,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (humanoid platform, scaled per tier)",
@@ -429913,8 +429919,8 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec076",
-         "technology_name": "McKibben PAM (Pneumatic Artificial Muscle)",
+         "technology_id": "tec005",
+         "technology_name": "McKibben PAM (hydraulic)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (humanoid platform, scaled per tier)",
          "source_tan_field": "actuators",
@@ -429924,7 +429930,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mckibben",
          "source_tan_value": "McKibben + HALVE + PHDE + Nitinol (humanoid platform, scaled per tier)",
@@ -481874,7 +481880,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mas",
          "source_tan_value": "High-capacity capacitor bank (railgun requires massive instant power) → modern: M-rGO supercapacitor (Monash 2025, 99.5 Wh/L) + Am-241 RTG trickle charge",
@@ -496984,7 +496990,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mas",
          "source_tan_value": "Harvester Am-241 RTG (large, ~200kg estimated for massive platform)",
@@ -496995,7 +497001,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mas",
          "source_tan_value": "Harvester Ti-MMC 15mm + B4C 25mm (Level IV++, massive platform)",
@@ -497083,7 +497089,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mas",
          "source_tan_value": "Harvester GR801 + 16× Akida (massive platform)",
@@ -497094,7 +497100,7 @@
          "migration_date": "2026-10-21"
         },
         {
-         "technology_id": "tec124",
+         "technology_id": "tec005",
          "technology_name": "Festo DMSP/MAS (McKibben PAM Industrial)",
          "matched_keyword": "mas",
          "source_tan_value": "Massive turret mechanism (Harvester scale)",
@@ -712195,7 +712201,7 @@
   },
   "schema_v1_9_0_applied": true,
   "migration_phase": "tan_to_fk_v1.9.0_complete",
-  "last_updated": "2026-10-21T16:58:06.085376+00:00",
+  "last_updated": "2026-10-25",
   "v3_stirling_upgrade_applied": true,
   "v3_stirling_verification_applied": true,
   "comprehensive_alice_processing_applied": true,
@@ -712708,7 +712714,31 @@
   "_interconnect_added": "2026-10-23T14:13:08.625621+00:00",
   "_interconnect_note": "Added 4 interconnect components (comp205-208): wiring_harness, power_bus_bar, hydraulic_hose, data_connectors. Previously connectors existed only in Alice cost_breakdown, not in mass model.",
   "_interconnect_fix": "2026-10-23T14:13:49.890620+00:00",
-  "_interconnect_fix_note": "wiring_harness получил корректный ID comp209 (comp205 занят XMind optical). Все interconnect-подсистемы исправлены: comp205→comp209, масса +3.0 кг/модель."
+  "_interconnect_fix_note": "wiring_harness получил корректный ID comp209 (comp205 занят XMind optical). Все interconnect-подсистемы исправлены: comp205→comp209, масса +3.0 кг/модель.",
+  "migration_history": [
+   {
+    "date": "2026-10-25",
+    "type": "pneumatic_to_hydraulic_mckibben",
+    "description": "Replaced all references to pneumatic McKibben with references to hydraulic McKibben (tec005). FK refs tec076/tec124 → tec005. tec076/tec124 marked deprecated.",
+    "affected_fields": [
+     "tech_analogues.records[*].actuators",
+     "reg_ext.records[*].data.fields_preserved.actuators",
+     "reg_sub_layout.records[*].subsystem_layout[*].matched_technologies_from_tan[*].technology_id",
+     "reg_sub_layout.records[*].subsystem_layout[*].matched_technologies_from_tan[*].technology_name",
+     "reg_sub_layout.records[*].subsystem_layout[*].matched_technologies_from_tan[*].source_tan_value",
+     "reg_sub_layout.records[*].evolution.migration_artifacts.matched_technologies_from_tan[*].technology_id",
+     "reg_sub_layout.records[*].evolution.migration_artifacts.matched_technologies_from_tan[*].technology_name",
+     "reg_sub_layout.records[*].evolution.migration_artifacts.matched_technologies_from_tan[*].source_tan_value",
+     "reg_sub_layout.records[*].evolution.migration_artifacts.matched_materials_from_tan[*].source_tan_value",
+     "models.records[*].chassis.modern_analogue_summary.actuators",
+     "technologies.records[tec076]",
+     "technologies.records[tec124]"
+    ],
+    "fk_remap_count": 68,
+    "string_replacement_count": 60,
+    "deprecated_tech_count": 2
+   }
+  ]
  },
  "root_block": {
   "count": 1,
