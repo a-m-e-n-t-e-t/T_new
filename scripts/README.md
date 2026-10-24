@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Scripts — Skynet Archive Manager v5.0
 
 ## Unified Entry Points (NEW — 2026-10-23)
@@ -70,3 +71,36 @@ scripts/
 | Sync group | 7 | 1 (sync.py) | -6 |
 | Dialog group | 6 | 1 (dialog_manager.py) | -5 |
 | Pipeline group | 4 | 1 current + 3 deprecated | -3 active |
+=======
+# Scripts — Skynet Archive Manager
+
+## MAIN SCRIPT (use this for all user message processing):
+
+```
+python3 scripts/pipeline.py "<user request>"
+python3 scripts/pipeline.py --task test
+```
+
+This is pipeline v3.0 (schema-driven, 11 phases). Located at `scripts/pipeline.py`.
+
+## Other active scripts:
+
+- `capture_dialog_iteration.py` — captures dialog iterations (counter-based NNN.md)
+- `add_scaling_type_field.py` — adds scaling_type field to components
+- `fix_scaling_type_v2.py` — fixes scaling_type for supplement-placements
+- `apply_alice_rtg_formula.py` — applies Alice's RTG mass formula (power-requirement-driven)
+- `fix_passive_subsystems.py` — fixes passive subsystems (chassis/armor) power values
+- `restore_lost_iterations.py` — restores lost dialog iterations
+- `verify_iterations_514_525.py` — verifies iterations 514-525 implementation
+- `convert_dialog_to_counter.py` — converts timestamp-based to counter-based dialog files
+- `fix_canon_marking_and_nha10.py` — marks canon as reference_only + fixes NHA-10 typo
+
+## Legacy scripts (DO NOT USE):
+
+- `v1/` — Legacy v1 scripts (4-step pipeline) — see `v1_legacy/README.md`
+- `v2/` — Legacy v2 scripts (12+1 step pipeline) — see `v2_legacy/README.md`
+
+## Catalog:
+
+See `catalog.json` for full script inventory with categories and dependencies.
+>>>>>>> f080bce (refactor(scripts): reorganize — pipeline.py as main, restore 9 critical scripts)
