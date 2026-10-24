@@ -90,7 +90,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "HK-Воздушный",
@@ -238,7 +238,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-600",
@@ -260,7 +260,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-700",
@@ -282,7 +282,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-710",
@@ -304,7 +304,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-720",
@@ -326,7 +326,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-799",
@@ -348,7 +348,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-808",
@@ -370,7 +370,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-810",
@@ -392,7 +392,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-820",
@@ -414,7 +414,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-831",
@@ -436,7 +436,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-835",
@@ -458,7 +458,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-850",
@@ -480,7 +480,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-853",
@@ -502,7 +502,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-870",
@@ -524,7 +524,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-882",
@@ -546,7 +546,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-888",
@@ -568,7 +568,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-900",
@@ -596,7 +596,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-910",
@@ -618,7 +618,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-920",
@@ -640,7 +640,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-930",
@@ -662,7 +662,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-940",
@@ -684,7 +684,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-950",
@@ -706,7 +706,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-1001",
@@ -735,7 +735,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-1000000",
@@ -764,7 +764,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "I-950",
@@ -786,7 +786,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-3000",
@@ -808,7 +808,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-5000",
@@ -830,7 +830,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-7T",
@@ -852,7 +852,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "HK-Drone",
@@ -874,7 +874,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Aerostat",
@@ -896,7 +896,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Mini-Hunter",
@@ -918,7 +918,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Mototerminator",
@@ -940,7 +940,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Harvester",
@@ -962,7 +962,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Spider_tank",
@@ -984,7 +984,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Hydrobot",
@@ -1006,7 +1006,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Serpent",
@@ -1028,7 +1028,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Rimbot",
@@ -1050,7 +1050,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Rev-7",
@@ -1072,7 +1072,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-20",
@@ -1094,7 +1094,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-90",
@@ -1122,7 +1122,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-200",
@@ -1144,7 +1144,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-300",
@@ -1166,7 +1166,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-400",
@@ -1188,7 +1188,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-500",
@@ -1210,7 +1210,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "NHA-10",
@@ -1232,7 +1232,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "FK",
@@ -1254,7 +1254,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-900_Green",
@@ -1276,7 +1276,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-900_Yellow",
@@ -1298,7 +1298,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-900_Red",
@@ -1320,7 +1320,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-900_Supply",
@@ -1342,7 +1342,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-900_Тяжёлый",
@@ -1364,7 +1364,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-900_Инфильтратор",
@@ -1386,7 +1386,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "FK_Hover",
@@ -1408,7 +1408,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "FK_Tank",
@@ -1430,7 +1430,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "FK_Venom",
@@ -1452,7 +1452,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "FK_Titan",
@@ -1474,7 +1474,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "FK_Carrier",
@@ -1496,7 +1496,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "FK_Bomber",
@@ -1518,7 +1518,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-90_Stirling",
@@ -1575,7 +1575,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Clea_Bennet",
@@ -1597,7 +1597,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Alissa_clone",
@@ -1619,7 +1619,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Кэмерон",
@@ -1641,7 +1641,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Кромарти",
@@ -1663,7 +1663,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Vick_Chamberlain",
@@ -1685,7 +1685,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Myron_Stark",
@@ -1707,7 +1707,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Queeg",
@@ -1729,7 +1729,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "John_Henry",
@@ -1751,7 +1751,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Goliath_FutureShock",
@@ -1773,7 +1773,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Rev-6",
@@ -1795,7 +1795,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-000",
@@ -1817,7 +1817,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "HK-Ball",
@@ -1839,7 +1839,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "HK-Crawler",
@@ -1861,7 +1861,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "HK-Heat_Ray",
@@ -1883,7 +1883,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "HK-Hovercraft",
@@ -1905,7 +1905,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "HK-Hydrofoil",
@@ -1927,7 +1927,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "HK-Jet",
@@ -1949,7 +1949,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "HK-Ходок",
@@ -1971,7 +1971,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "HK-Mini_Ходок",
@@ -1993,7 +1993,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "HK-Satellite",
@@ -2015,7 +2015,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "MHK-Drone",
@@ -2037,7 +2037,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "RV-12_Dart",
@@ -2059,7 +2059,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Sea_Scorpion",
@@ -2081,7 +2081,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "TQ-7",
@@ -2103,7 +2103,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "HK-003",
@@ -2125,7 +2125,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "G-22",
@@ -2147,7 +2147,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "NH-101",
@@ -2169,7 +2169,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "NH-107",
@@ -2191,7 +2191,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "NH-201",
@@ -2213,7 +2213,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "NH-207",
@@ -2235,7 +2235,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "NH-301",
@@ -2257,7 +2257,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "LAV-11",
@@ -2279,7 +2279,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "LAV-21",
@@ -2301,7 +2301,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "LAV-31",
@@ -2323,7 +2323,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "LAV-41",
@@ -2345,7 +2345,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "LAV-51",
@@ -2367,7 +2367,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "AFJ-60",
@@ -2389,7 +2389,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "AFJ-70",
@@ -2411,7 +2411,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "AFJ-80",
@@ -2433,7 +2433,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "AFJ-90",
@@ -2455,7 +2455,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "AFJ-100",
@@ -2477,7 +2477,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "SD-50",
@@ -2499,7 +2499,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "SD-60",
@@ -2521,7 +2521,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "SD-70",
@@ -2543,7 +2543,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "SD-80",
@@ -2565,7 +2565,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "SD-90",
@@ -2587,7 +2587,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "NHA-17",
@@ -2609,7 +2609,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "NHA-20",
@@ -2631,7 +2631,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "NHA-27",
@@ -2653,7 +2653,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "NHA-30",
@@ -2675,7 +2675,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "M-25",
@@ -2697,7 +2697,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "M-27",
@@ -2719,7 +2719,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "R95",
@@ -2741,7 +2741,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "V96",
@@ -2763,7 +2763,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "PLM40",
@@ -2785,7 +2785,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "X-90",
@@ -2807,7 +2807,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "RBS-80",
@@ -2829,7 +2829,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "RSB-80",
@@ -2851,7 +2851,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "VSB-90",
@@ -2873,7 +2873,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "VSB-95",
@@ -2895,7 +2895,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Скайнет_Штурм_Cannon",
@@ -2917,7 +2917,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "M-95",
@@ -2944,7 +2944,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "TX_Plasma_Cannon",
@@ -2966,7 +2966,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "TX_Flamethrower",
@@ -2988,7 +2988,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "TX_Grenade_Launcher",
@@ -3010,7 +3010,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "TX_Circular_Saw",
@@ -3032,7 +3032,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "TX_Nanotech_Injectors",
@@ -3054,7 +3054,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "TX_Retractable_Claw",
@@ -3076,7 +3076,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "HK_Plasma_Cannon_100kW",
@@ -3098,7 +3098,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "NHA_Plasma_Cannon_50kW",
@@ -3120,7 +3120,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Harvester_Plasma_Cannon",
@@ -3142,7 +3142,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "FLK_Cannon",
@@ -3164,7 +3164,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "LSA_Machine_Gun",
@@ -3186,7 +3186,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Mimetic_Polyalloy_Оружиеs",
@@ -3208,7 +3208,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Spider_Bomb",
@@ -3230,7 +3230,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Spider_Мина",
@@ -3252,7 +3252,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Seeker",
@@ -3274,7 +3274,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "ARTIE",
@@ -3296,7 +3296,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "IAD-ChemTech",
@@ -3318,7 +3318,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Toxin_Coated_Spike",
@@ -3340,7 +3340,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Nurse_Hobson",
@@ -3362,7 +3362,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Скайнет_Turret",
@@ -3384,7 +3384,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Arm_Mounted_Gatling_Gun",
@@ -3406,7 +3406,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "FN_F2000",
@@ -3428,7 +3428,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Миниган_Скайнет",
@@ -3450,7 +3450,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "FL-4H_v4",
@@ -3472,7 +3472,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "M134_Миниган_Скайнет",
@@ -3494,7 +3494,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Gatling_600rpm_T70",
@@ -3516,7 +3516,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Rev9_Polyalloy_Оружиеs",
@@ -3538,7 +3538,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "EMP_emitter_NHA10",
@@ -3560,7 +3560,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "APKWS_Rockets",
@@ -3582,7 +3582,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "GRACE-L",
@@ -3618,7 +3618,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "GRACE-S",
@@ -3663,7 +3663,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "GRACE-H",
@@ -3704,7 +3704,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "GRACE-X",
@@ -3750,7 +3750,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-900_Heavy",
@@ -3772,7 +3772,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "T-900_Infiltrator",
@@ -3794,7 +3794,7 @@
      "endoskeleton_base": "Ti-6Al-4V",
      "endoskeleton_material": "Ti-6Al-4V",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "HK-Walker",
@@ -3816,7 +3816,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "Spider_Mine",
@@ -3838,7 +3838,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     },
     {
      "id": "HK-Mini_Walker",
@@ -3860,7 +3860,7 @@
      "endoskeleton_base": "Steel",
      "endoskeleton_material": "Steel Ст3",
      "additional_fields": {},
-     "alt_source_url": "Not specified"
+     "alt_source_url": null
     }
    ],
    "verification": {
@@ -4234,7 +4234,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Boron Carbide (B4C) — third hardest material after diamond and CBN. Density 2.52 g/cm³. Mohs 9-10. Body armor, tank armor, nuclear control rods.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Boron Carbide (B4C) — armor material with density 2520 kg/m³",
@@ -4243,7 +4243,19 @@
      "applications": [
       "armor"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "modulus_gpa": 445,
+     "compressive_strength_mpa": 2900,
+     "thermal_conductivity_W_mK": 28,
+     "hardness": "36 GPa (Vickers)",
+     "hardness_hv": 36,
+     "fracture_toughness_mpa_m05": 3.5,
+     "poisson_ratio": 0.19,
+     "flexural_strength_mpa": 375,
+     "specific_heat_J_kgK": 945,
+     "thermal_expansion_10e6_K": 5.54,
+     "max_use_temperature_c": 2450,
+     "specific_strength_kNm_kg": 0.12
     },
     {
      "id": "mat002",
@@ -4281,7 +4293,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Ti-6Al-4V (Grade 5) — most common Ti alloy. 6% Al, 4% V. Two-phase alpha+beta. Yield 120 ksi.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Ti-6Al-4V Grade 5 — structural material with density 4430 kg/m³",
@@ -4292,7 +4304,21 @@
      "applications": [
       "structural"
      ],
-     "biocompatible": false
+     "biocompatible": true,
+     "vickers_hv": 396,
+     "yield_strength_mpa": 828,
+     "modulus_gpa": 114,
+     "elongation_pct": 10,
+     "hardness": "30-36 HRC (annealed)",
+     "thermal_conductivity_W_mK": 6.7,
+     "thermal_expansion_10e6_K": 8.6,
+     "specific_heat_J_kgK": 526,
+     "electrical_resistivity_ohm_cm": 0.00017,
+     "poisson_ratio": 0.34,
+     "fatigue_life_cycles": 10000000,
+     "endurance_limit_mpa": 510,
+     "lifetime_years": "120+ (structural, Ti-6Al-4V)",
+     "specific_strength_kNm_kg": 0.21
     },
     {
      "id": "mat003",
@@ -4333,7 +4359,7 @@
      "verification_status": "VERIFIED",
      "verification_source": "ATI (manufacturer) + SAM Materials (technical reference)",
      "wikipedia_summary": "ATI Ta10W™ tantalum alloy was developed for elevated temperature uses and has multiple applications in the high temperature aerospace field. These uses include nozzles, inserts, directional devices and structural materials. Tantalum-10% tungsten has a combination of low temperature ductility and fabricability in both the recrystallized and the wrought condition and is a weldable alloy.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Ta-10W (Tantalum-10% Tungsten) — refractory material with density 16700 kg/m³",
@@ -4344,7 +4370,11 @@
      "applications": [
       "refractory"
      ],
-     "biocompatible": false
+     "biocompatible": true,
+     "modulus_gpa": 185,
+     "thermal_conductivity_W_mK": 54,
+     "thermal_expansion_10e6_K": 6.5,
+     "specific_strength_kNm_kg": 0.03
     },
     {
      "id": "mat004",
@@ -4561,7 +4591,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "UHMWPE Dyneema — high strength low weight, hydrophobic, 75% retention after 20000h.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "UHMWPE Dyneema — armor_backing material with density 970 kg/m³",
@@ -4573,7 +4603,15 @@
      "applications": [
       "armor_backing"
      ],
-     "biocompatible": false
+     "biocompatible": true,
+     "modulus_gpa": 110,
+     "hardness": "Low (polymer)",
+     "thermal_conductivity_W_mK": 0.4,
+     "thermal_expansion_10e6_K": 150,
+     "specific_heat_J_kgK": 1900,
+     "elongation_pct": 3.5,
+     "friction_coefficient": 0.12,
+     "specific_strength_kNm_kg": 3.71
     },
     {
      "id": "mat005",
@@ -4926,7 +4964,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "W-Ni-Fe — density 16.85-18.85 g/cm³, radiation shielding.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "W-Ni-Fe (Tungsten-Nickel-Iron 90-6-4) — radiation_shield material with density 17000 kg/m³",
@@ -4938,7 +4976,15 @@
      "applications": [
       "radiation_shield"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "hardness": "25 HRC",
+     "yield_strength_mpa": 517,
+     "modulus_gpa": 310,
+     "elongation_pct": 5,
+     "thermal_conductivity_W_mK": 75,
+     "thermal_expansion_10e6_K": 4.8,
+     "electrical_conductivity_pct_IACS": 10,
+     "specific_strength_kNm_kg": 0.05
     },
     {
      "id": "mat006",
@@ -5177,7 +5223,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "TORAYCA® T1100G — 7.0 GPa strength, 324 GPa modulus, third-gen carbon fiber.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "CFRP Toray T1100G — structural material with density 1800 kg/m³",
@@ -5189,7 +5235,14 @@
      "applications": [
       "structural"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "hardness": "N/A (composite)",
+     "thermal_conductivity_W_mK": 9.4,
+     "thermal_expansion_10e6_K": 0.5,
+     "elongation_pct": 1.9,
+     "specific_heat_J_kgK": 800,
+     "friction_coefficient": 0.3,
+     "specific_strength_kNm_kg": 3.89
     },
     {
      "id": "mat007",
@@ -5543,7 +5596,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Galinstan — eutectic Ga-In-Sn (68.5/21.5/10%), melts at -19°C.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Gallinstan (Ga-In-Sn 67%Ga) — liquid_metal material with density 6440 kg/m³",
@@ -5555,7 +5608,12 @@
      "applications": [
       "liquid_metal"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "thermal_conductivity_W_mK": 16.5,
+     "electrical_conductivity_S_m": 3460000.0,
+     "specific_heat_J_kgK": 375,
+     "thermal_expansion_10e6_K": 100,
+     "viscosity_mPa_s": 2.4
     },
     {
      "id": "mat008",
@@ -5908,7 +5966,7 @@
      "verification_status": "FICTIONAL_CANNOT_BE_VERIFIED",
      "verification_note": "Fictional material from Terminator franchise.",
      "fictional_source": "Terminator franchise",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "source": "Canonical (Terminator franchise) — fictional hyper-alloy, density estimated from Ti-6Al-4V baseline",
@@ -5916,7 +5974,7 @@
      "applications": [
       "structural_canon"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -5970,7 +6028,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Ст3 — Russian carbon structural steel, ~S235 equivalent.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Steel Ст3 (ГОСТ 380) — structural_basic material with density 7850 kg/m³",
@@ -5982,7 +6040,17 @@
      "applications": [
       "structural_basic"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "hardness": "120 HB",
+     "yield_strength_mpa": 235,
+     "modulus_gpa": 210,
+     "elongation_pct": 25,
+     "thermal_conductivity_W_mK": 50,
+     "thermal_expansion_10e6_K": 12,
+     "electrical_resistivity_ohm_cm": 0.00012,
+     "specific_heat_J_kgK": 490,
+     "poisson_ratio": 0.3,
+     "specific_strength_kNm_kg": 0.05
     },
     {
      "id": "mat010",
@@ -6031,7 +6099,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Steel 45 — medium carbon ~0.45% C, AISI 1045 equivalent.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Steel 45 (ГОСТ 1050) — structural_medium material with density 7810 kg/m³",
@@ -6043,7 +6111,15 @@
      "applications": [
       "structural_medium"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "hardness": "180 HB",
+     "yield_strength_mpa": 355,
+     "modulus_gpa": 210,
+     "elongation_pct": 14,
+     "thermal_conductivity_W_mK": 48,
+     "thermal_expansion_10e6_K": 11.6,
+     "fatigue_life_cycles": 1000000,
+     "specific_strength_kNm_kg": 0.05
     },
     {
      "id": "mat011",
@@ -6224,7 +6300,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "PCTFE — fluoropolymer, high chemical resistance, low moisture absorption.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "PCTFE (Polychlorotrifluoroethylene) — seal material with density 2110 kg/m³",
@@ -6232,8 +6308,17 @@
      "applications": [
       "seal"
      ],
-     "corrosion_resistance": "Not specified",
-     "biocompatible": false
+     "corrosion_resistance": "Excellent (chemical inert)",
+     "biocompatible": false,
+     "tensile_strength_mpa": 35,
+     "modulus_gpa": 1.5,
+     "melting_point_c": 211,
+     "hardness": "80 Shore D",
+     "thermal_conductivity_W_mK": 0.2,
+     "thermal_expansion_10e6_K": 70,
+     "dielectric_strength_kV_mm": 20,
+     "electrical_resistivity_ohm_cm": 1e+19,
+     "specific_strength_kNm_kg": 0.02
     },
     {
      "id": "mat012",
@@ -6589,7 +6674,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "SACNT — Tsinghua development, conductivity >60,000 S/m.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "SACNT-SF (Super-Aligned CNT-Silica Fiber) — thermal_insulation material with density 2200 kg/m³",
@@ -6598,7 +6683,7 @@
      "applications": [
       "thermal_insulation"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -6781,7 +6866,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Anodisc 47 — Al₂O₃ membrane filter, 47mm, 0.02-0.1 μm pores.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Anodisc 47 (Al₂O₃ membrane 47nm) — gas_filter material with density 3960 kg/m³",
@@ -6790,7 +6875,7 @@
      "applications": [
       "gas_filter"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -6982,7 +7067,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "TaB₂ — Vickers 26-43 GPa, Young 402 GPa, up to 2000°C.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "TaB₂ (Tantalum Diboride) — coating material with density 12200 kg/m³",
@@ -6991,7 +7076,7 @@
      "applications": [
       "coating"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -7170,7 +7255,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Belleville washer — cone-shaped disc spring, stackable.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Belleville Washer (conical spring) — mechanical material with density 7850 kg/m³",
@@ -7179,7 +7264,7 @@
      "applications": [
       "mechanical"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -7314,7 +7399,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Parylene C — ultra-thin conformal coating, pinhole-free, insoluble to 150°C.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Parylene C — coating material with density 1290 kg/m³",
@@ -7323,7 +7408,7 @@
      "applications": [
       "coating"
      ],
-     "corrosion_resistance": "Not specified"
+     "corrosion_resistance": "Not specified (needs testing)"
     },
     {
      "id": "mat017",
@@ -7677,7 +7762,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Silicone rubber Shore 20A — soft compliant rubber, good for sealing.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Silicone Rubber Shore 20A — synthetic_skin material with density 1200 kg/m³",
@@ -7686,7 +7771,7 @@
      "applications": [
       "synthetic_skin"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -7819,7 +7904,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "FKM Viton — specific gravity 1.7-1.9, Shore A 50-95.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "FKM Viton Fluoroelastomer — synthetic_skin_outer material with density 1800 kg/m³",
@@ -7828,7 +7913,7 @@
      "applications": [
       "synthetic_skin_outer"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -8180,7 +8265,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "PCM RT35 — paraffin, melting 35°C, latent heat storage.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "PCM RT35 (Phase Change Material 35°C) — thermal_buffer material with density 880 kg/m³",
@@ -8189,7 +8274,7 @@
      "applications": [
       "thermal_buffer"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -8546,7 +8631,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Ti3C2Tx MXene — 2D transition metal carbide. Excellent electrical+mechanical.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "MXene Ti₃C₂Tx + LLZO — solid_electrolyte material with density 3200 kg/m³",
@@ -8555,7 +8640,7 @@
      "applications": [
       "solid_electrolyte"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -8740,7 +8825,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Iridium — density 22.65 g/cm³, melting 2446°C, most corrosion-resistant.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Iridium (Ir) — coating material with density 22560 kg/m³",
@@ -8749,7 +8834,18 @@
      "applications": [
       "coating"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "vickers_gpa": 2.2,
+     "hardness": "200 HV",
+     "tensile_strength_mpa": 1000,
+     "modulus_gpa": 528,
+     "melting_point_c": 2446,
+     "boiling_point_c": 4130,
+     "thermal_conductivity_W_mK": 147,
+     "thermal_expansion_10e6_K": 6.4,
+     "electrical_resistivity_ohm_cm": 4.7e-06,
+     "specific_heat_J_kgK": 130,
+     "specific_strength_kNm_kg": 0.04
     },
     {
      "id": "mat022",
@@ -9101,7 +9197,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Nitinol — shape memory + superelasticity. UTS 1069 MPa.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Nitinol SMA (NiTi) — actuator material with density 6450 kg/m³",
@@ -9110,8 +9206,20 @@
      "applications": [
       "actuator"
      ],
-     "corrosion_resistance": "Not specified",
-     "biocompatible": false
+     "corrosion_resistance": "Excellent",
+     "biocompatible": true,
+     "vickers_gpa": 2.0,
+     "hardness": "300 HV",
+     "tensile_strength_mpa": 1000,
+     "modulus_gpa": 83,
+     "melting_point_c": 1310,
+     "thermal_conductivity_W_mK": 18,
+     "thermal_expansion_10e6_K": 11,
+     "elongation_pct": 8,
+     "transformation_temp_c": -20,
+     "shape_memory_effect": true,
+     "superelastic": true,
+     "specific_strength_kNm_kg": 0.16
     },
     {
      "id": "mat023",
@@ -9463,7 +9571,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "PEEK+Carbon Fiber — high mechanical strength, low density.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "TCP-PEEK-CF (PEEK+Carbon Fiber) — flex_bearing material with density 1320 kg/m³",
@@ -9472,7 +9580,7 @@
      "applications": [
       "flex_bearing"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -9848,13 +9956,13 @@
       "Flexible sensors",
       "Artificial muscles"
      ],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "PHDE (UCLA 2022) — dielectric_elastomer material with density 1000 kg/m³",
      "density_kg_m3": 1000,
      "source": "Wikipedia (PHDE) — auto-filled 2026-10-24",
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -9902,7 +10010,7 @@
      "verification_status": "FICTIONAL_CANNOT_BE_VERIFIED",
      "verification_note": "Fictional, derived from hyper-alloy concept.",
      "fictional_source": "Terminator-inspired",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "power_per_unit_W": 25.0,
@@ -9911,7 +10019,7 @@
      "applications": [
       "weapon_material"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -10264,7 +10372,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "CNT Fiber — Young 370 GPa, 3×10⁶ S/m, 968 W/m·K, Galvorn 10 MS/m.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "CNT Fiber (cross-linked) — structural_advanced material with density 800 kg/m³",
@@ -10273,7 +10381,7 @@
      "applications": [
       "structural_advanced"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -10624,7 +10732,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Ti-6Al-4V/TiC MMC — TiC inhibits crack growth, 3D printable.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Ti-MMC (Ti-6Al-4V + 10% TiC) — armor_mmc material with density 4500 kg/m³",
@@ -10637,7 +10745,8 @@
      "applications": [
       "armor_mmc"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "specific_strength_kNm_kg": 0.21
     },
     {
      "id": "mat028",
@@ -10989,7 +11098,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Graphene — thermal conductivity 3000-5000 W/mK.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Graphene (thermal spreader) — thermal_conductor material with density 2200 kg/m³",
@@ -10998,7 +11107,7 @@
      "applications": [
       "thermal_conductor"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11021,7 +11130,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Ti-6Al-4V+3%Ta — structural material with density 4520 kg/m³",
@@ -11033,7 +11142,8 @@
      "applications": [
       "structural"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "specific_strength_kNm_kg": 0.21
     },
     {
      "id": "mat030",
@@ -11055,7 +11165,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Ti-6Al-4V/TiC MMC — structural material with density 4450 kg/m³",
@@ -11067,7 +11177,8 @@
      "applications": [
       "structural"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "specific_strength_kNm_kg": 0.21
     },
     {
      "id": "mat031",
@@ -11091,14 +11202,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Aluminum fin 6061-T6 (radiator material) — thermal_conductor material with density 2700 kg/m³",
      "applications": [
       "thermal_conductor"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11121,7 +11232,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Copper heat pipe (water working fluid) — thermal_conductor material with density 8940 kg/m³",
@@ -11129,7 +11240,7 @@
      "applications": [
       "thermal_conductor"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11152,7 +11263,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Aluminum fin radiator (passive) — thermal_conductor material with density 1850 kg/m³",
@@ -11160,7 +11271,7 @@
      "applications": [
       "thermal_conductor"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11183,7 +11294,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Polyurethane + Kevlar (impact resistance) — armor material with density 1600 kg/m³",
@@ -11191,7 +11302,7 @@
      "applications": [
       "armor"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11214,7 +11325,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "GR801 RISC-V rad-hard SoC (1 GHz, 1.5W) — other material with density 3510 kg/m³",
@@ -11223,7 +11334,7 @@
      "applications": [
       "other"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11246,7 +11357,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "SOT-MRAM (32 MB non-volatile, radiation-hard) — other material with density 7850 kg/m³",
@@ -11254,7 +11365,7 @@
      "applications": [
       "other"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11277,7 +11388,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Triple Modular Redundant flip-flops (critical) — other material with density 7600 kg/m³",
@@ -11285,7 +11396,7 @@
      "applications": [
       "other"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11308,7 +11419,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "FPSE (Free Piston Stirling Engine), 46% efficiency — other material with density 2300 kg/m³",
@@ -11317,7 +11428,7 @@
      "applications": [
       "other"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11340,7 +11451,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "M-rGO supercaps (Monash 2025, 199 Wh) — electrode material with density 1300 kg/m³",
@@ -11349,7 +11460,7 @@
      "applications": [
       "electrode"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11372,7 +11483,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "NH3 SOFC (Lyten, 500W recharge, 10 min) — other material with density 2700 kg/m³",
@@ -11381,7 +11492,7 @@
      "applications": [
       "other"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11404,7 +11515,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Ni-63 betavoltaic (0.143W, 50y standby) — other material with density 2700 kg/m³",
@@ -11413,7 +11524,7 @@
      "applications": [
       "other"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11436,7 +11547,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Am-241 RTG capsule (14.5kg isotope + 10kg housing) — other material with density 7190 kg/m³",
@@ -11445,7 +11556,7 @@
      "applications": [
       "other"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11468,7 +11579,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Sr-90 TEG (thermoelectric generator) — other material with density 11340 kg/m³",
@@ -11476,7 +11587,7 @@
      "applications": [
       "other"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11499,7 +11610,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Thermophotovoltaic backup — other material with density 8920 kg/m³",
@@ -11507,8 +11618,18 @@
      "applications": [
       "other"
      ],
-     "corrosion_resistance": "Not specified",
-     "biocompatible": false
+     "corrosion_resistance": "Good",
+     "biocompatible": false,
+     "vickers_gpa": 0.5,
+     "hardness": "50 HV",
+     "tensile_strength_mpa": 220,
+     "modulus_gpa": 110,
+     "melting_point_c": 1085,
+     "thermal_conductivity_W_mK": 401,
+     "electrical_conductivity_S_m": 59600000.0,
+     "thermal_expansion_10e6_K": 17,
+     "specific_heat_J_kgK": 385,
+     "specific_strength_kNm_kg": 0.02
     },
     {
      "id": "mat045",
@@ -11530,7 +11651,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Capacitive proximity sensor (touch) — other material with density 8960 kg/m³",
@@ -11538,7 +11659,7 @@
      "applications": [
       "other"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11569,14 +11690,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Aluminum 7075-T6 — structural material with density 2810 kg/m³",
      "applications": [
       "structural"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11601,15 +11722,25 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Americium-241 (isotope) — radioisotope material with density 13700 kg/m³",
      "applications": [
       "radioisotope"
      ],
-     "corrosion_resistance": "Not specified",
-     "biocompatible": false
+     "corrosion_resistance": "Excellent",
+     "biocompatible": false,
+     "vickers_gpa": 4.5,
+     "hardness": "450 HV",
+     "tensile_strength_mpa": 980,
+     "modulus_gpa": 411,
+     "boiling_point_c": 5930,
+     "thermal_conductivity_W_mK": 173,
+     "thermal_expansion_10e6_K": 4.5,
+     "electrical_resistivity_ohm_cm": 5.65e-06,
+     "specific_heat_J_kgK": 134,
+     "specific_strength_kNm_kg": 0.07
     },
     {
      "id": "mat048",
@@ -11639,7 +11770,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Boron Carbide B4C — armor material with density 2520 kg/m³",
@@ -11650,7 +11781,13 @@
      "applications": [
       "armor"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "yield_strength_mpa": 276,
+     "modulus_gpa": 69,
+     "elongation_pct": 12,
+     "thermal_conductivity_W_mK": 167,
+     "thermal_expansion_10e6_K": 23.6,
+     "specific_strength_kNm_kg": 0.12
     },
     {
      "id": "mat049",
@@ -11673,14 +11810,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Carbon-14 (isotope) — radioisotope material with density 1800 kg/m³",
      "applications": [
       "radioisotope"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11711,14 +11848,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Commercially Pure Ti (Grade 2) — structural material with density 4510 kg/m³",
      "applications": [
       "structural"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11743,14 +11880,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Galinstan (Ga-In-Sn) — liquid_metal material with density 6440 kg/m³",
      "applications": [
       "liquid_metal"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11947,14 +12084,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Inconel 625 (Ni-based) — refractory material with density 8440 kg/m³",
      "applications": [
       "refractory"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -11983,15 +12120,24 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Kevlar (Aramid fiber) — structural material with density 1440 kg/m³",
      "applications": [
       "structural"
      ],
-     "corrosion_resistance": "Not specified",
-     "biocompatible": false
+     "corrosion_resistance": "Poor (needs coating)",
+     "biocompatible": true,
+     "vickers_gpa": 0.6,
+     "hardness": "50 HB",
+     "tensile_strength_mpa": 280,
+     "yield_strength_mpa": 193,
+     "modulus_gpa": 45,
+     "elongation_pct": 15,
+     "thermal_conductivity_W_mK": 96,
+     "thermal_expansion_10e6_K": 26,
+     "specific_strength_kNm_kg": 0.19
     },
     {
      "id": "mat054",
@@ -12014,14 +12160,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "M-rGO (Mesoporous reduced graphene oxide) — electrode material with density 800 kg/m³",
      "applications": [
       "electrode"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12070,14 +12216,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "MarM-247 (Ni superalloy) — refractory material with density 8440 kg/m³",
      "applications": [
       "refractory"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12102,14 +12248,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Nickel-63 (isotope) — radioisotope material with density 8900 kg/m³",
      "applications": [
       "radioisotope"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12140,14 +12286,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "PEEK (Polyetheretherketone) — polymer material with density 1320 kg/m³",
      "applications": [
       "polymer"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12176,14 +12322,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "PVDF-TrFE-CFE terpolymer — electroactive_polymer material with density 1880 kg/m³",
      "applications": [
       "electroactive_polymer"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12208,14 +12354,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Plutonium-238 (isotope) — radioisotope material with density 19800 kg/m³",
      "applications": [
       "radioisotope"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12240,14 +12386,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Strontium-90 (isotope) — radioisotope material with density 2600 kg/m³",
      "applications": [
       "radioisotope"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12278,7 +12424,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Ti-6Al-4V Grade 5 (powder for SLM) — structural material with density 4430 kg/m³",
@@ -12288,7 +12434,8 @@
      "applications": [
       "structural"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "specific_strength_kNm_kg": 0.21
     },
     {
      "id": "mat062",
@@ -12318,7 +12465,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Ti-MMC (Ti-6Al-4V+10%TiC) — composite material with density 4500 kg/m³",
@@ -12328,7 +12475,8 @@
      "applications": [
       "composite"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "specific_strength_kNm_kg": 0.21
     },
     {
      "id": "mat063",
@@ -12356,14 +12504,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "TiC (Titanium Carbide) — ceramic material with density 4940 kg/m³",
      "applications": [
       "ceramic"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12392,14 +12540,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "TiN (Titanium Nitride PVD coating) — ceramic_coating material with density 5240 kg/m³",
      "applications": [
       "ceramic_coating"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12428,14 +12576,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "TrFE (Trifluoroethylene copolymer) — electroactive_polymer material with density 1750 kg/m³",
      "applications": [
       "electroactive_polymer"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12466,7 +12614,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "UHMWPE (Ultra-High Molecular Weight PE) — polymer material with density 930 kg/m³",
@@ -12476,7 +12624,8 @@
      "applications": [
       "polymer"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "specific_strength_kNm_kg": 3.87
     },
     {
      "id": "mat067",
@@ -12506,7 +12655,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "W-Ni-Fe (Tungsten-Nickel-Iron alloy) — refractory material with density 17000 kg/m³",
@@ -12516,7 +12665,8 @@
      "applications": [
       "refractory"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "specific_strength_kNm_kg": 0.05
     },
     {
      "id": "mat068",
@@ -12544,14 +12694,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "WC-Co (Tungsten Carbide-Cobalt) — ceramic material with density 14800 kg/m³",
      "applications": [
       "ceramic"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12576,14 +12726,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Coltan (Columbite-Tantalite ore) — refractory_ore material with density 8000 kg/m³",
      "applications": [
       "refractory_ore"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12614,14 +12764,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Hyper-alloy (canon T-800 frame) — structural_canon material with density 4500 kg/m³",
      "applications": [
       "structural_canon"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12646,14 +12796,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Aluminum fin (radiator) — thermal_conductor material with density 2700 kg/m³",
      "applications": [
       "thermal_conductor"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12684,7 +12834,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "SLM 3D-printed Ti-6Al-4V (post-HIP) — structural_processed material with density 4430 kg/m³",
@@ -12694,7 +12844,8 @@
      "applications": [
       "structural_processed"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "specific_strength_kNm_kg": 0.21
     },
     {
      "id": "mat073",
@@ -12718,14 +12869,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Thorium-232 (fertile isotope) — radioisotope material with density 11700 kg/m³",
      "applications": [
       "radioisotope"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12750,14 +12901,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "LLZO (Lithium Lanthanum Zirconate Li7La3Zr2O12) — solid_electrolyte material with density 5100 kg/m³",
      "applications": [
       "solid_electrolyte"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12788,14 +12939,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "ZTA (Zirconia Toughened Alumina) — ceramic_composite material with density 4200 kg/m³",
      "applications": [
       "ceramic_composite"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12820,14 +12971,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "MgO Aerogel (Magnesium Oxide) — thermal_insulator material with density 50 kg/m³",
      "applications": [
       "thermal_insulator"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12851,14 +13002,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "SACNT-SF (Super-Aligned Carbon Nanotube Sheet Film) — thermal_insulator material with density 500 kg/m³",
      "applications": [
       "thermal_insulator"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12883,14 +13034,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Bismuth Telluride Bi2Te3 TEG — thermoelectric material with density 7700 kg/m³",
      "applications": [
       "thermoelectric"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12915,14 +13066,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Magnesium Antimonide Mg3Sb2 — thermoelectric material with density 3700 kg/m³",
      "applications": [
       "thermoelectric"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12946,14 +13097,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "MXene 2D (Transition Metal Carbide) — nanomaterial_2d material with density 3500 kg/m³",
      "applications": [
       "nanomaterial_2d"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -12982,14 +13133,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Kevlar XP 600D (Aramid fabric) — structural_fiber material with density 1440 kg/m³",
      "applications": [
       "structural_fiber"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13013,14 +13164,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Perftoran (Perfluorocarbon blood substitute) — biologic_blood_substitute material with density 1180 kg/m³",
      "applications": [
       "biologic_blood_substitute"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13045,14 +13196,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Anodisc 47 (Al2O3 200nm membrane) — ceramic_membrane material with density 3980 kg/m³",
      "applications": [
       "ceramic_membrane"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13077,14 +13228,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Lithium Hydroxide LiOH (CO2 scrubber) — chemical_absorbent material with density 1460 kg/m³",
      "applications": [
       "chemical_absorbent"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13109,14 +13260,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Barium Hydroxide Ba(OH)2 (CO2 scrubber) — chemical_absorbent material with density 3180 kg/m³",
      "applications": [
       "chemical_absorbent"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13145,14 +13296,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Parylene C (Chemical vapor deposition coating) — polymer_coating material with density 1290 kg/m³",
      "applications": [
       "polymer_coating"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13177,14 +13328,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "FD-SOI (Fully Depleted Silicon-on-Insulator) — semiconductor_wafer material with density 2330 kg/m³",
      "applications": [
       "semiconductor_wafer"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13209,14 +13360,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "MnSb2 (Manganese Antimonide actuator) — actuator_shape_memory material with density 4860 kg/m³",
      "applications": [
       "actuator_shape_memory"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13244,14 +13395,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Graphene 0.3% mass (lipid-matrix dispersion) — nanomaterial_composite material with density 1450 kg/m³",
      "applications": [
       "nanomaterial_composite"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13280,14 +13431,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Kevlar XP 600D + MXene composite — composite_armor material with density 1500 kg/m³",
      "applications": [
       "composite_armor"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13311,14 +13462,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Bi2Te3 + Mg3Sb2 TEG cascade — thermoelectric_composite material with density 6500 kg/m³",
      "applications": [
       "thermoelectric_composite"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13342,14 +13493,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "VO₂ (Vanadium Dioxide thermochromic) — thermochromic_coating material with density 4670 kg/m³",
      "applications": [
       "thermochromic_coating"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13373,14 +13524,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "MgSO₄·7H₂O (Magnesium Sulfate Heptahydrate / Epsom Salt PCM) — thermal_storage material with density 1680 kg/m³",
      "applications": [
       "thermal_storage"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13404,14 +13555,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Po-210 (Polonium-210 isotope) — radioisotope material with density 9320 kg/m³",
      "applications": [
       "radioisotope"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13435,14 +13586,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "FKM Viton (Fluoroelastomer) — polymer_elastomer material with density 1830 kg/m³",
      "applications": [
       "polymer_elastomer"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13465,14 +13616,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "PHDE (Polymer High-Dielectric Elastomer) — electroactive_polymer material with density 1200 kg/m³",
      "applications": [
       "electroactive_polymer"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13495,14 +13646,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Enduralloy (work-hardened alloy) — structural_alloy material with density 7800 kg/m³",
      "applications": [
       "structural_alloy"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13525,14 +13676,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "CNT Fiber (cross-linked carbon nanotube) — nanomaterial material with density 1300 kg/m³",
      "applications": [
       "nanomaterial"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13583,14 +13734,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Silicon Carbide (SiC) Monocrystalline — ceramic_monocrystal material with density 3200 kg/m³",
      "applications": [
       "ceramic_monocrystal"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13627,14 +13778,15 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "year": 2026,
      "description": "Inconel 718 (Ni-Fe superalloy) — refractory material with density 8190 kg/m³",
      "applications": [
       "refractory"
      ],
-     "corrosion_resistance": "Not specified",
-     "biocompatible": false
+     "corrosion_resistance": "Not specified (needs testing)",
+     "biocompatible": false,
+     "specific_strength_kNm_kg": 0.15
     },
     {
      "id": "mat101",
@@ -13686,7 +13838,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Helium (He) Working Gas — noble_gas material with density 7310 kg/m³",
@@ -13694,7 +13846,7 @@
      "applications": [
       "noble_gas"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13751,7 +13903,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "DLC (Diamond-Like Carbon) Coating — carbon_coating material with density 7400 kg/m³",
@@ -13759,7 +13911,7 @@
      "applications": [
       "carbon_coating"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13792,14 +13944,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "year": 2026,
      "description": "Nikasil (Ni-SiC composite coating) — electroplated_composite material with density 13530 kg/m³",
      "density_kg_m3": 13530,
      "applications": [
       "electroplated_composite"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13861,14 +14013,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "year": 2026,
      "description": "Porous SiC (Gas Bearing Material) — porous_ceramic material with density 8650 kg/m³",
      "density_kg_m3": 8650,
      "applications": [
       "porous_ceramic"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13899,7 +14051,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "CrN (Chromium Nitride) Coating — ceramic_coating material with density 5260 kg/m³",
@@ -13907,7 +14059,7 @@
      "applications": [
       "ceramic_coating"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -13941,15 +14093,16 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Epoxy (adhesive resin) — polymer_adhesive material with density 1200 kg/m³",
      "applications": [
       "polymer_adhesive"
      ],
-     "corrosion_resistance": "Not specified",
-     "biocompatible": false
+     "corrosion_resistance": "Not specified (needs testing)",
+     "biocompatible": false,
+     "specific_strength_kNm_kg": 0.06
     },
     {
      "id": "mat107",
@@ -13995,14 +14148,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "PTFE Teflon (Polytetrafluoroethylene) — polymer_fluoropolymer material with density 2200 kg/m³",
      "applications": [
       "polymer_fluoropolymer"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14033,14 +14186,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Glass (silica) — ceramic_amorphous material with density 2500 kg/m³",
      "applications": [
       "ceramic_amorphous"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14093,14 +14246,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Skutterudite (CoSb3 thermoelectric) — thermoelectric_semiconductor material with density 6800 kg/m³",
      "applications": [
       "thermoelectric_semiconductor"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14146,7 +14299,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "SnSe (Tin Selenide thermoelectric) — thermoelectric_semiconductor material with density 7850 kg/m³",
@@ -14154,7 +14307,7 @@
      "applications": [
       "thermoelectric_semiconductor"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14192,7 +14345,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "PbTe (Lead Telluride thermoelectric) — thermoelectric_semiconductor material with density 7900 kg/m³",
@@ -14200,7 +14353,7 @@
      "applications": [
       "thermoelectric_semiconductor"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14238,14 +14391,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Concrete (construction) — structural_composite material with density 2400 kg/m³",
      "applications": [
       "structural_composite"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14280,14 +14433,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Quartz (SiO2 crystal) — ceramic_crystalline material with density 2650 kg/m³",
      "applications": [
       "ceramic_crystalline"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14321,14 +14474,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Wood (cellulose composite) — organic_natural material with density 600 kg/m³",
      "applications": [
       "organic_natural"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14384,7 +14537,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "U-235 (Uranium-235 fissile isotope) — radioisotope_fissile material with density 7900 kg/m³",
@@ -14392,7 +14545,7 @@
      "applications": [
       "radioisotope_fissile"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14429,14 +14582,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "year": 2026,
      "description": "PEM Fuel Cell Membrane (Nafion) — fuel_cell_membrane material with density 7850 kg/m³",
      "density_kg_m3": 7850,
      "applications": [
       "fuel_cell_membrane"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14477,14 +14630,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "year": 2026,
      "description": "Aluminum-Air Fuel Cell — metal_air_battery material with density 7800 kg/m³",
      "density_kg_m3": 7800,
      "applications": [
       "metal_air_battery"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14521,14 +14674,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "year": 2026,
      "description": "TiFe Metal Hydride (H₂ storage) — hydrogen_storage material with density 7300 kg/m³",
      "density_kg_m3": 7300,
      "applications": [
       "hydrogen_storage"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14564,7 +14717,7 @@
      "verification_status": "VERIFIED",
      "verification_source": "Auto-filled from user-provided list",
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "MoS2 (Molybdenum Disulfide solid lubricant) — solid_lubricant material with density 7200 kg/m³",
@@ -14572,7 +14725,7 @@
      "applications": [
       "solid_lubricant"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14609,7 +14762,7 @@
      "verification_status": "VERIFIED",
      "verification_source": "Auto-filled from user-provided list",
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "EPDM (Ethylene-Propylene-Diene Monomer rubber) — elastomer material with density 1450 kg/m³",
@@ -14617,7 +14770,7 @@
      "applications": [
       "elastomer"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14655,7 +14808,7 @@
      "verification_status": "VERIFIED",
      "verification_source": "Auto-filled from user-provided list",
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "COPV (Carbon Overwrapped Pressure Vessel composite) — pressure_vessel material with density 1400 kg/m³",
@@ -14663,7 +14816,7 @@
      "applications": [
       "pressure_vessel"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14702,7 +14855,7 @@
      "verification_status": "VERIFIED",
      "verification_source": "Auto-filled from user-provided list",
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Hydraulic Fluid (water-glycol emulsion 21 MPa rated) — hydraulic_fluid material with density 1190 kg/m³",
@@ -14710,7 +14863,7 @@
      "applications": [
       "hydraulic_fluid"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14747,7 +14900,7 @@
      "verification_status": "VERIFIED",
      "verification_source": "Auto-filled from user-provided list",
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Smart Braid (Kevlar + CNT strain-sensor hybrid) — smart_fiber_composite material with density 1340 kg/m³",
@@ -14755,7 +14908,7 @@
      "applications": [
       "smart_fiber_composite"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14777,7 +14930,7 @@
      "verification_date": "2026-10-23",
      "verification_source": "User-provided status: real",
      "user_provided_status": "real",
-     "replaces": "Not specified",
+     "replaces": null,
      "type": "Дополнение к Po-210 бустеру (длительный)",
      "reality_note": "Actinium-227 isotope. T½ 21.8 years, 14 W/g. Longer duration than Po-210 (T½ 138 days). Alternative for RTG booster applications.",
      "developer": "Unknown",
@@ -14789,7 +14942,7 @@
      "applications": [
       "radioisotope"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14817,7 +14970,7 @@
      "applications": [
       "structural"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14835,7 +14988,7 @@
      "verification_date": "2026-10-23",
      "verification_source": "User-provided status: real",
      "user_provided_status": "real",
-     "replaces": "Not specified",
+     "replaces": null,
      "type": "Дополнение",
      "developer": "Baskaran 2024",
      "year": 2026,
@@ -14845,7 +14998,7 @@
      "applications": [
       "structural"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14863,7 +15016,7 @@
      "verification_date": "2026-10-23",
      "verification_source": "User-provided status: real",
      "user_provided_status": "real",
-     "replaces": "Not specified",
+     "replaces": null,
      "type": "Дополнение",
      "developer": "Research",
      "year": 2026,
@@ -14873,7 +15026,7 @@
      "applications": [
       "armor"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14891,7 +15044,7 @@
      "verification_date": "2026-10-23",
      "verification_source": "User-provided status: real",
      "user_provided_status": "real",
-     "replaces": "Not specified",
+     "replaces": null,
      "type": "Дополнение",
      "developer": "NASA",
      "year": 2026,
@@ -14905,7 +15058,8 @@
      "applications": [
       "armor"
      ],
-     "biocompatible": false
+     "biocompatible": false,
+     "specific_strength_kNm_kg": 1.89
     },
     {
      "id": "mat129",
@@ -14932,7 +15086,7 @@
      "applications": [
       "armor"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14950,7 +15104,7 @@
      "verification_date": "2026-10-23",
      "verification_source": "User-provided status: real",
      "user_provided_status": "real",
-     "replaces": "Not specified",
+     "replaces": null,
      "type": "Дополнение",
      "developer": "Research",
      "year": 2026,
@@ -14960,7 +15114,7 @@
      "applications": [
       "armor"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -14989,7 +15143,7 @@
      "applications": [
       "radioisotope"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -15017,7 +15171,7 @@
      "applications": [
       "elastomer"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -15035,7 +15189,7 @@
      "verification_date": "2026-10-23",
      "verification_source": "User-provided status: real",
      "user_provided_status": "real",
-     "replaces": "Not specified",
+     "replaces": null,
      "type": "Дополнение",
      "developer": "Element Six",
      "year": 2026,
@@ -15047,7 +15201,7 @@
      "applications": [
       "thermal"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     },
     {
@@ -15072,7 +15226,7 @@
      "applications": [
       "atmosphere"
      ],
-     "corrosion_resistance": "Not specified",
+     "corrosion_resistance": "Not specified (needs testing)",
      "biocompatible": false
     }
    ],
@@ -15446,9 +15600,10 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Akida AKD1000 — neuromorphic processor, ~30 mW, 1.5 TOPS, on-chip learning.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "Akida AKD1000 (BrainChip) — cpu technology",
-     "source": "Auto-filled from description: Akida AKD1000 (BrainChip)"
+     "source": "Auto-filled from description: Akida AKD1000 (BrainChip)",
+     "heat_generation_W": 0.0
     },
     {
      "id": "tec002",
@@ -15804,9 +15959,10 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "GR801 — rad-hard SoC, NOEL-V RISC-V + Akida, 28nm FDSOI, 50-100 krad TID.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "GR801 SoC (Frontgrade Gaisler) — cpu technology",
-     "source": "Auto-filled from description: GR801 SoC (Frontgrade Gaisler)"
+     "source": "Auto-filled from description: GR801 SoC (Frontgrade Gaisler)",
+     "heat_generation_W": 0.8
     },
     {
      "id": "tec003",
@@ -16162,7 +16318,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "FPSE Stirling NASA — SRG110 110-We, ASRG for deep space, NASA Glenn.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "FPSE Stirling (NASA ASC-e/SRSC) — converter technology",
      "source": "Auto-filled from description: FPSE Stirling (NASA ASC-e/SRSC)"
     },
@@ -16520,7 +16676,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "HALVE — 50.5 W/kg, 971%/s peak strain, 1100V driving voltage.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "HALVE (ETH Zurich 2024) — actuator technology",
      "source": "Auto-filled from description: HALVE (ETH Zurich 2024)"
     },
@@ -16700,7 +16856,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Mcibben PAM — inflatable tube + braided mesh, contracts axially.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "McKibben PAM (hydraulic) — actuator technology",
      "source": "Auto-filled from description: McKibben PAM (hydraulic)"
     },
@@ -17058,7 +17214,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "TPV InGaAs — 0.55 eV, 44% efficiency air-bridge cells, InAs 71% EQE.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "TPV InGaAs (0.55 eV) — converter_backup technology",
      "source": "Auto-filled from description: TPV InGaAs (0.55 eV)"
     },
@@ -17098,7 +17254,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Ni-63 betavoltaic — half-life 100y → battery 50-100y, non-thermal.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "Ni-63 Betavoltaic 4H-SiC — standby_power technology",
      "source": "Auto-filled from description: Ni-63 Betavoltaic 4H-SiC"
     },
@@ -17456,7 +17612,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Po-210 RTG — 1.8 Wt in Ni-coated steel, T½ 138 days, demonstrated space use.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "Po-210 RTG Booster — power_booster technology",
      "lifetime_years": "Unknown",
      "source": "Auto-filled from description: Po-210 RTG Booster"
@@ -17811,10 +17967,11 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Ceres Power SOFC — 65% efficiency, 450-630°C, multi-fuel.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "Ceres Power SOFC on NH₃ — fuel_cell technology",
      "lifetime_years": "Unknown",
-     "source": "Auto-filled from description: Ceres Power SOFC on NH₃"
+     "source": "Auto-filled from description: Ceres Power SOFC on NH₃",
+     "heat_generation_W": 250.0
     },
     {
      "id": "tec010",
@@ -17852,7 +18009,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "M-rGO — 99.5 Wh/L, 69.2 kW/L, scalable, Ionic Industries spinout.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "M-rGO Supercapacitor (Monash 2025) — buffer technology",
      "source": "Auto-filled from description: M-rGO Supercapacitor (Monash 2025)"
     },
@@ -18208,7 +18365,7 @@
      "source_url": "https://www.tsinghua.edu.cn/en/info/1244/2428.htm",
      "verification_source": "Inherited from mat012",
      "verification_note": "Inherits from mat012 SACNT-SF (Tsinghua technology, thermal insulation application).",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "SACNT-SF Thermal Insulation — insulation technology",
      "lifetime_years": "Unknown",
      "source": "Auto-filled from description: SACNT-SF Thermal Insulation"
@@ -18567,7 +18724,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "FD-SOI — UTBB, FBB, radiation immunity, 22nm FDX by GlobalFoundries.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "FD-SOI 22nm (STMicroelectronics) — semiconductor technology",
      "source": "Auto-filled from description: FD-SOI 22nm (STMicroelectronics)"
     },
@@ -18923,7 +19080,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "SOT-MRAM — spin-orbit torque, 2T1MTJ, 400ps switching, no read disturb.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "SOT-MRAM (Everspin) — memory technology",
      "source": "Auto-filled from description: SOT-MRAM (Everspin)"
     },
@@ -19279,7 +19436,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "DO-254 — Design Assurance Guidance for Airborne Electronic Hardware, TMR 2/3 voting.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "TMR 2/3 DO-254 — redundancy technology",
      "source": "Auto-filled from description: TMR 2/3 DO-254"
     },
@@ -19635,7 +19792,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Si photonics CPO — 200 GB/s per direction, Intel Stratix 10 FPGA integration.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "Si-фотоника (200 Gbit/s) — interconnect technology",
      "lifetime_years": "Unknown",
      "source": "Auto-filled from description: Si-фотоника (200 Gbit/s)"
@@ -19992,7 +20149,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "4H-SiC betavoltaic — wider bandgap, higher efficiency than Si.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "4H-SiC Betavoltaic — semiconductor technology",
      "lifetime_years": "Unknown",
      "source": "Auto-filled from description: 4H-SiC Betavoltaic"
@@ -20031,7 +20188,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "W-Ni-Fe γ-screen — tungsten heavy alloy, better than lead for gamma shielding.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "W-Ni-Fe γ-screen (46 HVL) — radiation_shield technology",
@@ -20216,7 +20373,7 @@
      "source_url": "https://www.ge.com/healthcare",
      "verification_source": "Inherited from mat013",
      "verification_note": "Inherits from mat013 Anodisc 47 (Whatman, membrane technology).",
-     "replaces": "Not specified",
+     "replaces": null,
      "year": 2026,
      "description": "Anodisc 47 Membrane — gas_filter technology",
      "source": "Auto-filled from description: Anodisc 47 Membrane"
@@ -20400,7 +20557,7 @@
      "source_url": "https://en.wikipedia.org/wiki/Polychlorotrifluoroethylene",
      "verification_source": "Inherited from mat011",
      "verification_note": "Inherits from mat011 PCTFE (Daikin/Chemours, seals application).",
-     "replaces": "Not specified",
+     "replaces": null,
      "year": 2026,
      "description": "PCTFE Seals — seal technology",
      "source": "Auto-filled from description: PCTFE Seals"
@@ -20753,7 +20910,7 @@
      "source_url": "https://www.ensingerplastics.com/en-us/shapes/peek-tecapeek-cf30-black",
      "verification_source": "Inherited from mat023",
      "verification_note": "Inherits from mat023 TCP-PEEK-CF (Ensinger, flex bearings application).",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "TCP-PEEK-CF Flex Bearings — flex_bearing technology",
@@ -21113,7 +21270,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Diamond FinFET — first without H-termination, MOS fins, better than SiC/GaN.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "Diamond FinFET (HRL 2018) — semiconductor_advanced technology",
      "source": "Auto-filled from description: Diamond FinFET (HRL 2018)"
     },
@@ -21465,7 +21622,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "GMG Al-graphene battery — 6 min charge, 290-310 Wh/kg, 10000 cycles.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Al-graphene Battery (250k cycles) — buffer_advanced technology",
@@ -21822,7 +21979,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Skeleton Curved Graphene — $1B valuation, Leipzig Superfactory 4M cells/year.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "Graphene Supercapacitor 2026 — buffer_unlimited technology",
@@ -22181,7 +22338,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Perovskite solar — 30-year projected lifetime.",
-     "replaces": "Not specified",
+     "replaces": null,
      "description": "Perovskite Solar 30y (Princeton 2022) — solar technology",
      "source": "Auto-filled from description: Perovskite Solar 30y (Princeton 2022)"
     },
@@ -22220,7 +22377,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Rolls-Royce LiftSystem — F-35B STOVL, LiftFan + 3BSD nozzle.",
-     "replaces": "Not specified",
+     "replaces": null,
      "year": 2026,
      "description": "Rolls-Royce LiftSystem (89 kN) — propulsion technology",
      "lifetime_years": "Unknown",
@@ -22296,7 +22453,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "M134 Minigun — 7.62×51mm, 6-barrel rotary, 2000-6000 rpm.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "M134 Minigun — weapon technology",
@@ -22487,12 +22644,13 @@
      "verification_status": "FICTIONAL_CANNOT_BE_VERIFIED",
      "verification_note": "Fictional future weapon.",
      "fictional_source": "Terminator franchise",
-     "replaces": "Not specified",
+     "replaces": null,
      "year": 2026,
      "description": "M-25 Plasma Rifle (Westinghouse 40W) — weapon_plasma technology",
      "power_per_unit_W": 40.0,
      "lifetime_years": "Unknown",
-     "source": "Auto-filled from description: M-25 Plasma Rifle (Westinghouse 40W)"
+     "source": "Auto-filled from description: M-25 Plasma Rifle (Westinghouse 40W)",
+     "heat_generation_W": 20.0
     },
     {
      "id": "tec028",
@@ -22849,11 +23007,12 @@
      "verification_status": "FICTIONAL_CANNOT_BE_VERIFIED",
      "verification_note": "Fictional conceptual DEW design.",
      "fictional_source": "Alice v10.1 conceptual",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "ФЛ-4H v4 (Alice's 3-channel DEW) — weapon_laser technology",
-     "source": "Auto-filled from description: ФЛ-4H v4 (Alice's 3-channel DEW)"
+     "source": "Auto-filled from description: ФЛ-4H v4 (Alice's 3-channel DEW)",
+     "heat_generation_W": 180.0
     },
     {
      "id": "tec029",
@@ -23205,7 +23364,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "COPV — composite overwrap + liner, Types 1-4, autofrettage process.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "COPV (Composite Pressure Vessel) — failsafe technology",
@@ -23405,7 +23564,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "Velodyne VLP-16 — 16 channels, 360° scanning, ~8W, 830g.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "3D LIDAR (905nm 200m) — sensor technology",
@@ -23616,7 +23775,7 @@
      "verification_date": "2026-10-22",
      "verification_status": "VERIFIED",
      "wikipedia_summary": "AESA — phased array, 1792 elements at 325W, 145.6/582.4 kW avg/peak.",
-     "replaces": "Not specified",
+     "replaces": null,
      "developer": "Unknown",
      "year": 2026,
      "description": "AESA Radar (X-band 512 elements) — sensor technology",
@@ -23645,7 +23804,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Multi-GNSS (GPS+Galileo+BeiDou)",
      "used_in_count": 0
@@ -23672,7 +23831,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Military IFF Mode 4/5",
      "used_in_count": 0
@@ -23699,7 +23858,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 1.6 GHz satellite, global",
      "used_in_count": 0
@@ -23726,7 +23885,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 2.4 GHz mesh, 100m range",
      "used_in_count": 0
@@ -23753,7 +23912,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Brushless DC fan",
      "used_in_count": 0
@@ -23780,7 +23939,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Water working fluid",
      "used_in_count": 0
@@ -23807,7 +23966,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "melting_point_c": 35.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 35°C phase change, 200 kJ/kg latent",
@@ -23835,7 +23994,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Cu tubes + Al fins",
      "used_in_count": 0
@@ -23862,7 +24021,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 8.9,
      "thermal_conductivity_W_per_mK": 8.9,
      "lifetime_years": "Unknown",
@@ -23891,10 +24050,14 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 1.2M neurons, 10B synapses, ~30 mW, on-chip learning",
-     "used_in_count": 0
+     "used_in_count": 0,
+     "power_W": 30,
+     "neurons": "15B",
+     "synapses": "150B",
+     "heat_generation_W": 15.0
     },
     {
      "id": "tec042",
@@ -23918,7 +24081,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 10.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 8-core 2 GHz, 10W",
@@ -23946,7 +24109,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Triple Modular Redundancy",
      "used_in_count": 0
@@ -23973,7 +24136,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "efficiency_pct": 46.0,
      "melting_point_c": 850.0,
      "lifetime_years": "Unknown",
@@ -24002,7 +24165,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 500.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 500W recharge, 10 min, NH3 fuel",
@@ -24030,7 +24193,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 0.115,
      "half_life_years": 432.0,
      "lifetime_years": "Unknown",
@@ -24059,7 +24222,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 500.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 500W RTG, 28.8y half-life",
@@ -24087,7 +24250,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Backup thermophotovoltaic converter",
      "used_in_count": 0
@@ -24114,7 +24277,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 6-axis accel+gyro",
      "used_in_count": 0
@@ -24141,7 +24304,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: IR thermal camera, 30 fps",
      "used_in_count": 0
@@ -24168,7 +24331,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 360° horizontal, 100m range",
      "used_in_count": 0
@@ -24195,7 +24358,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 20Hz-20kHz",
      "used_in_count": 0
@@ -24222,7 +24385,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Touch detection",
      "used_in_count": 0
@@ -24249,7 +24412,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 40-200 kHz ultrasonic",
      "used_in_count": 0
@@ -24277,7 +24440,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 0.115,
      "half_life_years": 432.0,
      "lifetime_years": "Unknown",
@@ -24307,7 +24470,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 28% system efficiency, 14y design life, FPSE converter",
      "used_in_count": 0
@@ -24335,7 +24498,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 1.2M neurons, 10B synapses, ~30 mW, on-chip learning",
      "used_in_count": 0
@@ -24363,7 +24526,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 8-/4-/1-bit weights, configurable, event-based",
      "used_in_count": 0
@@ -24391,7 +24554,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: CNN2SNN + quantizeml for Akida model conversion",
      "used_in_count": 0
@@ -24419,7 +24582,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Thin film coating (TiN, DLC, SiC)",
      "used_in_count": 0
@@ -24447,7 +24610,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Tribological coating, 800-3000 HV",
      "used_in_count": 0
@@ -24475,7 +24638,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: High-purity Ni-Ti shape memory alloy via EBR",
      "used_in_count": 0
@@ -24503,7 +24666,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Severe plastic deformation for ultra-fine grain metals",
      "used_in_count": 0
@@ -24531,7 +24694,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 640×512 LWIR microbolometer, 30 fps",
      "used_in_count": 0
@@ -24559,7 +24722,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "melting_point_c": 850.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 46% converter efficiency, 850°C hot end, He 3.65 MPa",
@@ -24588,7 +24751,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "melting_point_c": 19.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Ga-In-Sn eutectic, -19°C melting, mimetic polyalloy modern analogue",
@@ -24617,7 +24780,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 1.5,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: RISC-V SOI rad-hard 1 GHz, 1.5W, MIL-STD-883",
@@ -24646,7 +24809,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 0.8-1.3 kV, PVDF-TrFE-CFE+MgO, edge-lamellae",
      "used_in_count": 0
@@ -24674,7 +24837,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "melting_point_c": 920.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 920°C/100MPa/2h for Ti SLM post-processing",
@@ -24703,7 +24866,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: In-memory computing, 100,000× lower energy",
      "used_in_count": 0
@@ -24731,7 +24894,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 60.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 275 TOPS, 60W, 8-core Arm Cortex, 100×87×17mm",
@@ -24760,7 +24923,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Compressive residual stress for fatigue life improvement",
      "used_in_count": 0
@@ -24788,7 +24951,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 128 neural cores, 1.15B neurons (in 140k system), event-based",
      "used_in_count": 0
@@ -24816,7 +24979,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 128 cores + 6 embedded processors, 10× faster than Loihi 1",
      "used_in_count": 0
@@ -24844,7 +25007,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Investment casting for turbine blades, Microcast process",
      "used_in_count": 0
@@ -24872,7 +25035,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Braided sleeve + bladder, contracts under pressure",
      "used_in_count": 0
@@ -24900,7 +25063,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Single-crystal Ni superalloy casting for turbine blades",
      "used_in_count": 0
@@ -24928,7 +25091,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Ni-SiC electrocomposite for cylinder bores",
      "used_in_count": 0
@@ -24956,7 +25119,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: In-memory compute architecture, 100,000× lower energy",
      "used_in_count": 0
@@ -24984,7 +25147,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "density_kg_m3": 0.88,
      "melting_point_c": 35.0,
      "lifetime_years": "Unknown",
@@ -25014,7 +25177,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Dielectric elastomer actuator for fast precise motion",
      "used_in_count": 0
@@ -25042,7 +25205,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Thin film coating (TiN, DLC, AlCrN)",
      "used_in_count": 0
@@ -25070,7 +25233,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Radiation-hard RISC-V on SOI wafer for space",
      "used_in_count": 0
@@ -25098,7 +25261,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Solid-state thermal-to-electric conversion, no moving parts",
      "used_in_count": 0
@@ -25126,7 +25289,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Organic paraffin PCMs for thermal management",
      "used_in_count": 0
@@ -25154,7 +25317,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Powder bed fusion for metals (Ti-6Al-4V, AlSi10Mg)",
      "used_in_count": 0
@@ -25182,7 +25345,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Ni-Ti alloy, 23-26 MPa, +5 kN instant (heated)",
      "used_in_count": 0
@@ -25210,7 +25373,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 500.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 500W recharge, NH3 fuel, 10 min",
@@ -25239,7 +25402,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Non-volatile, radiation-hard, 32 MB capacity",
      "used_in_count": 0
@@ -25267,7 +25430,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "melting_point_c": 2700.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Wide-bandgap semiconductor, 2700°C melting",
@@ -25296,7 +25459,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Closed-cycle regenerative gas engine, 46% peak efficiency",
      "used_in_count": 0
@@ -25324,7 +25487,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 27 kW/kg, ≤1V activation, fine motor control",
      "used_in_count": 0
@@ -25352,7 +25515,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 500.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 500W RTG, SnSe thermoelectric cascade",
@@ -25381,7 +25544,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 3× redundancy + majority voting for SEU mitigation",
      "used_in_count": 0
@@ -25409,7 +25572,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: BLDC motor + PEEK string, alternative to TCP",
      "used_in_count": 0
@@ -25437,7 +25600,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 28nm High-k Metal Gate CMOS, industry standard",
      "used_in_count": 0
@@ -25465,7 +25628,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: High-purity Ni-Ti via vacuum arc remelting",
      "used_in_count": 0
@@ -25493,7 +25656,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Th-232 fertile, breeds U-233 fissile via neutron capture + 2× beta decay",
      "used_in_count": 0
@@ -25521,7 +25684,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 100 GHz 6G uplink, 5 km LoS, −45 to −50 dB stealth, hidden in cervical vertebra",
      "used_in_count": 0
@@ -25549,7 +25712,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Liver CRISPR edit: PON1 enzyme ×40 — neutralizes VX, sarin, organo-phosphates",
      "used_in_count": 0
@@ -25577,7 +25740,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Liver CRISPR: GSTM1 glutathione S-transferase for enhanced toxin metabolism",
      "used_in_count": 0
@@ -25605,7 +25768,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Olfactory CRISPR: OR2J3 receptor ×3 — enhanced smell for detection",
      "used_in_count": 0
@@ -25633,7 +25796,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: CRISPR HLA-G upregulation: prevents brain rejecting artificial vascular network",
      "used_in_count": 0
@@ -25661,7 +25824,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Perfluorocarbon emulsion (perflubron), 0.16-0.18 μm particles, +30% O2 transport",
      "used_in_count": 0
@@ -25689,7 +25852,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Ti-honeycomb + MgO aerogel thermal insulation + Parylene C; protects human brain in cyborg",
      "used_in_count": 0
@@ -25717,7 +25880,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 28nm FD-SOI: rad-hard low-power SoC, 256MB on-chip, 8×6mm package",
      "used_in_count": 0
@@ -25745,7 +25908,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 60g, 8 cm³, 200 L/min peak, 100+ year MTBF, composite valves LLZO+ZTA",
      "used_in_count": 0
@@ -25773,7 +25936,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 500.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Mesoporous reduced graphene oxide supercapacitors, 500 Wh/kg, 10000+ cycles",
@@ -25802,7 +25965,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Manganese antimonide: magneto-caloric / shape-memory effect, 5kN instant",
      "used_in_count": 0
@@ -25830,7 +25993,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: CVD conformal coating 5 μm: chemical protection vs VX, sarin, mustard gas",
      "used_in_count": 0
@@ -25858,7 +26021,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 0.004,
      "thermal_conductivity_W_per_mK": 0.004,
      "lifetime_years": "Unknown",
@@ -25888,7 +26051,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Closed-circuit breathing: LiOH+Ba(OH)2 scrubbers, 8h cycle, 2×500g cartridges",
      "used_in_count": 0
@@ -25916,7 +26079,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Alumina membrane 200nm pore, 99.97% particle filtration for alveolar protection",
      "used_in_count": 0
@@ -25944,7 +26107,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: 1024-channel brain-computer interface, FDA-approved 2024, 96% decode accuracy",
      "used_in_count": 0
@@ -25971,7 +26134,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Quantum Cascade Laser for sensor blinding, 2500m range, mid-IR spectrum",
      "used_in_count": 0
@@ -25998,7 +26161,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Ultra-Short Pulse Laser for sensor blinding, 1500m range, femtosecond pulses",
      "used_in_count": 0
@@ -26025,7 +26188,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "efficiency_pct": 67.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: High-power laser diodes, 50-67% efficiency, used in ФЛ-4H v4 CW optical output",
@@ -26053,7 +26216,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "efficiency_pct": 67.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: High-power laser diodes, 50-67% efficiency, commercial supplier for ФЛ-4H v4",
@@ -26081,7 +26244,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Real-time OS for MIL-STD-883 rad-hard embedded systems, used in T-800 CPU control",
      "used_in_count": 0
@@ -26108,7 +26271,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Robotics middleware for sensor fusion, actuator control, navigation — runs on ARM Cortex-A78AE",
      "used_in_count": 0
@@ -26135,7 +26298,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Fictional neural net processor with learning capability, ~35mm die, 3D hypercube construction, COBOL",
      "used_in_count": 0
@@ -26162,7 +26325,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 400.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Industry-standard SLM 3D printer for Ti-6Al-4V, AlSi10Mg. 400W laser, 60μm layer, Ar atmosphere, bui",
@@ -26190,7 +26353,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "mass_kg": 50.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: U-235 nuclear microreactor, 1-10 kW electric, 50 kg, 15-year design life. Used in HK-Aerial/Tank pow",
@@ -26218,7 +26381,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Industrial McKibben Pneumatic Artificial Muscle series. DMSP (contractile) + MAS (pull/push). Used i",
      "used_in_count": 0
@@ -26245,7 +26408,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Left Ventricular Assist Device, 60g pump, 200 L/min peak, 100+ year MTBF, magnetic levitation impell",
      "used_in_count": 0
@@ -26272,7 +26435,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Miniature Ventricular Assist Device, compact continuous-flow pump for cardiac support",
      "used_in_count": 0
@@ -26299,7 +26462,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: BLDC motor driver IC for TSA actuators, position feedback, FOC control",
      "used_in_count": 0
@@ -26326,7 +26489,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Automotive-grade MCU for SMA thermal PID control, ISO 26262 ASIL-D certified",
      "used_in_count": 0
@@ -26353,7 +26516,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Ferrite bead for EMI suppression on actuator power lines, high-frequency noise filtering",
      "used_in_count": 0
@@ -26380,7 +26543,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: High-precision data acquisition system for strain gauge measurement, T-800 joint telemetry",
      "used_in_count": 0
@@ -26407,7 +26570,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Commercial QCL manufacturer, mid-IR spectrum, for sensor blinding in ФЛ-4H v4 (2500m range)",
      "used_in_count": 0
@@ -26434,7 +26597,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Ni-63 betavoltaic battery, 100 μW, 15×15×5 mm, 50-year life, 3V output",
      "used_in_count": 0
@@ -26461,7 +26624,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 500.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: SOFC running on ammonia (NH₃) fuel, 500W output, alternative to Lyten Li-S for field recharge",
@@ -26489,7 +26652,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Type IV composite pressure vessel for hydrogen/Am-241 gas storage, carbon fiber overwrapped",
      "used_in_count": 0
@@ -26516,7 +26679,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: X-band AESA radar with 512 T/R modules, for HK-Aerial/Tank targeting and surveillance",
      "used_in_count": 0
@@ -26543,7 +26706,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Perovskite solar cell with 30-year lifetime (vs standard 25y), for Aerostat/HK-Aerial backup power",
      "used_in_count": 0
@@ -26570,7 +26733,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Tungsten-Nickel-Iron alloy γ-radiation screen, 46 Half-Value Layers, for RTG shielding",
      "used_in_count": 0
@@ -26597,7 +26760,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: RTCA DO-254: Design Assurance Guidance for Airborne Electronic Hardware. For HK-Aerial avionics.",
      "used_in_count": 0
@@ -26624,7 +26787,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Silicon photonics interconnect for high-speed data, 200 Gbit/s, for CPU-memory bus",
      "used_in_count": 0
@@ -26651,7 +26814,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: RAD750 radiation-hardened processor, 200 MHz, 1M rad, for HK-Tank triple-redundant avionics",
      "used_in_count": 0
@@ -26678,7 +26841,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Alternative SLM 3D printer to EOS M 290, for Ti-6Al-4V and refractory alloys",
      "used_in_count": 0
@@ -26705,7 +26868,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Alternative McKibben PAM supplier, Shadow Robot Company makes dexterous hands with PAM actuators",
      "used_in_count": 0
@@ -26732,7 +26895,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "mass_kg": 90.0,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Humanoid robot reference: 1.9m height, 90kg, 56 DoF, 4h battery, IP67. Assembly time baseline: 24h",
@@ -26760,7 +26923,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: F-35B LiftSystem: 24 kN lift, vectored thrust, for HK-Aerial VTOL propulsion",
      "used_in_count": 0
@@ -26787,7 +26950,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Electric motorcycle in-wheel hub motor, 107 kW, for Mototerminator propulsion",
      "used_in_count": 0
@@ -26859,7 +27022,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -26908,7 +27071,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -26965,7 +27128,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -27020,7 +27183,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -27077,7 +27240,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -27136,7 +27299,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -27187,7 +27350,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -27230,7 +27393,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -27291,7 +27454,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -27362,7 +27525,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -27421,7 +27584,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -27470,7 +27633,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -27515,7 +27678,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -27560,7 +27723,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -27609,7 +27772,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -27656,7 +27819,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -27687,7 +27850,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -27739,7 +27902,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "melting_point_c": 950.0,
      "lifetime_years": "Unknown",
      "used_in_count": 0
@@ -27789,7 +27952,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 456.0,
      "mass_kg": 4.8,
      "lifetime_years": "Unknown",
@@ -27822,7 +27985,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "specifications": "Auto-filled from description: Mechanical or electromagnetic brake for stopping/sholding motion. Friction brakes (disc/drum), regen",
      "used_in_count": 0
@@ -27884,7 +28047,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 710.0,
      "melting_point_c": 130.0,
      "lifetime_years": "Unknown",
@@ -27954,7 +28117,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -27993,7 +28156,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "lifetime_years": "Unknown",
      "used_in_count": 0
     },
@@ -28034,7 +28197,7 @@
       "User-provided list (2026-10-23)"
      ],
      "used_in_models": [],
-     "replaces": "Not specified",
+     "replaces": null,
      "power_per_unit_W": 1300.0,
      "lifetime_years": "Unknown",
      "used_in_count": 0
@@ -28098,7 +28261,7 @@
       "nextgen_reality": "REAL (CDR passed, L3Harris)",
       "overall_verdict": "Stirling theoretically superior but speculative; NextGen RTG practically superior (proven, real)"
      },
-     "replaces": "Not specified",
+     "replaces": null,
      "used_in_count": 0,
      "reality_status": "MODERN_ANALOGUE",
      "reality_note": "NextGen RTG (L3Harris) — real-world converter technology",
@@ -28112,7 +28275,7 @@
      "developer": "Heidelberg University",
      "year": 2026,
      "description": "Spiking neural network chip. Massively parallel neuromorphic computing.",
-     "replaces": "Not specified",
+     "replaces": null,
      "type": "Дополнение к Loihi 2",
      "sources": [
       "User-provided list (2026-10-23)"
@@ -28130,7 +28293,9 @@
      "reality_status": "MODERN_ANALOGUE",
      "reality_note": "SpiNNaker 2 (Heidelberg) — real-world processor technology",
      "usage_status": "in_use",
-     "source": "Auto-filled from description: Spiking neural network chip. Massively parallel neuromorphic computing."
+     "source": "Auto-filled from description: Spiking neural network chip. Massively parallel neuromorphic computing.",
+     "power_W": 2,
+     "heat_generation_W": 1.0
     },
     {
      "id": "tec172",
@@ -28139,7 +28304,7 @@
      "developer": "Welion",
      "year": 2026,
      "description": "Solid-state lithium-metal battery. 450-824 Wh/kg (824 in lab). For sustained loads.",
-     "replaces": "Not specified",
+     "replaces": null,
      "type": "Дополнение к M-rGO",
      "sources": [
       "User-provided list (2026-10-23)"
@@ -28158,7 +28323,10 @@
      "reality_status": "MODERN_ANALOGUE",
      "reality_note": "Welion SSB литий-металл (450-824 Wh/kg) — real-world battery technology",
      "usage_status": "in_use",
-     "source": "Auto-filled from description: Solid-state lithium-metal battery. 450-824 Wh/kg (824 in lab). For sustained loa"
+     "source": "Auto-filled from description: Solid-state lithium-metal battery. 450-824 Wh/kg (824 in lab). For sustained loa",
+     "power_W": 824,
+     "efficiency_pct": 35,
+     "heat_generation_W": 412.0
     },
     {
      "id": "tec174",
@@ -28265,7 +28433,9 @@
      "reality_status": "MODERN_ANALOGUE",
      "reality_note": "Two-phase microchannel heat sink + graphene/CNT — real-world cooling technology",
      "usage_status": "in_use",
-     "source": "Auto-filled from description: Two-phase microchannel + graphene/CNT. 100-600 W/m·K, -30% contact resistance."
+     "source": "Auto-filled from description: Two-phase microchannel + graphene/CNT. 100-600 W/m·K, -30% contact resistance.",
+     "power_W": 24,
+     "heat_generation_W": 12.0
     },
     {
      "id": "tec192",
@@ -28274,7 +28444,7 @@
      "developer": "NASA",
      "year": 2026,
      "description": "V-Groove radiator. ε=0.85 in 8-13 μm window.",
-     "replaces": "Not specified",
+     "replaces": null,
      "sources": [
       "User-provided list (2026-10-23)"
      ],
@@ -28291,7 +28461,9 @@
      "reality_status": "MODERN_ANALOGUE",
      "reality_note": "V-Groove radiator with selective emissivity (NASA) — real-world cooling technology",
      "usage_status": "in_use",
-     "source": "Auto-filled from description: V-Groove radiator. ε=0.85 in 8-13 μm window."
+     "source": "Auto-filled from description: V-Groove radiator. ε=0.85 in 8-13 μm window.",
+     "power_W": 13,
+     "heat_generation_W": 6.5
     },
     {
      "id": "tec196",
@@ -28300,7 +28472,7 @@
      "developer": "Burton 2023",
      "year": 2026,
      "description": "3D-printed tin selenide thermoelectric for any geometry.",
-     "replaces": "Not specified",
+     "replaces": null,
      "sources": [
       "User-provided list (2026-10-23)"
      ],
@@ -28317,7 +28489,9 @@
      "reality_status": "MODERN_ANALOGUE",
      "reality_note": "3D-printed SnSe (Burton 2023) — real-world converter technology",
      "usage_status": "in_use",
-     "source": "Auto-filled from description: 3D-printed tin selenide thermoelectric for any geometry."
+     "source": "Auto-filled from description: 3D-printed tin selenide thermoelectric for any geometry.",
+     "power_W": 5,
+     "heat_generation_W": 2.5
     },
     {
      "id": "tec197",
@@ -28326,7 +28500,7 @@
      "developer": "Seoul National University",
      "year": 2026,
      "description": "Wearable thin-film TEG for sole/radiator.",
-     "replaces": "Not specified",
+     "replaces": null,
      "sources": [
       "User-provided list (2026-10-23)"
      ],
@@ -28343,7 +28517,9 @@
      "reality_status": "MODERN_ANALOGUE",
      "reality_note": "SNU wearable thin-film TEG (Mar 2026) — real-world converter technology",
      "usage_status": "in_use",
-     "source": "Auto-filled from description: Wearable thin-film TEG for sole/radiator."
+     "source": "Auto-filled from description: Wearable thin-film TEG for sole/radiator.",
+     "power_W": 1,
+     "heat_generation_W": 0.5
     },
     {
      "id": "tec198",
@@ -28371,7 +28547,9 @@
      "reality_status": "MODERN_ANALOGUE",
      "reality_note": "U Maryland LT-SOFC 4 W/cm² at 650°C — real-world converter technology",
      "usage_status": "in_use",
-     "source": "Auto-filled from description: Low-T SOFC. 4 W/cm² at 650°C. x4 density vs TEG."
+     "source": "Auto-filled from description: Low-T SOFC. 4 W/cm² at 650°C. x4 density vs TEG.",
+     "power_W": 10000,
+     "heat_generation_W": 5000.0
     },
     {
      "id": "tec199",
@@ -28397,7 +28575,9 @@
      "reality_status": "MODERN_ANALOGUE",
      "reality_note": "MPTM-2 (CMU 2026, 3 states) — real-world memory technology",
      "usage_status": "in_use",
-     "source": "Auto-filled from description: Multi-state Phase-Change Memory Type 2. 3 states vs 2."
+     "source": "Auto-filled from description: Multi-state Phase-Change Memory Type 2. 3 states vs 2.",
+     "power_W": 10400,
+     "heat_generation_W": 5200.0
     },
     {
      "id": "tec200",
@@ -28423,7 +28603,9 @@
      "reality_status": "MODERN_ANALOGUE",
      "reality_note": "SnSe как замена скуттерудита в ТЭГ (ZT 3.1) — real-world converter technology",
      "usage_status": "in_use",
-     "source": "Auto-filled from description: Tin selenide replacement for skutterudite in TEG. ZT 3.1. +50% TEG efficiency."
+     "source": "Auto-filled from description: Tin selenide replacement for skutterudite in TEG. ZT 3.1. +50% TEG efficiency.",
+     "power_W": 1000,
+     "heat_generation_W": 500.0
     }
    ],
    "verification": {
@@ -579149,7 +579331,7 @@
      "notes": "Unresolved T-825 variant — referenced in rel020 (V96 used_by T-825V). No canonical model found.",
      "resolution_action": "manual_review_needed",
      "original_tan_data_preserved": true,
-     "resolution_date": null,
+     "resolution_date": "Not specified",
      "resolution_phase": "transactional-update-known-orphan",
      "transitions": [],
      "unresolved_orphan": true,
@@ -579164,7 +579346,7 @@
      "notes": "Generic term used as to_model in rel041 (TX_Circular_Saw type melee). Should reference a specific model, not generic.",
      "resolution_action": "manual_review_needed",
      "original_tan_data_preserved": true,
-     "resolution_date": null,
+     "resolution_date": "Not specified",
      "resolution_phase": "transactional-update-known-orphan",
      "transitions": [],
      "unresolved_orphan": true,
