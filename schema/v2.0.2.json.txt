@@ -3446,10 +3446,13 @@
     "version_added": "1.8.0",
     "top_level_keys": [
       "_meta",
+      "archive_version",
+      "enum_map",
+      "indexes",
+      "meta",
       "registries",
       "root_block",
-      "indexes",
-      "enum_map"
+      "schema_version"
     ],
     "prohibited_legacy_keys": [
       "entities",
@@ -3492,7 +3495,9 @@
       "parallel_groups_note": "5 parallel groups для SAO",
       "execution_map": "verification_execution_map",
       "gate_log": "gate_log — журнал executor gate"
-    }
+    },
+    "top_level_keys_note": "Updated 2026-10-24: added meta, schema_version, archive_version — these are legit metadata fields that the archive uses for version tracking.",
+    "top_level_keys_updated_date": "2026-10-24"
   },
   "algorithms": {
     "section_2_algorithm_1_alg_in": {
@@ -3749,5 +3754,22 @@
     "v2.0.2: Removed duplicate `errors` registry (identical to reg_err, kept reg_err as canonical)",
     "v2.0.2: Added `subsystems` registry to schema (12 fixed subsystem types, was missing)",
     "v2.0.2: Documented reg_vrd as in_progress (15/167 models have verdicts)"
-  ]
+  ],
+  "implementation_references": {
+    "algorithm_v3": {
+      "path": "concepts/algorithm_v3.md",
+      "role": "Документация архитектуры скриптов (pipeline.py + pipeline_engine.py)",
+      "note": "Описывает физическую реализацию алгоритма в Python скриптах. Schema.algorithms описывает спецификацию (что делать), algorithm_v3.md описывает реализацию (как скрипты это делают)."
+    },
+    "pipeline_main": {
+      "path": "scripts/pipeline.py",
+      "role": "ГЛАВНЫЙ ОРКЕСТРАТОР — единая точка входа для user message processing",
+      "note": "Бывший process_message.py. Вызывает autosync_helper + capture_dialog_iteration + pipeline_engine."
+    },
+    "pipeline_engine": {
+      "path": "scripts/pipeline_engine.py",
+      "role": "ENGINE — выполняет 11 фаз pipeline (Phase 0-11) согласно schema.algorithms",
+      "note": "Бывший pipeline_v3.py. Schema-driven, dynamic V-rules from verification_execution_map."
+    }
+  }
 }
