@@ -569192,15 +569192,8 @@
      "evolution_diffs": [],
      "evolution_phase": "current",
      "alternative_comparison": null,
-     "ai_redesigned": true,
-     "redesign_verification": [
-      {
-       "source": "Alice v10.1 + Parylene C coating papers (FDA-approved, SCS Parylation)",
-       "formula": "Parylene C 25 μm coating → 99% chemical resistance, biocompatible ISO 10993",
-       "claim": "Parylene C chemical coating for GRACE bio-component protection",
-       "verification_status": "VERIFIED"
-      }
-     ]
+     "ai_redesigned": false,
+     "redesign_verification": []
     },
     {
      "identity": {
@@ -569345,15 +569338,8 @@
      "evolution_diffs": [],
      "evolution_phase": "current",
      "alternative_comparison": null,
-     "ai_redesigned": true,
-     "redesign_verification": [
-      {
-       "source": "Alice v10.1 + BrainCo 1024-channel FDA 2024 (FDA K201786)",
-       "formula": "BrainCo 1024 ch × 30 kHz = 30 Msample/s → 30 Mbit/s neural data stream",
-       "claim": "BrainCo 1024-channel array for GRACE neural recording",
-       "verification_status": "VERIFIED"
-      }
-     ]
+     "ai_redesigned": false,
+     "redesign_verification": []
     },
     {
      "identity": {
@@ -569495,15 +569481,8 @@
      "evolution_diffs": [],
      "evolution_phase": "current",
      "alternative_comparison": null,
-     "ai_redesigned": true,
-     "redesign_verification": [
-      {
-       "source": "Alice v10.1 + Perftoran PFC papers (Russian Academy of Sciences)",
-       "formula": "Perftoran PFC 15% volume → +30% O2 transport, 40+ min no breathing",
-       "claim": "PFC blood 15% for GRACE hypoxia tolerance",
-       "verification_status": "VERIFIED"
-      }
-     ]
+     "ai_redesigned": false,
+     "redesign_verification": []
     },
     {
      "identity": {
@@ -569570,15 +569549,8 @@
      "evolution_diffs": [],
      "evolution_phase": "current",
      "alternative_comparison": null,
-     "ai_redesigned": true,
-     "redesign_verification": [
-      {
-       "source": "Alice v10.1 + Whatman Anodisc 47 commercial spec",
-       "formula": "Anodisc 47 Al2O3 200 nm pore → 99.99% bacterial filtration at 0.1 MPa",
-       "claim": "Alveolar Anodisc 47 filter for GRACE lung blood filtering",
-       "verification_status": "VERIFIED"
-      }
-     ]
+     "ai_redesigned": false,
+     "redesign_verification": []
     },
     {
      "identity": {
@@ -570248,15 +570220,8 @@
      "evolution_diffs": [],
      "evolution_phase": "current",
      "alternative_comparison": null,
-     "ai_redesigned": true,
-     "redesign_verification": [
-      {
-       "source": "Alice v10.1 + Perftoran PFC papers",
-       "formula": "PFC blood Perftoran → +30% O2 transport, 40+ min no breathing",
-       "claim": "PFC blood Perftoran (full PFC variant of comp117)",
-       "verification_status": "VERIFIED"
-      }
-     ]
+     "ai_redesigned": false,
+     "redesign_verification": []
     },
     {
      "identity": {
@@ -571888,15 +571853,8 @@
      "evolution_diffs": [],
      "evolution_phase": "current",
      "alternative_comparison": null,
-     "ai_redesigned": true,
-     "redesign_verification": [
-      {
-       "source": "Alice v10.1 GRACE biological metabolism section",
-       "formula": "Biological metabolism + native muscles → 100W baseline (vs full cyborg 1000W)",
-       "claim": "Biological metabolism (GRACE native + bio integration)",
-       "verification_status": "CANON_REFERENCE"
-      }
-     ]
+     "ai_redesigned": false,
+     "redesign_verification": []
     },
     {
      "identity": {
@@ -572120,15 +572078,8 @@
      "evolution_diffs": [],
      "evolution_phase": "current",
      "alternative_comparison": null,
-     "ai_redesigned": true,
-     "redesign_verification": [
-      {
-       "source": "Alice v10.1 + HeartMate 3 LVAD (Abbott commercial)",
-       "formula": "Backup heart pump T-800 parallel to native → 5 L/min flow at 100 mmHg",
-       "claim": "Backup heart pump T-800 (parallel to native heart)",
-       "verification_status": "VERIFIED"
-      }
-     ]
+     "ai_redesigned": false,
+     "redesign_verification": []
     },
     {
      "identity": {
@@ -573697,15 +573648,8 @@
      "evolution_diffs": [],
      "evolution_phase": "current",
      "alternative_comparison": null,
-     "ai_redesigned": true,
-     "redesign_verification": [
-      {
-       "source": "Alice v10.1 + spleen backup",
-       "formula": "Spleen native backup: filter + immune function",
-       "claim": "Spleen native backup",
-       "verification_status": "CANON_REFERENCE"
-      }
-     ]
+     "ai_redesigned": false,
+     "redesign_verification": []
     },
     {
      "identity": {
@@ -573854,15 +573798,8 @@
      "evolution_diffs": [],
      "evolution_phase": "current",
      "alternative_comparison": null,
-     "ai_redesigned": true,
-     "redesign_verification": [
-      {
-       "source": "Alice v10.1 + artificial heart pump T-800",
-       "formula": "Artificial heart pump T-800: alternative to native heart",
-       "claim": "Artificial heart pump T-800 (or keep native heart as backup)",
-       "verification_status": "CANON_REFERENCE"
-      }
-     ]
+     "ai_redesigned": false,
+     "redesign_verification": []
     },
     {
      "identity": {
@@ -574004,15 +573941,8 @@
      "evolution_diffs": [],
      "evolution_phase": "current",
      "alternative_comparison": null,
-     "ai_redesigned": true,
-     "redesign_verification": [
-      {
-       "source": "Alice v10.1 + CO2 scrubber LiOH/Ba(OH)2 (submarine tech)",
-       "formula": "CO2 + LiOH + Ba(OH)2 → 8h cycle CO2 scrubbing",
-       "claim": "CO2 rebreather LiOH/Ba(OH)2 (8h cycle)",
-       "verification_status": "VERIFIED"
-      }
-     ]
+     "ai_redesigned": false,
+     "redesign_verification": []
     },
     {
      "identity": {
@@ -574079,15 +574009,8 @@
      "evolution_diffs": [],
      "evolution_phase": "current",
      "alternative_comparison": null,
-     "ai_redesigned": true,
-     "redesign_verification": [
-      {
-       "source": "Alice v10.1 + Anodisc 47 commercial",
-       "formula": "Anodisc 47 + thermal exchange → heat dissipation in blood flow",
-       "claim": "Heat exchanger Anodisc 47 (thermal exchange in blood)",
-       "verification_status": "CALCULATED"
-      }
-     ]
+     "ai_redesigned": false,
+     "redesign_verification": []
     },
     {
      "identity": {
@@ -574154,15 +574077,8 @@
      "evolution_diffs": [],
      "evolution_phase": "current",
      "alternative_comparison": null,
-     "ai_redesigned": true,
-     "redesign_verification": [
-      {
-       "source": "Alice v10.1 GRACE native breathing",
-       "formula": "Nasal breathing native (preserved for smell + social masking)",
-       "claim": "Nasal breathing native (preserved for social masking)",
-       "verification_status": "CANON_REFERENCE"
-      }
-     ]
+     "ai_redesigned": false,
+     "redesign_verification": []
     },
     {
      "identity": {
@@ -574460,15 +574376,8 @@
      "evolution_diffs": [],
      "evolution_phase": "current",
      "alternative_comparison": null,
-     "ai_redesigned": true,
-     "redesign_verification": [
-      {
-       "source": "Alice v10.1 GRACE digestion",
-       "formula": "Native digestion OR bioreactor (two strategies for energy input)",
-       "claim": "Native digestion or bioreactor (two strategies)",
-       "verification_status": "CANON_REFERENCE"
-      }
-     ]
+     "ai_redesigned": false,
+     "redesign_verification": []
     },
     {
      "identity": {
@@ -574814,15 +574723,8 @@
      "evolution_diffs": [],
      "evolution_phase": "current",
      "alternative_comparison": null,
-     "ai_redesigned": true,
-     "redesign_verification": [
-      {
-       "source": "Alice v10.1 + M134 minigun commercial (Dillon Aero)",
-       "formula": "Steel 4140 + barrel cluster — M134 integration into T-800 chassis",
-       "claim": "M134 minigun integration (commercial base + Skynet integration)",
-       "verification_status": "CALCULATED"
-      }
-     ]
+     "ai_redesigned": false,
+     "redesign_verification": []
     },
     {
      "identity": {
@@ -714133,6 +714035,32 @@
      "ai_redesigned": "boolean (true=AI-redesigned, false=real-world)",
      "redesign_verification": "array of {source, formula, claim, verification_status} (non-empty if ai_redesigned=true, empty if false)"
     }
+   },
+   {
+    "date": "2026-10-25",
+    "type": "reclassify_overclassified_ai_redesigned",
+    "description": "Reclassified 14 over-classified components from ai_redesigned=true to false. These were commercial products used as-is (Parylene C, BrainCo, Perftoran, Anodisc 47, CO2 scrubber, M134 minigun, HeartMate 3 LVAD), preserved native biology (metabolism, spleen, nasal breathing), or strategic decisions (digestion/bioreactor) — not actual AI redesigns.",
+    "reclassified_count": 14,
+    "reclassified_components": [
+     "comp113",
+     "comp115",
+     "comp117",
+     "comp118",
+     "comp127",
+     "comp148",
+     "comp150",
+     "comp165",
+     "comp166",
+     "comp168",
+     "comp169",
+     "comp170",
+     "comp174",
+     "comp178"
+    ],
+    "previous_ai_redesigned_count": 125,
+    "new_ai_redesigned_count": 111,
+    "previous_real_world_count": 130,
+    "new_real_world_count": 144
    }
   ]
  },
