@@ -21,10 +21,12 @@
       "v2",
       "v1.7.1"
     ],
-    "last_updated": "2026-10-21T05:41:46.960367+00:00",
+    "last_updated": "2026-10-24",
     "catalog_version": "v1.9.0",
     "last_auto_update": "2026-10-22T07:07:00.301952+00:00",
-    "last_cleanup": "2026-10-22T06:16:14.140748+00:00"
+    "last_cleanup": "2026-10-22T06:16:14.140748+00:00",
+    "main_script": "pipeline.py",
+    "note": "pipeline.py — основной скрипт (бывший v2/pipeline_v3.py)"
   },
   "scripts": [
     {
@@ -889,6 +891,91 @@
       "status": "active",
       "depends_on": [],
       "auto_added_date": "2026-10-22"
+    },
+    {
+      "filename": "pipeline.py",
+      "version": "v3",
+      "category": "main_pipeline",
+      "description": "ОСНОВНОЙ pipeline v3.0 (schema-driven, 11 фаз) — переименован из v2/pipeline_v3.py",
+      "lines": 937,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "add_scaling_type_field.py",
+      "version": "v3",
+      "category": "archive_fix",
+      "description": "Добавляет scaling_type поле ко всем компонентам",
+      "lines": 171,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "fix_scaling_type_v2.py",
+      "version": "v3",
+      "category": "archive_fix",
+      "description": "Fix scaling_type для supplement-placements",
+      "lines": 148,
+      "status": "active",
+      "depends_on": [
+        "add_scaling_type_field.py"
+      ]
+    },
+    {
+      "filename": "apply_alice_rtg_formula.py",
+      "version": "v3",
+      "category": "archive_fix",
+      "description": "Alice v10.1 RTG mass formula (power-requirement-driven)",
+      "lines": 148,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "fix_passive_subsystems.py",
+      "version": "v3",
+      "category": "archive_fix",
+      "description": "Fix chassis/armor/covering passive power values",
+      "lines": 121,
+      "status": "active",
+      "depends_on": [
+        "apply_alice_rtg_formula.py"
+      ]
+    },
+    {
+      "filename": "restore_lost_iterations.py",
+      "version": "v3",
+      "category": "dialog",
+      "description": "Восстановление потерянных итераций 514-525",
+      "lines": 152,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "verify_iterations_514_525.py",
+      "version": "v3",
+      "category": "audit",
+      "description": "Проверка реализации итераций 514-525",
+      "lines": 272,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "convert_dialog_to_counter.py",
+      "version": "v3",
+      "category": "dialog",
+      "description": "Конвертация timestamp-based в counter-based",
+      "lines": 247,
+      "status": "active",
+      "depends_on": []
+    },
+    {
+      "filename": "fix_canon_marking_and_nha10.py",
+      "version": "v3",
+      "category": "archive_fix",
+      "description": "Canon reference_only + NHA-10 typo fix",
+      "lines": 119,
+      "status": "active",
+      "depends_on": []
     }
   ]
 }
