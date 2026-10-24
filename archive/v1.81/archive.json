@@ -162865,15 +162865,20 @@
         }
        ],
        "total_mass_kg": 64.155,
-       "total_power_W": 700.0,
-       "total_heat_W": 700.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 33.3,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 700.0,
+        "old_total_heat_W": 700.0,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -163146,20 +163151,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 35.04,
-         "power_W": 1210.05,
+         "mass_kg": 14.59,
+         "power_W": 503.84,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.0,
          "scaling_note": "Scaled: 153.4 kg × 10% = 15.34 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.28,
-          "old_power_W": 1667.27,
-          "new_mass_kg": 35.04,
-          "new_power_W": 1210.05,
+          "old_mass_kg": 35.04,
+          "old_power_W": 1210.05,
+          "new_mass_kg": 14.59,
+          "new_power_W": 503.84,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 1210.0,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 504.0,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -164130,15 +164136,20 @@
         }
        ],
        "total_mass_kg": 4.329,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 4.3,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armor",
@@ -167924,15 +167935,20 @@
        "mass_kg_recalculated_date": "2026-10-21",
        "mass_kg_components_sum": 16.66,
        "mass_kg_assembly_overhead_pct": 10,
-       "total_power_W": 513.1,
-       "total_heat_W": 513.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 18.32,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 513.1,
+        "old_total_heat_W": 513.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -168217,20 +168233,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 22.93,
-         "power_W": 791.85,
+         "mass_kg": 8.07,
+         "power_W": 278.68,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.467,
          "scaling_note": "Scaled: 71.6 kg × 10% = 7.16 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.11,
-          "old_power_W": 1661.4,
-          "new_mass_kg": 22.93,
-          "new_power_W": 791.85,
+          "old_mass_kg": 22.93,
+          "old_power_W": 791.85,
+          "new_mass_kg": 8.07,
+          "new_power_W": 278.68,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 791.76,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 278.66,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -172414,13 +172431,14 @@
          "scale_factor": 0.969,
          "scaling_note": "Scaled: 148.7 kg × 10% = 14.87 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.27,
-          "old_power_W": 1666.92,
+          "old_mass_kg": 3.85,
+          "old_power_W": 132.95,
           "new_mass_kg": 3.85,
           "new_power_W": 132.95,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
           "model_consumed_power_W": 133.0,
-          "applied_date": "2026-10-24"
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -174156,13 +174174,14 @@
          "scale_factor": 19.557,
          "scaling_note": "Scaled: 3000.0 kg × 10% = 300.0 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 54.21,
-          "old_power_W": 1872.05,
+          "old_mass_kg": 4.0,
+          "old_power_W": 138.13,
           "new_mass_kg": 4.0,
           "new_power_W": 138.13,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
           "model_consumed_power_W": 138.0,
-          "applied_date": "2026-10-24"
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -176319,13 +176338,14 @@
          "scale_factor": 83.428,
          "scaling_note": "Scaled: 12797.9 kg × 10% = 1279.79 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 74.64,
-          "old_power_W": 2577.57,
+          "old_mass_kg": 5.15,
+          "old_power_W": 177.85,
           "new_mass_kg": 5.15,
           "new_power_W": 177.85,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
           "model_consumed_power_W": 178.0,
-          "applied_date": "2026-10-24"
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -178221,13 +178241,14 @@
          "scale_factor": 0.869,
          "scaling_note": "Scaled: 133.3 kg × 10% = 13.33 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.23,
-          "old_power_W": 1665.54,
+          "old_mass_kg": 3.71,
+          "old_power_W": 128.12,
           "new_mass_kg": 3.71,
           "new_power_W": 128.12,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
           "model_consumed_power_W": 128.0,
-          "applied_date": "2026-10-24"
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -180380,13 +180401,14 @@
          "scale_factor": 3.066,
          "scaling_note": "Scaled: 470.4 kg × 10% = 47.04 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.94,
-          "old_power_W": 1690.06,
+          "old_mass_kg": 3.71,
+          "old_power_W": 128.12,
           "new_mass_kg": 3.71,
           "new_power_W": 128.12,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
           "model_consumed_power_W": 128.0,
-          "applied_date": "2026-10-24"
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -182160,15 +182182,20 @@
         }
        ],
        "total_mass_kg": 58.303,
-       "total_power_W": 560.0,
-       "total_heat_W": 560.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 16.51,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 560.0,
+        "old_total_heat_W": 560.0,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -182453,20 +182480,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 33.71,
-         "power_W": 1164.12,
+         "mass_kg": 17.49,
+         "power_W": 603.99,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.952,
          "scaling_note": "Scaled: 146.0 kg × 10% = 14.6 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.26,
-          "old_power_W": 1666.58,
-          "new_mass_kg": 33.71,
-          "new_power_W": 1164.12,
+          "old_mass_kg": 33.71,
+          "old_power_W": 1164.12,
+          "new_mass_kg": 17.49,
+          "new_power_W": 603.99,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 1164.02,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 604.02,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -186297,15 +186325,20 @@
         }
        ],
        "total_mass_kg": 64.677,
-       "total_power_W": 723.1,
-       "total_heat_W": 723.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 35.05,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 723.1,
+        "old_total_heat_W": 723.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -186580,20 +186613,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 47.75,
-         "power_W": 1648.97,
+         "mass_kg": 26.64,
+         "power_W": 919.97,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.164,
          "scaling_note": "Scaled: 178.6 kg × 10% = 17.86 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.33,
-          "old_power_W": 1669.0,
-          "new_mass_kg": 47.75,
-          "new_power_W": 1648.97,
+          "old_mass_kg": 47.75,
+          "old_power_W": 1648.97,
+          "new_mass_kg": 26.64,
+          "new_power_W": 919.97,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 1648.9,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 919.8,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -187419,15 +187453,20 @@
         }
        ],
        "total_mass_kg": 4.329,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 4.53,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armament",
@@ -190420,15 +190459,20 @@
         }
        ],
        "total_mass_kg": 58.303,
-       "total_power_W": 560.0,
-       "total_heat_W": 560.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 16.51,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 560.0,
+        "old_total_heat_W": 560.0,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -190713,20 +190757,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 34.05,
-         "power_W": 1175.86,
+         "mass_kg": 17.66,
+         "power_W": 609.86,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.58,
          "scaling_note": "Scaled: 88.9 kg × 10% = 8.89 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.14,
-          "old_power_W": 1662.43,
-          "new_mass_kg": 34.05,
-          "new_power_W": 1175.86,
+          "old_mass_kg": 34.05,
+          "old_power_W": 1175.86,
+          "new_mass_kg": 17.66,
+          "new_power_W": 609.86,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 1176.02,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 610.02,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -191704,15 +191749,20 @@
        "mass_kg_recalculated_date": "2026-10-21",
        "mass_kg_components_sum": 4.3,
        "mass_kg_assembly_overhead_pct": 10,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 4.73,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armament",
@@ -194845,15 +194895,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 560.0,
-       "total_heat_W": 560.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 16.51,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 560.0,
+        "old_total_heat_W": 560.0,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -197669,15 +197724,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 560.0,
-       "total_heat_W": 560.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 16.51,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 560.0,
+        "old_total_heat_W": 560.0,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -200493,15 +200553,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 560.0,
-       "total_heat_W": 560.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 16.51,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 560.0,
+        "old_total_heat_W": 560.0,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -203299,15 +203364,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 700.0,
-       "total_heat_W": 700.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 33.3,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 700.0,
+        "old_total_heat_W": 700.0,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -203577,20 +203647,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 35.33,
-         "power_W": 1220.06,
+         "mass_kg": 14.88,
+         "power_W": 513.86,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.006,
          "scaling_note": "Scaled: 154.3 kg × 10% = 15.43 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.28,
-          "old_power_W": 1667.27,
-          "new_mass_kg": 35.33,
-          "new_power_W": 1220.06,
+          "old_mass_kg": 35.33,
+          "old_power_W": 1220.06,
+          "new_mass_kg": 14.88,
+          "new_power_W": 513.86,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 1220.0,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 514.0,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -204823,15 +204894,20 @@
         }
        ],
        "total_mass_kg": 4.329,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 4.3,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armor",
@@ -208570,15 +208646,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 700.0,
-       "total_heat_W": 700.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 33.3,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 700.0,
+        "old_total_heat_W": 700.0,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -208848,20 +208929,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 35.33,
-         "power_W": 1220.06,
+         "mass_kg": 14.88,
+         "power_W": 513.86,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.147,
          "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.32,
-          "old_power_W": 1668.65,
-          "new_mass_kg": 35.33,
-          "new_power_W": 1220.06,
+          "old_mass_kg": 35.33,
+          "old_power_W": 1220.06,
+          "new_mass_kg": 14.88,
+          "new_power_W": 513.86,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 1220.0,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 514.0,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -210142,15 +210224,20 @@
         }
        ],
        "total_mass_kg": 4.329,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 4.3,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armor",
@@ -213928,15 +214015,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 700.0,
-       "total_heat_W": 700.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 33.3,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 700.0,
+        "old_total_heat_W": 700.0,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -214206,20 +214298,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 35.33,
-         "power_W": 1220.06,
+         "mass_kg": 14.88,
+         "power_W": 513.86,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.147,
          "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.32,
-          "old_power_W": 1668.65,
-          "new_mass_kg": 35.33,
-          "new_power_W": 1220.06,
+          "old_mass_kg": 35.33,
+          "old_power_W": 1220.06,
+          "new_mass_kg": 14.88,
+          "new_power_W": 513.86,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 1220.0,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 514.0,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -215500,15 +215593,20 @@
         }
        ],
        "total_mass_kg": 4.329,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 4.3,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armor",
@@ -219286,15 +219384,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 700.0,
-       "total_heat_W": 700.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 33.3,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 700.0,
+        "old_total_heat_W": 700.0,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -219564,20 +219667,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 35.33,
-         "power_W": 1220.06,
+         "mass_kg": 14.88,
+         "power_W": 513.86,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.147,
          "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.32,
-          "old_power_W": 1668.65,
-          "new_mass_kg": 35.33,
-          "new_power_W": 1220.06,
+          "old_mass_kg": 35.33,
+          "old_power_W": 1220.06,
+          "new_mass_kg": 14.88,
+          "new_power_W": 513.86,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 1220.0,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 514.0,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -220858,15 +220962,20 @@
         }
        ],
        "total_mass_kg": 4.329,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 4.3,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armor",
@@ -224660,15 +224769,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 700.0,
-       "total_heat_W": 700.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 33.3,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 700.0,
+        "old_total_heat_W": 700.0,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -224938,20 +225052,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 35.04,
-         "power_W": 1210.05,
+         "mass_kg": 14.59,
+         "power_W": 503.84,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.147,
          "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.32,
-          "old_power_W": 1668.65,
-          "new_mass_kg": 35.04,
-          "new_power_W": 1210.05,
+          "old_mass_kg": 35.04,
+          "old_power_W": 1210.05,
+          "new_mass_kg": 14.59,
+          "new_power_W": 503.84,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 1210.0,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 504.0,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -226141,15 +226256,20 @@
         }
        ],
        "total_mass_kg": 4.329,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 4.3,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armor",
@@ -229911,15 +230031,20 @@
         }
        ],
        "total_mass_kg": 65.01,
-       "total_power_W": 723.1,
-       "total_heat_W": 723.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 36.52,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 723.1,
+        "old_total_heat_W": 723.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -230189,20 +230314,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 31.75,
-         "power_W": 1096.43,
+         "mass_kg": 10.63,
+         "power_W": 367.09,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.063,
          "scaling_note": "Scaled: 163.0 kg × 10% = 16.3 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.3,
-          "old_power_W": 1667.96,
-          "new_mass_kg": 31.75,
-          "new_power_W": 1096.43,
+          "old_mass_kg": 31.75,
+          "old_power_W": 1096.43,
+          "new_mass_kg": 10.63,
+          "new_power_W": 367.09,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 1096.3,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 367.2,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -231179,15 +231305,20 @@
         }
        ],
        "total_mass_kg": 4.329,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 4.7,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armor",
@@ -234909,15 +235040,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 723.1,
-       "total_heat_W": 723.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 38.25,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 723.1,
+        "old_total_heat_W": 723.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -235187,20 +235323,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 32.04,
-         "power_W": 1106.45,
+         "mass_kg": 10.92,
+         "power_W": 377.1,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.188,
          "scaling_note": "Scaled: 182.2 kg × 10% = 18.22 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.34,
-          "old_power_W": 1669.34,
-          "new_mass_kg": 32.04,
-          "new_power_W": 1106.45,
+          "old_mass_kg": 32.04,
+          "old_power_W": 1106.45,
+          "new_mass_kg": 10.92,
+          "new_power_W": 377.1,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 1106.3,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 377.2,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -236481,15 +236618,20 @@
         }
        ],
        "total_mass_kg": 4.329,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 4.93,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armor",
@@ -240274,15 +240416,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 700.0,
-       "total_heat_W": 700.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 33.3,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 700.0,
+        "old_total_heat_W": 700.0,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -240552,20 +240699,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 35.33,
-         "power_W": 1220.06,
+         "mass_kg": 14.88,
+         "power_W": 513.86,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.147,
          "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.32,
-          "old_power_W": 1668.65,
-          "new_mass_kg": 35.33,
-          "new_power_W": 1220.06,
+          "old_mass_kg": 35.33,
+          "old_power_W": 1220.06,
+          "new_mass_kg": 14.88,
+          "new_power_W": 513.86,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 1220.0,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 514.0,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -241846,15 +241994,20 @@
         }
        ],
        "total_mass_kg": 4.329,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 4.3,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armor",
@@ -245632,15 +245785,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 700.0,
-       "total_heat_W": 700.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 33.3,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 700.0,
+        "old_total_heat_W": 700.0,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -245910,20 +246068,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 35.33,
-         "power_W": 1220.06,
+         "mass_kg": 14.88,
+         "power_W": 513.86,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.147,
          "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.32,
-          "old_power_W": 1668.65,
-          "new_mass_kg": 35.33,
-          "new_power_W": 1220.06,
+          "old_mass_kg": 35.33,
+          "old_power_W": 1220.06,
+          "new_mass_kg": 14.88,
+          "new_power_W": 513.86,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 1220.0,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 514.0,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -247204,15 +247363,20 @@
         }
        ],
        "total_mass_kg": 4.329,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 4.3,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armor",
@@ -250980,15 +251144,20 @@
         }
        ],
        "total_mass_kg": 64.155,
-       "total_power_W": 700.0,
-       "total_heat_W": 700.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 33.3,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 700.0,
+        "old_total_heat_W": 700.0,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -251258,20 +251427,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 31.08,
-         "power_W": 1073.3,
+         "mass_kg": 10.63,
+         "power_W": 367.09,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.971,
          "scaling_note": "Scaled: 149.0 kg × 10% = 14.9 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.27,
-          "old_power_W": 1666.92,
-          "new_mass_kg": 31.08,
-          "new_power_W": 1073.3,
+          "old_mass_kg": 31.08,
+          "old_power_W": 1073.3,
+          "new_mass_kg": 10.63,
+          "new_power_W": 367.09,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 1073.2,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 367.2,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -252248,15 +252418,20 @@
         }
        ],
        "total_mass_kg": 4.329,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 4.3,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armor",
@@ -255967,15 +256142,20 @@
         }
        ],
        "total_mass_kg": 59.88,
-       "total_power_W": 583.1,
-       "total_heat_W": 583.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 20.22,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 583.1,
+        "old_total_heat_W": 583.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -256257,20 +256437,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 27.01,
-         "power_W": 932.75,
+         "mass_kg": 10.13,
+         "power_W": 349.82,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.872,
          "scaling_note": "Scaled: 133.8 kg × 10% = 13.38 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.24,
-          "old_power_W": 1665.89,
-          "new_mass_kg": 27.01,
-          "new_power_W": 932.75,
+          "old_mass_kg": 27.01,
+          "old_power_W": 932.75,
+          "new_mass_kg": 10.13,
+          "new_power_W": 349.82,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 932.9,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 349.8,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -260336,15 +260517,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 583.1,
-       "total_heat_W": 583.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 20.22,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 583.1,
+        "old_total_heat_W": 583.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -263440,15 +263626,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 583.1,
-       "total_heat_W": 583.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 20.22,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 583.1,
+        "old_total_heat_W": 583.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -266544,15 +266735,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 583.1,
-       "total_heat_W": 583.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 20.22,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 583.1,
+        "old_total_heat_W": 583.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -269648,15 +269844,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 583.1,
-       "total_heat_W": 583.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 20.22,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 583.1,
+        "old_total_heat_W": 583.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -272752,15 +272953,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 583.1,
-       "total_heat_W": 583.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 20.22,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 583.1,
+        "old_total_heat_W": 583.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -276270,15 +276476,20 @@
        "mass_kg_recalculated_date": "2026-10-21",
        "mass_kg_components_sum": 16.66,
        "mass_kg_assembly_overhead_pct": 10,
-       "total_power_W": 513.1,
-       "total_heat_W": 513.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 18.32,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 513.1,
+        "old_total_heat_W": 513.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -276563,20 +276774,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 22.93,
-         "power_W": 791.85,
+         "mass_kg": 7.9,
+         "power_W": 272.81,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.467,
          "scaling_note": "Scaled: 71.6 kg × 10% = 7.16 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.11,
-          "old_power_W": 1661.4,
-          "new_mass_kg": 22.93,
-          "new_power_W": 791.85,
+          "old_mass_kg": 22.93,
+          "old_power_W": 791.85,
+          "new_mass_kg": 7.9,
+          "new_power_W": 272.81,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 791.76,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 272.66,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -277417,15 +277629,20 @@
        "mass_kg_recalculated_date": "2026-10-21",
        "mass_kg_components_sum": 4.3,
        "mass_kg_assembly_overhead_pct": 10,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 4.73,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armament",
@@ -280228,15 +280445,20 @@
         }
        ],
        "total_mass_kg": 86.633,
-       "total_power_W": 1260.0,
-       "total_heat_W": 1260.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 193.55,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 1260.0,
+        "old_total_heat_W": 1260.0,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -280521,20 +280743,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 103.88,
-         "power_W": 3587.32,
+         "mass_kg": 67.39,
+         "power_W": 2327.2,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 11.707,
          "scaling_note": "Scaled: 1795.8 kg × 10% = 179.58 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 51.7,
-          "old_power_W": 1785.37,
-          "new_mass_kg": 103.88,
-          "new_power_W": 3587.32,
+          "old_mass_kg": 103.88,
+          "old_power_W": 3587.32,
+          "new_mass_kg": 67.39,
+          "new_power_W": 2327.2,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 3587.32,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 2327.32,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -284013,15 +284236,20 @@
         }
        ],
        "total_mass_kg": 60.242,
-       "total_power_W": 606.9,
-       "total_heat_W": 606.9,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 21.36,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 606.9,
+        "old_total_heat_W": 606.9,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -284302,20 +284530,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 28.03,
-         "power_W": 967.97,
+         "mass_kg": 10.46,
+         "power_W": 361.22,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.49,
          "scaling_note": "Scaled: 75.1 kg × 10% = 7.51 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.11,
-          "old_power_W": 1661.4,
-          "new_mass_kg": 28.03,
-          "new_power_W": 967.97,
+          "old_mass_kg": 28.03,
+          "old_power_W": 967.97,
+          "new_mass_kg": 10.46,
+          "new_power_W": 361.22,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 968.1,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 361.2,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -288004,20 +288233,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 3.88,
-         "power_W": 133.99,
+         "mass_kg": 3.71,
+         "power_W": 128.12,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 3.449,
          "scaling_note": "Scaled: 529.1 kg × 10% = 52.91 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 49.06,
-          "old_power_W": 1694.21,
-          "new_mass_kg": 3.88,
-          "new_power_W": 133.99,
+          "old_mass_kg": 3.88,
+          "old_power_W": 133.99,
+          "new_mass_kg": 3.71,
+          "new_power_W": 128.12,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 134.0,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 128.0,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -288403,15 +288633,20 @@
        "total_mass_kg": 4.329,
        "calculation": "sum of components[6] × scale=1.163",
        "verification_type": "multi_component_array",
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 5.0,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armor",
@@ -290341,15 +290576,20 @@
        "total_mass_kg": 4.329,
        "calculation": "sum of components[6] × scale=1.163",
        "verification_type": "multi_component_array",
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 5.0,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armament",
@@ -291696,13 +291936,14 @@
          "scale_factor": 3.404,
          "scaling_note": "Scaled: 522.1 kg × 10% = 52.21 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 49.05,
-          "old_power_W": 1693.86,
+          "old_mass_kg": 4.0,
+          "old_power_W": 138.13,
           "new_mass_kg": 4.0,
           "new_power_W": 138.13,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
           "model_consumed_power_W": 138.0,
-          "applied_date": "2026-10-24"
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -294885,13 +295126,14 @@
          "scale_factor": 7.384,
          "scaling_note": "Scaled: 1132.7 kg × 10% = 113.27 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 50.32,
-          "old_power_W": 1737.72,
+          "old_mass_kg": 4.0,
+          "old_power_W": 138.13,
           "new_mass_kg": 4.0,
           "new_power_W": 138.13,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
           "model_consumed_power_W": 138.0,
-          "applied_date": "2026-10-24"
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -296776,13 +297018,14 @@
          "scale_factor": 7.531,
          "scaling_note": "Scaled: 1155.3 kg × 10% = 115.53 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 50.37,
-          "old_power_W": 1739.44,
+          "old_mass_kg": 6.31,
+          "old_power_W": 217.91,
           "new_mass_kg": 6.31,
           "new_power_W": 217.91,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
           "model_consumed_power_W": 218.0,
-          "applied_date": "2026-10-24"
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -298664,13 +298907,14 @@
          "scale_factor": 49.385,
          "scaling_note": "Scaled: 7575.6 kg × 10% = 757.56 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 63.75,
-          "old_power_W": 2201.5,
+          "old_mass_kg": 6.49,
+          "old_power_W": 224.12,
           "new_mass_kg": 6.49,
           "new_power_W": 224.12,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
           "model_consumed_power_W": 224.0,
-          "applied_date": "2026-10-24"
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -300595,13 +300839,14 @@
          "scale_factor": 59.471,
          "scaling_note": "Scaled: 9122.9 kg × 10% = 912.29 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 66.98,
-          "old_power_W": 2313.04,
+          "old_mass_kg": 5.15,
+          "old_power_W": 177.85,
           "new_mass_kg": 5.15,
           "new_power_W": 177.85,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
           "model_consumed_power_W": 178.0,
-          "applied_date": "2026-10-24"
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -302521,13 +302766,14 @@
          "scale_factor": 52.216,
          "scaling_note": "Scaled: 8009.9 kg × 10% = 800.99 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 64.66,
-          "old_power_W": 2232.93,
+          "old_mass_kg": 4.0,
+          "old_power_W": 138.13,
           "new_mass_kg": 4.0,
           "new_power_W": 138.13,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
           "model_consumed_power_W": 138.0,
-          "applied_date": "2026-10-24"
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -304418,13 +304664,14 @@
          "scale_factor": 3.259,
          "scaling_note": "Scaled: 500.0 kg × 10% = 50.0 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 49.0,
-          "old_power_W": 1692.13,
+          "old_mass_kg": 9.32,
+          "old_power_W": 321.85,
           "new_mass_kg": 9.32,
           "new_power_W": 321.85,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
           "model_consumed_power_W": 322.0,
-          "applied_date": "2026-10-24"
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -306287,13 +306534,14 @@
          "scale_factor": 4.362,
          "scaling_note": "Scaled: 669.2 kg × 10% = 66.92 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 49.35,
-          "old_power_W": 1704.22,
+          "old_mass_kg": 4.29,
+          "old_power_W": 148.15,
           "new_mass_kg": 4.29,
           "new_power_W": 148.15,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
           "model_consumed_power_W": 148.0,
-          "applied_date": "2026-10-24"
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -309266,13 +309514,14 @@
          "scale_factor": 2.995,
          "scaling_note": "Scaled: 459.4 kg × 10% = 45.94 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.91,
-          "old_power_W": 1689.03,
+          "old_mass_kg": 3.71,
+          "old_power_W": 128.12,
           "new_mass_kg": 3.71,
           "new_power_W": 128.12,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
           "model_consumed_power_W": 128.0,
-          "applied_date": "2026-10-24"
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -319985,20 +320234,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 1283.86,
-         "power_W": 44335.97,
+         "mass_kg": 1283.69,
+         "power_W": 44330.09,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 68521.069,
          "scaling_note": "Scaled: 10511132.0 kg × 10% = 1051113.2 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 21963.06,
-          "old_power_W": 758457.67,
-          "new_mass_kg": 1283.86,
-          "new_power_W": 44335.97,
+          "old_mass_kg": 1283.86,
+          "old_power_W": 44335.97,
+          "new_mass_kg": 1283.69,
+          "new_power_W": 44330.09,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 44336.02,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 44330.02,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -320971,15 +321221,20 @@
        "mass_kg_recalculated_date": "2026-10-21",
        "mass_kg_components_sum": 4.3,
        "mass_kg_assembly_overhead_pct": 10,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 4.73,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armor",
@@ -325807,15 +326062,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 583.1,
-       "total_heat_W": 583.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 20.33,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 583.1,
+        "old_total_heat_W": 583.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -329038,15 +329298,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 583.1,
-       "total_heat_W": 583.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 20.33,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 583.1,
+        "old_total_heat_W": 583.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -332269,15 +332534,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 583.1,
-       "total_heat_W": 583.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 20.33,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 583.1,
+        "old_total_heat_W": 583.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -335518,15 +335788,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 583.1,
-       "total_heat_W": 583.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 20.33,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 583.1,
+        "old_total_heat_W": 583.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -338645,15 +338920,20 @@
         }
        ],
        "total_mass_kg": 59.88,
-       "total_power_W": 583.1,
-       "total_heat_W": 583.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 20.33,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 583.1,
+        "old_total_heat_W": 583.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -341038,15 +341318,20 @@
         }
        ],
        "total_mass_kg": 59.88,
-       "total_power_W": 583.1,
-       "total_heat_W": 583.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 20.33,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 583.1,
+        "old_total_heat_W": 583.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -354137,15 +354422,20 @@
         }
        ],
        "total_mass_kg": 59.88,
-       "total_power_W": 583.1,
-       "total_heat_W": 583.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 20.33,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 583.1,
+        "old_total_heat_W": 583.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -356550,15 +356840,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 606.9,
-       "total_heat_W": 606.9,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 21.36,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 606.9,
+        "old_total_heat_W": 606.9,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -356842,15 +357137,20 @@
        "mass_kg_recalculated_date": "2026-10-21",
        "mass_kg_components_sum": 4.3,
        "mass_kg_assembly_overhead_pct": 10,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 4.73,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armament",
@@ -359949,15 +360249,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 606.9,
-       "total_heat_W": 606.9,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 21.36,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 606.9,
+        "old_total_heat_W": 606.9,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -363028,15 +363333,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 606.9,
-       "total_heat_W": 606.9,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 21.36,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 606.9,
+        "old_total_heat_W": 606.9,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -365950,15 +366260,20 @@
         }
        ],
        "total_mass_kg": 60.242,
-       "total_power_W": 606.9,
-       "total_heat_W": 606.9,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 21.36,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 606.9,
+        "old_total_heat_W": 606.9,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -368195,15 +368510,20 @@
         }
        ],
        "total_mass_kg": 60.242,
-       "total_power_W": 606.9,
-       "total_heat_W": 606.9,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 21.36,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 606.9,
+        "old_total_heat_W": 606.9,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -370490,15 +370810,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 606.9,
-       "total_heat_W": 606.9,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 21.36,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 606.9,
+        "old_total_heat_W": 606.9,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -373495,15 +373820,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 606.9,
-       "total_heat_W": 606.9,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 21.36,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 606.9,
+        "old_total_heat_W": 606.9,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -376500,15 +376830,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 606.9,
-       "total_heat_W": 606.9,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 21.36,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 606.9,
+        "old_total_heat_W": 606.9,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -382590,15 +382925,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 746.9,
-       "total_heat_W": 746.9,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 38.66,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 746.9,
+        "old_total_heat_W": 746.9,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -385457,15 +385797,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 606.9,
-       "total_heat_W": 606.9,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 21.36,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 606.9,
+        "old_total_heat_W": 606.9,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -411246,15 +411591,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 606.9,
-       "total_heat_W": 606.9,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 22.12,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 606.9,
+        "old_total_heat_W": 606.9,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -414266,15 +414616,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 606.9,
-       "total_heat_W": 606.9,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 22.12,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 606.9,
+        "old_total_heat_W": 606.9,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -417286,15 +417641,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 606.9,
-       "total_heat_W": 606.9,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 22.12,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 606.9,
+        "old_total_heat_W": 606.9,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -420306,15 +420666,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 606.9,
-       "total_heat_W": 606.9,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 22.12,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 606.9,
+        "old_total_heat_W": 606.9,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -423337,15 +423702,20 @@
          "migration_date": "2026-10-21"
         }
        ],
-       "total_power_W": 606.9,
-       "total_heat_W": 606.9,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 22.12,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 606.9,
+        "old_total_heat_W": 606.9,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -461200,13 +461570,14 @@
          "scale_factor": 2.967,
          "scaling_note": "Scaled: 455.1 kg × 10% = 45.51 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.91,
-          "old_power_W": 1689.03,
+          "old_mass_kg": 1.56,
+          "old_power_W": 53.87,
           "new_mass_kg": 1.56,
           "new_power_W": 53.87,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
           "model_consumed_power_W": 54.0,
-          "applied_date": "2026-10-24"
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -519378,20 +519749,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 23.95,
-         "power_W": 827.07,
+         "mass_kg": 23.77,
+         "power_W": 820.86,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 3.578,
          "scaling_note": "Scaled: 548.8 kg × 10% = 54.88 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 49.1,
-          "old_power_W": 1695.59,
-          "new_mass_kg": 23.95,
-          "new_power_W": 827.07,
+          "old_mass_kg": 23.95,
+          "old_power_W": 827.07,
+          "new_mass_kg": 23.77,
+          "new_power_W": 820.86,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 826.94,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 820.94,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -520345,15 +520717,20 @@
         }
        ],
        "total_mass_kg": 4.329,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 5.0,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armament",
@@ -523825,20 +524202,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 23.95,
-         "power_W": 827.07,
+         "mass_kg": 23.77,
+         "power_W": 820.86,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 3.578,
          "scaling_note": "Scaled: 548.8 kg × 10% = 54.88 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 49.1,
-          "old_power_W": 1695.59,
-          "new_mass_kg": 23.95,
-          "new_power_W": 827.07,
+          "old_mass_kg": 23.95,
+          "old_power_W": 827.07,
+          "new_mass_kg": 23.77,
+          "new_power_W": 820.86,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 826.94,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 820.94,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -524792,15 +525170,20 @@
         }
        ],
        "total_mass_kg": 4.329,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 5.0,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armament",
@@ -528442,20 +528825,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 23.95,
-         "power_W": 827.07,
+         "mass_kg": 23.77,
+         "power_W": 820.86,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 3.578,
          "scaling_note": "Scaled: 548.8 kg × 10% = 54.88 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 49.1,
-          "old_power_W": 1695.59,
-          "new_mass_kg": 23.95,
-          "new_power_W": 827.07,
+          "old_mass_kg": 23.95,
+          "old_power_W": 827.07,
+          "new_mass_kg": 23.77,
+          "new_power_W": 820.86,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 826.94,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 820.94,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -529409,15 +529793,20 @@
         }
        ],
        "total_mass_kg": 4.329,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 5.0,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armament",
@@ -532974,20 +533363,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 23.95,
-         "power_W": 827.07,
+         "mass_kg": 23.77,
+         "power_W": 820.86,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 3.578,
          "scaling_note": "Scaled: 548.8 kg × 10% = 54.88 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 49.1,
-          "old_power_W": 1695.59,
-          "new_mass_kg": 23.95,
-          "new_power_W": 827.07,
+          "old_mass_kg": 23.95,
+          "old_power_W": 827.07,
+          "new_mass_kg": 23.77,
+          "new_power_W": 820.86,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 826.94,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 820.94,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -533941,15 +534331,20 @@
         }
        ],
        "total_mass_kg": 4.329,
-       "total_power_W": 6.0,
-       "total_heat_W": 2.0,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 7,
        "base_mass_kg": 5.0,
        "mass_delta_from_integration": 0.2,
        "power_delta_from_integration": 0.0,
        "replaced_count": 1,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 6.0,
+        "old_total_heat_W": 2.0,
+        "reason": "covering is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "armament",
@@ -537604,15 +537999,20 @@
         }
        ],
        "total_mass_kg": 59.88,
-       "total_power_W": 583.1,
-       "total_heat_W": 583.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 20.22,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 583.1,
+        "old_total_heat_W": 583.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -537894,20 +538294,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 27.01,
-         "power_W": 932.75,
+         "mass_kg": 10.13,
+         "power_W": 349.82,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.872,
          "scaling_note": "Scaled: 133.8 kg × 10% = 13.38 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.24,
-          "old_power_W": 1665.89,
-          "new_mass_kg": 27.01,
-          "new_power_W": 932.75,
+          "old_mass_kg": 27.01,
+          "old_power_W": 932.75,
+          "new_mass_kg": 10.13,
+          "new_power_W": 349.82,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 932.9,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 349.8,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {
@@ -541553,15 +541954,20 @@
         }
        ],
        "total_mass_kg": 59.88,
-       "total_power_W": 583.1,
-       "total_heat_W": 583.1,
+       "total_power_W": 0.0,
+       "total_heat_W": 0.0,
        "component_count": 12,
        "base_mass_kg": 20.22,
        "mass_delta_from_integration": 0.0,
        "power_delta_from_integration": 0.0,
        "replaced_count": 0,
        "supplemented_count": 1,
-       "_mass_kg_canon_reference_only": true
+       "_mass_kg_canon_reference_only": true,
+       "_passive_power_fix": {
+        "old_total_power_W": 583.1,
+        "old_total_heat_W": 583.1,
+        "reason": "chassis is structural (passive) — should not consume power"
+       }
       },
       {
        "subsystem": "cooling",
@@ -541843,20 +542249,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 27.01,
-         "power_W": 932.75,
+         "mass_kg": 10.13,
+         "power_W": 349.82,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.872,
          "scaling_note": "Scaled: 133.8 kg × 10% = 13.38 kg",
          "_alice_formula_applied": {
-          "old_mass_kg": 48.24,
-          "old_power_W": 1665.89,
-          "new_mass_kg": 27.01,
-          "new_power_W": 932.75,
+          "old_mass_kg": 27.01,
+          "old_power_W": 932.75,
+          "new_mass_kg": 10.13,
+          "new_power_W": 349.82,
           "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
-          "model_consumed_power_W": 932.9,
-          "applied_date": "2026-10-24"
+          "model_consumed_power_W": 349.8,
+          "applied_date": "2026-10-24",
+          "note": "Passive subsystems (chassis, armor, covering, interconnect) excluded from power consumption"
          }
         },
         {

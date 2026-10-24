@@ -1,7 +1,9 @@
 {
   "latest_date": "2026-10-23",
-  "latest_iteration": 513,
-  "latest_file": "513.md",
-  "last_updated": "2026-10-23T08:14:08.532435+00:00",
-  "format": "counter-based"
+  "latest_iteration": 525,
+  "latest_file": "525.md",
+  "last_updated": "2026-10-24T01:02:10.047194+00:00",
+  "format": "counter-based",
+  "restored_count": 12,
+  "restored_note": "Iterations 514-525 restored from lost session conversation"
 }
