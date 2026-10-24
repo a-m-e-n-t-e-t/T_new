@@ -25,8 +25,11 @@
     "catalog_version": "v1.9.0",
     "last_auto_update": "2026-10-22T07:07:00.301952+00:00",
     "last_cleanup": "2026-10-22T06:16:14.140748+00:00",
-    "main_script": "pipeline.py",
-    "note": "pipeline.py — основной скрипт (бывший v2/pipeline_v3.py)"
+    "main_script": "process_message.py",
+    "note": "process_message.py — главный оркестратор (всегда запускается первым). pipeline.py — движок полного pipeline (вызывается при --full). capture_dialog_iteration.py — захват итераций диалога. autosync_helper.py — проверка drift.",
+    "main_script_role": "оркестратор (вызывает autosync_helper + capture_dialog_iteration + pipeline.py при --full)",
+    "pipeline_script": "pipeline.py",
+    "pipeline_script_role": "полный pipeline engine (11 фаз, schema-driven)"
   },
   "scripts": [
     {
@@ -35,8 +38,9 @@
       "category": "main_pipeline",
       "description": "Основной pipeline (12+1 шагов v5.0) — полный цикл обработки сообщений пользователя",
       "lines": 1500,
-      "status": "active",
-      "depends_on": []
+      "status": "deprecated",
+      "depends_on": [],
+      "note": "Legacy — заменён на process_message.py + pipeline.py"
     },
     {
       "filename": "message_pipeline.py",
@@ -44,8 +48,9 @@
       "category": "main_pipeline",
       "description": "Pipeline v1 (4 шага) — legacy/backup версия",
       "lines": 510,
-      "status": "legacy",
-      "depends_on": []
+      "status": "deprecated",
+      "depends_on": [],
+      "note": "Legacy — заменён на process_message.py + pipeline.py"
     },
     {
       "filename": "recovery_pipeline_v2.py",
@@ -976,6 +981,19 @@
       "lines": 119,
       "status": "active",
       "depends_on": []
+    },
+    {
+      "filename": "process_message.py",
+      "version": "v3",
+      "category": "main_orchestrator",
+      "description": "ГЛАВНЫЙ ОРКЕСТРАТОР — единая точка входа. Вызывает autosync_helper + capture_dialog_iteration + pipeline.py (при --full)",
+      "lines": 315,
+      "status": "active",
+      "depends_on": [
+        "autosync_helper.py",
+        "capture_dialog_iteration.py",
+        "pipeline.py"
+      ]
     }
   ]
 }

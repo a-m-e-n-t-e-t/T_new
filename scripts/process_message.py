@@ -11,7 +11,7 @@ process_message.py — ЕДИНАЯ ТОЧКА ВХОДА для обработ�
         ├── 2. capture_dialog_iteration.py         ← запись текущей итерации
         │      --user "..." --response "..."
         │
-        ├── 3. (опционально) pipeline_v3.py         ← полный цикл обработки
+        ├── 3. (опционально) pipeline.py (бывший pipeline_v3.py)         ← полный цикл обработки
         │      если --full указан
         │
         └── 4. git add/commit/push                 ← синхронизация с GitHub
@@ -32,7 +32,7 @@ process_message.py — ЕДИНАЯ ТОЧКА ВХОДА для обработ�
 ИЕРАРХИЯ СКРИПТОВ:
     process_message.py → autosync_helper.py
                       → capture_dialog_iteration.py
-                      → pipeline_v3.py (опционально)
+                      → pipeline.py (бывший pipeline_v3.py) (опционально)
                       → git (subprocess)
 
 АЛГОРИТМ (см. also: concepts/algorithm_v3.md):
@@ -55,6 +55,9 @@ import subprocess
 from pathlib import Path
 from datetime import datetime, timezone
 
+# ГЛАВНЫЙ ОРКЕСТРАТОР — это основной скрипт, который запускается первым
+# Архитектура: process_message.py → autosync_helper.py + capture_dialog_iteration.py + pipeline.py (если --full)
+
 # ============================================================
 # КОНФИГУРАЦИЯ
 # ============================================================
@@ -65,7 +68,7 @@ WORKLOG = "/home/z/my-project/worklog.md"
 # Скрипты-исполнители
 AUTOSYNC_HELPER = os.path.join(SCRIPTS_DIR, "autosync_helper.py")
 CAPTURE_DIALOG = os.path.join(SCRIPTS_DIR, "capture_dialog_iteration.py")
-PIPELINE_V3 = os.path.join(SCRIPTS_DIR, "v2", "pipeline_v3.py")
+PIPELINE_V3 = os.path.join(SCRIPTS_DIR, "pipeline.py")
 
 
 def log(msg, level="INFO"):
@@ -175,13 +178,13 @@ def phase2_git_sync():
 # ФАЗА 3: ПОЛНЫЙ PIPELINE (опционально)
 # ============================================================
 def phase3_full_pipeline(user_text):
-    """Запустить полный pipeline_v3.py (если --full)."""
+    """Запустить полный pipeline.py (бывший pipeline_v3.py) (если --full)."""
     log("ФАЗА 3: Полный pipeline v3 (schema-driven)")
     if not os.path.exists(PIPELINE_V3):
-        log(f"  pipeline_v3.py not found at {PIPELINE_V3}", "WARN")
+        log(f"  pipeline.py (бывший pipeline_v3.py) not found at {PIPELINE_V3}", "WARN")
         return False
     
-    log(f"  Running: pipeline_v3.py '{user_text[:80]}...'")
+    log(f"  Running: pipeline.py (бывший pipeline_v3.py) '{user_text[:80]}...'")
     # Запускаем с тем же user_text как аргумент
     r = subprocess.run(["python3", PIPELINE_V3, user_text],
                        capture_output=True, text=True, timeout=300)
