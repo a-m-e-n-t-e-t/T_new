@@ -1,14 +1,14 @@
 ---
 date: 2026-10-24
-iteration_number: 526
-captured_at: 2026-10-24T01:32:18.908165+00:00
+iteration_number: 527
+captured_at: 2026-10-24T01:35:02.884062+00:00
 ---
 
-# Iteration #526
+# Iteration #527
 
 ## User Request
 
-Test pipeline v3.0 — schema-driven (test_counter_format)
+Test pipeline v3.0 — schema-driven (test_counter_verify)
 
 ## AI Response
 
@@ -33,7 +33,7 @@ Test pipeline v3.0 — schema-driven (test_counter_format)
 - Total: 16
 
 ### Archive
-- Version: v2.11
+- Version: v2.12
 - archive_contract: compliant
 
 ### Pipeline v3.0
