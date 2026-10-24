@@ -163146,12 +163146,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 15.34,
-         "power_W": 11.04,
+         "mass_kg": 35.04,
+         "power_W": 1210.05,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.0,
-         "scaling_note": "Scaled: 153.4 kg × 10% = 15.34 kg"
+         "scaling_note": "Scaled: 153.4 kg × 10% = 15.34 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.28,
+          "old_power_W": 1667.27,
+          "new_mass_kg": 35.04,
+          "new_power_W": 1210.05,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 1210.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -168208,12 +168217,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 7.16,
-         "power_W": 5.16,
+         "mass_kg": 22.93,
+         "power_W": 791.85,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.467,
-         "scaling_note": "Scaled: 71.6 kg × 10% = 7.16 kg"
+         "scaling_note": "Scaled: 71.6 kg × 10% = 7.16 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.11,
+          "old_power_W": 1661.4,
+          "new_mass_kg": 22.93,
+          "new_power_W": 791.85,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 791.76,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -172389,12 +172407,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 14.87,
-         "power_W": 10.71,
+         "mass_kg": 3.85,
+         "power_W": 132.95,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.969,
-         "scaling_note": "Scaled: 148.7 kg × 10% = 14.87 kg"
+         "scaling_note": "Scaled: 148.7 kg × 10% = 14.87 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.27,
+          "old_power_W": 1666.92,
+          "new_mass_kg": 3.85,
+          "new_power_W": 132.95,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 133.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -174122,12 +174149,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 300.0,
-         "power_W": 216.0,
+         "mass_kg": 4.0,
+         "power_W": 138.13,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 19.557,
-         "scaling_note": "Scaled: 3000.0 kg × 10% = 300.0 kg"
+         "scaling_note": "Scaled: 3000.0 kg × 10% = 300.0 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 54.21,
+          "old_power_W": 1872.05,
+          "new_mass_kg": 4.0,
+          "new_power_W": 138.13,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 138.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -176276,12 +176312,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 1279.79,
-         "power_W": 921.45,
+         "mass_kg": 5.15,
+         "power_W": 177.85,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 83.428,
-         "scaling_note": "Scaled: 12797.9 kg × 10% = 1279.79 kg"
+         "scaling_note": "Scaled: 12797.9 kg × 10% = 1279.79 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 74.64,
+          "old_power_W": 2577.57,
+          "new_mass_kg": 5.15,
+          "new_power_W": 177.85,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 178.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -178169,12 +178214,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 13.33,
-         "power_W": 9.6,
+         "mass_kg": 3.71,
+         "power_W": 128.12,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.869,
-         "scaling_note": "Scaled: 133.3 kg × 10% = 13.33 kg"
+         "scaling_note": "Scaled: 133.3 kg × 10% = 13.33 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.23,
+          "old_power_W": 1665.54,
+          "new_mass_kg": 3.71,
+          "new_power_W": 128.12,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 128.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -180319,12 +180373,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 47.04,
-         "power_W": 33.87,
+         "mass_kg": 3.71,
+         "power_W": 128.12,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 3.066,
-         "scaling_note": "Scaled: 470.4 kg × 10% = 47.04 kg"
+         "scaling_note": "Scaled: 470.4 kg × 10% = 47.04 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.94,
+          "old_power_W": 1690.06,
+          "new_mass_kg": 3.71,
+          "new_power_W": 128.12,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 128.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -182390,12 +182453,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 14.6,
-         "power_W": 10.51,
+         "mass_kg": 33.71,
+         "power_W": 1164.12,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.952,
-         "scaling_note": "Scaled: 146.0 kg × 10% = 14.6 kg"
+         "scaling_note": "Scaled: 146.0 kg × 10% = 14.6 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.26,
+          "old_power_W": 1666.58,
+          "new_mass_kg": 33.71,
+          "new_power_W": 1164.12,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 1164.02,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -186508,12 +186580,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 17.86,
-         "power_W": 12.86,
+         "mass_kg": 47.75,
+         "power_W": 1648.97,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.164,
-         "scaling_note": "Scaled: 178.6 kg × 10% = 17.86 kg"
+         "scaling_note": "Scaled: 178.6 kg × 10% = 17.86 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.33,
+          "old_power_W": 1669.0,
+          "new_mass_kg": 47.75,
+          "new_power_W": 1648.97,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 1648.9,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -190632,12 +190713,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 8.89,
-         "power_W": 6.4,
+         "mass_kg": 34.05,
+         "power_W": 1175.86,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.58,
-         "scaling_note": "Scaled: 88.9 kg × 10% = 8.89 kg"
+         "scaling_note": "Scaled: 88.9 kg × 10% = 8.89 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.14,
+          "old_power_W": 1662.43,
+          "new_mass_kg": 34.05,
+          "new_power_W": 1175.86,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 1176.02,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -203487,12 +203577,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 15.43,
-         "power_W": 11.11,
+         "mass_kg": 35.33,
+         "power_W": 1220.06,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.006,
-         "scaling_note": "Scaled: 154.3 kg × 10% = 15.43 kg"
+         "scaling_note": "Scaled: 154.3 kg × 10% = 15.43 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.28,
+          "old_power_W": 1667.27,
+          "new_mass_kg": 35.33,
+          "new_power_W": 1220.06,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 1220.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -208749,12 +208848,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 17.6,
-         "power_W": 12.67,
+         "mass_kg": 35.33,
+         "power_W": 1220.06,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.147,
-         "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg"
+         "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.32,
+          "old_power_W": 1668.65,
+          "new_mass_kg": 35.33,
+          "new_power_W": 1220.06,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 1220.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -214098,12 +214206,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 17.6,
-         "power_W": 12.67,
+         "mass_kg": 35.33,
+         "power_W": 1220.06,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.147,
-         "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg"
+         "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.32,
+          "old_power_W": 1668.65,
+          "new_mass_kg": 35.33,
+          "new_power_W": 1220.06,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 1220.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -219447,12 +219564,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 17.6,
-         "power_W": 12.67,
+         "mass_kg": 35.33,
+         "power_W": 1220.06,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.147,
-         "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg"
+         "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.32,
+          "old_power_W": 1668.65,
+          "new_mass_kg": 35.33,
+          "new_power_W": 1220.06,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 1220.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -224812,12 +224938,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 17.6,
-         "power_W": 12.67,
+         "mass_kg": 35.04,
+         "power_W": 1210.05,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.147,
-         "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg"
+         "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.32,
+          "old_power_W": 1668.65,
+          "new_mass_kg": 35.04,
+          "new_power_W": 1210.05,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 1210.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -230054,12 +230189,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 16.3,
-         "power_W": 11.74,
+         "mass_kg": 31.75,
+         "power_W": 1096.43,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.063,
-         "scaling_note": "Scaled: 163.0 kg × 10% = 16.3 kg"
+         "scaling_note": "Scaled: 163.0 kg × 10% = 16.3 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.3,
+          "old_power_W": 1667.96,
+          "new_mass_kg": 31.75,
+          "new_power_W": 1096.43,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 1096.3,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -235043,12 +235187,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 18.22,
-         "power_W": 13.12,
+         "mass_kg": 32.04,
+         "power_W": 1106.45,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.188,
-         "scaling_note": "Scaled: 182.2 kg × 10% = 18.22 kg"
+         "scaling_note": "Scaled: 182.2 kg × 10% = 18.22 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.34,
+          "old_power_W": 1669.34,
+          "new_mass_kg": 32.04,
+          "new_power_W": 1106.45,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 1106.3,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -240399,12 +240552,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 17.6,
-         "power_W": 12.67,
+         "mass_kg": 35.33,
+         "power_W": 1220.06,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.147,
-         "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg"
+         "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.32,
+          "old_power_W": 1668.65,
+          "new_mass_kg": 35.33,
+          "new_power_W": 1220.06,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 1220.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -245748,12 +245910,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 17.6,
-         "power_W": 12.67,
+         "mass_kg": 35.33,
+         "power_W": 1220.06,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 1.147,
-         "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg"
+         "scaling_note": "Scaled: 176.0 kg × 10% = 17.6 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.32,
+          "old_power_W": 1668.65,
+          "new_mass_kg": 35.33,
+          "new_power_W": 1220.06,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 1220.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -251087,12 +251258,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 14.9,
-         "power_W": 10.73,
+         "mass_kg": 31.08,
+         "power_W": 1073.3,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.971,
-         "scaling_note": "Scaled: 149.0 kg × 10% = 14.9 kg"
+         "scaling_note": "Scaled: 149.0 kg × 10% = 14.9 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.27,
+          "old_power_W": 1666.92,
+          "new_mass_kg": 31.08,
+          "new_power_W": 1073.3,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 1073.2,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -256077,12 +256257,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 13.38,
-         "power_W": 9.63,
+         "mass_kg": 27.01,
+         "power_W": 932.75,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.872,
-         "scaling_note": "Scaled: 133.8 kg × 10% = 13.38 kg"
+         "scaling_note": "Scaled: 133.8 kg × 10% = 13.38 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.24,
+          "old_power_W": 1665.89,
+          "new_mass_kg": 27.01,
+          "new_power_W": 932.75,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 932.9,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -276374,12 +276563,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 7.16,
-         "power_W": 5.16,
+         "mass_kg": 22.93,
+         "power_W": 791.85,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.467,
-         "scaling_note": "Scaled: 71.6 kg × 10% = 7.16 kg"
+         "scaling_note": "Scaled: 71.6 kg × 10% = 7.16 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.11,
+          "old_power_W": 1661.4,
+          "new_mass_kg": 22.93,
+          "new_power_W": 791.85,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 791.76,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -280323,12 +280521,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 179.58,
-         "power_W": 129.3,
+         "mass_kg": 103.88,
+         "power_W": 3587.32,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 11.707,
-         "scaling_note": "Scaled: 1795.8 kg × 10% = 179.58 kg"
+         "scaling_note": "Scaled: 1795.8 kg × 10% = 179.58 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 51.7,
+          "old_power_W": 1785.37,
+          "new_mass_kg": 103.88,
+          "new_power_W": 3587.32,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 3587.32,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -284095,12 +284302,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 7.51,
-         "power_W": 5.41,
+         "mass_kg": 28.03,
+         "power_W": 967.97,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.49,
-         "scaling_note": "Scaled: 75.1 kg × 10% = 7.51 kg"
+         "scaling_note": "Scaled: 75.1 kg × 10% = 7.51 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.11,
+          "old_power_W": 1661.4,
+          "new_mass_kg": 28.03,
+          "new_power_W": 967.97,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 968.1,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -287788,12 +288004,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 52.91,
-         "power_W": 38.1,
+         "mass_kg": 3.88,
+         "power_W": 133.99,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 3.449,
-         "scaling_note": "Scaled: 529.1 kg × 10% = 52.91 kg"
+         "scaling_note": "Scaled: 529.1 kg × 10% = 52.91 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 49.06,
+          "old_power_W": 1694.21,
+          "new_mass_kg": 3.88,
+          "new_power_W": 133.99,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 134.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -291464,12 +291689,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 52.21,
-         "power_W": 37.59,
+         "mass_kg": 4.0,
+         "power_W": 138.13,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 3.404,
-         "scaling_note": "Scaled: 522.1 kg × 10% = 52.21 kg"
+         "scaling_note": "Scaled: 522.1 kg × 10% = 52.21 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 49.05,
+          "old_power_W": 1693.86,
+          "new_mass_kg": 4.0,
+          "new_power_W": 138.13,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 138.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -294644,12 +294878,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 113.27,
-         "power_W": 81.55,
+         "mass_kg": 4.0,
+         "power_W": 138.13,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 7.384,
-         "scaling_note": "Scaled: 1132.7 kg × 10% = 113.27 kg"
+         "scaling_note": "Scaled: 1132.7 kg × 10% = 113.27 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 50.32,
+          "old_power_W": 1737.72,
+          "new_mass_kg": 4.0,
+          "new_power_W": 138.13,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 138.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -296526,12 +296769,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 115.53,
-         "power_W": 83.18,
+         "mass_kg": 6.31,
+         "power_W": 217.91,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 7.531,
-         "scaling_note": "Scaled: 1155.3 kg × 10% = 115.53 kg"
+         "scaling_note": "Scaled: 1155.3 kg × 10% = 115.53 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 50.37,
+          "old_power_W": 1739.44,
+          "new_mass_kg": 6.31,
+          "new_power_W": 217.91,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 218.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -298405,12 +298657,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 757.56,
-         "power_W": 545.44,
+         "mass_kg": 6.49,
+         "power_W": 224.12,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 49.385,
-         "scaling_note": "Scaled: 7575.6 kg × 10% = 757.56 kg"
+         "scaling_note": "Scaled: 7575.6 kg × 10% = 757.56 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 63.75,
+          "old_power_W": 2201.5,
+          "new_mass_kg": 6.49,
+          "new_power_W": 224.12,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 224.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -300327,12 +300588,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 912.29,
-         "power_W": 656.85,
+         "mass_kg": 5.15,
+         "power_W": 177.85,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 59.471,
-         "scaling_note": "Scaled: 9122.9 kg × 10% = 912.29 kg"
+         "scaling_note": "Scaled: 9122.9 kg × 10% = 912.29 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 66.98,
+          "old_power_W": 2313.04,
+          "new_mass_kg": 5.15,
+          "new_power_W": 177.85,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 178.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -302244,12 +302514,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 800.99,
-         "power_W": 576.71,
+         "mass_kg": 4.0,
+         "power_W": 138.13,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 52.216,
-         "scaling_note": "Scaled: 8009.9 kg × 10% = 800.99 kg"
+         "scaling_note": "Scaled: 8009.9 kg × 10% = 800.99 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 64.66,
+          "old_power_W": 2232.93,
+          "new_mass_kg": 4.0,
+          "new_power_W": 138.13,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 138.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -304132,12 +304411,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 50.0,
-         "power_W": 36.0,
+         "mass_kg": 9.32,
+         "power_W": 321.85,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 3.259,
-         "scaling_note": "Scaled: 500.0 kg × 10% = 50.0 kg"
+         "scaling_note": "Scaled: 500.0 kg × 10% = 50.0 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 49.0,
+          "old_power_W": 1692.13,
+          "new_mass_kg": 9.32,
+          "new_power_W": 321.85,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 322.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -305992,12 +306280,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 66.92,
-         "power_W": 48.18,
+         "mass_kg": 4.29,
+         "power_W": 148.15,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 4.362,
-         "scaling_note": "Scaled: 669.2 kg × 10% = 66.92 kg"
+         "scaling_note": "Scaled: 669.2 kg × 10% = 66.92 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 49.35,
+          "old_power_W": 1704.22,
+          "new_mass_kg": 4.29,
+          "new_power_W": 148.15,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 148.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -308962,12 +309259,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 45.94,
-         "power_W": 33.08,
+         "mass_kg": 3.71,
+         "power_W": 128.12,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 2.995,
-         "scaling_note": "Scaled: 459.4 kg × 10% = 45.94 kg"
+         "scaling_note": "Scaled: 459.4 kg × 10% = 45.94 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.91,
+          "old_power_W": 1689.03,
+          "new_mass_kg": 3.71,
+          "new_power_W": 128.12,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 128.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -319679,12 +319985,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 1051113.2,
-         "power_W": 756801.5,
+         "mass_kg": 1283.86,
+         "power_W": 44335.97,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 68521.069,
-         "scaling_note": "Scaled: 10511132.0 kg × 10% = 1051113.2 kg"
+         "scaling_note": "Scaled: 10511132.0 kg × 10% = 1051113.2 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 21963.06,
+          "old_power_W": 758457.67,
+          "new_mass_kg": 1283.86,
+          "new_power_W": 44335.97,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 44336.02,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -460878,12 +461193,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 45.51,
-         "power_W": 32.77,
+         "mass_kg": 1.56,
+         "power_W": 53.87,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 2.967,
-         "scaling_note": "Scaled: 455.1 kg × 10% = 45.51 kg"
+         "scaling_note": "Scaled: 455.1 kg × 10% = 45.51 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.91,
+          "old_power_W": 1689.03,
+          "new_mass_kg": 1.56,
+          "new_power_W": 53.87,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 54.0,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -519054,12 +519378,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 54.88,
-         "power_W": 39.51,
+         "mass_kg": 23.95,
+         "power_W": 827.07,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 3.578,
-         "scaling_note": "Scaled: 548.8 kg × 10% = 54.88 kg"
+         "scaling_note": "Scaled: 548.8 kg × 10% = 54.88 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 49.1,
+          "old_power_W": 1695.59,
+          "new_mass_kg": 23.95,
+          "new_power_W": 827.07,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 826.94,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -523492,12 +523825,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 54.88,
-         "power_W": 39.51,
+         "mass_kg": 23.95,
+         "power_W": 827.07,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 3.578,
-         "scaling_note": "Scaled: 548.8 kg × 10% = 54.88 kg"
+         "scaling_note": "Scaled: 548.8 kg × 10% = 54.88 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 49.1,
+          "old_power_W": 1695.59,
+          "new_mass_kg": 23.95,
+          "new_power_W": 827.07,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 826.94,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -528100,12 +528442,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 54.88,
-         "power_W": 39.51,
+         "mass_kg": 23.95,
+         "power_W": 827.07,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 3.578,
-         "scaling_note": "Scaled: 548.8 kg × 10% = 54.88 kg"
+         "scaling_note": "Scaled: 548.8 kg × 10% = 54.88 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 49.1,
+          "old_power_W": 1695.59,
+          "new_mass_kg": 23.95,
+          "new_power_W": 827.07,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 826.94,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -532623,12 +532974,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 54.88,
-         "power_W": 39.51,
+         "mass_kg": 23.95,
+         "power_W": 827.07,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 3.578,
-         "scaling_note": "Scaled: 548.8 kg × 10% = 54.88 kg"
+         "scaling_note": "Scaled: 548.8 kg × 10% = 54.88 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 49.1,
+          "old_power_W": 1695.59,
+          "new_mass_kg": 23.95,
+          "new_power_W": 827.07,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 826.94,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -537534,12 +537894,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 13.38,
-         "power_W": 9.63,
+         "mass_kg": 27.01,
+         "power_W": 932.75,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.872,
-         "scaling_note": "Scaled: 133.8 kg × 10% = 13.38 kg"
+         "scaling_note": "Scaled: 133.8 kg × 10% = 13.38 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.24,
+          "old_power_W": 1665.89,
+          "new_mass_kg": 27.01,
+          "new_power_W": 932.75,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 932.9,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -541474,12 +541843,21 @@
         {
          "name": "comp183 NextGen RTG",
          "supplements": "fpse_stirling_v3_upgraded",
-         "mass_kg": 13.38,
-         "power_W": 9.63,
+         "mass_kg": 27.01,
+         "power_W": 932.75,
          "integration_reason": "Solid-state alternative (no moving parts, 50+ y)",
          "integration_date": "2026-10-23",
          "scale_factor": 0.872,
-         "scaling_note": "Scaled: 133.8 kg × 10% = 13.38 kg"
+         "scaling_note": "Scaled: 133.8 kg × 10% = 13.38 kg",
+         "_alice_formula_applied": {
+          "old_mass_kg": 48.24,
+          "old_power_W": 1665.89,
+          "new_mass_kg": 27.01,
+          "new_power_W": 932.75,
+          "formula": "rtg_mass = consumed_power_W / 0.2072 × 6 (Alice v10.1)",
+          "model_consumed_power_W": 932.9,
+          "applied_date": "2026-10-24"
+         }
         },
         {
          "name": "tec172 AMTEC",
@@ -562365,7 +562743,7 @@
       "fk_complete": false,
       "fk_complete_recomputed_date": "2026-10-21",
       "scaling_type": "QUANTITATIVE",
-      "scaling_type_reason": "4 placements, mass=0/None (passive)"
+      "scaling_type_reason": "4 placements, mass=0 (passive)"
      },
      "provenance": {
       "source": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
@@ -562391,7 +562769,7 @@
       "computed": false
      },
      "scaling_type": "QUANTITATIVE",
-     "scaling_type_reason": "4 placements, mass=0/None (passive)"
+     "scaling_type_reason": "4 placements, mass=0 (passive)"
     },
     {
      "identity": {
@@ -562425,7 +562803,7 @@
       "fk_complete": false,
       "fk_complete_recomputed_date": "2026-10-21",
       "scaling_type": "QUANTITATIVE",
-      "scaling_type_reason": "4 placements, mass=0/None (passive)"
+      "scaling_type_reason": "4 placements, mass=0 (passive)"
      },
      "provenance": {
       "source": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
@@ -562451,7 +562829,7 @@
       "computed": false
      },
      "scaling_type": "QUANTITATIVE",
-     "scaling_type_reason": "4 placements, mass=0/None (passive)"
+     "scaling_type_reason": "4 placements, mass=0 (passive)"
     },
     {
      "identity": {
@@ -562485,7 +562863,7 @@
       "fk_complete": false,
       "fk_complete_recomputed_date": "2026-10-21",
       "scaling_type": "QUANTITATIVE",
-      "scaling_type_reason": "4 placements, mass=0/None (passive)"
+      "scaling_type_reason": "4 placements, mass=0 (passive)"
      },
      "provenance": {
       "source": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
@@ -562511,7 +562889,7 @@
       "computed": false
      },
      "scaling_type": "QUANTITATIVE",
-     "scaling_type_reason": "4 placements, mass=0/None (passive)"
+     "scaling_type_reason": "4 placements, mass=0 (passive)"
     },
     {
      "identity": {
@@ -562545,7 +562923,7 @@
       "fk_complete": false,
       "fk_complete_recomputed_date": "2026-10-21",
       "scaling_type": "QUANTITATIVE",
-      "scaling_type_reason": "4 placements, mass=0/None (passive)"
+      "scaling_type_reason": "4 placements, mass=0 (passive)"
      },
      "provenance": {
       "source": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
@@ -562571,7 +562949,7 @@
       "computed": false
      },
      "scaling_type": "QUANTITATIVE",
-     "scaling_type_reason": "4 placements, mass=0/None (passive)"
+     "scaling_type_reason": "4 placements, mass=0 (passive)"
     },
     {
      "identity": {
@@ -562605,7 +562983,7 @@
       "fk_complete": false,
       "fk_complete_recomputed_date": "2026-10-21",
       "scaling_type": "QUANTITATIVE",
-      "scaling_type_reason": "4 placements, mass=0/None (passive)"
+      "scaling_type_reason": "4 placements, mass=0 (passive)"
      },
      "provenance": {
       "source": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
@@ -562631,7 +563009,7 @@
       "computed": false
      },
      "scaling_type": "QUANTITATIVE",
-     "scaling_type_reason": "4 placements, mass=0/None (passive)"
+     "scaling_type_reason": "4 placements, mass=0 (passive)"
     },
     {
      "identity": {
@@ -563028,7 +563406,7 @@
       "fk_complete": false,
       "fk_complete_recomputed_date": "2026-10-21",
       "scaling_type": "QUANTITATIVE",
-      "scaling_type_reason": "4 placements, mass=0/None (passive)"
+      "scaling_type_reason": "4 placements, mass=0 (passive)"
      },
      "provenance": {
       "source": "GRACE HTML files (Alice v10.1) — used in 2 GRACE model(s)",
@@ -563054,7 +563432,7 @@
       "computed": false
      },
      "scaling_type": "QUANTITATIVE",
-     "scaling_type_reason": "4 placements, mass=0/None (passive)"
+     "scaling_type_reason": "4 placements, mass=0 (passive)"
     },
     {
      "identity": {
@@ -563631,7 +564009,7 @@
       "fk_complete": false,
       "fk_complete_recomputed_date": "2026-10-21",
       "scaling_type": "QUANTITATIVE",
-      "scaling_type_reason": "4 placements, mass=0/None (passive)"
+      "scaling_type_reason": "4 placements, mass=0 (passive)"
      },
      "provenance": {
       "source": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
@@ -563657,7 +564035,7 @@
       "computed": false
      },
      "scaling_type": "QUANTITATIVE",
-     "scaling_type_reason": "4 placements, mass=0/None (passive)"
+     "scaling_type_reason": "4 placements, mass=0 (passive)"
     },
     {
      "identity": {
@@ -563691,7 +564069,7 @@
       "fk_complete": false,
       "fk_complete_recomputed_date": "2026-10-21",
       "scaling_type": "QUANTITATIVE",
-      "scaling_type_reason": "4 placements, mass=0/None (passive)"
+      "scaling_type_reason": "4 placements, mass=0 (passive)"
      },
      "provenance": {
       "source": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
@@ -563717,7 +564095,7 @@
       "computed": false
      },
      "scaling_type": "QUANTITATIVE",
-     "scaling_type_reason": "4 placements, mass=0/None (passive)"
+     "scaling_type_reason": "4 placements, mass=0 (passive)"
     },
     {
      "identity": {
@@ -563754,7 +564132,7 @@
       "fk_complete": false,
       "fk_complete_recomputed_date": "2026-10-21",
       "scaling_type": "QUANTITATIVE",
-      "scaling_type_reason": "4 placements, mass=0/None (passive)"
+      "scaling_type_reason": "4 placements, mass=0 (passive)"
      },
      "provenance": {
       "source": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
@@ -563780,7 +564158,7 @@
       "computed": false
      },
      "scaling_type": "QUANTITATIVE",
-     "scaling_type_reason": "4 placements, mass=0/None (passive)"
+     "scaling_type_reason": "4 placements, mass=0 (passive)"
     },
     {
      "identity": {
@@ -564367,7 +564745,7 @@
       "fk_complete": false,
       "fk_complete_recomputed_date": "2026-10-21",
       "scaling_type": "QUANTITATIVE",
-      "scaling_type_reason": "4 placements, mass=0/None (passive)"
+      "scaling_type_reason": "4 placements, mass=0 (passive)"
      },
      "provenance": {
       "source": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
@@ -564393,7 +564771,7 @@
       "computed": false
      },
      "scaling_type": "QUANTITATIVE",
-     "scaling_type_reason": "4 placements, mass=0/None (passive)"
+     "scaling_type_reason": "4 placements, mass=0 (passive)"
     },
     {
      "identity": {
@@ -565921,7 +566299,7 @@
       "fk_complete": false,
       "fk_complete_recomputed_date": "2026-10-21",
       "scaling_type": "QUANTITATIVE",
-      "scaling_type_reason": "4 placements, mass=0/None (passive)"
+      "scaling_type_reason": "4 placements, mass=0 (passive)"
      },
      "provenance": {
       "source": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
@@ -565947,7 +566325,7 @@
       "computed": false
      },
      "scaling_type": "QUANTITATIVE",
-     "scaling_type_reason": "4 placements, mass=0/None (passive)"
+     "scaling_type_reason": "4 placements, mass=0 (passive)"
     },
     {
      "identity": {
@@ -566303,7 +566681,7 @@
       "fk_complete": false,
       "fk_complete_recomputed_date": "2026-10-21",
       "scaling_type": "QUANTITATIVE",
-      "scaling_type_reason": "4 placements, mass=0/None (passive)"
+      "scaling_type_reason": "4 placements, mass=0 (passive)"
      },
      "provenance": {
       "source": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
@@ -566329,7 +566707,7 @@
       "computed": false
      },
      "scaling_type": "QUANTITATIVE",
-     "scaling_type_reason": "4 placements, mass=0/None (passive)"
+     "scaling_type_reason": "4 placements, mass=0 (passive)"
     },
     {
      "identity": {
@@ -566489,7 +566867,7 @@
       "fk_complete": false,
       "fk_complete_recomputed_date": "2026-10-21",
       "scaling_type": "QUANTITATIVE",
-      "scaling_type_reason": "4 placements, mass=0/None (passive)"
+      "scaling_type_reason": "4 placements, mass=0 (passive)"
      },
      "provenance": {
       "source": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
@@ -566515,7 +566893,7 @@
       "computed": false
      },
      "scaling_type": "QUANTITATIVE",
-     "scaling_type_reason": "4 placements, mass=0/None (passive)"
+     "scaling_type_reason": "4 placements, mass=0 (passive)"
     },
     {
      "identity": {
@@ -566549,7 +566927,7 @@
       "fk_complete": false,
       "fk_complete_recomputed_date": "2026-10-21",
       "scaling_type": "QUANTITATIVE",
-      "scaling_type_reason": "4 placements, mass=0/None (passive)"
+      "scaling_type_reason": "4 placements, mass=0 (passive)"
      },
      "provenance": {
       "source": "GRACE HTML files (Alice v10.1) — used in 1 GRACE model(s)",
@@ -566575,7 +566953,7 @@
       "computed": false
      },
      "scaling_type": "QUANTITATIVE",
-     "scaling_type_reason": "4 placements, mass=0/None (passive)"
+     "scaling_type_reason": "4 placements, mass=0 (passive)"
     },
     {
      "identity": {
@@ -567577,22 +567955,30 @@
       "id": "comp183",
       "name": "nextgen_rtg",
       "subsystem_type": "power_source",
-      "scaling_type": "UNUSED"
+      "scaling_type": "QUALITATIVE"
      },
      "defaults": {
       "default_dims_mm": "Ø420×1140mm (GPHS-RTG heritage)",
       "default_mass_kg_each": null,
       "default_material_str": "SiGe thermoelectric (solid-state, scales with model mass × 10%)",
-      "scaling": "proportional_model_mass",
+      "scaling": "power_requirement_driven",
       "instance_count": 1,
       "first_seen_in": "T-800 (real-world alternative)",
       "scaling_ratio": 0.1,
       "scaling_power_formula": "rtg_power = rtg_mass × 0.72 W/kg",
       "scaling_reference": "Cassini GPHS-RTG: 55.9 kg for 5700 kg spacecraft (~1%), but robots need 10% (higher power density requirement)",
-      "scaling_formula": "rtg_mass = model_mass × 0.1",
+      "scaling_formula": "rtg_mass = power_required_W / (0.56 × 0.37) × 6",
       "default_power_W_each": 100.0,
       "default_heat_W_each": 900.0,
-      "power_heat_note": "RTG 100W el, 900W heat"
+      "power_heat_note": "RTG 100W el, 900W heat",
+      "scaling_constants": {
+       "pu238_specific_power_W_per_g": 0.56,
+       "stirling_efficiency": 0.37,
+       "system_overhead": 6,
+       "source": "Alice v10.1 (1-10.html, iteration 513, 2026-10-23)",
+       "note": "Power-requirement-driven: bigger power need → more Pu-238 → more mass"
+      },
+      "_alice_formula_applied": "2026-10-24 (iteration 513 implementation)"
      },
      "fk_references": {
       "material_id": null,
@@ -567607,8 +567993,8 @@
       "usage_status_note": "Flight units expected early 2030s. Uranus orbiter mission proposed (2 NextGen RTGs).",
       "parameters_complete": true,
       "fk_complete": true,
-      "scaling_type": "UNUSED",
-      "scaling_type_reason": "No placements in any layout"
+      "scaling_type": "QUALITATIVE",
+      "scaling_type_reason": "42 placements, mass=None (scales per model)"
      },
      "provenance": {
       "source": "L3Harris Technologies + NASA NTRS (Tofil 2023) + IEEE (Weaver 2023) + NEI Magazine",
@@ -567648,8 +568034,8 @@
       "flight_ready": "early 2030s",
       "manufacturer": "L3Harris Technologies"
      },
-     "scaling_type": "UNUSED",
-     "scaling_type_reason": "No placements in any layout"
+     "scaling_type": "QUALITATIVE",
+     "scaling_type_reason": "42 placements, mass=None (scales per model)"
     },
     {
      "identity": {
@@ -567836,7 +568222,7 @@
       "id": "comp189",
       "name": "BAE RAD5545 (rad-hardened SoC + TMR)",
       "subsystem_type": "cpu",
-      "scaling_type": "UNUSED"
+      "scaling_type": "QUANTITATIVE"
      },
      "defaults": {
       "default_material_str": "Radiation-hardened SoC with TMR.",
@@ -567863,8 +568249,8 @@
       "param_source": "BAE RAD5545 SpaceVPX (20W, 4-core, 100 krad)",
       "heat_generation_W": 15.0,
       "heat_source": "BAE RAD5545 SpaceVPX (6U-220 format, 20W total, ~75% as heat)",
-      "scaling_type": "UNUSED",
-      "scaling_type_reason": "No placements in any layout"
+      "scaling_type": "QUANTITATIVE",
+      "scaling_type_reason": "84 placements, same effective mass (var=0.00%)"
      },
      "provenance": {
       "source": "User-provided status: real",
@@ -567875,15 +568261,15 @@
      "reclassified_from": "technology tec171",
      "reclassify_date": "2026-10-23",
      "reclassify_reason": "Physical product (not a method/standard/algorithm)",
-     "scaling_type": "UNUSED",
-     "scaling_type_reason": "No placements in any layout"
+     "scaling_type": "QUANTITATIVE",
+     "scaling_type_reason": "84 placements, same effective mass (var=0.00%)"
     },
     {
      "identity": {
       "id": "comp190",
       "name": "Stanford/SLAC magneto-rheological pump",
       "subsystem_type": "actuator",
-      "scaling_type": "UNUSED"
+      "scaling_type": "QUANTITATIVE"
      },
      "defaults": {
       "default_material_str": "Magnetorheological pump. -90% pulsation vs piezo.",
@@ -567910,8 +568296,8 @@
       "param_source": "Stanford/SLAC MR pump",
       "heat_generation_W": 3.0,
       "heat_source": "Stanford/SLAC MR pump (electromagnetic, ~30% as heat)",
-      "scaling_type": "UNUSED",
-      "scaling_type_reason": "No placements in any layout"
+      "scaling_type": "QUANTITATIVE",
+      "scaling_type_reason": "Single placement, no siblings (unique one-off)"
      },
      "provenance": {
       "source": "User-provided status: real",
@@ -567922,15 +568308,15 @@
      "reclassified_from": "technology tec176",
      "reclassify_date": "2026-10-23",
      "reclassify_reason": "Physical product (not a method/standard/algorithm)",
-     "scaling_type": "UNUSED",
-     "scaling_type_reason": "No placements in any layout"
+     "scaling_type": "QUANTITATIVE",
+     "scaling_type_reason": "Single placement, no siblings (unique one-off)"
     },
     {
      "identity": {
       "id": "comp191",
       "name": "FLIR NYX (long-range cooled MWIR)",
       "subsystem_type": "sensors",
-      "scaling_type": "UNUSED"
+      "scaling_type": "QUANTITATIVE"
      },
      "defaults": {
       "default_material_str": "Long-range cooled MWIR camera.",
@@ -567954,8 +568340,8 @@
       "param_source": "FLIR X6900sc MWIR (2.3 kg, 24VDC <50W)",
       "heat_generation_W": 20.0,
       "heat_source": "FLIR X6900sc MWIR (cryocooler ~50W, ~40% as heat, Stirling cooler dissipation)",
-      "scaling_type": "UNUSED",
-      "scaling_type_reason": "No placements in any layout"
+      "scaling_type": "QUANTITATIVE",
+      "scaling_type_reason": "19 placements, same effective mass (var=0.00%)"
      },
      "provenance": {
       "source": "User-provided status: real",
@@ -567966,8 +568352,8 @@
      "reclassified_from": "technology tec177",
      "reclassify_date": "2026-10-23",
      "reclassify_reason": "Physical product (not a method/standard/algorithm)",
-     "scaling_type": "UNUSED",
-     "scaling_type_reason": "No placements in any layout"
+     "scaling_type": "QUANTITATIVE",
+     "scaling_type_reason": "19 placements, same effective mass (var=0.00%)"
     },
     {
      "identity": {
@@ -568021,7 +568407,7 @@
       "id": "comp193",
       "name": "Ouster OSDome (hemispheric, 700g)",
       "subsystem_type": "sensors",
-      "scaling_type": "UNUSED"
+      "scaling_type": "QUANTITATIVE"
      },
      "defaults": {
       "default_material_str": "Hemispheric LiDAR, 700g, solid-state.",
@@ -568045,8 +568431,8 @@
       "param_source": "Ouster OSDome (470g, 128 channels, 20m)",
       "heat_generation_W": 4.0,
       "heat_source": "Ouster OSDome (8W, ~50% as heat, solid-state LiDAR)",
-      "scaling_type": "UNUSED",
-      "scaling_type_reason": "No placements in any layout"
+      "scaling_type": "QUANTITATIVE",
+      "scaling_type_reason": "22 placements, same effective mass (var=0.00%)"
      },
      "provenance": {
       "source": "User-provided status: real",
@@ -568057,15 +568443,15 @@
      "reclassified_from": "technology tec179",
      "reclassify_date": "2026-10-23",
      "reclassify_reason": "Physical product (not a method/standard/algorithm)",
-     "scaling_type": "UNUSED",
-     "scaling_type_reason": "No placements in any layout"
+     "scaling_type": "QUANTITATIVE",
+     "scaling_type_reason": "22 placements, same effective mass (var=0.00%)"
     },
     {
      "identity": {
       "id": "comp194",
       "name": "TI AWR1243 cascade 4-chip (imaging radar)",
       "subsystem_type": "sensors",
-      "scaling_type": "UNUSED"
+      "scaling_type": "QUANTITATIVE"
      },
      "defaults": {
       "default_material_str": "4-chip cascade imaging radar. +12 dB SNR, <5 cm resolution.",
@@ -568092,8 +568478,8 @@
       "param_source": "TI AWR1243 (76-81 GHz FMCW, 45nm RFCMOS)",
       "heat_generation_W": 1.5,
       "heat_source": "TI AWR1243 (3W, 45nm RFCMOS, ~50% as heat)",
-      "scaling_type": "UNUSED",
-      "scaling_type_reason": "No placements in any layout"
+      "scaling_type": "QUANTITATIVE",
+      "scaling_type_reason": "19 placements, same effective mass (var=0.00%)"
      },
      "provenance": {
       "source": "User-provided status: real",
@@ -568104,8 +568490,8 @@
      "reclassified_from": "technology tec180",
      "reclassify_date": "2026-10-23",
      "reclassify_reason": "Physical product (not a method/standard/algorithm)",
-     "scaling_type": "UNUSED",
-     "scaling_type_reason": "No placements in any layout"
+     "scaling_type": "QUANTITATIVE",
+     "scaling_type_reason": "19 placements, same effective mass (var=0.00%)"
     },
     {
      "identity": {
@@ -568156,7 +568542,7 @@
       "id": "comp196",
       "name": "Northrop Grumman SIENS (cold atom IMU)",
       "subsystem_type": "sensors",
-      "scaling_type": "UNUSED"
+      "scaling_type": "QUANTITATIVE"
      },
      "defaults": {
       "default_material_str": "Cold atom IMU. x100 stability vs HG9900.",
@@ -568183,8 +568569,8 @@
       "param_source": "NG SIENS cold atom IMU",
       "heat_generation_W": 3.0,
       "heat_source": "NG SIENS IMU (5W, ~60% as heat from laser cooling)",
-      "scaling_type": "UNUSED",
-      "scaling_type_reason": "No placements in any layout"
+      "scaling_type": "QUANTITATIVE",
+      "scaling_type_reason": "19 placements, same effective mass (var=0.00%)"
      },
      "provenance": {
       "source": "User-provided status: real",
@@ -568195,15 +568581,15 @@
      "reclassified_from": "technology tec182",
      "reclassify_date": "2026-10-23",
      "reclassify_reason": "Physical product (not a method/standard/algorithm)",
-     "scaling_type": "UNUSED",
-     "scaling_type_reason": "No placements in any layout"
+     "scaling_type": "QUANTITATIVE",
+     "scaling_type_reason": "19 placements, same effective mass (var=0.00%)"
     },
     {
      "identity": {
       "id": "comp197",
       "name": "Programmable optical metasurface (Caltech 2024-25)",
       "subsystem_type": "camouflage",
-      "scaling_type": "UNUSED"
+      "scaling_type": "QUANTITATIVE"
      },
      "defaults": {
       "default_material_str": "Programmable optical metasurface for active color mimicry.",
@@ -568230,8 +568616,8 @@
       "param_source": "Caltech metasurface (thin film)",
       "heat_generation_W": 0.5,
       "heat_source": "Caltech metasurface (1W, thin film, minimal heat)",
-      "scaling_type": "UNUSED",
-      "scaling_type_reason": "No placements in any layout"
+      "scaling_type": "QUANTITATIVE",
+      "scaling_type_reason": "44 placements, same effective mass (var=0.00%)"
      },
      "provenance": {
       "source": "User-provided status: real",
@@ -568242,15 +568628,15 @@
      "reclassified_from": "technology tec184",
      "reclassify_date": "2026-10-23",
      "reclassify_reason": "Physical product (not a method/standard/algorithm)",
-     "scaling_type": "UNUSED",
-     "scaling_type_reason": "No placements in any layout"
+     "scaling_type": "QUANTITATIVE",
+     "scaling_type_reason": "44 placements, same effective mass (var=0.00%)"
     },
     {
      "identity": {
       "id": "comp198",
       "name": "IPG 10 kW single-mode fiber laser",
       "subsystem_type": "armament",
-      "scaling_type": "UNUSED"
+      "scaling_type": "QUANTITATIVE"
      },
      "defaults": {
       "default_material_str": "10 kW single-mode fiber laser.",
@@ -568277,8 +568663,8 @@
       "param_source": "IPG YLS-10000 (270 kg, 10kW)",
       "heat_generation_W": 7000.0,
       "heat_source": "IPG YLS-10000 (10kW optical, ~23% wall efficiency → 70% heat = ~33kW total, but 7kW component heat)",
-      "scaling_type": "UNUSED",
-      "scaling_type_reason": "No placements in any layout"
+      "scaling_type": "QUANTITATIVE",
+      "scaling_type_reason": "35 placements, same effective mass (var=0.00%)"
      },
      "provenance": {
       "source": "User-provided status: real",
@@ -568289,15 +568675,15 @@
      "reclassified_from": "technology tec185",
      "reclassify_date": "2026-10-23",
      "reclassify_reason": "Physical product (not a method/standard/algorithm)",
-     "scaling_type": "UNUSED",
-     "scaling_type_reason": "No placements in any layout"
+     "scaling_type": "QUANTITATIVE",
+     "scaling_type_reason": "35 placements, same effective mass (var=0.00%)"
     },
     {
      "identity": {
       "id": "comp199",
       "name": "Coherent combined 10.4 kW (80 MHz rep)",
       "subsystem_type": "armament",
-      "scaling_type": "UNUSED"
+      "scaling_type": "QUANTITATIVE"
      },
      "defaults": {
       "default_material_str": "Coherent combined 10.4 kW fiber laser.",
@@ -568321,8 +568707,8 @@
       "param_source": "Coherent combined 10.4 kW",
       "heat_generation_W": 7500.0,
       "heat_source": "Coherent 10.4kW (similar efficiency, slightly more heat)",
-      "scaling_type": "UNUSED",
-      "scaling_type_reason": "No placements in any layout"
+      "scaling_type": "QUANTITATIVE",
+      "scaling_type_reason": "32 placements, same effective mass (var=0.00%)"
      },
      "provenance": {
       "source": "User-provided status: real",
@@ -568333,8 +568719,8 @@
      "reclassified_from": "technology tec186",
      "reclassify_date": "2026-10-23",
      "reclassify_reason": "Physical product (not a method/standard/algorithm)",
-     "scaling_type": "UNUSED",
-     "scaling_type_reason": "No placements in any layout"
+     "scaling_type": "QUANTITATIVE",
+     "scaling_type_reason": "32 placements, same effective mass (var=0.00%)"
     },
     {
      "identity": {
@@ -568473,7 +568859,7 @@
       "id": "comp203",
       "name": "Silvus Technologies MN-M2 (mobile ad-hoc mesh)",
       "subsystem_type": "communication",
-      "scaling_type": "UNUSED"
+      "scaling_type": "QUANTITATIVE"
      },
      "defaults": {
       "default_material_str": "Mobile ad-hoc mesh network radio.",
@@ -568497,8 +568883,8 @@
       "param_source": "Silvus SC3822 (295g, 4.5×3.5×1.0 in)",
       "heat_generation_W": 2.0,
       "heat_source": "Silvus SC3822 (4W, ~50% as heat from RF amplifier)",
-      "scaling_type": "UNUSED",
-      "scaling_type_reason": "No placements in any layout"
+      "scaling_type": "QUANTITATIVE",
+      "scaling_type_reason": "167 placements, same effective mass (var=0.00%)"
      },
      "provenance": {
       "source": "User-provided status: real",
@@ -568509,15 +568895,15 @@
      "reclassified_from": "technology tec193",
      "reclassify_date": "2026-10-23",
      "reclassify_reason": "Physical product (not a method/standard/algorithm)",
-     "scaling_type": "UNUSED",
-     "scaling_type_reason": "No placements in any layout"
+     "scaling_type": "QUANTITATIVE",
+     "scaling_type_reason": "167 placements, same effective mass (var=0.00%)"
     },
     {
      "identity": {
       "id": "comp204",
       "name": "Starlink Direct-to-Cell + Iridium PTT",
       "subsystem_type": "communication",
-      "scaling_type": "UNUSED"
+      "scaling_type": "QUANTITATIVE"
      },
      "defaults": {
       "default_material_str": "Satellite communication: Starlink + Iridium PTT.",
@@ -568541,8 +568927,8 @@
       "param_source": "Starlink+Iridium combined",
       "heat_generation_W": 5.0,
       "heat_source": "Starlink+Iridium (10W, ~50% as heat from RF + baseband)",
-      "scaling_type": "UNUSED",
-      "scaling_type_reason": "No placements in any layout"
+      "scaling_type": "QUANTITATIVE",
+      "scaling_type_reason": "183 placements, same effective mass (var=0.00%)"
      },
      "provenance": {
       "source": "User-provided status: real",
@@ -568553,8 +568939,8 @@
      "reclassified_from": "technology tec194",
      "reclassify_date": "2026-10-23",
      "reclassify_reason": "Physical product (not a method/standard/algorithm)",
-     "scaling_type": "UNUSED",
-     "scaling_type_reason": "No placements in any layout"
+     "scaling_type": "QUANTITATIVE",
+     "scaling_type_reason": "183 placements, same effective mass (var=0.00%)"
     },
     {
      "identity": {
@@ -703675,9 +704061,9 @@
   }
  },
  "_meta": {
-  "generated": "2026-10-20T09:41:27.294509+00:00",
-  "previous_version": "v2.8.0",
-  "hypothesis_processed": 61,
+  "generated": "2026-10-24T00:30:58.725782+00:00",
+  "previous_version": "v2.9.34-rtg-scaled-v2-interconnect-added-fixed",
+  "hypothesis_processed": 249,
   "gits_moved_to_concepts": {
    "date": "2026-10-20",
    "user_request": "полностью перемести гитс в концепции",
@@ -705550,7 +705936,7 @@
    "NOT_canon_for"
   ]
  },
- "archive_version": "v2.9.34-rtg-scaled-v2-interconnect-added-fixed",
+ "archive_version": "v2.10",
  "schema_version": "2.0.2",
  "meta": {
   "version": "3.12.1",
