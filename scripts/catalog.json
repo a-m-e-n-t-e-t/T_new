@@ -25,11 +25,13 @@
     "catalog_version": "v1.9.0",
     "last_auto_update": "2026-10-22T07:07:00.301952+00:00",
     "last_cleanup": "2026-10-22T06:16:14.140748+00:00",
-    "main_script": "process_message.py",
-    "note": "process_message.py — главный оркестратор (всегда запускается первым). pipeline.py — движок полного pipeline (вызывается при --full). capture_dialog_iteration.py — захват итераций диалога. autosync_helper.py — проверка drift.",
-    "main_script_role": "оркестратор (вызывает autosync_helper + capture_dialog_iteration + pipeline.py при --full)",
+    "main_script": "pipeline.py",
+    "note": "pipeline.py — главный оркестратор (бывший process_message.py), всегда запускается. pipeline_engine.py — движок полного 11-фазного pipeline (вызывается по умолчанию). capture_dialog_iteration.py — захват итераций (counter-based NNN.md). autosync_helper.py — проверка drift.",
+    "main_script_role": "оркестратор (вызывает autosync_helper + capture_dialog_iteration + pipeline_engine по умолчанию)",
     "pipeline_script": "pipeline.py",
-    "pipeline_script_role": "полный pipeline engine (11 фаз, schema-driven)"
+    "pipeline_script_role": "полный pipeline engine (11 фаз, schema-driven)",
+    "pipeline_engine": "pipeline_engine.py",
+    "pipeline_engine_role": "engine полного pipeline (11 фаз, schema-driven) — вызывается pipeline.py"
   },
   "scripts": [
     {
@@ -406,10 +408,11 @@
       "category": "main_pipeline",
       "description": "PIPELINE v3.0 — Полный алгоритм обработки сообщений (Фаза 0 → Фаза 11)  КЛЮЧЕВОЕ ОТЛИЧИЕ от v2: - Pipeline READS schema at runtime (schema = source of truth) - V-rules are DYNAMIC (read from schema.ve",
       "lines": 937,
-      "status": "active",
+      "status": "deleted",
       "depends_on": [],
       "added_in": "catalog_v1.9.0",
-      "added_date": "2026-10-21"
+      "added_date": "2026-10-21",
+      "note": "Удалён — слит с pipeline_engine.py"
     },
     {
       "filename": "pre_integration_analysis.py",
@@ -900,11 +903,15 @@
     {
       "filename": "pipeline.py",
       "version": "v3",
-      "category": "main_pipeline",
-      "description": "ОСНОВНОЙ pipeline v3.0 (schema-driven, 11 фаз) — переименован из v2/pipeline_v3.py",
+      "category": "main_orchestrator",
+      "description": "ГЛАВНЫЙ ОРКЕСТРАТОР (бывший process_message.py). По умолчанию вызывает pipeline_engine.py",
       "lines": 937,
       "status": "active",
-      "depends_on": []
+      "depends_on": [
+        "autosync_helper.py",
+        "capture_dialog_iteration.py",
+        "pipeline_engine.py"
+      ]
     },
     {
       "filename": "add_scaling_type_field.py",
@@ -994,6 +1001,14 @@
         "capture_dialog_iteration.py",
         "pipeline.py"
       ]
+    },
+    {
+      "filename": "pipeline_engine.py",
+      "version": "v3",
+      "category": "pipeline_engine",
+      "description": "Engine полного pipeline (11 фаз, schema-driven) — вызывается pipeline.py",
+      "status": "active",
+      "depends_on": []
     }
   ]
 }

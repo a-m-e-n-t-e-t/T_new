@@ -1,139 +1,155 @@
-# Algorithm v3 — Pipeline обработки сообщений пользователя
+# Algorithm v3.1 — Pipeline обработки сообщений пользователя
 
-**Version:** 3.0
-**Last updated:** 2026-10-22
-**Source of truth:** `scripts/process_message.py` (главный оркестратор) + `scripts/v2/pipeline_v3.py` (полный цикл)
+**Version:** 3.1 (renamed scripts)
+**Last updated:** 2026-10-24
+**Source of truth:** `scripts/pipeline.py` (главный оркестратор) + `scripts/pipeline_engine.py` (engine)
 
 ## Назначение
 
-Алгоритм описывает полный цикл обработки одного сообщения пользователя — от получения запроса до обновления GitHub репозитория. Главная цель — **одна команда для запуска всего**, без ручного вызова промежуточных скриптов.
+Алгоритм описывает полный цикл обработки одного сообщения пользователя — от получения запроса
+до обновления GitHub репозитория. **Одна команда для запуска всего** — без ручного вызова
+промежуточных скриптов.
 
-## Архитектура
+## Что изменилось в v3.1 (от v3.0)
+
+1. **Переименования скриптов:**
+   - `process_message.py` → `pipeline.py` (теперь ОСНОВНОЙ вход)
+   - `pipeline.py` (бывший pipeline_v3.py) → `pipeline_engine.py` (engine)
+   - `v2/pipeline_v3.py` → удалён (дубликат pipeline_engine.py)
+
+2. **Полный режим — по умолчанию:**
+   - БЫЛО: `process_message.py --full` (флаг опциональный)
+   - СТАЛО: `pipeline.py` (по умолчанию full; `--lite` для capture-only)
+
+3. **Counter-based формат во ВСЕХ фазах:**
+   - pipeline_engine.py Phase 1: `dialog/{date}/{NNN}.md` (было timestamp)
+   - pipeline_engine.py Phase 10: обновляет тот же `NNN.md` (было отдельный `_ai_response.md`)
+   - Резюме: `NNN_summary.json` (было `{timestamp}_summary.json`)
+
+## Архитектура (v3.1)
 
 ```
-USER MESSAGE → process_message.py (главный оркестратор)
+USER MESSAGE → pipeline.py (главный оркестратор)
                     │
                     ├── Фаза 0: autosync_helper.py --status
-                    │   └── Проверка drift между latest_iteration и реальными файлами
+                    │   └── Проверка drift (между latest_iteration и файлами)
                     │
-                    ├── Фаза 1: capture_dialog_iteration.py
-                    │   └── Запись итерации в dialog/{date}/{NNN}.md
-                    │       + Обновление current/latest.md
-                    │       + Обновление current/session_context.json
+                    ├── Фаза 1: capture_dialog_iteration.py --user --response
+                    │   └── Запись итерации в dialog/{date}/{NNN}.md (counter-based)
+                    │       + current/latest.md
+                    │       + current/session_context.json
                     │
-                    ├── Фаза 2: git add dialog/ && git commit && git push origin main
-                    │   └── Синхронизация с github.com/a-m-e-n-t-e-t/T.git
+                    ├── Фаза 2: git add dialog/ && git commit && git push
+                    │   └── Синхронизация capture с github.com/a-m-e-n-t-e-t/T.git
                     │
-                    ├── Фаза 3: (опционально, если --full)
-                    │   └── pipeline_v3.py "<user_text>"
-                    │       ├── Фаза 0: GitHub sync (token, clone/pull)
-                    │       ├── Фаза 1: Предложение → гипотеза (AI-38)
-                    │       ├── Фаза 2: Анализ гипотезы (AI-40..42)
-                    │       ├── Фаза 3: Web-поиск (источник истины)
-                    │       ├── Фаза 4: Schema → v{N+1} FIRST
-                    │       ├── Фаза 5: Pipeline читает schema (source of truth)
-                    │       ├── Фаза 6: alg_in → заполнение архива
-                    │       ├── Фаза 7: Archive (данные)
-                    │       ├── Фаза 8: V-rules (DYNAMIC from schema)
-                    │       ├── Фаза 9: alg_out → генерация статьи
-                    │       ├── Фаза 10: Диалог + commit + push + README
-                    │       └── Фаза 11: Отчёт в чате
+                    ├── Фаза 3: pipeline_engine.py "<user_text>" (ПО УМОЛЧАНИЮ ON)
+                    │   └── Полный 11-фазный pipeline:
+                    │       ├── Phase 0: GitHub sync (token, clone/pull)
+                    │       ├── Phase 1: User proposal → hypothesis (AI-38)
+                    │       │   └── Запись user_request в NNN.md (counter)
+                    │       ├── Phase 2: Анализ гипотезы (AI-40..42)
+                    │       ├── Phase 3: Web-поиск (источник истины)
+                    │       ├── Phase 4: Schema → v{N+1} FIRST (если изменение нужно)
+                    │       ├── Phase 5: Pipeline читает schema (source of truth at runtime)
+                    │       ├── Phase 6: alg_in → заполнение архива
+                    │       ├── Phase 7: Archive snapshot (v{N+1}/archive.json)
+                    │       ├── Phase 8: V-rules (DYNAMIC from schema.verification_execution_map)
+                    │       ├── Phase 9: alg_out → генерация статьи
+                    │       ├── Phase 10: Dialog update + commit + push + README auto-update
+                    │       │   └── AI Response записывается В ТОТ ЖЕ NNN.md (не новый файл!)
+                    │       └── Phase 11: Отчёт в чате (раздел 8 v5.0)
                     │
                     └── Фаза 4: worklog.md update
                         └── Запись о выполненной итерации
 ```
 
-## Использование
+## Использование (v3.1)
 
-### Pre-response check (запускать В НАЧАЛЕ каждого ответа ИИ)
+### Стандартный запуск (ПО УМОЛЧАНИЮ — полный режим)
 ```bash
-python3 scripts/process_message.py --pre
+python3 scripts/pipeline.py --user "запрос пользователя" --response "ответ ИИ"
 ```
-Проверяет drift между `dialog/*.md` файлами и `current/session_context.json`.
-Если контекст опережает файлы (reverse drift) — значит, предыдущая итерация не была
-записана в конце ответа. Логика восстановления недостающих — в разработке.
+Выполняет ВСЕ фазы 0-4 + полный pipeline engine (Phase 0-11).
 
-### Capture + sync (запускать В КОНЦЕ каждого ответа ИИ)
+### Лёгкий режим (только capture + git sync)
 ```bash
-python3 scripts/process_message.py \
-    --user "текст запроса пользователя" \
-    --response "текст ответа ИИ"
+python3 scripts/pipeline.py --user "..." --response "..." --lite
 ```
+Пропускает pipeline engine.
 
-### Полный цикл с pipeline v3 (capture + commit + push + полный 11-фазный pipeline)
+### Pre-response check (в НАЧАЛЕ ответа ИИ)
 ```bash
-python3 scripts/process_message.py \
-    --user "..." \
-    --response "..." \
-    --full
+python3 scripts/pipeline.py --pre
 ```
+Только drift check.
 
-### Только статус (без записи)
+### Только статус
 ```bash
-python3 scripts/process_message.py --status
+python3 scripts/pipeline.py --status
 ```
 
-## Протокол для ИИ агента (NEW 2026-10-22)
+## Проверка перекрытия скриптов (overlap analysis)
 
-Каждый ответ ИИ должен следовать протоколу:
+### Какие файлы пишет каждый скрипт:
 
-1. **НАЧАЛО ответа** — запустить pre-check:
-   ```bash
-   python3 scripts/process_message.py --pre
-   ```
-   Это проверит, не была ли пропущена прошлая итерация.
+| Скрипт | Что пишет | Конфликт? |
+|--------|-----------|-----------|
+| `autosync_helper.py` | (только читает) | НЕТ |
+| `capture_dialog_iteration.py` | `dialog/{date}/{NNN}.md`, `current/latest.md`, `current/session_context.json` | НЕТ (только capture) |
+| `pipeline_engine.py` Phase 1 | `dialog/{date}/{NNN}.md` (то же имя!) | **ВОЗМОЖЕН** — см. ниже |
+| `pipeline_engine.py` Phase 6 | `archive/v{N+1}/archive.json`, `archive/current/archive.json` | НЕТ (только archive) |
+| `pipeline_engine.py` Phase 9 | `article/v{N+1}/article.md`, `article/current/article.md` | НЕТ (только article) |
+| `pipeline_engine.py` Phase 10 | `dialog/{date}/{NNN}.md` (то же имя!), `current/latest.md`, `current/session_context.json`, `current/latest_summary.json` | **ВОЗМОЖЕН** — см. ниже |
+| `git` | `.git/` | НЕТ |
 
-2. **ТЕЛО ответа** — собственно обработка запроса пользователя.
+### Разрешение конфликта между capture_dialog_iteration.py и pipeline_engine.py:
 
-3. **КОНЕЦ ответа** — записать итерацию:
-   ```bash
-   python3 scripts/process_message.py \
-       --user "..." \
-       --response "..."
-   ```
-   Это автоматически:
-   - Запишет итерацию в `dialog/{date}/{NNN}.md`
-   - Обновит `current/latest.md` и `current/session_context.json`
-   - Сделает `git add/commit/push` в GitHub
+**Конфликт:** Оба пишут в `dialog/{date}/{NNN}.md` и `current/latest.md`.
 
-Это эмулирует hook «после ответа ИИ» без встроенной поддержки платформы.
+**Решение (v3.1):**
+- **Phase 1 оркестратора:** `capture_dialog_iteration.py` создаёт `{NNN}.md` с user_request + placeholder "(pending — will be filled by Phase 10)"
+- **Phase 3 оркестратора:** `pipeline_engine.py` Phase 1 НЕ создаёт новый файл, а использует существующий `{NNN}.md` (поиск следующего NNN пропускается, если файл уже существует)
+- **Phase 10 pipeline_engine.py:** обновляет существующий `{NNN}.md` — заменяет placeholder на реальный AI Response
 
-## Связи скриптов
+**Результат:** Один файл `{NNN}.md` создаётся capture_dialog_iteration.py, обновляется pipeline_engine.py. Дублирования нет.
+
+### Изменения на GitHub (по скриптам):
+
+| Скрипт | Что коммитит | Когда |
+|--------|--------------|-------|
+| `pipeline.py` (orchestrator) | `dialog/` изменения (capture) | После Phase 2 |
+| `pipeline_engine.py` | `archive/v{N+1}/`, `article/v{N+1}/`, `dialog/{date}/{NNN}.md` (update), `hypotheses/accepted/H{N}.md`, `schema/v{N}.json.txt` (if changed), `README.md` (auto-update), `CHANGELOG.md` | После Phase 10 |
+| **ИТОГО:** 2 коммита на одну итерацию (capture + full pipeline) | | |
+
+## Связи скриптов (v3.1)
 
 ### Главные скрипты
 | Скрипт | Роль | Вызывает |
 |--------|------|----------|
-| `process_message.py` | Главный оркестратор | `autosync_helper.py`, `capture_dialog_iteration.py`, `pipeline_v3.py` (опц.), `git` |
-| `autosync_helper.py` | Проверка drift | `dialog/*.md`, `current/session_context.json` |
-| `capture_dialog_iteration.py` | Запись итерации | `dialog/{date}/{NNN}.md`, `current/latest.md`, `current/session_context.json` |
-| `pipeline_v3.py` | Полный 11-фазный цикл | `git`, `urllib`, web, schema, archive, article |
+| `pipeline.py` | Главный оркестратор | `autosync_helper.py`, `capture_dialog_iteration.py`, `pipeline_engine.py` (по умолчанию), `git` |
+| `autosync_helper.py` | Drift check | (только чтение) |
+| `capture_dialog_iteration.py` | Capture итерации | `dialog/{date}/{NNN}.md`, `current/latest.md`, `current/session_context.json` |
+| `pipeline_engine.py` | Engine полного pipeline | `git`, `urllib` (web), schema, archive, article, hypotheses, README |
 
-### Вспомогательные скрипты (для разовых задач)
-| Скрипт | Назначение |
-|--------|------------|
-| `check_dialog_duplicates.py` | Проверка дублей по UUID и content_hash |
-| `sync_dialog_from_worklog.py` | Реконструкция из worklog.md |
-| `sync_real_conversation.py` | Синхронизация из HTML-чата |
-| `migrate_dialog_to_counter.py` | Миграция на counter-based формат |
-| `optimize_dialog_storage.py` | Оптимизация хранения |
-| `update_principles.py` | Обновление principles/ |
+### Legacy (не использовать)
+| Скрипт | Статус |
+|--------|--------|
+| `v1/message_pipeline.py` | LEGACY v1 (4 шага) |
+| `v2/pipeline_v2.py` | DEPRECATED v2 (12+1 шагов) |
+| `v2/pipeline_v3.py` | УДАЛЁН (слит с pipeline_engine.py) |
 
-### Версии pipeline
-| Версия | Файл | Статус |
-|--------|------|--------|
-| v1 | `scripts/v1/message_pipeline.py` (986 строк) | LEGACY |
-| v2 | `scripts/v2/pipeline_v2.py` (1687 строк) | DEPRECATED |
-| v3 | `scripts/v2/pipeline_v3.py` (937 строк) | **CURRENT** (schema-driven) |
-
-## Контракт процесса
+## Контракт процесса (v3.1)
 
 ### Идемпотентность
-- Повторный запуск `process_message.py` с тем же `--user`/`--response` создаст ДУБЛИКАТ итерации
-- Для предотвращения: пользователь должен передать уникальный `--user` текст каждый раз
+- Повторный запуск `pipeline.py` с тем же `--user`/`--response` создаст ДУБЛИКАТ итерации
+- Для предотвращения: пользователь должен передать уникальный `--user` каждый раз
 
 ### Атомарность
-- Если Phase 1 (capture) прошла успешно, но Phase 2 (git) упала — итерация в файле, но не на GitHub
-- Восстановление: `git add dialog/ && git commit && git push`
+- Phase 1 (capture) → файл создан, но не на GitHub
+- Phase 2 (git push capture) → итерация на GitHub
+- Phase 3 (pipeline_engine) → archive/article/hypothesis обновлены
+- Если Phase 3 упала: capture уже на GitHub, archive не обновлён
+- Восстановление: перезапустить `pipeline_engine.py "<user_text>"` отдельно
 
 ### Прозрачность
 - Каждый шаг логируется с timestamp UTC
@@ -141,50 +157,41 @@ python3 scripts/process_message.py --status
 - autosync_helper показывает drift
 
 ### Режимы запуска
-1. **Normal mode** (по умолчанию): Phase 0 + 1 + 2 + 4 (без pipeline v3)
-2. **Full mode** (`--full`): Phase 0 + 1 + 2 + 3 + 4 (с pipeline v3)
+1. **Full mode** (ПО УМОЛЧАНИЮ): Phase 0 + 1 + 2 + 3 (pipeline_engine) + 4
+2. **Lite mode** (`--lite`): Phase 0 + 1 + 2 + 4 (без pipeline_engine)
 3. **Status mode** (`--status`): только Phase 0
+4. **Pre-response mode** (`--pre`): только Phase 0 (drift check)
 
 ## Связи с папками репозитория
 
 ```
 /home/z/my-project/repo_structure/
 ├── scripts/
-│   ├── process_message.py          ← MAIN ENTRY POINT
-│   ├── autosync_helper.py          ← DRIFT CHECK
+│   ├── pipeline.py                ← MAIN ENTRY POINT (orchestrator)
+│   ├── pipeline_engine.py         ← ENGINE (полный 11-фазный pipeline)
+│   ├── autosync_helper.py         ← DRIFT CHECK
 │   ├── capture_dialog_iteration.py ← ITERATION CAPTURE
-│   ├── check_dialog_duplicates.py  ← DEDUP CHECK
-│   └── v2/pipeline_v3.py           ← FULL PIPELINE (v3)
+│   └── [другие вспомогательные скрипты]
 ├── dialog/
-│   ├── {date}/{NNN}.md             ← ХРАНИЛИЩЕ ИТЕРАЦИЙ
-│   ├── current/latest.md           ← ПОСЛЕДНЯЯ ИТЕРАЦИЯ
+│   ├── {date}/{NNN}.md            ← ИТЕРАЦИИ (counter-based)
+│   ├── current/latest.md          ← ПОСЛЕДНЯЯ ИТЕРАЦИЯ
 │   ├── current/session_context.json ← СОСТОЯНИЕ СЧЁТЧИКА
-│   └── CHANGELOG.md                ← ИСТОРИЯ ИЗМЕНЕНИЙ
+│   └── CHANGELOG.md
 ├── principles/
-│   └── current/principles.md       ← ПРИНЦИПЫ (40 принципов)
 ├── concepts/
-│   ├── algorithm_v3.md            ← ЭТОТ ФАЙЛ
-│   └── prompt_v5.0.md             ← IMMUTABLE INITIAL CONCEPT
+│   └── algorithm_v3.md            ← ЭТОТ ФАЙЛ (v3.1)
 ├── schema/
-│   └── v1.0.json.txt              ← SCHEMA (SOURCE OF TRUTH для v3)
+│   └── v2.0.2.json.txt            ← SCHEMA (source of truth)
 ├── archive/
-│   └── current/archive.json       ← ДАННЫЕ (обновляется pipeline_v3 Phase 6)
+│   └── current/archive.json       ← ДАННЫЕ (обновляется Phase 6)
 ├── article/
-│   └── current/article.md         ← СТАТЬЯ (обновляется pipeline_v3 Phase 9)
-├── worklog.md (in /home/z/my-project/) ← ОБЩИЙ ЛОГ
-└── REPOSITORY_RELATIONSHIPS.md    ← СВЯЗИ ПАПОК (обновляется отдельно)
+│   └── current/article.md         ← СТАТЬЯ (обновляется Phase 9)
+└── worklog.md (in /home/z/my-project/)
 ```
-
-## Будущие улучшения
-
-1. **Авто-вызов после каждого ответа** — требуется hook в платформе Z.ai (пока недоступно)
-2. **Cron job** — запуск `autosync_helper --check` каждые 5 минут для обнаружения drift
-3. **Webhook** — на push события GitHub для авто-обновления worklog
-4. **MCP integration** — Model Context Protocol для связи с IDE
 
 ## История версий
 
-- **v1** (2026-10-19): `message_pipeline.py` — legacy pipeline (986 строк, deprecated)
-- **v2** (2026-10-20): `pipeline_v2.py` — 12+1 шагов v5.0 (1687 строк, deprecated)
-- **v3** (2026-10-22): `pipeline_v3.py` — schema-driven, 11 фаз (937 строк, CURRENT)
-- **process_message.py** (2026-10-22): thin wrapper/orchestrator — единая точка входа
+- **v1** (2026-10-19): `message_pipeline.py` — legacy (4 шага, deprecated)
+- **v2** (2026-10-20): `pipeline_v2.py` — 12+1 шагов (deprecated)
+- **v3.0** (2026-10-22): `pipeline_v3.py` + `process_message.py` orchestrator (schema-driven, 11 фаз)
+- **v3.1** (2026-10-24): переименование — `pipeline.py` (orchestrator) + `pipeline_engine.py` (engine), full mode по умолчанию, counter-based во всех фазах
