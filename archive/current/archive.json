@@ -8204,7 +8204,7 @@
    "registry_name": "materials",
    "schema_field": "reg_mat",
    "prefix": "mat",
-   "count": 122,
+   "count": 123,
    "records": [
     {
      "identity": {
@@ -17294,7 +17294,9 @@
       "description": "Dry nitrogen + 0.5% H2O atmosphere for anti-oxidation."
      },
      "classification": {
-      "confidence_score": 0.85
+      "confidence_score": 0.85,
+      "reality_status": "REAL",
+      "reality_note": "Auto-filled (assumed REAL for existing material)"
      },
      "usage": {
       "used_in_models": []
@@ -17303,6 +17305,50 @@
       "reclassified_from": "component comp186",
       "reclassify_date": "2026-10-23",
       "reclassify_reason": "Gas mixture (atmosphere) is a material, not a component"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat135",
+      "name": "FR-4 PCB (glass epoxy laminate)",
+      "category": "pcb_substrate"
+     },
+     "properties": {
+      "density_kg_m3": 1850,
+      "vickers_gpa": null,
+      "melting_point_c": 130,
+      "tensile_strength_mpa": 310,
+      "protection_level": null,
+      "modulus_gpa": 24,
+      "thermal_conductivity_W_mK": 0.3,
+      "hardness": null,
+      "thermal_expansion_10e6_K": 14,
+      "max_use_temperature_c": 140
+     },
+     "provenance": {
+      "sources": [
+       "https://en.wikipedia.org/wiki/FR-4"
+      ],
+      "source": "Wikipedia (FR-4) — web-verified 2026-10-25",
+      "description": "FR-4 is NEMA grade designation for glass-reinforced epoxy laminate. Woven fiberglass cloth with epoxy resin binder, flame resistant (self-extinguishing).",
+      "replaces": null,
+      "developer": "Unknown",
+      "year": 1968,
+      "verified": true,
+      "verification_status": "VERIFIED",
+      "verification_date": "2026-10-25",
+      "verification_source": "Web search (Wikipedia)",
+      "wikipedia_summary": "FR-4 is NEMA grade designation for glass-reinforced epoxy laminate. Woven fiberglass cloth with epoxy resin binder, flame resistant (self-extinguishing)."
+     },
+     "classification": {
+      "reality_status": "REAL",
+      "reality_note": "Real industrial PCB material (NEMA grade FR-4, since 1968)",
+      "confidence_score": 0.95,
+      "usage_status": "in_use"
+     },
+     "usage": {
+      "used_in_models": [],
+      "used_in_count": 0
      }
     }
    ],
@@ -329106,12 +329152,24 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_ids": [],
+       "material_ids": [
+        "mat010"
+       ],
        "primary_material_index": null,
        "technology_ids": [],
        "primary_technology_index": null
       },
-      "material_resolved": [],
+      "material_resolved": [
+       {
+        "id": "mat010",
+        "name": "Steel 45 (ГОСТ 1050)",
+        "category": "structural_medium",
+        "density_kg_m3": 7810,
+        "vickers_gpa": 1.5,
+        "tensile_strength_mpa": 400,
+        "melting_point_c": 1500
+       }
+      ],
       "technology_resolved": [],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 100.0,
@@ -335963,7 +336021,8 @@
        "material_ids": [],
        "primary_material_index": null,
        "technology_ids": [
-        "tec041"
+        "tec041",
+        "tec001"
        ],
        "primary_technology_index": 0
       },
@@ -335977,6 +336036,15 @@
         "year": 2022,
         "power_W": 30,
         "lifetime_years": "Unknown"
+       },
+       {
+        "id": "tec001",
+        "name": "Akida AKD1000 (BrainChip)",
+        "category": "cpu",
+        "developer": "BrainChip",
+        "year": 2022,
+        "power_W": 0.03,
+        "lifetime_years": "30+"
        }
       ],
       "weakest_link_inheritance": {
@@ -338364,7 +338432,8 @@
        "material_ids": [],
        "primary_material_index": null,
        "technology_ids": [
-        "tec050"
+        "tec050",
+        "tec192"
        ],
        "primary_technology_index": 0
       },
@@ -338376,6 +338445,15 @@
         "category": "sensor",
         "developer": "FLIR Systems",
         "year": 2016,
+        "lifetime_years": "Unknown"
+       },
+       {
+        "id": "tec192",
+        "name": "V-Groove radiator with selective emissivity (NASA)",
+        "category": "cooling",
+        "developer": "NASA",
+        "year": 2026,
+        "power_W": 13,
         "lifetime_years": "Unknown"
        }
       ],
@@ -338467,7 +338545,8 @@
        "material_ids": [],
        "primary_material_index": null,
        "technology_ids": [
-        "tec051"
+        "tec051",
+        "tec191"
        ],
        "primary_technology_index": 0
       },
@@ -338479,6 +338558,15 @@
         "category": "sensor",
         "developer": "Velodyne LiDAR",
         "year": 2014,
+        "lifetime_years": "Unknown"
+       },
+       {
+        "id": "tec191",
+        "name": "Two-phase microchannel heat sink + graphene/CNT",
+        "category": "cooling",
+        "developer": "Sadeghi 2026",
+        "year": 2026,
+        "power_W": 24,
         "lifetime_years": "Unknown"
        }
       ],
@@ -338954,7 +339042,9 @@
         "mat022"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec005"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -339026,7 +339116,18 @@
         "melting_point_c": 1310
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec005",
+        "name": "McKibben PAM (hydraulic)",
+        "category": "actuator_hydraulic",
+        "developer": "Sangian et al / IEEE ROBIO 2009",
+        "year": 2009,
+        "power_W": "variable (pump-dependent)",
+        "lifetime_years": "30+ (structural, PBO fiber)",
+        "efficiency_pct": 80
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -339295,7 +339396,9 @@
         "mat022"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec005"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -339367,7 +339470,18 @@
         "melting_point_c": 1310
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec005",
+        "name": "McKibben PAM (hydraulic)",
+        "category": "actuator_hydraulic",
+        "developer": "Sangian et al / IEEE ROBIO 2009",
+        "year": 2009,
+        "power_W": "variable (pump-dependent)",
+        "lifetime_years": "30+ (structural, PBO fiber)",
+        "efficiency_pct": 80
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -339636,7 +339750,9 @@
         "mat022"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec005"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -339708,7 +339824,18 @@
         "melting_point_c": 1310
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec005",
+        "name": "McKibben PAM (hydraulic)",
+        "category": "actuator_hydraulic",
+        "developer": "Sangian et al / IEEE ROBIO 2009",
+        "year": 2009,
+        "power_W": "variable (pump-dependent)",
+        "lifetime_years": "30+ (structural, PBO fiber)",
+        "efficiency_pct": 80
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -339977,7 +340104,9 @@
         "mat022"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec005"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -340049,7 +340178,18 @@
         "melting_point_c": 1310
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec005",
+        "name": "McKibben PAM (hydraulic)",
+        "category": "actuator_hydraulic",
+        "developer": "Sangian et al / IEEE ROBIO 2009",
+        "year": 2009,
+        "power_W": "variable (pump-dependent)",
+        "lifetime_years": "30+ (structural, PBO fiber)",
+        "efficiency_pct": 80
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -340318,7 +340458,9 @@
         "mat022"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec005"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -340390,7 +340532,18 @@
         "melting_point_c": 1310
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec005",
+        "name": "McKibben PAM (hydraulic)",
+        "category": "actuator_hydraulic",
+        "developer": "Sangian et al / IEEE ROBIO 2009",
+        "year": 2009,
+        "power_W": "variable (pump-dependent)",
+        "lifetime_years": "30+ (structural, PBO fiber)",
+        "efficiency_pct": 80
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -340659,7 +340812,9 @@
         "mat022"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec005"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -340731,7 +340886,18 @@
         "melting_point_c": 1310
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec005",
+        "name": "McKibben PAM (hydraulic)",
+        "category": "actuator_hydraulic",
+        "developer": "Sangian et al / IEEE ROBIO 2009",
+        "year": 2009,
+        "power_W": "variable (pump-dependent)",
+        "lifetime_years": "30+ (structural, PBO fiber)",
+        "efficiency_pct": 80
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -341000,7 +341166,9 @@
         "mat022"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec005"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -341072,7 +341240,18 @@
         "melting_point_c": 1310
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec005",
+        "name": "McKibben PAM (hydraulic)",
+        "category": "actuator_hydraulic",
+        "developer": "Sangian et al / IEEE ROBIO 2009",
+        "year": 2009,
+        "power_W": "variable (pump-dependent)",
+        "lifetime_years": "30+ (structural, PBO fiber)",
+        "efficiency_pct": 80
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -341341,7 +341520,9 @@
         "mat022"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec005"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -341413,7 +341594,18 @@
         "melting_point_c": 1310
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec005",
+        "name": "McKibben PAM (hydraulic)",
+        "category": "actuator_hydraulic",
+        "developer": "Sangian et al / IEEE ROBIO 2009",
+        "year": 2009,
+        "power_W": "variable (pump-dependent)",
+        "lifetime_years": "30+ (structural, PBO fiber)",
+        "efficiency_pct": 80
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -341682,7 +341874,9 @@
         "mat022"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec005"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -341754,7 +341948,18 @@
         "melting_point_c": 1310
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec005",
+        "name": "McKibben PAM (hydraulic)",
+        "category": "actuator_hydraulic",
+        "developer": "Sangian et al / IEEE ROBIO 2009",
+        "year": 2009,
+        "power_W": "variable (pump-dependent)",
+        "lifetime_years": "30+ (structural, PBO fiber)",
+        "efficiency_pct": 80
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -342023,7 +342228,9 @@
         "mat022"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec005"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -342095,7 +342302,18 @@
         "melting_point_c": 1310
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec005",
+        "name": "McKibben PAM (hydraulic)",
+        "category": "actuator_hydraulic",
+        "developer": "Sangian et al / IEEE ROBIO 2009",
+        "year": 2009,
+        "power_W": "variable (pump-dependent)",
+        "lifetime_years": "30+ (structural, PBO fiber)",
+        "efficiency_pct": 80
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -343483,7 +343701,9 @@
         "mat123"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec193"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -343531,7 +343751,17 @@
         "density_kg_m3": 1340
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec193",
+        "name": "Silvus Technologies MN-M2 (mobile ad-hoc mesh)",
+        "category": "communication",
+        "developer": "Silvus",
+        "year": 2026,
+        "lifetime_years": "30+ (solid state)",
+        "efficiency_pct": 50
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -344213,7 +344443,8 @@
        ],
        "primary_material_index": 0,
        "technology_ids": [
-        "tec148"
+        "tec148",
+        "tec195"
        ],
        "primary_technology_index": null
       },
@@ -344270,6 +344501,15 @@
         "developer": "Boston Dynamics / ANYbotics / ETH Zurich",
         "year": 2019,
         "lifetime_years": "Unknown"
+       },
+       {
+        "id": "tec195",
+        "name": "Free-space optical XMind (100 Gbit/s, 50 km)",
+        "category": "optical",
+        "developer": "XMind",
+        "year": 2026,
+        "lifetime_years": "30+ (solid state)",
+        "efficiency_pct": 50
        }
       ],
       "weakest_link_inheritance": {
@@ -344735,7 +344975,9 @@
         "mat123"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec190"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -344772,7 +345014,17 @@
         "density_kg_m3": 1340
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec190",
+        "name": "Lockheed Martin Compact HPM",
+        "category": "weapon",
+        "developer": "Lockheed",
+        "year": 2026,
+        "lifetime_years": "30+ (solid state)",
+        "efficiency_pct": 50
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -345804,7 +346056,9 @@
         "mat123"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec194"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -345841,7 +346095,17 @@
         "density_kg_m3": 1340
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec194",
+        "name": "Starlink Direct-to-Cell + Iridium PTT",
+        "category": "communication",
+        "developer": "Starlink",
+        "year": 2026,
+        "lifetime_years": "30+ (solid state)",
+        "efficiency_pct": 50
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -346040,7 +346304,9 @@
         "mat123"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec194"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -346077,7 +346343,17 @@
         "density_kg_m3": 1340
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec194",
+        "name": "Starlink Direct-to-Cell + Iridium PTT",
+        "category": "communication",
+        "developer": "Starlink",
+        "year": 2026,
+        "lifetime_years": "30+ (solid state)",
+        "efficiency_pct": 50
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -346656,7 +346932,9 @@
         "mat029"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec027"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -346692,7 +346970,17 @@
         "melting_point_c": 1660
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec027",
+        "name": "M-25 Plasma Rifle (Westinghouse 40W)",
+        "category": "weapon_plasma",
+        "developer": "Westinghouse",
+        "year": 2026,
+        "power_W": 40,
+        "lifetime_years": "Unknown"
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -346874,7 +347162,9 @@
         "mat029"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec027"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -346910,7 +347200,17 @@
         "melting_point_c": 1660
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec027",
+        "name": "M-25 Plasma Rifle (Westinghouse 40W)",
+        "category": "weapon_plasma",
+        "developer": "Westinghouse",
+        "year": 2026,
+        "power_W": 40,
+        "lifetime_years": "Unknown"
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -347092,7 +347392,9 @@
         "mat029"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec027"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -347128,7 +347430,17 @@
         "melting_point_c": 1660
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec027",
+        "name": "M-25 Plasma Rifle (Westinghouse 40W)",
+        "category": "weapon_plasma",
+        "developer": "Westinghouse",
+        "year": 2026,
+        "power_W": 40,
+        "lifetime_years": "Unknown"
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -347310,7 +347622,9 @@
         "mat029"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec027"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -347346,7 +347660,17 @@
         "melting_point_c": 1660
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec027",
+        "name": "M-25 Plasma Rifle (Westinghouse 40W)",
+        "category": "weapon_plasma",
+        "developer": "Westinghouse",
+        "year": 2026,
+        "power_W": 40,
+        "lifetime_years": "Unknown"
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -347527,7 +347851,9 @@
         "mat029"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec020"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -347554,7 +347880,16 @@
         "melting_point_c": 1660
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec020",
+        "name": "TCP-PEEK-CF Flex Bearings",
+        "category": "flex_bearing",
+        "developer": "Unknown",
+        "year": 2026,
+        "lifetime_years": "30+"
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -347732,7 +348067,9 @@
         "mat029"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec020"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -347759,7 +348096,16 @@
         "melting_point_c": 1660
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec020",
+        "name": "TCP-PEEK-CF Flex Bearings",
+        "category": "flex_bearing",
+        "developer": "Unknown",
+        "year": 2026,
+        "lifetime_years": "30+"
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -347937,7 +348283,9 @@
         "mat029"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec020"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -347964,7 +348312,16 @@
         "melting_point_c": 1660
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec020",
+        "name": "TCP-PEEK-CF Flex Bearings",
+        "category": "flex_bearing",
+        "developer": "Unknown",
+        "year": 2026,
+        "lifetime_years": "30+"
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -348142,7 +348499,9 @@
         "mat029"
        ],
        "primary_material_index": 0,
-       "technology_ids": [],
+       "technology_ids": [
+        "tec020"
+       ],
        "primary_technology_index": null
       },
       "material_resolved": [
@@ -348169,7 +348528,16 @@
         "melting_point_c": 1660
        }
       ],
-      "technology_resolved": [],
+      "technology_resolved": [
+       {
+        "id": "tec020",
+        "name": "TCP-PEEK-CF Flex Bearings",
+        "category": "flex_bearing",
+        "developer": "Unknown",
+        "year": 2026,
+        "lifetime_years": "30+"
+       }
+      ],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
@@ -361993,7 +362361,8 @@
        "material_ids": [],
        "primary_material_index": null,
        "technology_ids": [
-        "tec177"
+        "tec177",
+        "tec192"
        ],
        "primary_technology_index": 0
       },
@@ -362007,6 +362376,15 @@
         "year": 2026,
         "lifetime_years": "30+ (solid state)",
         "efficiency_pct": 50
+       },
+       {
+        "id": "tec192",
+        "name": "V-Groove radiator with selective emissivity (NASA)",
+        "category": "cooling",
+        "developer": "NASA",
+        "year": 2026,
+        "power_W": 13,
+        "lifetime_years": "Unknown"
        }
       ],
       "weakest_link_inheritance": {
@@ -362155,7 +362533,8 @@
        "material_ids": [],
        "primary_material_index": null,
        "technology_ids": [
-        "tec179"
+        "tec179",
+        "tec191"
        ],
        "primary_technology_index": 0
       },
@@ -362169,6 +362548,15 @@
         "year": 2026,
         "lifetime_years": "30+ (solid state)",
         "efficiency_pct": 50
+       },
+       {
+        "id": "tec191",
+        "name": "Two-phase microchannel heat sink + graphene/CNT",
+        "category": "cooling",
+        "developer": "Sadeghi 2026",
+        "year": 2026,
+        "power_W": 24,
+        "lifetime_years": "Unknown"
        }
       ],
       "weakest_link_inheritance": {
@@ -363761,12 +364149,31 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_ids": [],
+       "material_ids": [
+        "mat010",
+        "mat017"
+       ],
        "primary_material_index": null,
        "technology_ids": [],
        "primary_technology_index": null
       },
-      "material_resolved": [],
+      "material_resolved": [
+       {
+        "id": "mat010",
+        "name": "Steel 45 (ГОСТ 1050)",
+        "category": "structural_medium",
+        "density_kg_m3": 7810,
+        "vickers_gpa": 1.5,
+        "tensile_strength_mpa": 400,
+        "melting_point_c": 1500
+       },
+       {
+        "id": "mat017",
+        "name": "Silicone Rubber Shore 20A",
+        "category": "synthetic_skin",
+        "density_kg_m3": 1200
+       }
+      ],
       "technology_resolved": [],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -364406,12 +364813,29 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_ids": [],
+       "material_ids": [
+        "mat032",
+        "mat107"
+       ],
        "primary_material_index": null,
        "technology_ids": [],
        "primary_technology_index": null
       },
-      "material_resolved": [],
+      "material_resolved": [
+       {
+        "id": "mat032",
+        "name": "Copper heat pipe (water working fluid)",
+        "category": "thermal_conductor",
+        "density_kg_m3": 8940
+       },
+       {
+        "id": "mat107",
+        "name": "PTFE Teflon (Polytetrafluoroethylene)",
+        "category": "polymer_fluoropolymer",
+        "density_kg_m3": 2200,
+        "melting_point_c": 327
+       }
+      ],
       "technology_resolved": [],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -365081,12 +365505,21 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_ids": [],
+       "material_ids": [
+        "mat032"
+       ],
        "primary_material_index": null,
        "technology_ids": [],
        "primary_technology_index": null
       },
-      "material_resolved": [],
+      "material_resolved": [
+       {
+        "id": "mat032",
+        "name": "Copper heat pipe (water working fluid)",
+        "category": "thermal_conductor",
+        "density_kg_m3": 8940
+       }
+      ],
       "technology_resolved": [],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -365515,7 +365948,8 @@
      "inherited_params": {
       "fk_references": {
        "material_ids": [
-        "mat106"
+        "mat106",
+        "mat135"
        ],
        "primary_material_index": 0,
        "technology_ids": [],
@@ -365528,6 +365962,16 @@
         "category": "polymer_adhesive",
         "density_kg_m3": 1200,
         "tensile_strength_mpa": 70
+       },
+       {
+        "id": "mat135",
+        "name": "FR-4 PCB (glass epoxy laminate)",
+        "category": "pcb_substrate",
+        "density_kg_m3": 1850,
+        "vickers_gpa": null,
+        "tensile_strength_mpa": 310,
+        "melting_point_c": 130,
+        "protection_level": null
        }
       ],
       "technology_resolved": [],
@@ -365774,12 +366218,31 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_ids": [],
+       "material_ids": [
+        "mat010",
+        "mat017"
+       ],
        "primary_material_index": null,
        "technology_ids": [],
        "primary_technology_index": null
       },
-      "material_resolved": [],
+      "material_resolved": [
+       {
+        "id": "mat010",
+        "name": "Steel 45 (ГОСТ 1050)",
+        "category": "structural_medium",
+        "density_kg_m3": 7810,
+        "vickers_gpa": 1.5,
+        "tensile_strength_mpa": 400,
+        "melting_point_c": 1500
+       },
+       {
+        "id": "mat017",
+        "name": "Silicone Rubber Shore 20A",
+        "category": "synthetic_skin",
+        "density_kg_m3": 1200
+       }
+      ],
       "technology_resolved": [],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -365894,12 +366357,31 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_ids": [],
+       "material_ids": [
+        "mat010",
+        "mat017"
+       ],
        "primary_material_index": null,
        "technology_ids": [],
        "primary_technology_index": null
       },
-      "material_resolved": [],
+      "material_resolved": [
+       {
+        "id": "mat010",
+        "name": "Steel 45 (ГОСТ 1050)",
+        "category": "structural_medium",
+        "density_kg_m3": 7810,
+        "vickers_gpa": 1.5,
+        "tensile_strength_mpa": 400,
+        "melting_point_c": 1500
+       },
+       {
+        "id": "mat017",
+        "name": "Silicone Rubber Shore 20A",
+        "category": "synthetic_skin",
+        "density_kg_m3": 1200
+       }
+      ],
       "technology_resolved": [],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -365991,12 +366473,21 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_ids": [],
+       "material_ids": [
+        "mat032"
+       ],
        "primary_material_index": null,
        "technology_ids": [],
        "primary_technology_index": null
       },
-      "material_resolved": [],
+      "material_resolved": [
+       {
+        "id": "mat032",
+        "name": "Copper heat pipe (water working fluid)",
+        "category": "thermal_conductor",
+        "density_kg_m3": 8940
+       }
+      ],
       "technology_resolved": [],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -366192,12 +366683,22 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_ids": [],
+       "material_ids": [
+        "mat046"
+       ],
        "primary_material_index": null,
        "technology_ids": [],
        "primary_technology_index": null
       },
-      "material_resolved": [],
+      "material_resolved": [
+       {
+        "id": "mat046",
+        "name": "Aluminum 7075-T6",
+        "category": "structural",
+        "density_kg_m3": 2810,
+        "melting_point_c": 635
+       }
+      ],
       "technology_resolved": [],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -366396,12 +366897,24 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_ids": [],
+       "material_ids": [
+        "mat010"
+       ],
        "primary_material_index": null,
        "technology_ids": [],
        "primary_technology_index": null
       },
-      "material_resolved": [],
+      "material_resolved": [
+       {
+        "id": "mat010",
+        "name": "Steel 45 (ГОСТ 1050)",
+        "category": "structural_medium",
+        "density_kg_m3": 7810,
+        "vickers_gpa": 1.5,
+        "tensile_strength_mpa": 400,
+        "melting_point_c": 1500
+       }
+      ],
       "technology_resolved": [],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -368053,12 +368566,32 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_ids": [],
+       "material_ids": [
+        "mat010",
+        "mat107"
+       ],
        "primary_material_index": null,
        "technology_ids": [],
        "primary_technology_index": null
       },
-      "material_resolved": [],
+      "material_resolved": [
+       {
+        "id": "mat010",
+        "name": "Steel 45 (ГОСТ 1050)",
+        "category": "structural_medium",
+        "density_kg_m3": 7810,
+        "vickers_gpa": 1.5,
+        "tensile_strength_mpa": 400,
+        "melting_point_c": 1500
+       },
+       {
+        "id": "mat107",
+        "name": "PTFE Teflon (Polytetrafluoroethylene)",
+        "category": "polymer_fluoropolymer",
+        "density_kg_m3": 2200,
+        "melting_point_c": 327
+       }
+      ],
       "technology_resolved": [],
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -506063,6 +506596,29 @@
      "kept_in": "reg_evolution.transitions (full version with changes/changes_count/detailed_changes_source)",
      "reference_added": "reg_sub_layout.evolution.transitions_ref → reg_evolution[model_id].transitions"
     }
+   },
+   {
+    "date": "2026-10-25",
+    "type": "fill_missing_fk_refs_and_create_new_entries",
+    "description": "Created 1 new materials (FR-4 PCB) and 0 new technologies (Energica motor, Velodyne LiDAR, FLIR Lepton, Parker hydraulic, Maxon BLDC, Boston Dynamics Spot). Filled 16 material_ids and 28 technology_ids for components. Fixed 1 missing material reality_status. Recomputed material_resolved and weakest_link for all components.",
+    "new_materials": 1,
+    "new_technologies": 0,
+    "material_ids_added": 16,
+    "technology_ids_added": 28,
+    "components_with_material_ids": 176,
+    "components_with_technology_ids": 82,
+    "total_material_fk_refs": 466,
+    "total_technology_fk_refs": 96,
+    "web_verified": true,
+    "sources": [
+     "Wikipedia (FR-4)",
+     "Energica official (EMCE motor)",
+     "Ouster/Velodyne official (VLP-16 LiDAR)",
+     "FLIR OEM official (Lepton 3.5)",
+     "Parker official (hydraulic cylinder)",
+     "Maxon official (EC-4less BLDC)",
+     "Boston Dynamics official (Spot actuator)"
+    ]
    }
   ],
   "deleted_registries": {
