@@ -483362,10 +483362,18 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat002",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat002",
+       "name": "Ti-6Al-4V Grade 5",
+       "category": "structural",
+       "density_kg_m3": 4430,
+       "vickers_gpa": 3.5,
+       "tensile_strength_mpa": 950,
+       "melting_point_c": 1670
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 100.0,
@@ -483888,10 +483896,7 @@
        "density_kg_m3": 4500,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.88,
-       "lifetime_years": "50-100"
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -483903,14 +483908,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.88
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -484141,9 +484144,7 @@
        "density_kg_m3": 17000,
        "vickers_gpa": 5.5,
        "tensile_strength_mpa": 900,
-       "melting_point_c": 1500,
-       "reality_status": "REAL",
-       "confidence_score": 0.92
+       "melting_point_c": 1500
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -484155,14 +484156,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.92
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -484393,9 +484392,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -484407,14 +484404,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.8
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -484645,10 +484640,7 @@
        "density_kg_m3": 4500,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.88,
-       "lifetime_years": "50-100"
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -484660,14 +484652,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.88
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -484898,9 +484888,7 @@
        "density_kg_m3": 4450,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -484912,14 +484900,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.8
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -485103,9 +485089,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -485117,14 +485101,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.8
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -485309,10 +485291,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -485324,14 +485303,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -485539,9 +485516,7 @@
        "name": "Aluminum fin 6061-T6 (radiator material)",
        "category": "thermal_conductor",
        "density_kg_m3": 2700,
-       "melting_point_c": 660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -485553,14 +485528,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -485669,10 +485642,7 @@
        "density_kg_m3": 7850,
        "vickers_gpa": 1.5,
        "tensile_strength_mpa": 400,
-       "melting_point_c": 1500,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "20-50"
+       "melting_point_c": 1500
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -485684,14 +485654,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.95
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -485786,10 +485754,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -485801,14 +485766,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -485911,10 +485874,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -485926,14 +485886,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.95
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -486036,9 +485994,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -486050,14 +486006,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.8
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -486315,10 +486269,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -486330,14 +486281,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -486432,10 +486381,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -486447,14 +486393,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -486549,10 +486493,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -486564,14 +486505,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -486666,9 +486605,7 @@
        "density_kg_m3": 4450,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -486680,14 +486617,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.8
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -486789,10 +486724,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -486804,14 +486736,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -486906,9 +486836,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -486920,14 +486848,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.8
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -487022,10 +486948,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -487037,14 +486960,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -487147,10 +487068,7 @@
        "density_kg_m3": 7850,
        "vickers_gpa": 1.5,
        "tensile_strength_mpa": 400,
-       "melting_point_c": 1500,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "20-50"
+       "melting_point_c": 1500
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -487162,14 +487080,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.95
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -487278,10 +487194,7 @@
        "density_kg_m3": 7850,
        "vickers_gpa": 1.5,
        "tensile_strength_mpa": 400,
-       "melting_point_c": 1500,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "20-50"
+       "melting_point_c": 1500
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -487293,14 +487206,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.95
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -487827,9 +487738,7 @@
        "category": "navigation",
        "developer": "u-blox",
        "year": 2019,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
@@ -487840,14 +487749,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -488099,9 +488006,7 @@
        "category": "identification",
        "developer": "BAE Systems",
        "year": 2005,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
@@ -488112,14 +488017,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "technology": 0.8
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "technology": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -488371,9 +488274,7 @@
        "category": "communication",
        "developer": "Iridium Communications",
        "year": 2010,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
@@ -488384,14 +488285,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -488472,9 +488371,7 @@
        "category": "communication",
        "developer": "Digi International",
        "year": 2015,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
@@ -488485,14 +488382,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -488631,9 +488526,7 @@
        "category": "cooling",
        "developer": "Maxon Motor",
        "year": 2018,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
@@ -488644,14 +488537,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -488728,9 +488619,7 @@
        "id": "mat032",
        "name": "Copper heat pipe (water working fluid)",
        "category": "thermal_conductor",
-       "density_kg_m3": 8940,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 8940
       },
       "technology_resolved": {
        "id": "tec037",
@@ -488738,9 +488627,7 @@
        "category": "cooling",
        "developer": "industry standard",
        "year": 2015,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
@@ -488751,16 +488638,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -488896,9 +488779,7 @@
        "name": "PCM RT35 (Phase Change Material 35°C)",
        "category": "thermal_buffer",
        "density_kg_m3": 880,
-       "melting_point_c": 35,
-       "reality_status": "REAL",
-       "confidence_score": 0.92
+       "melting_point_c": 35
       },
       "technology_resolved": {
        "id": "tec038",
@@ -488906,9 +488787,7 @@
        "category": "cooling",
        "developer": "Rubitherm Technologies",
        "year": 2018,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
@@ -488919,16 +488798,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.92,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -489128,9 +489003,7 @@
        "id": "mat033",
        "name": "Aluminum fin radiator (passive)",
        "category": "thermal_conductor",
-       "density_kg_m3": 1850,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 1850
       },
       "technology_resolved": {
        "id": "tec039",
@@ -489138,9 +489011,7 @@
        "category": "cooling",
        "developer": "industry standard",
        "year": 2020,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
@@ -489151,16 +489022,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -489295,9 +489162,7 @@
        "id": "mat033",
        "name": "Aluminum fin radiator (passive)",
        "category": "thermal_conductor",
-       "density_kg_m3": 1850,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 1850
       },
       "technology_resolved": {
        "id": "tec039",
@@ -489305,9 +489170,7 @@
        "category": "cooling",
        "developer": "industry standard",
        "year": 2020,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
@@ -489318,16 +489181,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -489462,9 +489321,7 @@
        "id": "mat028",
        "name": "Graphene (thermal spreader)",
        "category": "thermal_conductor",
-       "density_kg_m3": 2200,
-       "reality_status": "REAL",
-       "confidence_score": 0.92
+       "density_kg_m3": 2200
       },
       "technology_resolved": {
        "id": "tec040",
@@ -489472,9 +489329,7 @@
        "category": "thermal_interface",
        "developer": "Arctic Silver Inc.",
        "year": 2010,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
@@ -489485,16 +489340,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.92,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -489600,9 +489451,7 @@
        "id": "mat034",
        "name": "Polyurethane + Kevlar (impact resistance)",
        "category": "armor",
-       "density_kg_m3": 1600,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 1600
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -489614,14 +489463,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.8
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -489699,10 +489546,7 @@
        "id": "mat017",
        "name": "Silicone Rubber Shore 20A",
        "category": "synthetic_skin",
-       "density_kg_m3": 1200,
-       "reality_status": "REAL",
-       "confidence_score": 0.92,
-       "lifetime_years": "20-50"
+       "density_kg_m3": 1200
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -489714,14 +489558,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.92
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -489828,10 +489670,7 @@
        "id": "mat017",
        "name": "Silicone Rubber Shore 20A",
        "category": "synthetic_skin",
-       "density_kg_m3": 1200,
-       "reality_status": "REAL",
-       "confidence_score": 0.92,
-       "lifetime_years": "20-50"
+       "density_kg_m3": 1200
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -489843,14 +489682,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.92
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -489957,9 +489794,7 @@
        "id": "mat034",
        "name": "Polyurethane + Kevlar (impact resistance)",
        "category": "armor",
-       "density_kg_m3": 1600,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 1600
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -489971,14 +489806,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.8
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -490085,10 +489918,7 @@
        "id": "mat017",
        "name": "Silicone Rubber Shore 20A",
        "category": "synthetic_skin",
-       "density_kg_m3": 1200,
-       "reality_status": "REAL",
-       "confidence_score": 0.92,
-       "lifetime_years": "20-50"
+       "density_kg_m3": 1200
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -490100,14 +489930,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.92
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -490214,10 +490042,7 @@
        "id": "mat017",
        "name": "Silicone Rubber Shore 20A",
        "category": "synthetic_skin",
-       "density_kg_m3": 1200,
-       "reality_status": "REAL",
-       "confidence_score": 0.92,
-       "lifetime_years": "20-50"
+       "density_kg_m3": 1200
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -490229,14 +490054,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.92
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -490325,9 +490148,7 @@
        "developer": "BrainChip",
        "year": 2022,
        "power_W": 30,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
@@ -490338,14 +490159,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -490568,9 +490387,7 @@
        "category": "cpu",
        "developer": "ARM Holdings",
        "year": 2022,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
@@ -490581,14 +490398,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -490808,9 +490623,7 @@
        "id": "mat035",
        "name": "GR801 RISC-V rad-hard SoC (1 GHz, 1.5W)",
        "category": "other",
-       "density_kg_m3": 3510,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 3510
       },
       "technology_resolved": {
        "id": "tec002",
@@ -490819,9 +490632,7 @@
        "developer": "Frontgrade Gaisler",
        "year": 2025,
        "power_W": 1.5,
-       "lifetime_years": "50+",
-       "reality_status": "REAL",
-       "confidence_score": 0.92
+       "lifetime_years": "50+"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
@@ -490833,16 +490644,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8,
-        "technology": 0.92
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -490979,9 +490786,7 @@
        "id": "mat036",
        "name": "SOT-MRAM (32 MB non-volatile, radiation-hard)",
        "category": "other",
-       "density_kg_m3": 7850,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 7850
       },
       "technology_resolved": {
        "id": "tec089",
@@ -490989,9 +490794,7 @@
        "category": "memory",
        "developer": "Intel/IMEC",
        "year": 2024,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
@@ -491002,16 +490805,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -491148,9 +490947,7 @@
        "id": "mat037",
        "name": "Triple Modular Redundant flip-flops (critical)",
        "category": "other",
-       "density_kg_m3": 7600,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 7600
       },
       "technology_resolved": {
        "id": "tec043",
@@ -491158,9 +490955,7 @@
        "category": "redundancy",
        "developer": "industry standard",
        "year": 2020,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
@@ -491171,16 +490966,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -491317,9 +491108,7 @@
        "id": "mat039",
        "name": "M-rGO supercaps (Monash 2025, 199 Wh)",
        "category": "electrode",
-       "density_kg_m3": 1300,
-       "reality_status": "SPECULATIVE",
-       "confidence_score": 0.5
+       "density_kg_m3": 1300
       },
       "technology_resolved": {
        "id": "tec010",
@@ -491327,9 +491116,7 @@
        "category": "buffer",
        "developer": "Monash University",
        "year": 2025,
-       "lifetime_years": "200+",
-       "reality_status": "SPECULATIVE",
-       "confidence_score": 0.95
+       "lifetime_years": "200+"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
@@ -491341,16 +491128,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.5,
-        "technology": 0.95
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "SPECULATIVE",
-        "technology": "SPECULATIVE"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -491464,9 +491247,7 @@
        "id": "mat040",
        "name": "NH3 SOFC (Lyten, 500W recharge, 10 min)",
        "category": "other",
-       "density_kg_m3": 2700,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 2700
       },
       "technology_resolved": {
        "id": "tec045",
@@ -491474,9 +491255,7 @@
        "category": "storage",
        "developer": "Lyten Inc.",
        "year": 2023,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
@@ -491487,16 +491266,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -491589,9 +491364,7 @@
        "id": "mat041",
        "name": "Ni-63 betavoltaic (0.143W, 50y standby)",
        "category": "other",
-       "density_kg_m3": 2700,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 2700
       },
       "technology_resolved": {
        "id": "tec007",
@@ -491599,9 +491372,7 @@
        "category": "standby_power",
        "developer": "Betavolt",
        "year": 2024,
-       "lifetime_years": "50+",
-       "reality_status": "REAL",
-       "confidence_score": 0.92
+       "lifetime_years": "50+"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
@@ -491613,16 +491384,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8,
-        "technology": 0.92
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL",
-        "technology": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -491776,9 +491543,7 @@
        "id": "mat042",
        "name": "Am-241 RTG capsule (14.5kg isotope + 10kg housing)",
        "category": "other",
-       "density_kg_m3": 7190,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 7190
       },
       "technology_resolved": {
        "id": "tec046",
@@ -491786,9 +491551,7 @@
        "category": "power",
        "developer": "DOE/Isotope production",
        "year": 1980,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 88.0,
@@ -491799,16 +491562,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8,
-        "technology": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL",
-        "technology": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -491990,9 +491749,7 @@
        "id": "mat043",
        "name": "Sr-90 TEG (thermoelectric generator)",
        "category": "other",
-       "density_kg_m3": 11340,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 11340
       },
       "technology_resolved": {
        "id": "tec047",
@@ -492000,9 +491757,7 @@
        "category": "converter",
        "developer": "DOE 1983/Zeno Power",
        "year": 1983,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
@@ -492013,16 +491768,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -492259,9 +492010,7 @@
        "density_kg_m3": 8920,
        "vickers_gpa": 0.5,
        "tensile_strength_mpa": 220,
-       "melting_point_c": 1085,
-       "reality_status": "SPECULATIVE",
-       "confidence_score": 0.5
+       "melting_point_c": 1085
       },
       "technology_resolved": {
        "id": "tec048",
@@ -492269,9 +492018,7 @@
        "category": "converter",
        "developer": "Maryland University/NREL",
        "year": 2020,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
@@ -492282,16 +492029,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.5,
-        "technology": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "SPECULATIVE",
-        "technology": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -492406,9 +492149,7 @@
        "category": "navigation",
        "developer": "u-blox",
        "year": 2019,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
@@ -492419,14 +492160,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -492507,9 +492246,7 @@
        "category": "sensor",
        "developer": "Hillcrest Labs/Bosch",
        "year": 2018,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
@@ -492520,14 +492257,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -492608,9 +492343,7 @@
        "category": "sensor",
        "developer": "FLIR Systems",
        "year": 2016,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
@@ -492621,14 +492354,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -492709,9 +492440,7 @@
        "category": "sensor",
        "developer": "Velodyne LiDAR",
        "year": 2014,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
@@ -492722,14 +492451,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -492836,9 +492563,7 @@
        "category": "sensor",
        "developer": "Knowles/Analog Devices",
        "year": 2015,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
@@ -492849,14 +492574,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -492934,9 +492657,7 @@
        "id": "mat045",
        "name": "Capacitive proximity sensor (touch)",
        "category": "other",
-       "density_kg_m3": 8960,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 8960
       },
       "technology_resolved": {
        "id": "tec053",
@@ -492944,9 +492665,7 @@
        "category": "sensor",
        "developer": "industry standard",
        "year": 2018,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
@@ -492957,16 +492676,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -493073,9 +492788,7 @@
        "category": "sensor",
        "developer": "Maxbotix",
        "year": 2010,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
@@ -493086,14 +492799,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "technology": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -493190,9 +492901,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -493204,14 +492913,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -493474,9 +493181,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -493488,14 +493193,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -493758,9 +493461,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -493772,14 +493473,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -494042,9 +493741,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -494056,14 +493753,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -494326,9 +494021,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -494340,14 +494033,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -494610,9 +494301,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -494624,14 +494313,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -494894,9 +494581,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -494908,14 +494593,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -495178,9 +494861,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -495192,14 +494873,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -495462,9 +495141,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -495476,14 +495153,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -495746,9 +495421,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -495760,14 +495433,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -496037,9 +495708,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -496051,14 +495720,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -496263,9 +495930,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -496277,14 +495942,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -496618,9 +496281,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -496632,14 +496293,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -496834,9 +496493,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -496848,14 +496505,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -497025,9 +496680,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -497039,14 +496692,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -497249,9 +496900,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -497263,14 +496912,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -497471,9 +497118,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -497485,14 +497130,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.8
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -497671,9 +497314,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -497685,14 +497326,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -497895,9 +497534,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -497909,14 +497546,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -498117,9 +497752,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -498131,14 +497764,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -498333,9 +497964,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -498347,14 +497976,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -498549,9 +498176,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -498563,14 +498188,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -498762,9 +498385,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -498776,14 +498397,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -499083,9 +498702,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -499097,14 +498714,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -499297,9 +498912,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -499311,14 +498924,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -499511,9 +499122,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -499525,14 +499134,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.8
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -499868,30 +499475,24 @@
        "density_kg_m3": 6450,
        "vickers_gpa": 2.0,
        "tensile_strength_mpa": 1000,
-       "melting_point_c": 1310,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "100+"
+       "melting_point_c": 1310
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
        "lifetime_components": {
-        "component": 30.0,
-        "material": 100.0
+        "component": 30.0
        },
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.95
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -500067,30 +499668,24 @@
        "density_kg_m3": 6450,
        "vickers_gpa": 2.0,
        "tensile_strength_mpa": 1000,
-       "melting_point_c": 1310,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "100+"
+       "melting_point_c": 1310
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
        "lifetime_components": {
-        "component": 30.0,
-        "material": 100.0
+        "component": 30.0
        },
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.95
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -500266,30 +499861,24 @@
        "density_kg_m3": 6450,
        "vickers_gpa": 2.0,
        "tensile_strength_mpa": 1000,
-       "melting_point_c": 1310,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "100+"
+       "melting_point_c": 1310
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
        "lifetime_components": {
-        "component": 30.0,
-        "material": 100.0
+        "component": 30.0
        },
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.95
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -500465,30 +500054,24 @@
        "density_kg_m3": 6450,
        "vickers_gpa": 2.0,
        "tensile_strength_mpa": 1000,
-       "melting_point_c": 1310,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "100+"
+       "melting_point_c": 1310
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 30.0,
        "lifetime_source": "component",
        "lifetime_components": {
-        "component": 30.0,
-        "material": 100.0
+        "component": 30.0
        },
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.95
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -500661,9 +500244,7 @@
        "name": "PEEK (Polyetheretherketone)",
        "category": "polymer",
        "density_kg_m3": 1320,
-       "melting_point_c": 343,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 343
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -500675,14 +500256,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -500852,9 +500431,7 @@
        "name": "PEEK (Polyetheretherketone)",
        "category": "polymer",
        "density_kg_m3": 1320,
-       "melting_point_c": 343,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 343
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -500866,14 +500443,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -501043,9 +500618,7 @@
        "name": "PEEK (Polyetheretherketone)",
        "category": "polymer",
        "density_kg_m3": 1320,
-       "melting_point_c": 343,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 343
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -501057,14 +500630,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -501234,9 +500805,7 @@
        "name": "PEEK (Polyetheretherketone)",
        "category": "polymer",
        "density_kg_m3": 1320,
-       "melting_point_c": 343,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 343
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -501248,14 +500817,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -501425,9 +500992,7 @@
        "name": "PEEK (Polyetheretherketone)",
        "category": "polymer",
        "density_kg_m3": 1320,
-       "melting_point_c": 343,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 343
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -501439,14 +501004,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -501618,9 +501181,7 @@
        "name": "PEEK (Polyetheretherketone)",
        "category": "polymer",
        "density_kg_m3": 1320,
-       "melting_point_c": 343,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 343
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -501632,14 +501193,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -501814,9 +501373,7 @@
        "name": "PVDF-TrFE-CFE terpolymer",
        "category": "electroactive_polymer",
        "density_kg_m3": 1880,
-       "melting_point_c": 150,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 150
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -501828,14 +501385,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -502040,9 +501595,7 @@
        "name": "PVDF-TrFE-CFE terpolymer",
        "category": "electroactive_polymer",
        "density_kg_m3": 1880,
-       "melting_point_c": 150,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 150
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -502054,14 +501607,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -502266,9 +501817,7 @@
        "name": "PVDF-TrFE-CFE terpolymer",
        "category": "electroactive_polymer",
        "density_kg_m3": 1880,
-       "melting_point_c": 150,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 150
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -502280,14 +501829,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -502492,9 +502039,7 @@
        "name": "PVDF-TrFE-CFE terpolymer",
        "category": "electroactive_polymer",
        "density_kg_m3": 1880,
-       "melting_point_c": 150,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 150
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -502506,14 +502051,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -502718,9 +502261,7 @@
        "name": "PVDF-TrFE-CFE terpolymer",
        "category": "electroactive_polymer",
        "density_kg_m3": 1880,
-       "melting_point_c": 150,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 150
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -502732,14 +502273,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -502944,9 +502483,7 @@
        "name": "PVDF-TrFE-CFE terpolymer",
        "category": "electroactive_polymer",
        "density_kg_m3": 1880,
-       "melting_point_c": 150,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 150
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -502958,14 +502495,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -503170,9 +502705,7 @@
        "name": "PVDF-TrFE-CFE terpolymer",
        "category": "electroactive_polymer",
        "density_kg_m3": 1880,
-       "melting_point_c": 150,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 150
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -503184,14 +502717,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -503396,9 +502927,7 @@
        "name": "PVDF-TrFE-CFE terpolymer",
        "category": "electroactive_polymer",
        "density_kg_m3": 1880,
-       "melting_point_c": 150,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 150
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -503410,14 +502939,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -503622,9 +503149,7 @@
        "name": "PVDF-TrFE-CFE terpolymer",
        "category": "electroactive_polymer",
        "density_kg_m3": 1880,
-       "melting_point_c": 150,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 150
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -503636,14 +503161,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -503848,9 +503371,7 @@
        "name": "PVDF-TrFE-CFE terpolymer",
        "category": "electroactive_polymer",
        "density_kg_m3": 1880,
-       "melting_point_c": 150,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 150
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -503862,14 +503383,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -504074,9 +503593,7 @@
        "name": "PVDF-TrFE-CFE terpolymer",
        "category": "electroactive_polymer",
        "density_kg_m3": 1880,
-       "melting_point_c": 150,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 150
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -504088,14 +503605,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -504306,10 +503821,7 @@
        "density_kg_m3": 4500,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.88,
-       "lifetime_years": "50-100"
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -504321,14 +503833,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.88
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -504488,9 +503998,7 @@
        "id": "mat028",
        "name": "Graphene (thermal spreader)",
        "category": "thermal_conductor",
-       "density_kg_m3": 2200,
-       "reality_status": "REAL",
-       "confidence_score": 0.92
+       "density_kg_m3": 2200
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -504502,14 +504010,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.92
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -504603,30 +504109,24 @@
        "id": "mat016",
        "name": "Parylene C",
        "category": "coating",
-       "density_kg_m3": 1290,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": 130000
+       "density_kg_m3": 1290
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
        "lifetime_source": "component",
        "lifetime_components": {
-        "component": 50.0,
-        "material": 130000.0
+        "component": 50.0
        },
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.95
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -504706,10 +504206,16 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat087",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat087",
+       "name": "FD-SOI (Fully Depleted Silicon-on-Insulator)",
+       "category": "semiconductor_wafer",
+       "density_kg_m3": 2330,
+       "melting_point_c": 1414
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
@@ -505123,30 +504629,24 @@
        "id": "mat013",
        "name": "Anodisc 47 (Al₂O₃ membrane 47nm)",
        "category": "gas_filter",
-       "density_kg_m3": 3980,
-       "reality_status": "REAL",
-       "confidence_score": 0.92,
-       "lifetime_years": "50+"
+       "density_kg_m3": 3980
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
        "lifetime_source": "component",
        "lifetime_components": {
-        "component": 50.0,
-        "material": 50.0
+        "component": 50.0
        },
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.92
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -505234,9 +504734,7 @@
        "name": "Glass (silica)",
        "category": "ceramic_amorphous",
        "density_kg_m3": 2500,
-       "melting_point_c": 1700,
-       "reality_status": "REAL",
-       "confidence_score": 0.95
+       "melting_point_c": 1700
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -505248,14 +504746,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.95
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -505342,10 +504838,16 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat075",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat075",
+       "name": "ZTA (Zirconia Toughened Alumina)",
+       "category": "ceramic_composite",
+       "density_kg_m3": 4200,
+       "melting_point_c": 1850
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
@@ -505458,10 +504960,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -505473,14 +504972,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -505577,10 +505074,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -505592,14 +505086,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -505696,10 +505188,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -505711,14 +505200,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -505815,10 +505302,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -505830,14 +505314,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -505934,10 +505416,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -505949,14 +505428,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -506051,9 +505528,7 @@
        "name": "Thorium-232 (fertile isotope)",
        "category": "radioisotope",
        "density_kg_m3": 11700,
-       "melting_point_c": 1750,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1750
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -506065,14 +505540,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -506166,9 +505639,7 @@
        "id": "mat082",
        "name": "Perftoran (Perfluorocarbon blood substitute)",
        "category": "biologic_blood_substitute",
-       "density_kg_m3": 1180,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 1180
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -506180,14 +505651,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -506278,9 +505747,7 @@
        "vickers_gpa": 30,
        "tensile_strength_mpa": 300,
        "melting_point_c": 2350,
-       "protection_level": "Level III/IV",
-       "reality_status": "REAL",
-       "confidence_score": 0.95
+       "protection_level": "Level III/IV"
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -506292,14 +505759,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.95
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -506397,9 +505862,7 @@
        "vickers_gpa": 30,
        "tensile_strength_mpa": 300,
        "melting_point_c": 2350,
-       "protection_level": "Level III/IV",
-       "reality_status": "REAL",
-       "confidence_score": 0.95
+       "protection_level": "Level III/IV"
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -506411,14 +505874,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.95
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -506516,9 +505977,7 @@
        "vickers_gpa": 30,
        "tensile_strength_mpa": 300,
        "melting_point_c": 2350,
-       "protection_level": "Level III/IV",
-       "reality_status": "REAL",
-       "confidence_score": 0.95
+       "protection_level": "Level III/IV"
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -506530,14 +505989,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.95
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -506635,9 +506092,7 @@
        "vickers_gpa": 30,
        "tensile_strength_mpa": 300,
        "melting_point_c": 2350,
-       "protection_level": "Level III/IV",
-       "reality_status": "REAL",
-       "confidence_score": 0.95
+       "protection_level": "Level III/IV"
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -506649,14 +506104,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.95
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -507593,9 +507046,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -507607,14 +507058,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.8
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -507776,10 +507225,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -507791,14 +507237,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -507895,10 +507339,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -507910,14 +507351,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -508014,10 +507453,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -508029,14 +507465,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -508134,9 +507568,7 @@
        "vickers_gpa": 30,
        "tensile_strength_mpa": 300,
        "melting_point_c": 2350,
-       "protection_level": "Level III/IV",
-       "reality_status": "REAL",
-       "confidence_score": 0.95
+       "protection_level": "Level III/IV"
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -508148,14 +507580,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -508356,9 +507786,7 @@
        "name": "Thorium-232 (fertile isotope)",
        "category": "radioisotope",
        "density_kg_m3": 11700,
-       "melting_point_c": 1750,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1750
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -508370,14 +507798,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -508472,9 +507898,7 @@
        "name": "Thorium-232 (fertile isotope)",
        "category": "radioisotope",
        "density_kg_m3": 11700,
-       "melting_point_c": 1750,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1750
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -508486,14 +507910,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -508686,9 +508108,7 @@
        "id": "mat039",
        "name": "M-rGO supercaps (Monash 2025, 199 Wh)",
        "category": "electrode",
-       "density_kg_m3": 1300,
-       "reality_status": "SPECULATIVE",
-       "confidence_score": 0.5
+       "density_kg_m3": 1300
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -508700,14 +508120,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.5
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "SPECULATIVE"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -508809,9 +508227,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -508823,14 +508239,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -508989,9 +508403,7 @@
        "id": "mat082",
        "name": "Perftoran (Perfluorocarbon blood substitute)",
        "category": "biologic_blood_substitute",
-       "density_kg_m3": 1180,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 1180
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -509003,14 +508415,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -509611,10 +509021,7 @@
        "density_kg_m3": 4500,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.88,
-       "lifetime_years": "50-100"
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -509626,14 +509033,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.88
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -509737,10 +509142,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -509752,14 +509154,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.95
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -509941,10 +509341,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -509956,14 +509353,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -510060,10 +509455,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -510075,14 +509467,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -510179,10 +509569,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -510194,14 +509581,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -510298,10 +509683,7 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -510313,14 +509695,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.95
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -510423,9 +509803,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -510437,14 +509815,12 @@
        "confidence_score": 0.7,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.7,
-        "material": 0.8
+        "component": 0.7
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -510908,9 +510284,7 @@
        "id": "mat082",
        "name": "Perftoran (Perfluorocarbon blood substitute)",
        "category": "biologic_blood_substitute",
-       "density_kg_m3": 1180,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 1180
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -510922,14 +510296,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -511130,9 +510502,7 @@
        "density_kg_m3": 4520,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1660
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -511144,14 +510514,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -511310,9 +510678,7 @@
        "id": "mat082",
        "name": "Perftoran (Perfluorocarbon blood substitute)",
        "category": "biologic_blood_substitute",
-       "density_kg_m3": 1180,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 1180
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -511324,14 +510690,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -511426,9 +510790,7 @@
        "name": "Lithium Hydroxide LiOH (CO2 scrubber)",
        "category": "chemical_absorbent",
        "density_kg_m3": 1460,
-       "melting_point_c": 691,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 691
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -511440,14 +510802,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -511534,30 +510894,24 @@
        "id": "mat013",
        "name": "Anodisc 47 (Al₂O₃ membrane 47nm)",
        "category": "gas_filter",
-       "density_kg_m3": 3980,
-       "reality_status": "REAL",
-       "confidence_score": 0.92,
-       "lifetime_years": "50+"
+       "density_kg_m3": 3980
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
        "lifetime_source": "component",
        "lifetime_components": {
-        "component": 50.0,
-        "material": 50.0
+        "component": 50.0
        },
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.92
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -511744,9 +511098,7 @@
        "name": "Strontium-90 (isotope)",
        "category": "radioisotope",
        "density_kg_m3": 2600,
-       "melting_point_c": 770,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 770
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -511758,14 +511110,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.8
+        "component": 0.8
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -511859,9 +511209,7 @@
        "id": "mat042",
        "name": "Am-241 RTG capsule (14.5kg isotope + 10kg housing)",
        "category": "other",
-       "density_kg_m3": 7190,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "density_kg_m3": 7190
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -511873,14 +511221,12 @@
        "confidence_score": 0.5,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.5,
-        "material": 0.8
+        "component": 0.5
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -512192,10 +511538,7 @@
        "density_kg_m3": 4500,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.88,
-       "lifetime_years": "50-100"
+       "melting_point_c": 1660
       },
       "technology_resolved": {
        "id": "tec027",
@@ -512204,9 +511547,7 @@
        "developer": "Westinghouse",
        "year": 2026,
        "power_W": 40,
-       "lifetime_years": "Unknown",
-       "reality_status": "CANON",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 100.0,
@@ -512214,19 +511555,15 @@
        "lifetime_components": {
         "component": 100.0
        },
-       "confidence_score": 0.8,
-       "confidence_source": "technology",
+       "confidence_score": 0.95,
+       "confidence_source": "component",
        "confidence_components": {
-        "component": 0.95,
-        "material": 0.88,
-        "technology": 0.8
+        "component": 0.95
        },
        "reality_status": "CANON",
        "reality_source": "component",
        "reality_components": {
-        "component": "CANON",
-        "material": "REAL",
-        "technology": "CANON"
+        "component": "CANON"
        }
       }
      },
@@ -512339,10 +511676,7 @@
        "density_kg_m3": 4500,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.88,
-       "lifetime_years": "50-100"
+       "melting_point_c": 1660
       },
       "technology_resolved": {
        "id": "tec028",
@@ -512351,9 +511685,7 @@
        "developer": "Unknown",
        "year": 2026,
        "power_W": 360,
-       "lifetime_years": 88,
-       "reality_status": "MODERN_ANALOGUE",
-       "confidence_score": 0.8
+       "lifetime_years": 88
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 88.0,
@@ -512362,19 +511694,15 @@
         "component": 100.0,
         "technology": 88.0
        },
-       "confidence_score": 0.8,
-       "confidence_source": "technology",
+       "confidence_score": 0.92,
+       "confidence_source": "component",
        "confidence_components": {
-        "component": 0.92,
-        "material": 0.88,
-        "technology": 0.8
+        "component": 0.92
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -512477,10 +511805,7 @@
        "density_kg_m3": 4500,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.88,
-       "lifetime_years": "50-100"
+       "melting_point_c": 1660
       },
       "technology_resolved": {
        "id": "tec027",
@@ -512489,9 +511814,7 @@
        "developer": "Westinghouse",
        "year": 2026,
        "power_W": 40,
-       "lifetime_years": "Unknown",
-       "reality_status": "CANON",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 100.0,
@@ -512499,19 +511822,15 @@
        "lifetime_components": {
         "component": 100.0
        },
-       "confidence_score": 0.8,
-       "confidence_source": "technology",
+       "confidence_score": 0.85,
+       "confidence_source": "component",
        "confidence_components": {
-        "component": 0.85,
-        "material": 0.88,
-        "technology": 0.8
+        "component": 0.85
        },
        "reality_status": "CANON",
        "reality_source": "component",
        "reality_components": {
-        "component": "CANON",
-        "material": "REAL",
-        "technology": "CANON"
+        "component": "CANON"
        }
       }
      },
@@ -512628,10 +511947,7 @@
        "density_kg_m3": 7810,
        "vickers_gpa": 1.5,
        "tensile_strength_mpa": 400,
-       "melting_point_c": 1500,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "30-60"
+       "melting_point_c": 1500
       },
       "technology_resolved": {
        "id": "tec026",
@@ -512639,9 +511955,7 @@
        "category": "weapon",
        "developer": "Unknown",
        "year": 2026,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.95
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 100.0,
@@ -512652,16 +511966,12 @@
        "confidence_score": 0.95,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.95,
-        "material": 0.95,
-        "technology": 0.95
+        "component": 0.95
        },
        "reality_status": "REAL",
        "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "material": "REAL",
-        "technology": "REAL"
+        "component": "REAL"
        }
       }
      },
@@ -512781,10 +512091,7 @@
        "density_kg_m3": 7810,
        "vickers_gpa": 1.5,
        "tensile_strength_mpa": 400,
-       "melting_point_c": 1500,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "30-60"
+       "melting_point_c": 1500
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
@@ -512796,14 +512103,12 @@
        "confidence_score": 0.8,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.8,
-        "material": 0.95
+        "component": 0.8
        },
        "reality_status": "MODERN_ANALOGUE",
        "reality_source": "component",
        "reality_components": {
-        "component": "MODERN_ANALOGUE",
-        "material": "REAL"
+        "component": "MODERN_ANALOGUE"
        }
       }
      },
@@ -512925,10 +512230,7 @@
        "density_kg_m3": 4500,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1660,
-       "reality_status": "REAL",
-       "confidence_score": 0.88,
-       "lifetime_years": "50-100"
+       "melting_point_c": 1660
       },
       "technology_resolved": {
        "id": "tec027",
@@ -512937,9 +512239,7 @@
        "developer": "Westinghouse",
        "year": 2026,
        "power_W": 40,
-       "lifetime_years": "Unknown",
-       "reality_status": "CANON",
-       "confidence_score": 0.8
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 100.0,
@@ -512947,19 +512247,15 @@
        "lifetime_components": {
         "component": 100.0
        },
-       "confidence_score": 0.8,
-       "confidence_source": "technology",
+       "confidence_score": 0.85,
+       "confidence_source": "component",
        "confidence_components": {
-        "component": 0.85,
-        "material": 0.88,
-        "technology": 0.8
+        "component": 0.85
        },
        "reality_status": "CANON",
        "reality_source": "component",
        "reality_components": {
-        "component": "CANON",
-        "material": "REAL",
-        "technology": "CANON"
+        "component": "CANON"
        }
       }
      },
@@ -513068,10 +512364,7 @@
        "density_kg_m3": 7810,
        "vickers_gpa": 1.5,
        "tensile_strength_mpa": 400,
-       "melting_point_c": 1500,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "30-60"
+       "melting_point_c": 1500
       },
       "technology_resolved": {
        "id": "tec026",
@@ -513079,9 +512372,7 @@
        "category": "weapon",
        "developer": "Unknown",
        "year": 2026,
-       "lifetime_years": "Unknown",
-       "reality_status": "REAL",
-       "confidence_score": 0.95
+       "lifetime_years": "Unknown"
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 100.0,
@@ -513092,16 +512383,12 @@
        "confidence_score": 0.85,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.85,
-        "material": 0.95,
-        "technology": 0.95
+        "component": 0.85
        },
        "reality_status": "CANON",
        "reality_source": "component",
        "reality_components": {
-        "component": "CANON",
-        "material": "REAL",
-        "technology": "REAL"
+        "component": "CANON"
        }
       }
      },
@@ -513264,9 +512551,7 @@
        "name": "MarM-247 (Ni superalloy)",
        "category": "refractory",
        "density_kg_m3": 8440,
-       "melting_point_c": 1340,
-       "reality_status": "REAL",
-       "confidence_score": 0.8
+       "melting_point_c": 1340
       },
       "technology_resolved": {
        "id": "tec003",
@@ -513275,9 +512560,7 @@
        "developer": "NASA Glenn",
        "year": 2025,
        "lifetime_years": "30-50+",
-       "efficiency_pct": 46,
-       "reality_status": "REAL",
-       "confidence_score": 0.92
+       "efficiency_pct": 46
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 27.0,
@@ -513285,19 +512568,15 @@
        "lifetime_components": {
         "component": 27.0
        },
-       "confidence_score": 0.8,
-       "confidence_source": "material",
+       "confidence_score": 0.85,
+       "confidence_source": "component",
        "confidence_components": {
-        "component": 0.85,
-        "material": 0.8,
-        "technology": 0.92
+        "component": 0.85
        },
        "reality_status": "SPECULATIVE",
        "reality_source": "component",
        "reality_components": {
-        "component": "SPECULATIVE",
-        "material": "REAL",
-        "technology": "REAL"
+        "component": "SPECULATIVE"
        }
       }
      },
@@ -513737,11 +513016,17 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat078",
        "technology_id": "tec269",
        "additional_material_ids": []
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat078",
+       "name": "Bismuth Telluride Bi2Te3 TEG",
+       "category": "thermoelectric",
+       "density_kg_m3": 7700,
+       "melting_point_c": 585
+      },
       "technology_resolved": {
        "id": "tec269",
        "name": "NextGen RTG (L3Harris)",
@@ -513749,9 +513034,7 @@
        "developer": "L3Harris Technologies / NASA Glenn / Idaho National Laboratory",
        "year": 2026,
        "lifetime_years": "50+",
-       "efficiency_pct": 8,
-       "reality_status": "MODERN_ANALOGUE",
-       "confidence_score": 0.92
+       "efficiency_pct": 8
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": 50.0,
@@ -513762,14 +513045,12 @@
        "confidence_score": 0.92,
        "confidence_source": "component",
        "confidence_components": {
-        "component": 0.92,
-        "technology": 0.92
+        "component": 0.92
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -513999,8 +513280,7 @@
        "developer": "Not specified",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -514011,11 +513291,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -514084,8 +513363,7 @@
        "developer": "US Navy",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -514096,11 +513374,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -514150,11 +513427,16 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat037",
        "technology_id": "tec171",
        "additional_material_ids": []
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat037",
+       "name": "Triple Modular Redundant flip-flops (critical)",
+       "category": "other",
+       "density_kg_m3": 7600
+      },
       "technology_resolved": {
        "id": "tec171",
        "name": "BAE RAD5545 (rad-hardened SoC + TMR)",
@@ -514162,8 +513444,7 @@
        "developer": "BAE",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -514174,11 +513455,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -514240,8 +513520,7 @@
        "developer": "Stanford",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -514252,11 +513531,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -514318,8 +513596,7 @@
        "developer": "FLIR",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -514330,11 +513607,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -514396,8 +513672,7 @@
        "developer": "Innoviz",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -514408,11 +513683,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -514474,8 +513748,7 @@
        "developer": "Ouster",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -514486,11 +513759,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -514552,8 +513824,7 @@
        "developer": "TI",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -514564,11 +513835,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -514630,8 +513900,7 @@
        "developer": "Anokiwave",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -514642,11 +513911,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -514708,8 +513976,7 @@
        "developer": "Northrop",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -514720,11 +513987,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -514786,8 +514052,7 @@
        "developer": "Caltech",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -514798,11 +514063,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -514871,8 +514135,7 @@
        "developer": "IPG",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -514883,11 +514146,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -514949,8 +514211,7 @@
        "developer": "Coherent",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -514961,11 +514222,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -515027,8 +514287,7 @@
        "developer": "Active Fiber",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -515039,11 +514298,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -515105,8 +514363,7 @@
        "developer": "Sandia",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -515117,11 +514374,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -515183,8 +514439,7 @@
        "developer": "Lockheed",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -515195,11 +514450,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -515261,8 +514515,7 @@
        "developer": "Silvus",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -515273,11 +514526,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -515339,8 +514591,7 @@
        "developer": "Starlink",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -515351,11 +514602,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -515417,8 +514667,7 @@
        "developer": "XMind",
        "year": 2026,
        "lifetime_years": "30+ (solid state)",
-       "efficiency_pct": 50,
-       "reality_status": "MODERN_ANALOGUE"
+       "efficiency_pct": 50
       },
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -515429,11 +514678,10 @@
        "confidence_components": {
         "component": 0.85
        },
-       "reality_status": "MODERN_ANALOGUE",
-       "reality_source": "technology",
+       "reality_status": "REAL",
+       "reality_source": "component",
        "reality_components": {
-        "component": "REAL",
-        "technology": "MODERN_ANALOGUE"
+        "component": "REAL"
        }
       }
      },
@@ -515657,10 +514905,15 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat032",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat032",
+       "name": "Copper heat pipe (water working fluid)",
+       "category": "thermal_conductor",
+       "density_kg_m3": 8940
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -515763,10 +515016,18 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat053",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat053",
+       "name": "Kevlar (Aramid fiber)",
+       "category": "structural",
+       "density_kg_m3": 1440,
+       "vickers_gpa": 0.6,
+       "tensile_strength_mpa": 280,
+       "melting_point_c": 500
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -516251,10 +515512,15 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat032",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat032",
+       "name": "Copper heat pipe (water working fluid)",
+       "category": "thermal_conductor",
+       "density_kg_m3": 8940
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -516385,10 +515651,18 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat010",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat010",
+       "name": "Steel 45 (ГОСТ 1050)",
+       "category": "structural_medium",
+       "density_kg_m3": 7810,
+       "vickers_gpa": 1.5,
+       "tensile_strength_mpa": 400,
+       "melting_point_c": 1500
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -516993,26 +516267,20 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
        "lifetime_source": null,
        "lifetime_components": {},
-       "confidence_score": 0.95,
-       "confidence_source": "material",
-       "confidence_components": {
-        "material": 0.95
-       },
+       "confidence_score": null,
+       "confidence_source": null,
+       "confidence_components": {},
        "reality_status": "FUNCTION_DERIVED",
        "reality_source": "component",
        "reality_components": {
-        "component": "FUNCTION_DERIVED",
-        "material": "REAL"
+        "component": "FUNCTION_DERIVED"
        }
       }
      },
@@ -517115,10 +516383,16 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat031",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat031",
+       "name": "Aluminum fin 6061-T6 (radiator material)",
+       "category": "thermal_conductor",
+       "density_kg_m3": 2700,
+       "melting_point_c": 660
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -517581,10 +516855,16 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat046",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat046",
+       "name": "Aluminum 7075-T6",
+       "category": "structural",
+       "density_kg_m3": 2810,
+       "melting_point_c": 635
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -517699,10 +516979,16 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat106",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat106",
+       "name": "Epoxy (adhesive resin)",
+       "category": "polymer_adhesive",
+       "density_kg_m3": 1200,
+       "tensile_strength_mpa": 70
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -517817,10 +517103,16 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat031",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat031",
+       "name": "Aluminum fin 6061-T6 (radiator material)",
+       "category": "thermal_conductor",
+       "density_kg_m3": 2700,
+       "melting_point_c": 660
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -518240,10 +517532,16 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat046",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat046",
+       "name": "Aluminum 7075-T6",
+       "category": "structural",
+       "density_kg_m3": 2810,
+       "melting_point_c": 635
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -518430,10 +517728,16 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat106",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat106",
+       "name": "Epoxy (adhesive resin)",
+       "category": "polymer_adhesive",
+       "density_kg_m3": 1200,
+       "tensile_strength_mpa": 70
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -518619,10 +517923,18 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat010",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat010",
+       "name": "Steel 45 (ГОСТ 1050)",
+       "category": "structural_medium",
+       "density_kg_m3": 7810,
+       "vickers_gpa": 1.5,
+       "tensile_strength_mpa": 400,
+       "melting_point_c": 1500
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -518713,10 +518025,15 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat120",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat120",
+       "name": "EPDM (Ethylene-Propylene-Diene Monomer rubber)",
+       "category": "elastomer",
+       "density_kg_m3": 1450
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -520224,10 +519541,18 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat010",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat010",
+       "name": "Steel 45 (ГОСТ 1050)",
+       "category": "structural_medium",
+       "density_kg_m3": 7810,
+       "vickers_gpa": 1.5,
+       "tensile_strength_mpa": 400,
+       "melting_point_c": 1500
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -520413,10 +519738,18 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat010",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat010",
+       "name": "Steel 45 (ГОСТ 1050)",
+       "category": "structural_medium",
+       "density_kg_m3": 7810,
+       "vickers_gpa": 1.5,
+       "tensile_strength_mpa": 400,
+       "melting_point_c": 1500
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -520790,10 +520123,16 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat107",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat107",
+       "name": "PTFE Teflon (Polytetrafluoroethylene)",
+       "category": "polymer_fluoropolymer",
+       "density_kg_m3": 2200,
+       "melting_point_c": 327
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -520979,10 +520318,15 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat122",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat122",
+       "name": "Hydraulic Fluid (water-glycol emulsion 21 MPa rated)",
+       "category": "hydraulic_fluid",
+       "density_kg_m3": 1190
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -521160,10 +520504,18 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat010",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat010",
+       "name": "Steel 45 (ГОСТ 1050)",
+       "category": "structural_medium",
+       "density_kg_m3": 7810,
+       "vickers_gpa": 1.5,
+       "tensile_strength_mpa": 400,
+       "melting_point_c": 1500
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -521414,10 +520766,16 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat046",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat046",
+       "name": "Aluminum 7075-T6",
+       "category": "structural",
+       "density_kg_m3": 2810,
+       "melting_point_c": 635
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -521643,10 +521001,16 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat046",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat046",
+       "name": "Aluminum 7075-T6",
+       "category": "structural",
+       "density_kg_m3": 2810,
+       "melting_point_c": 635
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -521813,10 +521177,16 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat046",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat046",
+       "name": "Aluminum 7075-T6",
+       "category": "structural",
+       "density_kg_m3": 2810,
+       "melting_point_c": 635
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -522008,10 +521378,16 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat046",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat046",
+       "name": "Aluminum 7075-T6",
+       "category": "structural",
+       "density_kg_m3": 2810,
+       "melting_point_c": 635
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -522068,10 +521444,16 @@
      },
      "inherited_params": {
       "fk_references": {
-       "material_id": null,
+       "material_id": "mat046",
        "technology_id": null
       },
-      "material_resolved": null,
+      "material_resolved": {
+       "id": "mat046",
+       "name": "Aluminum 7075-T6",
+       "category": "structural",
+       "density_kg_m3": 2810,
+       "melting_point_c": 635
+      },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
@@ -522468,26 +521850,20 @@
        "density_kg_m3": 4430,
        "vickers_gpa": 3.5,
        "tensile_strength_mpa": 950,
-       "melting_point_c": 1670,
-       "reality_status": "REAL",
-       "confidence_score": 0.95,
-       "lifetime_years": "120+ (structural, Ti-6Al-4V)"
+       "melting_point_c": 1670
       },
       "technology_resolved": null,
       "weakest_link_inheritance": {
        "lifetime_years_numeric": null,
        "lifetime_source": null,
        "lifetime_components": {},
-       "confidence_score": 0.95,
-       "confidence_source": "material",
-       "confidence_components": {
-        "material": 0.95
-       },
+       "confidence_score": null,
+       "confidence_source": null,
+       "confidence_components": {},
        "reality_status": "GEOMETRY_DERIVED",
        "reality_source": "component",
        "reality_components": {
-        "component": "GEOMETRY_DERIVED",
-        "material": "REAL"
+        "component": "GEOMETRY_DERIVED"
        }
       }
      },
@@ -657723,6 +657099,19 @@
     },
     "preserved_for_traceability": true,
     "restorable": true
+   },
+   {
+    "date": "2026-10-25",
+    "type": "fill_missing_material_id_references",
+    "description": "Filled in 27 missing material_id FK references for components based on default_material_str pattern matching. Skipped 52 electronic/complex components (sensors, chips, plasma weapons, bio-engineering) that legitimately have no single material. 37 components had no pattern match (left empty). After assignment, recomputed material_resolved and weakest_link_inheritance for all 255 components.",
+    "before_with_material_id": 139,
+    "before_without_material_id": 116,
+    "after_with_material_id": 166,
+    "after_without_material_id": 89,
+    "assigned_count": 27,
+    "skipped_electronic_count": 52,
+    "no_pattern_match_count": 37,
+    "recomputed_weakest_link": 255
    }
   ],
   "deleted_registries": {
