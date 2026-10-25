@@ -8422,6 +8422,17 @@
        "X-90"
       ],
       "used_in_count": 158
+     },
+     "supply_chain": {
+      "sources": [
+       "3M (US)",
+       "CoorsTek (US)",
+       "Ceradyne/3M (US)",
+       "Morgan Advanced Materials (UK)"
+      ],
+      "annual_capacity_kg": "100000+",
+      "lead_time_weeks": "6-10",
+      "single_source_risk": "Low"
      }
     },
     {
@@ -8498,6 +8509,13 @@
       "annual_capacity_kg": "50000",
       "lead_time_weeks": "8-12",
       "single_source_risk": "Low (multiple qualified suppliers)"
+     },
+     "maintenance": {
+      "MTBF_years": 100,
+      "maintenance_y": "none",
+      "type": "no maintenance (structural, passive)",
+      "source": "1-10.html: Ti-6Al-4V frame",
+      "subsystem": "chassis"
      }
     },
     {
@@ -12439,6 +12457,13 @@
      },
      "_extras": {
       "lifetime_years": "50-100"
+     },
+     "maintenance": {
+      "MTBF_years": 100,
+      "maintenance_y": "as needed",
+      "type": "battle damage repair (per engagement)",
+      "source": "1-10.html: Ti-MMC 100y corrosion resistance",
+      "subsystem": "armor"
      }
     },
     {
@@ -17503,6 +17528,14 @@
       "type": "no maintenance (solid-state neural net)",
       "source": "1-10.html: Akida 30y life",
       "subsystem": "cpu"
+     },
+     "supply_chain": {
+      "sources": [
+       "BrainChip Inc. (US/Australia) — sole developer"
+      ],
+      "annual_capacity_units": "100000+ (TSMC 28nm fab)",
+      "lead_time_weeks": "12-16",
+      "single_source_risk": "High (sole IP owner, TSMC fab dependent)"
      }
     },
     {
@@ -18177,6 +18210,16 @@
       "type": "hydraulic oil change + braid inspection",
       "source": "1-10.html: hydraulic maintenance cycle",
       "subsystem": "actuators"
+     },
+     "supply_chain": {
+      "sources": [
+       "Festo DMSP/MAS series (Germany)",
+       "Shadow Robot Co. (US)",
+       "OnRobot (Denmark)"
+      ],
+      "annual_capacity_units": "50000+",
+      "lead_time_weeks": "4-6",
+      "single_source_risk": "Low (multiple industrial suppliers)"
      }
     },
     {
@@ -21631,6 +21674,14 @@
        "Vick_Chamberlain"
       ],
       "used_in_count": 81
+     },
+     "supply_chain": {
+      "sources": [
+       "Velodyne LiDAR (US) — Ouster after merger 2020"
+      ],
+      "annual_capacity_units": "100000+",
+      "lead_time_weeks": "8-12",
+      "single_source_risk": "Medium (Velodyne/Ouster only; RoboSense Chinese alternative)"
      }
     },
     {
@@ -22248,6 +22299,13 @@
      "usage": {
       "used_in_models": [],
       "used_in_count": 0
+     },
+     "maintenance": {
+      "MTBF_years": 30,
+      "maintenance_y": 30,
+      "type": "thermoelectric cascade replacement",
+      "source": "1-10.html: TEG SnSe cascade",
+      "subsystem": "power_source"
      }
     },
     {
@@ -24087,6 +24145,16 @@
      "usage": {
       "used_in_models": [],
       "used_in_count": 0
+     },
+     "supply_chain": {
+      "sources": [
+       "India (846 kt reserves)",
+       "Brazil (632 kt)",
+       "Australia (595 kt)"
+      ],
+      "annual_capacity_t": "10000+",
+      "lead_time_weeks": "4-8",
+      "single_source_risk": "Low (abundant globally)"
      }
     },
     {
@@ -539537,6 +539605,24 @@
      "technologies_matched": 0,
      "records_removed_per_subsystem_from": 164
     }
+   },
+   {
+    "date": "2026-10-25",
+    "type": "improve_unmatched_matching",
+    "description": "Improved fuzzy matching for unmatched maintenance (3 entries) and supply_chain (5 entries). Added cross-registry matching (maintenance can match to materials, supply_chain can match to technologies).",
+    "maintenance_matched_to_technologies": 1,
+    "maintenance_matched_to_materials": 2,
+    "maintenance_still_unmatched": 0,
+    "supply_chain_matched_to_materials": 1,
+    "supply_chain_matched_to_technologies": 4,
+    "supply_chain_still_unmatched": 0,
+    "matching_strategies": [
+     "Strategy 1: exact match",
+     "Strategy 2: substring match",
+     "Strategy 3: keyword match (filtered stop words: SoC, Puck, modules, frame, 3-layer, ceramic, 2, ×5)",
+     "Strategy 4: first 2 words match",
+     "NEW: cross-registry matching (maintenance can match materials, supply_chain can match technologies)"
+    ]
    }
   ],
   "deleted_registries": {
@@ -556011,89 +556097,10 @@
    },
    "extraction_date": "2026-10-25",
    "description": "Methodology documentation extracted from reg_sub_layout (was duplicated across all 167 models). Verification status structures for cost_breakdown, assembly_steps, test_procedures, manufacturing_process, safety_analysis, maintenance_schedule, bom_export, environmental_specs, software_firmware, supply_chain, certification, tolerances, standards_compliance. These were identical across all models — moved here as single source of truth.",
-   "unmatched_maintenance_data": {
-    "TEG modules": {
-     "maintenance_data": {
-      "MTBF_years": 30,
-      "maintenance_y": 30,
-      "type": "thermoelectric cascade replacement",
-      "source": "1-10.html: TEG SnSe cascade"
-     },
-     "subsystem": "power_source",
-     "unmatched_reason": "tech name did not fuzzy-match any technology in catalog"
-    },
-    "Ti-MMC 3-layer": {
-     "maintenance_data": {
-      "MTBF_years": 100,
-      "maintenance_y": "as needed",
-      "type": "battle damage repair (per engagement)",
-      "source": "1-10.html: Ti-MMC 100y corrosion resistance"
-     },
-     "subsystem": "armor",
-     "unmatched_reason": "tech name did not fuzzy-match any technology in catalog"
-    },
-    "Ti-6Al-4V frame": {
-     "maintenance_data": {
-      "MTBF_years": 100,
-      "maintenance_y": "none",
-      "type": "no maintenance (structural, passive)",
-      "source": "1-10.html: Ti-6Al-4V frame"
-     },
-     "subsystem": "chassis",
-     "unmatched_reason": "tech name did not fuzzy-match any technology in catalog"
-    }
-   },
-   "unmatched_maintenance_count": 3,
-   "unmatched_supply_chain_data": {
-    "Th-232": {
-     "sources": [
-      "India (846 kt reserves)",
-      "Brazil (632 kt)",
-      "Australia (595 kt)"
-     ],
-     "annual_capacity_t": "10000+",
-     "lead_time_weeks": "4-8",
-     "single_source_risk": "Low (abundant globally)"
-    },
-    "Akida 2 SoC": {
-     "sources": [
-      "BrainChip Inc. (US/Australia) — sole developer"
-     ],
-     "annual_capacity_units": "100000+ (TSMC 28nm fab)",
-     "lead_time_weeks": "12-16",
-     "single_source_risk": "High (sole IP owner, TSMC fab dependent)"
-    },
-    "McKibben PAM": {
-     "sources": [
-      "Festo DMSP/MAS series (Germany)",
-      "Shadow Robot Co. (US)",
-      "OnRobot (Denmark)"
-     ],
-     "annual_capacity_units": "50000+",
-     "lead_time_weeks": "4-6",
-     "single_source_risk": "Low (multiple industrial suppliers)"
-    },
-    "B4C ceramic": {
-     "sources": [
-      "3M (US)",
-      "CoorsTek (US)",
-      "Ceradyne/3M (US)",
-      "Morgan Advanced Materials (UK)"
-     ],
-     "annual_capacity_kg": "100000+",
-     "lead_time_weeks": "6-10",
-     "single_source_risk": "Low"
-    },
-    "Velodyne LiDAR Puck": {
-     "sources": [
-      "Velodyne LiDAR (US) — Ouster after merger 2020"
-     ],
-     "annual_capacity_units": "100000+",
-     "lead_time_weeks": "8-12",
-     "single_source_risk": "Medium (Velodyne/Ouster only; RoboSense Chinese alternative)"
-    }
-   },
-   "unmatched_supply_chain_count": 5,
+   "unmatched_maintenance_data": {},
+   "unmatched_maintenance_count": 0,
+   "unmatched_supply_chain_data": {},
+   "unmatched_supply_chain_count": 0,
    "immutable_power_budget_fields": {
     "power_source.efficiency_pct": 28,
     "power_source.specific_power_W_per_g": 0.57,
