@@ -10253,11 +10253,11 @@
     {
      "identity": {
       "id": "mat015",
-      "name": "Belleville Washer (conical spring)",
+      "name": "Belleville Washer (Ti-6Al-4V, conical spring)",
       "category": "mechanical"
      },
      "properties": {
-      "density_kg_m3": 7850,
+      "density_kg_m3": 4430,
       "corrosion_resistance": "Not specified (needs testing)",
       "biocompatible": false,
       "applications": [
@@ -10270,16 +10270,16 @@
        "Solonmfg"
       ],
       "source_url": "https://en.wikipedia.org/wiki/Belleville_washer",
-      "source": "Wikipedia (Belleville_Washer) — auto-filled 2026-10-24",
+      "source": "Alice v10.1 HTML 1-10.html (Belleville шайбы Ti) — verified 2026-10-25",
       "verified": true,
       "verification_source": "Wikipedia + Century Spring + Belleville Springs",
-      "verification_date": "2026-10-22",
+      "verification_date": "2026-10-25",
       "verification_status": "VERIFIED",
       "wikipedia_summary": "Belleville washer — cone-shaped disc spring, stackable.",
       "replaces": null,
       "developer": "Unknown",
       "year": 2026,
-      "description": "Belleville Washer (conical spring) — mechanical material with density 7850 kg/m³"
+      "description": "Ti-6Al-4V Belleville washer (тарельчатая пружина). Alice v10.1: \"Ti, 4 шт. на болт ретейнера\" — компенсация UHMWPE ползучести (4% за 120 лет → 1.2 мм хода). Поддерживает натяг 500 Н при ходе ±1 мм."
      },
      "classification": {
       "reality_status": "REAL",
@@ -364810,7 +364810,7 @@
      "core_params": {
       "default_dims_mm": "Not specified",
       "default_mass_kg_each": 0.288,
-      "default_material_str": "M5 bolt+nut",
+      "default_material_str": "M5 bolt+nut (Ti-6Al-4V, ULS 1100 MPa)",
       "scaling": "function_derived",
       "instance_count": 1,
       "first_seen_in": "?",
@@ -364882,7 +364882,7 @@
      "inherited_params": {
       "fk_references": {
        "material_ids": [
-        "mat010"
+        "mat002"
        ],
        "primary_material_index": 0,
        "technology_ids": [],
@@ -364890,13 +364890,13 @@
       },
       "material_resolved": [
        {
-        "id": "mat010",
-        "name": "Steel 45 (ГОСТ 1050)",
-        "category": "structural_medium",
-        "density_kg_m3": 7810,
-        "vickers_gpa": 1.5,
-        "tensile_strength_mpa": 400,
-        "melting_point_c": 1500
+        "id": "mat002",
+        "name": "Ti-6Al-4V Grade 5",
+        "category": "structural",
+        "density_kg_m3": 4430,
+        "vickers_gpa": 3.5,
+        "tensile_strength_mpa": 950,
+        "melting_point_c": 1670
        }
       ],
       "technology_resolved": [],
@@ -367177,7 +367177,7 @@
      "core_params": {
       "default_dims_mm": "Not specified",
       "default_mass_kg_each": 0.26,
-      "default_material_str": "Clip/rivet",
+      "default_material_str": "Clip/rivet (Ti-6Al-4V, per Alice v10.1 armor attachment)",
       "scaling": "function_derived",
       "instance_count": 1,
       "first_seen_in": "?",
@@ -367220,7 +367220,7 @@
      "inherited_params": {
       "fk_references": {
        "material_ids": [
-        "mat010"
+        "mat002"
        ],
        "primary_material_index": null,
        "technology_ids": [],
@@ -367228,13 +367228,13 @@
       },
       "material_resolved": [
        {
-        "id": "mat010",
-        "name": "Steel 45 (ГОСТ 1050)",
-        "category": "structural_medium",
-        "density_kg_m3": 7810,
-        "vickers_gpa": 1.5,
-        "tensile_strength_mpa": 400,
-        "melting_point_c": 1500
+        "id": "mat002",
+        "name": "Ti-6Al-4V Grade 5",
+        "category": "structural",
+        "density_kg_m3": 4430,
+        "vickers_gpa": 3.5,
+        "tensile_strength_mpa": 950,
+        "melting_point_c": 1670
        }
       ],
       "technology_resolved": [],
@@ -367286,7 +367286,7 @@
      "core_params": {
       "default_dims_mm": "Not specified",
       "default_mass_kg_each": 1.0,
-      "default_material_str": "M8 bolt",
+      "default_material_str": "M8 bolt (Ti-6Al-4V, ULS 1100 MPa)",
       "scaling": "function_derived",
       "instance_count": 1,
       "first_seen_in": "?",
@@ -367328,7 +367328,7 @@
      "inherited_params": {
       "fk_references": {
        "material_ids": [
-        "mat010"
+        "mat002"
        ],
        "primary_material_index": 0,
        "technology_ids": [],
@@ -367336,13 +367336,13 @@
       },
       "material_resolved": [
        {
-        "id": "mat010",
-        "name": "Steel 45 (ГОСТ 1050)",
-        "category": "structural_medium",
-        "density_kg_m3": 7810,
-        "vickers_gpa": 1.5,
-        "tensile_strength_mpa": 400,
-        "melting_point_c": 1500
+        "id": "mat002",
+        "name": "Ti-6Al-4V Grade 5",
+        "category": "structural",
+        "density_kg_m3": 4430,
+        "vickers_gpa": 3.5,
+        "tensile_strength_mpa": 950,
+        "melting_point_c": 1670
        }
       ],
       "technology_resolved": [],
@@ -368963,7 +368963,7 @@
      "core_params": {
       "default_dims_mm": "Not specified",
       "default_mass_kg_each": 0.048,
-      "default_material_str": "M5 bolt+nut",
+      "default_material_str": "M5 bolt+nut (Ti-6Al-4V, ULS 1100 MPa)",
       "scaling": "function_derived",
       "instance_count": 1,
       "first_seen_in": "?",
@@ -368992,7 +368992,7 @@
      "inherited_params": {
       "fk_references": {
        "material_ids": [
-        "mat010"
+        "mat002"
        ],
        "primary_material_index": 0,
        "technology_ids": [],
@@ -369000,13 +369000,13 @@
       },
       "material_resolved": [
        {
-        "id": "mat010",
-        "name": "Steel 45 (ГОСТ 1050)",
-        "category": "structural_medium",
-        "density_kg_m3": 7810,
-        "vickers_gpa": 1.5,
-        "tensile_strength_mpa": 400,
-        "melting_point_c": 1500
+        "id": "mat002",
+        "name": "Ti-6Al-4V Grade 5",
+        "category": "structural",
+        "density_kg_m3": 4430,
+        "vickers_gpa": 3.5,
+        "tensile_strength_mpa": 950,
+        "melting_point_c": 1670
        }
       ],
       "technology_resolved": [],
@@ -369852,7 +369852,7 @@
      "core_params": {
       "default_dims_mm": "Not specified",
       "default_mass_kg_each": 0.024,
-      "default_material_str": "M5 bolt+nut",
+      "default_material_str": "M5 bolt+nut (Ti-6Al-4V, ULS 1100 MPa)",
       "scaling": "function_derived",
       "instance_count": 1,
       "first_seen_in": "?",
@@ -369981,7 +369981,7 @@
      "inherited_params": {
       "fk_references": {
        "material_ids": [
-        "mat010"
+        "mat002"
        ],
        "primary_material_index": 0,
        "technology_ids": [],
@@ -369989,13 +369989,13 @@
       },
       "material_resolved": [
        {
-        "id": "mat010",
-        "name": "Steel 45 (ГОСТ 1050)",
-        "category": "structural_medium",
-        "density_kg_m3": 7810,
-        "vickers_gpa": 1.5,
-        "tensile_strength_mpa": 400,
-        "melting_point_c": 1500
+        "id": "mat002",
+        "name": "Ti-6Al-4V Grade 5",
+        "category": "structural",
+        "density_kg_m3": 4430,
+        "vickers_gpa": 3.5,
+        "tensile_strength_mpa": 950,
+        "melting_point_c": 1670
        }
       ],
       "technology_resolved": [],
@@ -507013,6 +507013,20 @@
      "ASME: Single Crystal Turbine Blade landmark",
      "ScienceDirect: Single-crystal MarM-247 melting point 1240→1330°C"
     ]
+   },
+   {
+    "date": "2026-10-25",
+    "type": "fix_bolt_material_to_ti6al4v_per_alice",
+    "description": "Fixed bolt material from Steel 45 (mat010) to Ti-6Al-4V (mat002) per Alice v10.1 HTML 1-10.html. Alice clearly specifies: \"4 болта M6 (Ti-6Al-4V) стягивают\" (line 63077), \"Ti болты M5 через броню в обойму\" (line 63174), \"4× M6 Ti болт (ULS 1100 МПа)\" (line 63061). Ti-6Al-4V UTS=1100 MPa matches mat002. Also fixed mat015 (Belleville Washer) density 7850 (Steel) → 4430 (Ti-6Al-4V) per Alice: \"Belleville шайбы (Ti, 4 шт. на болт)\" (line 74300).",
+    "components_fixed": 5,
+    "old_material": "mat010 (Steel 45, ГОСТ 1050)",
+    "new_material": "mat002 (Ti-6Al-4V Grade 5, UTS 1100 MPa)",
+    "alice_reference": "Alice v10.1 HTML 1-10.html: lines 63002, 63061, 63077, 63174, 63193, 62221, 74300",
+    "mat015_fix": {
+     "old_density": 7850,
+     "new_density": 4430,
+     "reason": "Alice: \"Belleville шайбы (Ti, 4 шт. на болт)\" — Ti Belleville washers"
+    }
    }
   ],
   "deleted_registries": {
