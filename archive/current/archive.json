@@ -539623,6 +539623,63 @@
      "Strategy 4: first 2 words match",
      "NEW: cross-registry matching (maintenance can match materials, supply_chain can match technologies)"
     ]
+   },
+   {
+    "date": "2026-10-25",
+    "type": "remove_immutable_fields_from_csv",
+    "description": "Removed 4 immutable fields from reg_placements.csv. These fields had the same value for all placements of a given component_id (e.g., placement_type always \"component\", component_name same as reg_components.identity.name). They can be looked up from reg_components via component_id FK.",
+    "removed_columns": [
+     "placement_type",
+     "subsystem_name",
+     "component_name",
+     "position"
+    ],
+    "kept_columns": [
+     "model_id",
+     "component_id",
+     "subsystem_position",
+     "count",
+     "scale_factor",
+     "mass_kg",
+     "power_W",
+     "heat_W",
+     "thermal",
+     "volume_cm3",
+     "dimensions",
+     "dims_mm",
+     "calculation",
+     "source",
+     "verified",
+     "verification_type",
+     "integration_reason",
+     "integration_date",
+     "supplements",
+     "complex_fields_json",
+     "_base_mass_kg_canon_reference_only",
+     "_mass_kg_canon_reference_only",
+     "base_mass_kg",
+     "component_count",
+     "mass_delta_from_integration",
+     "power_delta_from_integration",
+     "replaced_count",
+     "supplemented_count",
+     "total_heat_W",
+     "total_mass_kg",
+     "total_power_W"
+    ],
+    "removed_cells": 11083,
+    "csv_size_before_mb": 1.12,
+    "csv_size_after_mb": 0.97,
+    "rationale": "User insight: only keep parameters that VARY per model in reg_sub_layout/CSV. For QUALITATIVE components, the varying parameter is scale_factor (and sometimes subsystem_position, count). Immutable fields like component_name, subsystem_name, position are the same for all placements of a component — can be looked up from reg_components via component_id FK.",
+    "field_variation_analysis": {
+     "scale_factor": "varies in 42/49 QUALITATIVE components (main scaling parameter)",
+     "subsystem_position": "varies in 34/49 components",
+     "count": "varies in 5/49 components (mostly immutable)",
+     "placement_type": "ALWAYS immutable (always \"component\") — removed",
+     "subsystem_name": "ALWAYS immutable — removed (lookup from reg_components.identity.subsystem_type)",
+     "component_name": "ALWAYS immutable — removed (lookup from reg_components.identity.name)",
+     "position": "ALWAYS immutable — removed"
+    }
    }
   ],
   "deleted_registries": {
