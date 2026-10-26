@@ -471555,7 +471555,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -471772,7 +471773,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -471946,7 +471948,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -472151,7 +472154,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -472482,7 +472486,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -472823,7 +472828,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -473164,7 +473170,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -473495,7 +473502,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -473868,7 +473876,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 12
      },
      "inherited_params": {
       "fk_references": {
@@ -474249,7 +474258,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -474438,7 +474448,8 @@
        "count": 1,
        "scale_factor": 1.0,
        "total_mass_kg_default": 0.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -474574,7 +474585,8 @@
        "count": 1,
        "scale_factor": 1.0,
        "total_mass_kg_default": 0.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -474828,7 +474840,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -475065,7 +475078,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -475336,7 +475350,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -475674,7 +475689,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -475969,7 +475985,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -476264,7 +476281,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -476559,7 +476577,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -476817,7 +476836,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -477088,7 +477108,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 7
      },
      "inherited_params": {
       "fk_references": {
@@ -477339,7 +477360,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -477512,7 +477534,8 @@
        "count": 2,
        "scale_factor": 1.0,
        "total_mass_kg_default": 0.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -477650,7 +477673,8 @@
        "count": 1,
        "scale_factor": 1.0,
        "total_mass_kg_default": 0.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -477853,7 +477877,8 @@
       "derived_specs": {
        "count": 5,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -478027,7 +478052,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -478212,7 +478238,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -478397,7 +478424,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -478681,7 +478709,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -478936,7 +478965,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 4
      },
      "inherited_params": {
       "fk_references": {
@@ -479122,7 +479152,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -479311,7 +479342,8 @@
        "count": 1,
        "scale_factor": 1.0,
        "total_mass_kg_default": 5.23
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -479500,7 +479532,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -479686,7 +479719,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -479860,7 +479894,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -480128,7 +480163,8 @@
       "derived_specs": {
        "count": 2,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -480292,7 +480328,8 @@
       "derived_specs": {
        "count": 2,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -480456,7 +480493,8 @@
       "derived_specs": {
        "count": 2,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -480620,7 +480658,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -480861,7 +480900,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 5
      },
      "inherited_params": {
       "fk_references": {
@@ -481148,7 +481188,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -481423,7 +481464,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -481626,7 +481668,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -481827,7 +481870,8 @@
       "derived_specs": {
        "count": 4,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -482024,7 +482068,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 4
      },
      "inherited_params": {
       "fk_references": {
@@ -482543,7 +482588,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -482791,7 +482837,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -483146,7 +483193,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -483345,7 +483393,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -483879,7 +483928,8 @@
       "derived_specs": {
        "count": 4,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 4
      },
      "inherited_params": {
       "fk_references": {
@@ -484115,7 +484165,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -484302,7 +484353,8 @@
       "derived_specs": {
        "count": 4,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -484543,7 +484595,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 4
      },
      "inherited_params": {
       "fk_references": {
@@ -485030,7 +485083,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -485517,7 +485571,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -486004,7 +486059,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -486491,7 +486547,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -486978,7 +487035,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 4
      },
      "inherited_params": {
       "fk_references": {
@@ -487465,7 +487523,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 4
      },
      "inherited_params": {
       "fk_references": {
@@ -487952,7 +488011,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -488439,7 +488499,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -488926,7 +488987,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 10
      },
      "inherited_params": {
       "fk_references": {
@@ -489301,7 +489363,8 @@
       "derived_specs": {
        "count": 4,
        "scale_factor": 2.0
-      }
+      },
+      "default_count": 4
      },
      "inherited_params": {
       "fk_references": {
@@ -489600,7 +489663,8 @@
       "derived_specs": {
        "count": 2,
        "scale_factor": 1.5
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -489986,7 +490050,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 0
      },
      "inherited_params": {
       "fk_references": {
@@ -490171,7 +490236,8 @@
       "derived_specs": {
        "count": 2,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -490466,7 +490532,8 @@
       "derived_specs": {
        "count": 2,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -490716,7 +490783,8 @@
       "derived_specs": {
        "count": 2,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -491023,7 +491091,8 @@
       "derived_specs": {
        "count": 2,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 4
      },
      "inherited_params": {
       "fk_references": {
@@ -491330,7 +491399,8 @@
       "derived_specs": {
        "count": 2,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -491583,7 +491653,8 @@
       "derived_specs": {
        "count": 4,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 4
      },
      "inherited_params": {
       "fk_references": {
@@ -492171,7 +492242,8 @@
       "derived_specs": {
        "count": 2,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 4
      },
      "inherited_params": {
       "fk_references": {
@@ -492427,7 +492499,8 @@
       "derived_specs": {
        "count": 8,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 8
      },
      "inherited_params": {
       "fk_references": {
@@ -492825,7 +492898,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 0
      },
      "inherited_params": {
       "fk_references": {
@@ -493098,7 +493172,8 @@
        "Sea_Scorpion",
        "Serpent"
       ],
-      "used_in_count": 4
+      "used_in_count": 4,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -493307,7 +493382,8 @@
       "derived_specs": {
        "count": 4,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 4
      },
      "inherited_params": {
       "fk_references": {
@@ -493475,7 +493551,8 @@
       "derived_specs": {
        "count": 4,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 4
      },
      "inherited_params": {
       "fk_references": {
@@ -493744,7 +493821,8 @@
       "derived_specs": {
        "count": 4,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -494030,7 +494108,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -494304,7 +494383,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -494584,7 +494664,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -494947,7 +495028,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -495310,7 +495392,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -495673,7 +495756,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -496036,7 +496120,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 10
      },
      "inherited_params": {
       "fk_references": {
@@ -496386,7 +496471,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 24
      },
      "inherited_params": {
       "fk_references": {
@@ -496736,7 +496822,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -497086,7 +497173,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 6
      },
      "inherited_params": {
       "fk_references": {
@@ -497436,7 +497524,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 10
      },
      "inherited_params": {
       "fk_references": {
@@ -497776,7 +497865,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 2
      },
      "inherited_params": {
       "fk_references": {
@@ -498116,7 +498206,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -498509,7 +498600,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -498902,7 +498994,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -499295,7 +499388,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -499688,7 +499782,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -500081,7 +500176,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -500474,7 +500570,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 7
      },
      "inherited_params": {
       "fk_references": {
@@ -500867,7 +500964,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -501260,7 +501358,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -501653,7 +501752,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -502046,7 +502146,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -510852,7 +510953,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -511001,7 +511103,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -511210,7 +511313,8 @@
       "derived_specs": {
        "count": 2,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -511981,7 +512085,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -512497,7 +512602,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 71
+      "used_in_count": 71,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -514054,7 +514160,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -514214,7 +514321,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 8
      },
      "inherited_params": {
       "fk_references": {
@@ -514377,7 +514485,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -514547,7 +514656,8 @@
       "derived_specs": {
        "count": 1,
        "scale_factor": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -514709,7 +514819,8 @@
        "_spec_unit": "count",
        "_spec_derivation": "2×N=24",
        "_unit_mass_kg_per_m2": 0.012
-      }
+      },
+      "default_count": 48
      },
      "inherited_params": {
       "fk_references": {
@@ -514871,7 +514982,8 @@
        "_spec_unit": "length_m",
        "_spec_derivation": "0.5×h=0.50 m",
        "_unit_mass_kg_per_m2": 0.03
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -515038,7 +515150,8 @@
        "_spec_unit": "count",
        "_spec_derivation": "1 enclosure",
        "_unit_mass_kg_per_m2": 0.1
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -515181,7 +515294,8 @@
        "_spec_unit": "area_m2",
        "_spec_derivation": "RTG casing 0.05 m²",
        "_unit_mass_kg_per_m2": 22.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -515336,7 +515450,8 @@
        "_spec_unit": "area_m2",
        "_spec_derivation": "Heat radiator 0.25 m²",
        "_unit_mass_kg_per_m2": 8.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -515489,7 +515604,8 @@
        "_spec_unit": "length_m",
        "_spec_derivation": "1.5×h=1.50 m",
        "_unit_mass_kg_per_m2": 0.15
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -515880,7 +515996,8 @@
        "_spec_unit": "area_m2",
        "_spec_derivation": "PCB 30×100mm",
        "_unit_mass_kg_per_m2": 1.8
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -516048,7 +516165,8 @@
        "_spec_unit": "area_m2",
        "_spec_derivation": "Heatsink 0.125 m²",
        "_unit_mass_kg_per_m2": 8.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -516205,7 +516323,8 @@
        "_spec_unit": "count",
        "_spec_derivation": "1 connector per cpu",
        "_unit_mass_kg_per_m2": 0.05
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -516371,7 +516490,8 @@
        "_spec_unit": "count",
        "_spec_derivation": "1 connector per cpu",
        "_unit_mass_kg_per_m2": 0.15
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -516533,7 +516653,8 @@
        "_spec_unit": "length_m",
        "_spec_derivation": "1.2×h=1.20 m",
        "_unit_mass_kg_per_m2": 0.05
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -516685,7 +516806,8 @@
        "_spec_unit": "count",
        "_spec_derivation": "min(15, N/2)=8",
        "_unit_mass_kg_per_m2": 0.05
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -516838,7 +516960,8 @@
        "_spec_unit": "count",
        "_spec_derivation": "1 per sensor",
        "_unit_mass_kg_per_m2": 0.01
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -516979,7 +517102,8 @@
        "_spec_unit": "area_m2",
        "_spec_derivation": "S_body=1.380 m²",
        "_unit_mass_kg_per_m2": 0.05
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -517120,7 +517244,8 @@
        "_spec_unit": "count",
        "_spec_derivation": "perim/0.1",
        "_unit_mass_kg_per_m2": 0.01
-      }
+      },
+      "default_count": 48
      },
      "inherited_params": {
       "fk_references": {
@@ -517279,7 +517404,8 @@
        "_spec_unit": "count",
        "_spec_derivation": "4×5=20",
        "_unit_mass_kg_per_m2": 0.05
-      }
+      },
+      "default_count": 48
      },
      "inherited_params": {
       "fk_references": {
@@ -517438,7 +517564,8 @@
        "_spec_unit": "count",
        "_spec_derivation": "5 dampers",
        "_unit_mass_kg_per_m2": 0.1
-      }
+      },
+      "default_count": 48
      },
      "inherited_params": {
       "fk_references": {
@@ -517969,7 +518096,8 @@
        "_spec_unit": "count",
        "_spec_derivation": "2 per interconnect",
        "_unit_mass_kg_per_m2": 0.5
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -518116,7 +518244,8 @@
        "_spec_unit": "count",
        "_spec_derivation": "8 per interconnect",
        "_unit_mass_kg_per_m2": 0.02
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -518366,7 +518495,8 @@
        "_spec_unit": "length_m",
        "_spec_derivation": "4×(h+w)=5.20 m",
        "_unit_mass_kg_per_m2": 0.02
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -518521,7 +518651,8 @@
        "_spec_unit": "count",
        "_spec_derivation": "1 pump",
        "_unit_mass_kg_per_m2": 0.5
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -518664,7 +518795,8 @@
        "_spec_unit": "length_m",
        "_spec_derivation": "2×h=2.00 m",
        "_unit_mass_kg_per_m2": 0.04
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -518817,7 +518949,8 @@
        "_spec_unit": "volume_L",
        "_spec_derivation": "0.5 L/m × 2.00m",
        "_unit_mass_kg_per_m2": 1.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -519813,7 +519946,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 0
      },
      "inherited_params": {
       "fk_references": {
@@ -520008,7 +520142,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 0
      },
      "inherited_params": {
       "fk_references": {
@@ -520213,7 +520348,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 129
+      "used_in_count": 129,
+      "default_count": 0
      },
      "inherited_params": {
       "fk_references": {
@@ -520448,7 +520584,8 @@
        "_spec_unit": "count",
        "_spec_derivation": "1 antenna",
        "_unit_mass_kg_per_m2": 0.1
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -521178,7 +521315,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 67
+      "used_in_count": 67,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -521317,7 +521455,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 67
+      "used_in_count": 67,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -521456,7 +521595,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 67
+      "used_in_count": 67,
+      "default_count": 12
      },
      "inherited_params": {
       "fk_references": {
@@ -521586,7 +521726,8 @@
        "Кромарти",
        "Кэмерон"
       ],
-      "used_in_count": 67
+      "used_in_count": 67,
+      "default_count": 1
      },
      "inherited_params": {
       "fk_references": {
@@ -521689,7 +521830,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 25000.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -521755,7 +521897,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 15000.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -521821,7 +521964,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 5000.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -521889,7 +522033,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 1500.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -521957,7 +522102,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 1000.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -522023,7 +522169,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 500.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -522089,7 +522236,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 10000.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -522157,7 +522305,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 2000.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -522225,7 +522374,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 30.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -522291,7 +522441,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 8000.0
-      }
+      },
+      "default_count": 160
      },
      "inherited_params": {},
      "additional_params": {
@@ -522357,7 +522508,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 1000.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {},
      "additional_params": {
@@ -522423,7 +522575,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 2800.0
-      }
+      },
+      "default_count": 14
      },
      "inherited_params": {},
      "additional_params": {
@@ -522491,7 +522644,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 1400.0
-      }
+      },
+      "default_count": 14
      },
      "inherited_params": {},
      "additional_params": {
@@ -522557,7 +522711,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 50.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -522625,7 +522780,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 100.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -522693,7 +522849,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 3000.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -522759,7 +522916,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 30.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -522825,7 +522983,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 200.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -522891,7 +523050,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 300.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -522957,7 +523117,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 50.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -523023,7 +523184,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 100.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -523089,7 +523251,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 500.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {},
      "additional_params": {
@@ -523138,7 +523301,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 2000.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -523187,7 +523351,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 1000.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {},
      "additional_params": {
@@ -523236,7 +523401,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 400.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {},
      "additional_params": {
@@ -523285,7 +523451,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 100.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -523336,7 +523503,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 2000.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {},
      "additional_params": {
@@ -523385,7 +523553,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 500.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -523434,7 +523603,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 300.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -523485,7 +523655,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 50.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -523534,7 +523705,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 200.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -523583,7 +523755,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 300.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -523634,7 +523807,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 200.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -523683,7 +523857,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 50.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -523732,7 +523907,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 100.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -523781,7 +523957,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 200.0
-      }
+      },
+      "default_count": 4
      },
      "inherited_params": {},
      "additional_params": {
@@ -523830,7 +524007,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 500.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -523879,7 +524057,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 50.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -523928,7 +524107,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 50.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -523975,7 +524155,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 100.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524011,7 +524192,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 20000.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524047,7 +524229,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 5000.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524085,7 +524268,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 10000.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {},
      "additional_params": {
@@ -524123,7 +524307,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 2000.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {},
      "additional_params": {
@@ -524161,7 +524346,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 1000.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {},
      "additional_params": {
@@ -524197,7 +524383,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 600.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {},
      "additional_params": {
@@ -524235,7 +524422,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 200.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524273,7 +524461,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 150.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524311,7 +524500,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 5000.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524347,7 +524537,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 2000.0
-      }
+      },
+      "default_count": 4
      },
      "inherited_params": {},
      "additional_params": {
@@ -524383,7 +524574,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 200.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524419,7 +524611,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 100.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524458,7 +524651,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 300.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524499,7 +524693,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 50.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524538,7 +524733,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 100.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524577,7 +524773,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 30.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524618,7 +524815,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 80.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524659,7 +524857,8 @@
       ],
       "derived_specs": {
        "total_mass_kg_default": 5.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524698,7 +524897,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 250.0
-      }
+      },
+      "default_count": 50
      },
      "inherited_params": {},
      "additional_params": {
@@ -524737,7 +524937,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 100.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {},
      "additional_params": {
@@ -524776,7 +524977,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 240.0
-      }
+      },
+      "default_count": 8
      },
      "inherited_params": {},
      "additional_params": {
@@ -524813,7 +525015,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 10.0
-      }
+      },
+      "default_count": 2
      },
      "inherited_params": {},
      "additional_params": {
@@ -524852,7 +525055,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 15.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524891,7 +525095,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 15.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524930,7 +525135,8 @@
       "technology_ids": [],
       "derived_specs": {
        "total_mass_kg_default": 20.0
-      }
+      },
+      "default_count": 1
      },
      "inherited_params": {},
      "additional_params": {
@@ -524944,7 +525150,8 @@
    "record_count": 267,
    "count": 332,
    "dedup_applied": "2026-10-26",
-   "dedup_description": "Removed duplicate fields (FK-only references)"
+   "dedup_description": "Removed duplicate fields (FK-only references)",
+   "default_count_migrated": true
   },
   "reg_ali": {
    "registry_name": "aliases",
@@ -753408,167 +753615,11 @@
       "name": "Endoskeleton",
       "category": "structural"
      },
-     "core_params": {
-      "energy_consumption_W": 0,
-      "heat_generation_W": 0,
-      "energy_capacity_Wh": 0,
-      "energy_generation_W": 0,
-      "heat_dissipation_W": 0,
+     "reference": {
       "lifetime_years": "120+ (Ti-6Al-4V structural)",
       "manufacturing_process": "Ta-10W SLM (T-900-class)"
      },
-     "inherited_params": {
-      "weakest_link_inheritance": {
-       "note": "Computed at reg_sub_layout level from components[] array",
-       "rules": [
-        "subsystem.lifetime = MIN(components.lifetime)",
-        "subsystem.confidence = MIN(components.confidence)",
-        "subsystem.mass_sum = SUM(components.mass × count)",
-        "subsystem.power_sum = SUM(components.power)",
-        "subsystem.heat_sum = SUM(components.heat)",
-        "subsystem.failure_modes_union = UNION(components.failure_modes)",
-        "subsystem.mitigations_union = UNION(components.mitigations)"
-       ]
-      }
-     },
-     "additional_params": {
-      "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
-     },
-     "quantitative_components_master": [
-      {
-       "component_id": "comp014",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp016",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp210",
-       "default_count": 48
-      },
-      {
-       "component_id": "comp263",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp2767",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2768",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2769",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2789",
-       "default_count": 1,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2790",
-       "default_count": 2,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2791",
-       "default_count": 2,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2792",
-       "default_count": 1,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2807",
-       "default_count": 1,
-       "category_applicability": "водный_HK"
-      },
-      {
-       "component_id": "comp2808",
-       "default_count": 1,
-       "category_applicability": "водный_HK"
-      },
-      {
-       "component_id": "comp2819",
-       "default_count": 1,
-       "category_applicability": "ранняя_наземная_единица"
-      },
-      {
-       "component_id": "comp2820",
-       "default_count": 1,
-       "category_applicability": "ранняя_наземная_единица"
-      },
-      {
-       "component_id": "comp011",
-       "default_count": 1,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp012",
-       "default_count": 1,
-       "category_applicability": "ранняя_наземная_единица"
-      },
-      {
-       "component_id": "comp024",
-       "default_count": 1,
-       "category_applicability": "ранняя_наземная_единица"
-      },
-      {
-       "component_id": "comp023",
-       "default_count": 1,
-       "category_applicability": "гибрид"
-      }
-     ],
-     "qualitative_components_master": [
-      {
-       "component_id": "comp009",
-       "default_count": 12
-      },
-      {
-       "component_id": "comp010",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp013",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp015",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp017",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp018",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp019",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp020",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp021",
-       "default_count": 7
-      },
-      {
-       "component_id": "comp022",
-       "default_count": 2
-      }
-     ]
+     "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
     },
     {
      "identity": {
@@ -753576,112 +753627,11 @@
       "name": "Power Source (RTG)",
       "category": "power"
      },
-     "core_params": {
-      "energy_consumption_W": 0,
-      "heat_generation_W": "variable",
-      "energy_capacity_Wh": 0,
-      "energy_generation_W": "variable",
-      "heat_dissipation_W": "variable (RTG waste heat)",
+     "reference": {
       "lifetime_years": "88 (Pu-238 half-life)",
       "manufacturing_process": "Am-241 8.6kg + 2× FPSE Stirling"
      },
-     "inherited_params": {
-      "weakest_link_inheritance": {
-       "note": "Computed at reg_sub_layout level from components[] array",
-       "rules": [
-        "subsystem.lifetime = MIN(components.lifetime)",
-        "subsystem.confidence = MIN(components.confidence)",
-        "subsystem.mass_sum = SUM(components.mass × count)",
-        "subsystem.power_sum = SUM(components.power)",
-        "subsystem.heat_sum = SUM(components.heat)",
-        "subsystem.failure_modes_union = UNION(components.failure_modes)",
-        "subsystem.mitigations_union = UNION(components.mitigations)"
-       ]
-      }
-     },
-     "additional_params": {
-      "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
-     },
-     "quantitative_components_master": [
-      {
-       "component_id": "comp048",
-       "default_count": 4
-      },
-      {
-       "component_id": "comp051",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp052",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp053",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp182",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp213",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp214",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp215",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp2770",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2771",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2772",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2793",
-       "default_count": 2,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2794",
-       "default_count": 1,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2809",
-       "default_count": 2,
-       "category_applicability": "водный_HK"
-      },
-      {
-       "component_id": "comp2821",
-       "default_count": 1,
-       "category_applicability": "ранняя_наземная_единица"
-      },
-      {
-       "component_id": "comp2822",
-       "default_count": 1,
-       "category_applicability": "ранняя_наземная_единица"
-      }
-     ],
-     "qualitative_components_master": [
-      {
-       "component_id": "comp183",
-       "default_count": 1
-      }
-     ]
+     "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
     },
     {
      "identity": {
@@ -753689,12 +753639,7 @@
       "name": "Armor",
       "category": "protection"
      },
-     "core_params": {
-      "energy_consumption_W": 0,
-      "heat_generation_W": 0,
-      "energy_capacity_Wh": 0,
-      "energy_generation_W": 0,
-      "heat_dissipation_W": 0,
+     "reference": {
       "lifetime_years": "100+ (B4C/Ti-6Al-4V)",
       "manufacturing_process": {
        "process": "Vacuum Hot Pressing (VHP) + diffusion bonding for Ti-MMC",
@@ -753705,74 +753650,7 @@
        "source": "1-10.html: Ti-MMC manufacturing"
       }
      },
-     "inherited_params": {
-      "weakest_link_inheritance": {
-       "note": "Computed at reg_sub_layout level from components[] array",
-       "rules": [
-        "subsystem.lifetime = MIN(components.lifetime)",
-        "subsystem.confidence = MIN(components.confidence)",
-        "subsystem.mass_sum = SUM(components.mass × count)",
-        "subsystem.power_sum = SUM(components.power)",
-        "subsystem.heat_sum = SUM(components.heat)",
-        "subsystem.failure_modes_union = UNION(components.failure_modes)",
-        "subsystem.mitigations_union = UNION(components.mitigations)"
-       ]
-      }
-     },
-     "additional_params": {
-      "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
-     },
-     "quantitative_components_master": [
-      {
-       "component_id": "comp004",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp005",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp006",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp007",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp008",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp229",
-       "default_count": 48
-      },
-      {
-       "component_id": "comp230",
-       "default_count": 48
-      },
-      {
-       "component_id": "comp2773",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2774",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2795",
-       "default_count": 1,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2823",
-       "default_count": 1,
-       "category_applicability": "ранняя_наземная_единица"
-      }
-     ],
-     "qualitative_components_master": []
+     "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
     },
     {
      "identity": {
@@ -753780,12 +753658,7 @@
       "name": "CPU/SoC",
       "category": "computing"
      },
-     "core_params": {
-      "energy_consumption_W": "1-20",
-      "heat_generation_W": "0.5-10",
-      "energy_capacity_Wh": 0,
-      "energy_generation_W": 0,
-      "heat_dissipation_W": "variable (SoC TDP)",
+     "reference": {
       "lifetime_years": "30+ (rad-hardened SoC)",
       "manufacturing_process": {
        "process": "TSMC 28nm CMOS + post-Bond TSV stacking for 3D integration",
@@ -753796,82 +753669,7 @@
        "source": "1-10.html: Akida 2 packaging"
       }
      },
-     "inherited_params": {
-      "weakest_link_inheritance": {
-       "note": "Computed at reg_sub_layout level from components[] array",
-       "rules": [
-        "subsystem.lifetime = MIN(components.lifetime)",
-        "subsystem.confidence = MIN(components.confidence)",
-        "subsystem.mass_sum = SUM(components.mass × count)",
-        "subsystem.power_sum = SUM(components.power)",
-        "subsystem.heat_sum = SUM(components.heat)",
-        "subsystem.failure_modes_union = UNION(components.failure_modes)",
-        "subsystem.mitigations_union = UNION(components.mitigations)"
-       ]
-      }
-     },
-     "additional_params": {
-      "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
-     },
-     "quantitative_components_master": [
-      {
-       "component_id": "comp043",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp044",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp045",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp046",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp189",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp220",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp221",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp222",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp223",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp2775",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2796",
-       "default_count": 1,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2824",
-       "default_count": 1,
-       "category_applicability": "ранняя_наземная_единица"
-      }
-     ],
-     "qualitative_components_master": [
-      {
-       "component_id": "comp042",
-       "default_count": 5
-      }
-     ]
+     "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
     },
     {
      "identity": {
@@ -753879,12 +753677,7 @@
       "name": "Actuators",
       "category": "motion"
      },
-     "core_params": {
-      "energy_consumption_W": "variable",
-      "heat_generation_W": "variable",
-      "energy_capacity_Wh": 0,
-      "energy_generation_W": 0,
-      "heat_dissipation_W": "variable (actuator inefficiency)",
+     "reference": {
       "lifetime_years": "14 (Stirling) / 30 (SMA)",
       "manufacturing_process": {
        "process": "Braided sleeve weaving + bladder insertion",
@@ -753895,332 +753688,7 @@
        "source": "1-10.html: McKibben PAM manufacturing"
       }
      },
-     "inherited_params": {
-      "weakest_link_inheritance": {
-       "note": "Computed at reg_sub_layout level from components[] array",
-       "rules": [
-        "subsystem.lifetime = MIN(components.lifetime)",
-        "subsystem.confidence = MIN(components.confidence)",
-        "subsystem.mass_sum = SUM(components.mass × count)",
-        "subsystem.power_sum = SUM(components.power)",
-        "subsystem.heat_sum = SUM(components.heat)",
-        "subsystem.failure_modes_union = UNION(components.failure_modes)",
-        "subsystem.mitigations_union = UNION(components.mitigations)"
-       ]
-      }
-     },
-     "additional_params": {
-      "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
-     },
-     "quantitative_components_master": [
-      {
-       "component_id": "comp288",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp289",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp290",
-       "default_count": 12
-      },
-      {
-       "component_id": "comp291",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp2776",
-       "default_count": 160,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2777",
-       "default_count": 2,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2778",
-       "default_count": 14,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2779",
-       "default_count": 14,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2797",
-       "default_count": 1,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2798",
-       "default_count": 1,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2810",
-       "default_count": 2,
-       "category_applicability": "водный_HK"
-      },
-      {
-       "component_id": "comp2811",
-       "default_count": 2,
-       "category_applicability": "водный_HK"
-      },
-      {
-       "component_id": "comp2812",
-       "default_count": 2,
-       "category_applicability": "водный_HK"
-      },
-      {
-       "component_id": "comp2825",
-       "default_count": 50,
-       "category_applicability": "ранняя_наземная_единица"
-      },
-      {
-       "component_id": "comp2826",
-       "default_count": 2,
-       "category_applicability": "ранняя_наземная_единица"
-      },
-      {
-       "component_id": "comp2827",
-       "default_count": 8,
-       "category_applicability": "ранняя_наземная_единица"
-      },
-      {
-       "component_id": "comp074",
-       "default_count": 2,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp075",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp076",
-       "default_count": 2,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp077",
-       "default_count": 4,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp078",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp079",
-       "default_count": 4,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp081",
-       "default_count": 4,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp088",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp089",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp071",
-       "default_count": 4,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp072",
-       "default_count": 2,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp073",
-       "default_count": 6,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp085",
-       "default_count": 4,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp086",
-       "default_count": 4,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp087",
-       "default_count": 2,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp082",
-       "default_count": 8,
-       "category_applicability": "водный_HK"
-      },
-      {
-       "component_id": "comp084",
-       "default_count": 2,
-       "category_applicability": "водный_HK"
-      }
-     ],
-     "qualitative_components_master": [
-      {
-       "component_id": "comp061",
-       "default_count": 4
-      },
-      {
-       "component_id": "comp062",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp063",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp064",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp065",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp066",
-       "default_count": 4
-      },
-      {
-       "component_id": "comp067",
-       "default_count": 4
-      },
-      {
-       "component_id": "comp068",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp069",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp070",
-       "default_count": 10
-      },
-      {
-       "component_id": "comp073",
-       "default_count": 0
-      },
-      {
-       "component_id": "comp083",
-       "default_count": 0
-      },
-      {
-       "component_id": "comp090",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp091",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp092",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp093",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp094",
-       "default_count": 10
-      },
-      {
-       "component_id": "comp095",
-       "default_count": 24
-      },
-      {
-       "component_id": "comp096",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp097",
-       "default_count": 6
-      },
-      {
-       "component_id": "comp098",
-       "default_count": 10
-      },
-      {
-       "component_id": "comp099",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp100",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp101",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp102",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp103",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp104",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp105",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp106",
-       "default_count": 7
-      },
-      {
-       "component_id": "comp107",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp108",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp109",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp110",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp1012",
-       "default_count": 0
-      },
-      {
-       "component_id": "comp1013",
-       "default_count": 0
-      },
-      {
-       "component_id": "comp1137",
-       "default_count": 0
-      }
-     ]
+     "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
     },
     {
      "identity": {
@@ -754228,98 +753696,10 @@
       "name": "Sensors",
       "category": "perception"
      },
-     "core_params": {
-      "energy_consumption_W": "5-30",
-      "heat_generation_W": "3-18",
-      "energy_capacity_Wh": 0,
-      "energy_generation_W": 0,
-      "heat_dissipation_W": "variable (sensor TDP)",
+     "reference": {
       "lifetime_years": "30+ (solid-state)"
      },
-     "inherited_params": {
-      "weakest_link_inheritance": {
-       "note": "Computed at reg_sub_layout level from components[] array",
-       "rules": [
-        "subsystem.lifetime = MIN(components.lifetime)",
-        "subsystem.confidence = MIN(components.confidence)",
-        "subsystem.mass_sum = SUM(components.mass × count)",
-        "subsystem.power_sum = SUM(components.power)",
-        "subsystem.heat_sum = SUM(components.heat)",
-        "subsystem.failure_modes_union = UNION(components.failure_modes)",
-        "subsystem.mitigations_union = UNION(components.mitigations)"
-       ]
-      }
-     },
-     "additional_params": {
-      "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
-     },
-     "quantitative_components_master": [
-      {
-       "component_id": "comp054",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp058",
-       "default_count": 4
-      },
-      {
-       "component_id": "comp060",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp224",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp225",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp226",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp2780",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2781",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2799",
-       "default_count": 1,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2800",
-       "default_count": 1,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2813",
-       "default_count": 1,
-       "category_applicability": "водный_HK"
-      },
-      {
-       "component_id": "comp2814",
-       "default_count": 1,
-       "category_applicability": "водный_HK"
-      },
-      {
-       "component_id": "comp2828",
-       "default_count": 2,
-       "category_applicability": "ранняя_наземная_единица"
-      }
-     ],
-     "qualitative_components_master": [
-      {
-       "component_id": "comp059",
-       "default_count": 2
-      }
-     ]
+     "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
     },
     {
      "identity": {
@@ -754327,102 +753707,11 @@
       "name": "Weapons",
       "category": "armament"
      },
-     "core_params": {
-      "energy_consumption_W": "variable",
-      "heat_generation_W": "variable",
-      "energy_capacity_Wh": 0,
-      "energy_generation_W": 0,
-      "heat_dissipation_W": "variable (weapon type)",
+     "reference": {
       "lifetime_years": "50+ (mechanical)",
       "manufacturing_process": "Plasma cannon 60W + nanobot injectors"
      },
-     "inherited_params": {
-      "weakest_link_inheritance": {
-       "note": "Computed at reg_sub_layout level from components[] array",
-       "rules": [
-        "subsystem.lifetime = MIN(components.lifetime)",
-        "subsystem.confidence = MIN(components.confidence)",
-        "subsystem.mass_sum = SUM(components.mass × count)",
-        "subsystem.power_sum = SUM(components.power)",
-        "subsystem.heat_sum = SUM(components.heat)",
-        "subsystem.failure_modes_union = UNION(components.failure_modes)",
-        "subsystem.mitigations_union = UNION(components.mitigations)"
-       ]
-      }
-     },
-     "additional_params": {
-      "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
-     },
-     "quantitative_components_master": [
-      {
-       "component_id": "comp001",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp002",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp003",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp2782",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2783",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2784",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2801",
-       "default_count": 1,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2802",
-       "default_count": 4,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2803",
-       "default_count": 1,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2815",
-       "default_count": 1,
-       "category_applicability": "водный_HK"
-      },
-      {
-       "component_id": "comp2816",
-       "default_count": 4,
-       "category_applicability": "водный_HK"
-      },
-      {
-       "component_id": "comp2829",
-       "default_count": 1,
-       "category_applicability": "ранняя_наземная_единица"
-      },
-      {
-       "component_id": "comp180",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp181",
-       "default_count": 1,
-       "category_applicability": "гибрид"
-      }
-     ],
-     "qualitative_components_master": []
+     "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
     },
     {
      "identity": {
@@ -754430,33 +753719,10 @@
       "name": "Buffer (Energy Storage)",
       "category": "storage"
      },
-     "core_params": {
-      "energy_consumption_W": 0,
-      "heat_generation_W": 0,
-      "energy_capacity_Wh": "variable",
-      "energy_generation_W": 0,
-      "heat_dissipation_W": "variable (charge/discharge losses)",
+     "reference": {
       "lifetime_years": "10-15 (Li-ion) / 30+ (supercap)"
      },
-     "inherited_params": {
-      "weakest_link_inheritance": {
-       "note": "Computed at reg_sub_layout level from components[] array",
-       "rules": [
-        "subsystem.lifetime = MIN(components.lifetime)",
-        "subsystem.confidence = MIN(components.confidence)",
-        "subsystem.mass_sum = SUM(components.mass × count)",
-        "subsystem.power_sum = SUM(components.power)",
-        "subsystem.heat_sum = SUM(components.heat)",
-        "subsystem.failure_modes_union = UNION(components.failure_modes)",
-        "subsystem.mitigations_union = UNION(components.mitigations)"
-       ]
-      }
-     },
-     "additional_params": {
-      "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
-     },
-     "quantitative_components_master": [],
-     "qualitative_components_master": []
+     "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
     },
     {
      "identity": {
@@ -754464,91 +753730,10 @@
       "name": "Cooling System",
       "category": "thermal"
      },
-     "core_params": {
-      "energy_consumption_W": 0,
-      "heat_generation_W": 0,
-      "energy_capacity_Wh": 0,
-      "energy_generation_W": 0,
-      "heat_dissipation_W": "variable",
+     "reference": {
       "lifetime_years": "30+ (radiator) / 14 (Stirling)"
      },
-     "inherited_params": {
-      "weakest_link_inheritance": {
-       "note": "Computed at reg_sub_layout level from components[] array",
-       "rules": [
-        "subsystem.lifetime = MIN(components.lifetime)",
-        "subsystem.confidence = MIN(components.confidence)",
-        "subsystem.mass_sum = SUM(components.mass × count)",
-        "subsystem.power_sum = SUM(components.power)",
-        "subsystem.heat_sum = SUM(components.heat)",
-        "subsystem.failure_modes_union = UNION(components.failure_modes)",
-        "subsystem.mitigations_union = UNION(components.mitigations)"
-       ]
-      }
-     },
-     "additional_params": {
-      "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
-     },
-     "quantitative_components_master": [
-      {
-       "component_id": "comp030",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp032",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp033",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp034",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp035",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp264",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp265",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp266",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp2785",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2804",
-       "default_count": 1,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2817",
-       "default_count": 1,
-       "category_applicability": "водный_HK"
-      },
-      {
-       "component_id": "comp2830",
-       "default_count": 1,
-       "category_applicability": "ранняя_наземная_единица"
-      }
-     ],
-     "qualitative_components_master": [
-      {
-       "component_id": "comp031",
-       "default_count": 4
-      }
-     ]
+     "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
     },
     {
      "identity": {
@@ -754556,62 +753741,10 @@
       "name": "Synthetic Skin",
       "category": "covering"
      },
-     "core_params": {
-      "energy_consumption_W": 0,
-      "heat_generation_W": 0,
-      "energy_capacity_Wh": 0,
-      "energy_generation_W": 0,
-      "heat_dissipation_W": 0,
+     "reference": {
       "lifetime_years": "20-50+"
      },
-     "inherited_params": {
-      "weakest_link_inheritance": {
-       "note": "Computed at reg_sub_layout level from components[] array",
-       "rules": [
-        "subsystem.lifetime = MIN(components.lifetime)",
-        "subsystem.confidence = MIN(components.confidence)",
-        "subsystem.mass_sum = SUM(components.mass × count)",
-        "subsystem.power_sum = SUM(components.power)",
-        "subsystem.heat_sum = SUM(components.heat)",
-        "subsystem.failure_modes_union = UNION(components.failure_modes)",
-        "subsystem.mitigations_union = UNION(components.mitigations)"
-       ]
-      }
-     },
-     "additional_params": {
-      "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
-     },
-     "quantitative_components_master": [
-      {
-       "component_id": "comp036",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp038",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp039",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp040",
-       "default_count": 2
-      },
-      {
-       "component_id": "comp041",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp227",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp228",
-       "default_count": 48
-      }
-     ],
-     "qualitative_components_master": []
+     "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
     },
     {
      "identity": {
@@ -754619,82 +753752,10 @@
       "name": "Electronics",
       "category": "control"
      },
-     "core_params": {
-      "energy_consumption_W": 0,
-      "heat_generation_W": 0,
-      "energy_capacity_Wh": 0,
-      "energy_generation_W": 0,
-      "heat_dissipation_W": 0,
+     "reference": {
       "lifetime_years": "50+"
      },
-     "inherited_params": {
-      "weakest_link_inheritance": {
-       "note": "Computed at reg_sub_layout level from components[] array",
-       "rules": [
-        "subsystem.lifetime = MIN(components.lifetime)",
-        "subsystem.confidence = MIN(components.confidence)",
-        "subsystem.mass_sum = SUM(components.mass × count)",
-        "subsystem.power_sum = SUM(components.power)",
-        "subsystem.heat_sum = SUM(components.heat)",
-        "subsystem.failure_modes_union = UNION(components.failure_modes)",
-        "subsystem.mitigations_union = UNION(components.mitigations)"
-       ]
-      }
-     },
-     "additional_params": {
-      "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
-     },
-     "quantitative_components_master": [
-      {
-       "component_id": "comp025",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp026",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp027",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp028",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp211",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp212",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp2699",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp2786",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2787",
-       "default_count": 1,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2805",
-       "default_count": 1,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2818",
-       "default_count": 1,
-       "category_applicability": "водный_HK"
-      }
-     ],
-     "qualitative_components_master": []
+     "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
     },
     {
      "identity": {
@@ -754702,33 +753763,10 @@
       "name": "Radiation Shielding",
       "category": "protection"
      },
-     "core_params": {
-      "energy_consumption_W": 0,
-      "heat_generation_W": 0,
-      "energy_capacity_Wh": 0,
-      "energy_generation_W": 0,
-      "heat_dissipation_W": 0,
+     "reference": {
       "lifetime_years": "100+ (Ta/W shielding)"
      },
-     "inherited_params": {
-      "weakest_link_inheritance": {
-       "note": "Computed at reg_sub_layout level from components[] array",
-       "rules": [
-        "subsystem.lifetime = MIN(components.lifetime)",
-        "subsystem.confidence = MIN(components.confidence)",
-        "subsystem.mass_sum = SUM(components.mass × count)",
-        "subsystem.power_sum = SUM(components.power)",
-        "subsystem.heat_sum = SUM(components.heat)",
-        "subsystem.failure_modes_union = UNION(components.failure_modes)",
-        "subsystem.mitigations_union = UNION(components.mitigations)"
-       ]
-      }
-     },
-     "additional_params": {
-      "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
-     },
-     "quantitative_components_master": [],
-     "qualitative_components_master": []
+     "note": "Materials and technologies now at component level via reg_components FK (Variant C normalization)"
     },
     {
      "identity": {
@@ -754736,79 +753774,19 @@
       "name": "Interconnect (wiring, buses, hoses, connectors)",
       "category": "interconnect"
      },
-     "core_params": {
-      "energy_consumption_W": "variable (I²R losses 5-15W)",
-      "heat_generation_W": "variable (I²R 5-15W)",
-      "energy_capacity_Wh": 0,
-      "energy_generation_W": 0,
-      "heat_dissipation_W": 0,
+     "reference": {
       "lifetime_years": "30+ (wiring/harness)"
      },
-     "inherited_params": {
-      "weakest_link_inheritance": {
-       "note": "Computed at reg_sub_layout level from components[] array",
-       "rules": [
-        "subsystem.lifetime = MIN(components.lifetime)",
-        "subsystem.confidence = MIN(components.confidence)",
-        "subsystem.mass_sum = SUM(components.mass × count)",
-        "subsystem.power_sum = SUM(components.power)",
-        "subsystem.heat_sum = SUM(components.heat)",
-        "subsystem.failure_modes_union = UNION(components.failure_modes)",
-        "subsystem.mitigations_union = UNION(components.mitigations)"
-       ]
-      }
-     },
-     "additional_params": {
-      "note": "Добавлено 2026-10-23: соединители отсутствовали в модели. wiring_harness + power_bus_bar + hydraulic_hose + data_connectors. Alice 1-10.html имела их только в cost_breakdown ($180K), без массы."
-     },
-     "quantitative_components_master": [
-      {
-       "component_id": "comp206",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp207",
-       "default_count": 8
-      },
-      {
-       "component_id": "comp208",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp209",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp236",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp237",
-       "default_count": 1
-      },
-      {
-       "component_id": "comp2788",
-       "default_count": 2,
-       "category_applicability": "наземный_HK"
-      },
-      {
-       "component_id": "comp2806",
-       "default_count": 1,
-       "category_applicability": "воздушный_HK"
-      },
-      {
-       "component_id": "comp2831",
-       "default_count": 1,
-       "category_applicability": "ранняя_наземная_единица"
-      }
-     ],
-     "qualitative_components_master": []
+     "note": "Добавлено 2026-10-23: соединители отсутствовали в модели. wiring_harness + power_bus_bar + hydraulic_hose + data_connectors. Alice 1-10.html имела их только в cost_breakdown ($180K), без массы."
     }
    ],
-   "description": "13 type-level subsystem definitions with master quantitative/qualitative component lists.",
+   "description": "Lightweight reference catalog for 13 subsystem types. Contains only type-level reference data (id, name, category, lifetime, manufacturing). Component lists and per-instance data are in reg_components and subsystems[].",
    "migration_applied": "2026-10-26",
    "dedup_applied": "2026-10-26",
-   "dedup_description": "Removed duplicate fields (FK-only references)"
+   "dedup_description": "Removed duplicate fields (FK-only references)",
+   "migrated_to_reference": true,
+   "migration_date": "2026-10-26",
+   "migration_description": "Slimmed to lightweight reference catalog. Moved 207 default_count values to reg_components. Removed 65 redundant/derived/stale fields. Now contains only: identity, reference (lifetime_years, manufacturing_process), note."
   }
  },
  "_meta": {
