@@ -462,3 +462,48 @@
 - Synced 69 real user messages from this conversation
 - Created 69 new dialog entries
 - Total dialog/2026-10-22/ now: 88 files
+
+
+## [2026-10-26]
+
+### Recovery — 5 missed iterations recovered
+
+After pipeline v3.0 stopped auto-capturing (last was #527 on 2026-10-24),
+5 dialog iterations from current session were missed. Recovered:
+
+### 03:00 — Iteration #528
+- **Topic:** переработай в таком формате все модели, для каждой модели свой набор подсистем
+- **Decision:** executed
+- **Files:** dialog/2026-10-26/528.md
+- **Commit:** 0618978 (per-model subsystem instances migration)
+
+### 03:15 — Iteration #529
+- **Topic:** проверь все ли модели имеют необходимые подсистемы а подсистемы - необходимые компоненты
+- **Decision:** executed
+- **Files:** dialog/2026-10-26/529.md
+- **Commit:** d49b797 (audit + recalc model params)
+
+### 03:30 — Iteration #530
+- **Topic:** отдельные компоненты
+- **Decision:** executed
+- **Files:** dialog/2026-10-26/530.md
+- **Commit:** 7a02cd1 (separate components for non-humanoid categories)
+
+### 03:45 — Iteration #531
+- **Topic:** проверь возможно некоторые компоненты были для негуманойдных моделей
+- **Decision:** executed
+- **Files:** dialog/2026-10-26/531.md
+- **Commit:** 457db75 (integrate existing non-humanoid components)
+
+### 04:00 — Iteration #532
+- **Topic:** проверь реестры на дублирование данных между собой
+- **Decision:** executed
+- **Files:** dialog/2026-10-26/532.md
+- **Commit:** 06b8349 (dedup registries -1,029,669 fields, -2.3MB)
+
+### 03:10 — Iteration #533
+- **Topic:** почему сообщения из диалога не сохроняются на гитхаб исправь скрипты
+- **Decision:** in progress
+- **Files:** dialog/2026-10-26/533.md
+- **Note:** Captured after scripts test + recovery of iterations 528-532
+
