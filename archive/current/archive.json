@@ -474581,7 +474581,7 @@
      "core_params": {
       "default_dims_mm": "Ti-6Al-4V combat knife, 280mm blade, 0.5kg",
       "default_mass_kg_each": 0.5,
-      "default_material_str": "Ti-6Al-4V combat knife",
+      "default_material_str": "Enduralloy combat knife, 280mm blade (canonical Skynet weapon material)",
       "scaling": "uniform",
       "instance_count": 1,
       "first_seen_in": "T-800",
@@ -474663,6 +474663,7 @@
       "material_ids": [
        "mat002",
        "mat015",
+       "mat025",
        "mat027",
        "mat029",
        "mat030",
@@ -477032,6 +477033,7 @@
       "default_count": 12,
       "material_ids": [
        "mat002",
+       "mat011",
        "mat015",
        "mat027",
        "mat029",
@@ -477042,6 +477044,7 @@
        "mat102",
        "mat103",
        "mat105",
+       "mat107",
        "mat110"
       ]
      },
@@ -477434,6 +477437,7 @@
        "mat029",
        "mat030",
        "mat072",
+       "mat125",
        "mat126"
       ]
      },
@@ -478046,6 +478050,7 @@
        "mat029",
        "mat030",
        "mat072",
+       "mat125",
        "mat126"
       ]
      },
@@ -478299,6 +478304,7 @@
        "mat114",
        "mat121",
        "mat123",
+       "mat125",
        "mat126",
        "mat129",
        "mat133",
@@ -478933,6 +478939,7 @@
        "mat029",
        "mat030",
        "mat072",
+       "mat125",
        "mat126"
       ]
      },
@@ -479240,6 +479247,7 @@
        "mat030",
        "mat035",
        "mat072",
+       "mat125",
        "mat126"
       ]
      },
@@ -480120,6 +480128,7 @@
        "mat029",
        "mat030",
        "mat072",
+       "mat125",
        "mat126"
       ]
      },
@@ -480662,6 +480671,7 @@
        "mat029",
        "mat030",
        "mat072",
+       "mat125",
        "mat126"
       ]
      },
@@ -482506,10 +482516,12 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat007",
        "mat019",
        "mat031",
        "mat033",
-       "mat093"
+       "mat093",
+       "mat134"
       ]
      },
      "inherited_params": {
@@ -483283,6 +483295,7 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat018",
        "mat034",
        "mat053",
        "mat081",
@@ -483398,6 +483411,7 @@
       "used_in_count": 0,
       "material_ids": [
        "mat017",
+       "mat018",
        "mat087",
        "mat099",
        "mat141",
@@ -483571,8 +483585,10 @@
       "default_count": 2,
       "material_ids": [
        "mat017",
+       "mat018",
        "mat034",
        "mat066",
+       "mat095",
        "mat120",
        "mat122",
        "mat126",
@@ -483745,6 +483761,7 @@
       },
       "default_count": 2,
       "material_ids": [
+       "mat018",
        "mat034",
        "mat141"
       ]
@@ -483915,6 +483932,7 @@
       "default_count": 2,
       "material_ids": [
        "mat017",
+       "mat018",
        "mat066",
        "mat087",
        "mat099",
@@ -484087,6 +484105,7 @@
       "default_count": 1,
       "material_ids": [
        "mat017",
+       "mat018",
        "mat027",
        "mat030",
        "mat063",
@@ -485854,7 +485873,8 @@
       "used_in_count": 0,
       "material_ids": [
        "mat041",
-       "mat056"
+       "mat056",
+       "mat131"
       ],
       "default_count": 1
      },
@@ -486075,6 +486095,7 @@
        "mat073",
        "mat094",
        "mat115",
+       "mat124",
        "mat141"
       ]
      },
@@ -486330,6 +486351,7 @@
        "mat043",
        "mat060",
        "mat078",
+       "mat079",
        "mat091",
        "mat109",
        "mat110",
@@ -502004,6 +502026,7 @@
       "used_in_count": 129,
       "default_count": 1,
       "material_ids": [
+       "mat024",
        "mat058",
        "mat064",
        "mat065",
@@ -502405,6 +502428,7 @@
       "used_in_count": 129,
       "default_count": 1,
       "material_ids": [
+       "mat024",
        "mat058",
        "mat064",
        "mat065",
@@ -517734,6 +517758,7 @@
        "mat027",
        "mat030",
        "mat063",
+       "mat092",
        "mat132",
        "mat144"
       ],
@@ -530246,7 +530271,7 @@
      "core_params": {
       "default_dims_mm": "2× simple optical periscope",
       "default_mass_kg_each": 5.0,
-      "default_material_str": "brass + glass",
+      "default_material_str": "Brass + Quartz optical periscope (quartz for better clarity)",
       "scaling": "uniform",
       "instance_count": 2,
       "first_seen_in": "T-1",
@@ -530266,6 +530291,7 @@
        "mat035",
        "mat063",
        "mat108",
+       "mat113",
        "mat135"
       ],
       "technology_ids": [],
