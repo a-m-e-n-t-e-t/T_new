@@ -1,4 +1,55 @@
 
+## [2026-10-23] — Recovery from uploaded HTML
+
+User uploaded HTML file containing 9 dialog iterations from 2026-10-23 that were never
+saved to GitHub. Parsed HTML, extracted 9 user+AI pairs, saved as iterations 528-536.
+
+### 16:30:00 — Iteration #535
+- **Topic:** Проверь имена архива
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/535.md
+
+### 17:00:00 — Iteration #536
+- **Topic:** Выполни полную нормализацию и проверь по диалогу как назывались файлы которые ты...
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/536.md
+
+### 17:30:00 — Iteration #537
+- **Topic:** Проверь реализовано ли поле скалинг типы для компонентов
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/537.md
+
+### 18:00:00 — Iteration #538
+- **Topic:** Но ранее ты говорил что разделение 79/32
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/538.md
+
+### 18:15:00 — Iteration #539
+- **Topic:** Его нельзя восстановить из гитхаб
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/539.md
+
+### 18:30:00 — Iteration #540
+- **Topic:** Проверь все коммиты и попытайся востановить
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/540.md
+
+### 19:00:00 — Iteration #541
+- **Topic:** Запусти перегенерацию и сохрани его на гитхаб
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/541.md
+
+### 19:30:00 — Iteration #542
+- **Topic:** Ты можешь восстановить все бэкапы?
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/542.md
+
+### 20:00:00 — Iteration #543
+- **Topic:** 1 Синхронизируйся с гитхаб. 2 углубленно проанализируй диалог. 3 найди как выпол...
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/543.md
+
+
 
 ## [2026-10-20]
 
