@@ -5622,7 +5622,7 @@
       "transitions_ref": "reg_evolution[model_id=HK-Воздушный].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 213,
@@ -5649,7 +5649,7 @@
        "sub_HK-Воздушный_002": 2500.0,
        "sub_HK-Воздушный_003": 300.0,
        "sub_HK-Воздушный_004": 50.05,
-       "sub_HK-Воздушный_005": 1031.69,
+       "sub_HK-Воздушный_005": 1030.69,
        "sub_HK-Воздушный_006": 250.006,
        "sub_HK-Воздушный_007": 800.0,
        "sub_HK-Воздушный_009": 50.264,
@@ -60429,7 +60429,7 @@
       "transitions_ref": "reg_evolution[model_id=HK-Drone].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 213,
@@ -60456,7 +60456,7 @@
        "sub_HK-Drone_002": 2500.0,
        "sub_HK-Drone_003": 300.0,
        "sub_HK-Drone_004": 50.05,
-       "sub_HK-Drone_005": 1031.69,
+       "sub_HK-Drone_005": 1030.69,
        "sub_HK-Drone_006": 250.006,
        "sub_HK-Drone_007": 800.0,
        "sub_HK-Drone_009": 50.264,
@@ -61116,7 +61116,7 @@
       "transitions_ref": "reg_evolution[model_id=Aerostat].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 215,
@@ -61143,7 +61143,7 @@
        "sub_Aerostat_002": 2500.0,
        "sub_Aerostat_003": 300.0,
        "sub_Aerostat_004": 50.05,
-       "sub_Aerostat_005": 1031.69,
+       "sub_Aerostat_005": 1030.69,
        "sub_Aerostat_006": 250.006,
        "sub_Aerostat_007": 800.0,
        "sub_Aerostat_009": 50.264,
@@ -61795,7 +61795,7 @@
       "transitions_ref": "reg_evolution[model_id=Mini-Hunter].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 213,
@@ -61822,7 +61822,7 @@
        "sub_Mini-Hunter_002": 2500.0,
        "sub_Mini-Hunter_003": 300.0,
        "sub_Mini-Hunter_004": 50.05,
-       "sub_Mini-Hunter_005": 1031.69,
+       "sub_Mini-Hunter_005": 1030.69,
        "sub_Mini-Hunter_006": 250.006,
        "sub_Mini-Hunter_007": 800.0,
        "sub_Mini-Hunter_009": 50.264,
@@ -73487,7 +73487,7 @@
       "transitions_ref": "reg_evolution[model_id=FK].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 213,
@@ -73514,7 +73514,7 @@
        "sub_FK_002": 2500.0,
        "sub_FK_003": 300.0,
        "sub_FK_004": 50.05,
-       "sub_FK_005": 1031.69,
+       "sub_FK_005": 1030.69,
        "sub_FK_006": 250.006,
        "sub_FK_007": 800.0,
        "sub_FK_009": 50.264,
@@ -85000,7 +85000,7 @@
       "transitions_ref": "reg_evolution[model_id=FK_Hover].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 213,
@@ -85027,7 +85027,7 @@
        "sub_FK_Hover_002": 2500.0,
        "sub_FK_Hover_003": 300.0,
        "sub_FK_Hover_004": 50.05,
-       "sub_FK_Hover_005": 1031.69,
+       "sub_FK_Hover_005": 1030.69,
        "sub_FK_Hover_006": 250.006,
        "sub_FK_Hover_007": 800.0,
        "sub_FK_Hover_009": 50.264,
@@ -87084,7 +87084,7 @@
       "transitions_ref": "reg_evolution[model_id=FK_Venom].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 213,
@@ -87111,7 +87111,7 @@
        "sub_FK_Venom_002": 2500.0,
        "sub_FK_Venom_003": 300.0,
        "sub_FK_Venom_004": 50.05,
-       "sub_FK_Venom_005": 1031.69,
+       "sub_FK_Venom_005": 1030.69,
        "sub_FK_Venom_006": 250.006,
        "sub_FK_Venom_007": 800.0,
        "sub_FK_Venom_009": 50.264,
@@ -89168,7 +89168,7 @@
       "transitions_ref": "reg_evolution[model_id=FK_Carrier].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 213,
@@ -89195,7 +89195,7 @@
        "sub_FK_Carrier_002": 2500.0,
        "sub_FK_Carrier_003": 300.0,
        "sub_FK_Carrier_004": 50.05,
-       "sub_FK_Carrier_005": 1031.69,
+       "sub_FK_Carrier_005": 1030.69,
        "sub_FK_Carrier_006": 250.006,
        "sub_FK_Carrier_007": 800.0,
        "sub_FK_Carrier_009": 50.264,
@@ -90205,7 +90205,7 @@
       "transitions_ref": "reg_evolution[model_id=FK_Bomber].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 213,
@@ -90232,7 +90232,7 @@
        "sub_FK_Bomber_002": 2500.0,
        "sub_FK_Bomber_003": 300.0,
        "sub_FK_Bomber_004": 50.05,
-       "sub_FK_Bomber_005": 1031.69,
+       "sub_FK_Bomber_005": 1030.69,
        "sub_FK_Bomber_006": 250.006,
        "sub_FK_Bomber_007": 800.0,
        "sub_FK_Bomber_009": 50.264,
@@ -116946,7 +116946,7 @@
       "transitions_ref": "reg_evolution[model_id=HK-Jet].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 213,
@@ -116973,7 +116973,7 @@
        "sub_HK-Jet_002": 2500.0,
        "sub_HK-Jet_003": 300.0,
        "sub_HK-Jet_004": 50.05,
-       "sub_HK-Jet_005": 1031.69,
+       "sub_HK-Jet_005": 1030.69,
        "sub_HK-Jet_006": 250.006,
        "sub_HK-Jet_007": 800.0,
        "sub_HK-Jet_009": 50.264,
@@ -119756,7 +119756,7 @@
       "transitions_ref": "reg_evolution[model_id=MHK-Drone].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 213,
@@ -119783,7 +119783,7 @@
        "sub_MHK-Drone_002": 2500.0,
        "sub_MHK-Drone_003": 300.0,
        "sub_MHK-Drone_004": 50.05,
-       "sub_MHK-Drone_005": 1031.69,
+       "sub_MHK-Drone_005": 1030.69,
        "sub_MHK-Drone_006": 250.006,
        "sub_MHK-Drone_007": 800.0,
        "sub_MHK-Drone_009": 50.264,
@@ -120744,7 +120744,7 @@
       "transitions_ref": "reg_evolution[model_id=RV-12_Dart].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 213,
@@ -120771,7 +120771,7 @@
        "sub_RV-12_Dart_002": 2500.0,
        "sub_RV-12_Dart_003": 300.0,
        "sub_RV-12_Dart_004": 50.05,
-       "sub_RV-12_Dart_005": 1031.69,
+       "sub_RV-12_Dart_005": 1030.69,
        "sub_RV-12_Dart_006": 250.006,
        "sub_RV-12_Dart_007": 800.0,
        "sub_RV-12_Dart_009": 50.264,
@@ -140849,7 +140849,7 @@
       "transitions_ref": "reg_evolution[model_id=AFJ-60].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 213,
@@ -140876,7 +140876,7 @@
        "sub_AFJ-60_002": 2500.0,
        "sub_AFJ-60_003": 300.0,
        "sub_AFJ-60_004": 50.05,
-       "sub_AFJ-60_005": 1031.69,
+       "sub_AFJ-60_005": 1030.69,
        "sub_AFJ-60_006": 250.006,
        "sub_AFJ-60_007": 800.0,
        "sub_AFJ-60_009": 50.264,
@@ -141782,7 +141782,7 @@
       "transitions_ref": "reg_evolution[model_id=AFJ-70].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 213,
@@ -141809,7 +141809,7 @@
        "sub_AFJ-70_002": 2500.0,
        "sub_AFJ-70_003": 300.0,
        "sub_AFJ-70_004": 50.05,
-       "sub_AFJ-70_005": 1031.69,
+       "sub_AFJ-70_005": 1030.69,
        "sub_AFJ-70_006": 250.006,
        "sub_AFJ-70_007": 800.0,
        "sub_AFJ-70_009": 50.264,
@@ -142715,7 +142715,7 @@
       "transitions_ref": "reg_evolution[model_id=AFJ-80].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 213,
@@ -142742,7 +142742,7 @@
        "sub_AFJ-80_002": 2500.0,
        "sub_AFJ-80_003": 300.0,
        "sub_AFJ-80_004": 50.05,
-       "sub_AFJ-80_005": 1031.69,
+       "sub_AFJ-80_005": 1030.69,
        "sub_AFJ-80_006": 250.006,
        "sub_AFJ-80_007": 800.0,
        "sub_AFJ-80_009": 50.264,
@@ -143659,7 +143659,7 @@
       "transitions_ref": "reg_evolution[model_id=AFJ-90].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 213,
@@ -143686,7 +143686,7 @@
        "sub_AFJ-90_002": 2500.0,
        "sub_AFJ-90_003": 300.0,
        "sub_AFJ-90_004": 50.05,
-       "sub_AFJ-90_005": 1031.69,
+       "sub_AFJ-90_005": 1030.69,
        "sub_AFJ-90_006": 250.006,
        "sub_AFJ-90_007": 800.0,
        "sub_AFJ-90_009": 50.264,
@@ -144592,7 +144592,7 @@
       "transitions_ref": "reg_evolution[model_id=AFJ-100].transitions"
      },
      "totals": {
-      "total_mass_kg": 9000.65,
+      "total_mass_kg": 8999.65,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 213,
@@ -144619,7 +144619,7 @@
        "sub_AFJ-100_002": 2500.0,
        "sub_AFJ-100_003": 300.0,
        "sub_AFJ-100_004": 50.05,
-       "sub_AFJ-100_005": 1031.69,
+       "sub_AFJ-100_005": 1030.69,
        "sub_AFJ-100_006": 250.006,
        "sub_AFJ-100_007": 800.0,
        "sub_AFJ-100_009": 50.264,
@@ -665829,12 +665829,6 @@
        "variant_ref": "var_HK-Воздушный_005_comp070"
       },
       {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_HK-Воздушный_005_comp073"
-      },
-      {
        "component_id": "comp083",
        "component_name": "jaw_actuator",
        "count": 0,
@@ -690479,12 +690473,6 @@
        "variant_ref": "var_HK-Drone_005_comp070"
       },
       {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_HK-Drone_005_comp073"
-      },
-      {
        "component_id": "comp083",
        "component_name": "jaw_actuator",
        "count": 0,
@@ -691069,12 +691057,6 @@
        "variant_ref": "var_Aerostat_005_comp070"
       },
       {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_Aerostat_005_comp073"
-      },
-      {
        "component_id": "comp083",
        "component_name": "jaw_actuator",
        "count": 0,
@@ -691657,12 +691639,6 @@
        "component_name": "hands_fingers_lumbricals",
        "count": 10,
        "variant_ref": "var_Mini-Hunter_005_comp070"
-      },
-      {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_Mini-Hunter_005_comp073"
       },
       {
        "component_id": "comp083",
@@ -700709,12 +700685,6 @@
        "variant_ref": "var_FK_005_comp070"
       },
       {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_FK_005_comp073"
-      },
-      {
        "component_id": "comp083",
        "component_name": "jaw_actuator",
        "count": 0,
@@ -706051,12 +706021,6 @@
        "variant_ref": "var_FK_Hover_005_comp070"
       },
       {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_FK_Hover_005_comp073"
-      },
-      {
        "component_id": "comp083",
        "component_name": "jaw_actuator",
        "count": 0,
@@ -707259,12 +707223,6 @@
        "component_name": "hands_fingers_lumbricals",
        "count": 10,
        "variant_ref": "var_FK_Venom_005_comp070"
-      },
-      {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_FK_Venom_005_comp073"
       },
       {
        "component_id": "comp083",
@@ -708471,12 +708429,6 @@
        "variant_ref": "var_FK_Carrier_005_comp070"
       },
       {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_FK_Carrier_005_comp073"
-      },
-      {
        "component_id": "comp083",
        "component_name": "jaw_actuator",
        "count": 0,
@@ -709059,12 +709011,6 @@
        "component_name": "hands_fingers_lumbricals",
        "count": 10,
        "variant_ref": "var_FK_Bomber_005_comp070"
-      },
-      {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_FK_Bomber_005_comp073"
       },
       {
        "component_id": "comp083",
@@ -723091,12 +723037,6 @@
        "variant_ref": "var_HK-Jet_005_comp070"
       },
       {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_HK-Jet_005_comp073"
-      },
-      {
        "component_id": "comp083",
        "component_name": "jaw_actuator",
        "count": 0,
@@ -725641,12 +725581,6 @@
        "variant_ref": "var_MHK-Drone_005_comp070"
       },
       {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_MHK-Drone_005_comp073"
-      },
-      {
        "component_id": "comp083",
        "component_name": "jaw_actuator",
        "count": 0,
@@ -726229,12 +726163,6 @@
        "component_name": "hands_fingers_lumbricals",
        "count": 10,
        "variant_ref": "var_RV-12_Dart_005_comp070"
-      },
-      {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_RV-12_Dart_005_comp073"
       },
       {
        "component_id": "comp083",
@@ -736529,12 +736457,6 @@
        "variant_ref": "var_AFJ-60_005_comp070"
       },
       {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_AFJ-60_005_comp073"
-      },
-      {
        "component_id": "comp083",
        "component_name": "jaw_actuator",
        "count": 0,
@@ -737117,12 +737039,6 @@
        "component_name": "hands_fingers_lumbricals",
        "count": 10,
        "variant_ref": "var_AFJ-70_005_comp070"
-      },
-      {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_AFJ-70_005_comp073"
       },
       {
        "component_id": "comp083",
@@ -737709,12 +737625,6 @@
        "variant_ref": "var_AFJ-80_005_comp070"
       },
       {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_AFJ-80_005_comp073"
-      },
-      {
        "component_id": "comp083",
        "component_name": "jaw_actuator",
        "count": 0,
@@ -738299,12 +738209,6 @@
        "variant_ref": "var_AFJ-90_005_comp070"
       },
       {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_AFJ-90_005_comp073"
-      },
-      {
        "component_id": "comp083",
        "component_name": "jaw_actuator",
        "count": 0,
@@ -738887,12 +738791,6 @@
        "component_name": "hands_fingers_lumbricals",
        "count": 10,
        "variant_ref": "var_AFJ-100_005_comp070"
-      },
-      {
-       "component_id": "comp073",
-       "component_name": "servo_control_surface",
-       "count": 0,
-       "variant_ref": "var_AFJ-100_005_comp073"
       },
       {
        "component_id": "comp083",
