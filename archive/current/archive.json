@@ -193800,7 +193800,7 @@
    "registry_name": "materials",
    "schema_field": "reg_mat",
    "prefix": "mat",
-   "count": 153,
+   "count": 135,
    "records": [
     {
      "identity": {
@@ -194931,213 +194931,6 @@
     },
     {
      "identity": {
-      "id": "mat008",
-      "name": "Hyper-alloy (canonical)",
-      "category": "structural_canon"
-     },
-     "properties": {
-      "density_kg_m3": 4500,
-      "corrosion_resistance": "Not specified (needs testing)",
-      "biocompatible": false,
-      "applications": [
-       "structural_canon"
-      ],
-      "description": "Hyper-alloy (canonical) (structural_canon), density 4500 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "terminator.fandom.com"
-      ],
-      "source_url": "",
-      "source": "Canonical (Terminator franchise) — fictional hyper-alloy, density estimated from Ti-6Al-4V baseline",
-      "verified": false,
-      "verification_source": "Auto-filled from user-provided list",
-      "verification_date": "2026-10-22",
-      "verification_status": "FICTIONAL_CANNOT_BE_VERIFIED",
-      "replaces": null,
-      "developer": "Unknown",
-      "year": 2026,
-      "description": "Canonical T-800 endoskeleton material — modern equivalent: Ti-6Al-4V+3%Ta"
-     },
-     "classification": {
-      "reality_status": "CANON",
-      "reality_note": "Fictional Terminator universe material",
-      "confidence_score": 0.8,
-      "usage_status": "in_use",
-      "usage_status_computed_date": "2026-10-21",
-      "usage_status_recomputed_phase": "task3-integrate-orphan-components"
-     },
-     "usage": {
-      "used_in_models": [
-       "AFJ-100",
-       "AFJ-60",
-       "AFJ-70",
-       "AFJ-80",
-       "AFJ-90",
-       "APKWS_Rockets",
-       "ARTIE",
-       "Aerostat",
-       "Alissa_clone",
-       "Arm_Mounted_Gatling_Gun",
-       "Cameron",
-       "Clea_Bennet",
-       "T-888",
-       "EMP_emitter_NHA10",
-       "FK",
-       "FK_Bomber",
-       "FK_Carrier",
-       "FK_Hover",
-       "FK_Tank",
-       "FK_Titan",
-       "FK_Venom",
-       "FL-4H_v4",
-       "FLK_Cannon",
-       "FN_F2000",
-       "G-22",
-       "Gatling_600rpm_T70",
-       "Goliath_FutureShock",
-       "HK-003",
-       "HK-Воздушный",
-       "HK-Ball",
-       "HK-Crawler",
-       "HK-Drone",
-       "HK-Heat_Ray",
-       "HK-Hovercraft",
-       "HK-Hydrofoil",
-       "HK-Jet",
-       "HK-Mini_Walker",
-       "HK-Satellite",
-       "HK-Tank",
-       "HK-Walker",
-       "HK_Plasma_Cannon_100kW",
-       "Harvester",
-       "Harvester_Plasma_Cannon",
-       "Hydrobot",
-       "I-950",
-       "I-950_Serena",
-       "IAD-ChemTech",
-       "John_Henry",
-       "LAV-11",
-       "LAV-21",
-       "LAV-31",
-       "LAV-41",
-       "LAV-51",
-       "LSA_Machine_Gun",
-       "M-25",
-       "M-27",
-       "M-95",
-       "M134_Миниган_Скайнет",
-       "MHK-Drone",
-       "T-1000",
-       "Mini-Hunter",
-       "M134_Миниган_Скайнет",
-       "Mototerminator",
-       "Myron_Stark",
-       "NH-101",
-       "NH-107",
-       "NH-201",
-       "NH-207",
-       "NH-301",
-       "NHA-10",
-       "NHA-17",
-       "NHA-20",
-       "NHA-27",
-       "NHA-30",
-       "NHA_Plasma_Cannon_50kW",
-       "Nurse_Hobson",
-       "PLM40",
-       "Queeg",
-       "R95",
-       "RBS-80",
-       "RSB-80",
-       "RV-12_Dart",
-       "Rev-6",
-       "Rev-7",
-       "Rev-9",
-       "Rev-9",
-       "Rimbot",
-       "SD-50",
-       "SD-60",
-       "SD-70",
-       "SD-80",
-       "SD-90",
-       "Sea_Scorpion",
-       "Seeker",
-       "Serpent",
-       "Skynet_Assault_Cannon",
-       "Скайнет_Turret",
-       "Spider_Bomb",
-       "Spider_Mine",
-       "Spider_tank",
-       "T-000",
-       "T-1",
-       "T-1000",
-       "T-1000000",
-       "T-1001",
-       "T-20",
-       "T-200",
-       "T-300",
-       "T-3000",
-       "T-400",
-       "T-500",
-       "T-5000",
-       "T-600",
-       "T-70",
-       "T-700",
-       "T-710",
-       "T-720",
-       "T-799",
-       "T-7T",
-       "T-800",
-       "T-808",
-       "T-810",
-       "T-820",
-       "T-831",
-       "T-835",
-       "T-850",
-       "T-853",
-       "T-870",
-       "T-882",
-       "T-888",
-       "T-90",
-       "T-900",
-       "T-900_Green",
-       "T-900_Heavy",
-       "T-900_Infiltrator",
-       "T-900_Red",
-       "T-900_Supply",
-       "T-900_Yellow",
-       "T-90_Stirling",
-       "T-910",
-       "T-920",
-       "T-930",
-       "T-940",
-       "T-950",
-       "T-X",
-       "TQ-7",
-       "TX_Circular_Saw",
-       "TX_Flamethrower",
-       "TX_Grenade_Launcher",
-       "TX_Nanotech_Injectors",
-       "TX_Plasma_Cannon",
-       "TX_Retractable_Claw",
-       "Toxin_Coated_Spike",
-       "V96",
-       "VSB-90",
-       "VSB-95",
-       "Vick_Chamberlain",
-       "X-90"
-      ],
-      "used_in_count": 158
-     },
-     "_extras": {
-      "lifetime_years": "100+",
-      "verification_note": "Fictional material from Terminator franchise.",
-      "fictional_source": "Terminator franchise"
-     }
-    },
-    {
-     "identity": {
       "id": "mat009",
       "name": "Steel Ст3 (ГОСТ 380)",
       "category": "structural_basic"
@@ -195858,126 +195651,6 @@
      },
      "_extras": {
       "oxidation_resistance": "excellent at 850°C"
-     }
-    },
-    {
-     "identity": {
-      "id": "mat015",
-      "name": "Belleville Washer (Ti-6Al-4V, conical spring)",
-      "category": "mechanical"
-     },
-     "properties": {
-      "density_kg_m3": 4430,
-      "corrosion_resistance": "Not specified (needs testing)",
-      "biocompatible": false,
-      "applications": [
-       "mechanical"
-      ],
-      "description": "Belleville Washer (Ti-6Al-4V, conical spring) (mechanical), density 4430 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "ASME",
-       "Solonmfg"
-      ],
-      "source_url": "https://en.wikipedia.org/wiki/Belleville_washer",
-      "source": "Alice v10.1 HTML 1-10.html (Belleville шайбы Ti) — verified 2026-10-25",
-      "verified": true,
-      "verification_source": "Wikipedia + Century Spring + Belleville Springs",
-      "verification_date": "2026-10-25",
-      "verification_status": "VERIFIED",
-      "wikipedia_summary": "Belleville washer — cone-shaped disc spring, stackable.",
-      "replaces": null,
-      "developer": "Unknown",
-      "year": 2026,
-      "description": "Ti-6Al-4V Belleville washer (тарельчатая пружина). Alice v10.1: \"Ti, 4 шт. на болт ретейнера\" — компенсация UHMWPE ползучести (4% за 120 лет → 1.2 мм хода). Поддерживает натяг 500 Н при ходе ±1 мм."
-     },
-     "classification": {
-      "reality_status": "REAL",
-      "reality_note": "Real industrial material, available commercially",
-      "confidence_score": 0.95,
-      "usage_status": "not_integrated",
-      "usage_status_computed_date": "2026-10-21",
-      "usage_status_recomputed_phase": "task3-integrate-orphan-components"
-     },
-     "usage": {
-      "used_in_models": [
-       "Alissa_clone",
-       "Clea_Bennet",
-       "T-888",
-       "FK",
-       "FK_Bomber",
-       "FK_Carrier",
-       "FK_Hover",
-       "FK_Tank",
-       "FK_Titan",
-       "FK_Venom",
-       "G-22",
-       "Goliath_FutureShock",
-       "HK-003",
-       "HK-Ball",
-       "HK-Crawler",
-       "HK-Heat_Ray",
-       "HK-Hovercraft",
-       "HK-Hydrofoil",
-       "HK-Jet",
-       "HK-Mini_Walker",
-       "HK-Walker",
-       "I-950_Serena",
-       "LAV-11",
-       "LAV-21",
-       "LAV-31",
-       "LAV-41",
-       "LAV-51",
-       "MHK-Drone",
-       "Myron_Stark",
-       "NH-101",
-       "NH-107",
-       "NH-201",
-       "NH-207",
-       "NH-301",
-       "NHA-10",
-       "NHA-17",
-       "NHA-20",
-       "NHA-27",
-       "NHA-30",
-       "Queeg",
-       "RV-12_Dart",
-       "SD-50",
-       "SD-60",
-       "SD-70",
-       "SD-80",
-       "SD-90",
-       "Sea_Scorpion",
-       "T-000",
-       "T-710",
-       "T-720",
-       "T-799",
-       "T-800",
-       "T-810",
-       "T-820",
-       "T-831",
-       "T-853",
-       "T-870",
-       "T-882",
-       "T-900_Green",
-       "T-900_Heavy",
-       "T-900_Infiltrator",
-       "T-900_Red",
-       "T-900_Supply",
-       "T-900_Yellow",
-       "T-910",
-       "T-920",
-       "T-930",
-       "T-940",
-       "T-950",
-       "TQ-7",
-       "Vick_Chamberlain"
-      ],
-      "used_in_count": 71
-     },
-     "_extras": {
-      "creep_reduction": "20%→4% (5× reduction)"
      }
     },
     {
@@ -197612,61 +197285,6 @@
     },
     {
      "identity": {
-      "id": "mat025",
-      "name": "Enduralloy",
-      "category": "weapon_material"
-     },
-     "properties": {
-      "density_kg_m3": 7800,
-      "corrosion_resistance": "Not specified (needs testing)",
-      "biocompatible": false,
-      "applications": [
-       "weapon_material"
-      ],
-      "description": "Enduralloy (weapon_material), density 7800 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "goingfaster.com"
-      ],
-      "source_url": "",
-      "source": "Wikipedia (Enduralloy) — auto-filled 2026-10-24",
-      "verified": false,
-      "verification_source": "Auto-filled from user-provided list",
-      "verification_date": "2026-10-22",
-      "verification_status": "FICTIONAL_CANNOT_BE_VERIFIED",
-      "replaces": null,
-      "developer": "Unknown",
-      "year": 2026,
-      "description": "M-25 weapon body material"
-     },
-     "classification": {
-      "reality_status": "SPECULATIVE",
-      "reality_note": "Research-stage material, not yet commercial",
-      "confidence_score": 0.8,
-      "usage_status": "in_use",
-      "usage_status_computed_date": "2026-10-21",
-      "usage_status_recomputed_phase": "task3-integrate-orphan-components"
-     },
-     "usage": {
-      "used_in_models": [
-       "M-25",
-       "M-27",
-       "PLM40",
-       "R95",
-       "V96",
-       "X-90"
-      ],
-      "used_in_count": 6
-     },
-     "_extras": {
-      "verification_note": "Fictional, derived from hyper-alloy concept.",
-      "fictional_source": "Terminator-inspired",
-      "power_per_unit_W": 25.0
-     }
-    },
-    {
-     "identity": {
       "id": "mat026",
       "name": "CNT Fiber (cross-linked)",
       "category": "structural_advanced"
@@ -198555,522 +198173,6 @@
      "classification": {
       "reality_status": "REAL",
       "reality_note": "Real industrial material, available commercially",
-      "confidence_score": 0.8,
-      "usage_status": "in_use",
-      "usage_status_computed_date": "2026-10-21",
-      "usage_status_recomputed_phase": "task3-integrate-orphan-components"
-     },
-     "usage": {
-      "used_in_models": []
-     },
-     "_extras": {
-      "verification_type": "inferred_from_component"
-     }
-    },
-    {
-     "identity": {
-      "id": "mat035",
-      "name": "GR801 RISC-V rad-hard SoC (1 GHz, 1.5W)",
-      "category": "other"
-     },
-     "properties": {
-      "density_kg_m3": 3510,
-      "corrosion_resistance": "Not specified (needs testing)",
-      "biocompatible": false,
-      "applications": [
-       "other"
-      ],
-      "description": "GR801 RISC-V rad-hard SoC (1 GHz, 1.5W) (other), density 3510 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "User-provided list (2026-10-23)"
-      ],
-      "source": "Derived from component material string (Variant C normalization, 2026-10-20)",
-      "verified": true,
-      "verification_source": "Auto-filled from user-provided list",
-      "verification_date": "2026-10-23",
-      "verification_status": "VERIFIED",
-      "replaces": null,
-      "developer": "Unknown",
-      "year": 2026,
-      "description": "GR801 RISC-V rad-hard SoC (1 GHz, 1.5W) — other material with density 3510 kg/m³"
-     },
-     "classification": {
-      "reality_status": "REAL",
-      "reality_note": "Frontgrade Gaisler GR801 (real commercial rad-hard SoC)",
-      "confidence_score": 0.8,
-      "usage_status": "in_use",
-      "usage_status_computed_date": "2026-10-21",
-      "usage_status_recomputed_phase": "task3-integrate-orphan-components"
-     },
-     "usage": {
-      "used_in_models": []
-     },
-     "_extras": {
-      "verification_type": "inferred_from_component",
-      "power_per_unit_W": 1.5
-     }
-    },
-    {
-     "identity": {
-      "id": "mat036",
-      "name": "SOT-MRAM (32 MB non-volatile, radiation-hard)",
-      "category": "other"
-     },
-     "properties": {
-      "density_kg_m3": 7850,
-      "corrosion_resistance": "Not specified (needs testing)",
-      "biocompatible": false,
-      "applications": [
-       "other"
-      ],
-      "description": "SOT-MRAM (32 MB non-volatile, radiation-hard) (other), density 7850 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "User-provided list (2026-10-23)"
-      ],
-      "source": "Derived from component material string (Variant C normalization, 2026-10-20)",
-      "verified": true,
-      "verification_source": "Auto-filled from user-provided list",
-      "verification_date": "2026-10-23",
-      "verification_status": "VERIFIED",
-      "replaces": null,
-      "developer": "Unknown",
-      "year": 2026,
-      "description": "SOT-MRAM (32 MB non-volatile, radiation-hard) — other material with density 7850 kg/m³"
-     },
-     "classification": {
-      "reality_status": "REAL",
-      "reality_note": "SOT-MRAM (Intel/IMEC 2024 — real commercial memory)",
-      "confidence_score": 0.8,
-      "usage_status": "in_use",
-      "usage_status_computed_date": "2026-10-21",
-      "usage_status_recomputed_phase": "task3-integrate-orphan-components"
-     },
-     "usage": {
-      "used_in_models": []
-     },
-     "_extras": {
-      "verification_type": "inferred_from_component"
-     }
-    },
-    {
-     "identity": {
-      "id": "mat037",
-      "name": "Triple Modular Redundant flip-flops (critical)",
-      "category": "other"
-     },
-     "properties": {
-      "density_kg_m3": 7600,
-      "corrosion_resistance": "Not specified (needs testing)",
-      "biocompatible": false,
-      "applications": [
-       "other"
-      ],
-      "description": "Triple Modular Redundant flip-flops (critical) (other), density 7600 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "User-provided list (2026-10-23)"
-      ],
-      "source": "Derived from component material string (Variant C normalization, 2026-10-20)",
-      "verified": true,
-      "verification_source": "Auto-filled from user-provided list",
-      "verification_date": "2026-10-23",
-      "verification_status": "VERIFIED",
-      "replaces": null,
-      "developer": "Unknown",
-      "year": 2026,
-      "description": "Triple Modular Redundant flip-flops (critical) — other material with density 7600 kg/m³"
-     },
-     "classification": {
-      "reality_status": "REAL",
-      "reality_note": "Real industrial material, available commercially",
-      "confidence_score": 0.8,
-      "usage_status": "in_use",
-      "usage_status_computed_date": "2026-10-21",
-      "usage_status_recomputed_phase": "task3-integrate-orphan-components"
-     },
-     "usage": {
-      "used_in_models": []
-     },
-     "_extras": {
-      "verification_type": "inferred_from_component"
-     }
-    },
-    {
-     "identity": {
-      "id": "mat038",
-      "name": "FPSE (Free Piston Stirling Engine), 46% efficiency",
-      "category": "other"
-     },
-     "properties": {
-      "density_kg_m3": 2300,
-      "corrosion_resistance": "Not specified (needs testing)",
-      "biocompatible": false,
-      "applications": [
-       "other"
-      ],
-      "description": "FPSE (Free Piston Stirling Engine), 46% efficiency (other), density 2300 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "User-provided list (2026-10-23)"
-      ],
-      "source": "Derived from component material string (Variant C normalization, 2026-10-20)",
-      "verified": true,
-      "verification_source": "Auto-filled from user-provided list",
-      "verification_date": "2026-10-23",
-      "verification_status": "VERIFIED",
-      "replaces": null,
-      "developer": "Unknown",
-      "year": 2026,
-      "description": "FPSE (Free Piston Stirling Engine), 46% efficiency — other material with density 2300 kg/m³"
-     },
-     "classification": {
-      "reality_status": "REAL",
-      "reality_note": "FPSE Stirling (NASA ASC-e — real space-qualified)",
-      "confidence_score": 0.8,
-      "usage_status": "in_use",
-      "usage_status_computed_date": "2026-10-21",
-      "usage_status_recomputed_phase": "task3-integrate-orphan-components"
-     },
-     "usage": {
-      "used_in_models": []
-     },
-     "_extras": {
-      "verification_type": "inferred_from_component",
-      "efficiency_pct": 46.0
-     }
-    },
-    {
-     "identity": {
-      "id": "mat039",
-      "name": "M-rGO supercaps (Monash 2025, 199 Wh)",
-      "category": "electrode"
-     },
-     "properties": {
-      "density_kg_m3": 1300,
-      "corrosion_resistance": "Not specified (needs testing)",
-      "biocompatible": false,
-      "applications": [
-       "electrode"
-      ],
-      "description": "M-rGO supercaps (Monash 2025, 199 Wh) (electrode), density 1300 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "User-provided list (2026-10-23)"
-      ],
-      "source": "Derived from component material string (Variant C normalization, 2026-10-20)",
-      "verified": true,
-      "verification_source": "Auto-filled from user-provided list",
-      "verification_date": "2026-10-23",
-      "verification_status": "VERIFIED",
-      "replaces": null,
-      "developer": "Unknown",
-      "year": 2026,
-      "description": "M-rGO supercaps (Monash 2025, 199 Wh) — electrode material with density 1300 kg/m³"
-     },
-     "classification": {
-      "reality_status": "SPECULATIVE",
-      "reality_note": "Research-stage material, not yet commercial",
-      "confidence_score": 0.5,
-      "usage_status": "in_use",
-      "usage_status_computed_date": "2026-10-21",
-      "usage_status_recomputed_phase": "task3-integrate-orphan-components"
-     },
-     "usage": {
-      "used_in_models": []
-     },
-     "_extras": {
-      "verification_type": "inferred_from_component",
-      "power_per_unit_W": 199.0
-     },
-     "supply_chain": {
-      "sources": [
-       "Monash University spinout (Australia) — pre-production"
-      ],
-      "annual_capacity_units": "1000 (pilot)",
-      "lead_time_years": "1-2 (limited supply, research-stage)",
-      "single_source_risk": "CRITICAL (research-stage, no commercial scale yet)"
-     }
-    },
-    {
-     "identity": {
-      "id": "mat040",
-      "name": "NH3 SOFC (Lyten, 500W recharge, 10 min)",
-      "category": "other"
-     },
-     "properties": {
-      "density_kg_m3": 2700,
-      "corrosion_resistance": "Not specified (needs testing)",
-      "biocompatible": false,
-      "applications": [
-       "other"
-      ],
-      "description": "NH3 SOFC (Lyten, 500W recharge, 10 min) (other), density 2700 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "User-provided list (2026-10-23)"
-      ],
-      "source": "Derived from component material string (Variant C normalization, 2026-10-20)",
-      "verified": true,
-      "verification_source": "Auto-filled from user-provided list",
-      "verification_date": "2026-10-23",
-      "verification_status": "VERIFIED",
-      "replaces": null,
-      "developer": "Unknown",
-      "year": 2026,
-      "description": "NH3 SOFC (Lyten, 500W recharge, 10 min) — other material with density 2700 kg/m³"
-     },
-     "classification": {
-      "reality_status": "REAL",
-      "reality_note": "Lyten NH3 SOFC (real commercial fuel cell)",
-      "confidence_score": 0.8,
-      "usage_status": "in_use",
-      "usage_status_computed_date": "2026-10-21",
-      "usage_status_recomputed_phase": "task3-integrate-orphan-components"
-     },
-     "usage": {
-      "used_in_models": []
-     },
-     "_extras": {
-      "verification_type": "inferred_from_component",
-      "power_per_unit_W": 500.0
-     }
-    },
-    {
-     "identity": {
-      "id": "mat041",
-      "name": "Ni-63 betavoltaic (0.143W, 50y standby)",
-      "category": "other"
-     },
-     "properties": {
-      "density_kg_m3": 2700,
-      "corrosion_resistance": "Not specified (needs testing)",
-      "biocompatible": false,
-      "applications": [
-       "other"
-      ],
-      "description": "Ni-63 betavoltaic (0.143W, 50y standby) (other), density 2700 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "User-provided list (2026-10-23)"
-      ],
-      "source": "Derived from component material string (Variant C normalization, 2026-10-20)",
-      "verified": true,
-      "verification_source": "Auto-filled from user-provided list",
-      "verification_date": "2026-10-23",
-      "verification_status": "VERIFIED",
-      "replaces": null,
-      "developer": "Unknown",
-      "year": 2026,
-      "description": "Ni-63 betavoltaic (0.143W, 50y standby) — other material with density 2700 kg/m³"
-     },
-     "classification": {
-      "reality_status": "REAL",
-      "reality_note": "Real industrial material, available commercially",
-      "confidence_score": 0.8,
-      "usage_status": "in_use",
-      "usage_status_computed_date": "2026-10-21",
-      "usage_status_recomputed_phase": "task3-integrate-orphan-components"
-     },
-     "usage": {
-      "used_in_models": []
-     },
-     "_extras": {
-      "verification_type": "inferred_from_component",
-      "power_per_unit_W": 0.143
-     }
-    },
-    {
-     "identity": {
-      "id": "mat042",
-      "name": "Am-241 RTG capsule (14.5kg isotope + 10kg housing)",
-      "category": "other"
-     },
-     "properties": {
-      "density_kg_m3": 7190,
-      "corrosion_resistance": "Not specified (needs testing)",
-      "biocompatible": false,
-      "applications": [
-       "other"
-      ],
-      "description": "Am-241 RTG capsule (14.5kg isotope + 10kg housing) (other), density 7190 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "User-provided list (2026-10-23)"
-      ],
-      "source": "Derived from component material string (Variant C normalization, 2026-10-20)",
-      "verified": true,
-      "verification_source": "Auto-filled from user-provided list",
-      "verification_date": "2026-10-23",
-      "verification_status": "VERIFIED",
-      "replaces": null,
-      "developer": "Unknown",
-      "year": 2026,
-      "description": "Am-241 RTG capsule (14.5kg isotope + 10kg housing) — other material with density 7190 kg/m³"
-     },
-     "classification": {
-      "reality_status": "REAL",
-      "reality_note": "Real industrial material, available commercially",
-      "confidence_score": 0.8,
-      "usage_status": "in_use",
-      "usage_status_computed_date": "2026-10-21",
-      "usage_status_recomputed_phase": "task3-integrate-orphan-components"
-     },
-     "usage": {
-      "used_in_models": []
-     },
-     "_extras": {
-      "verification_type": "inferred_from_component",
-      "mass_kg": 14.5
-     },
-     "supply_chain": {
-      "sources": [
-       "DOE Oak Ridge National Lab (US) — sole Western source"
-      ],
-      "annual_capacity_g": "400 (current) → 1500 (post-2025 expansion)",
-      "lead_time_years": "5-10",
-      "single_source_risk": "CRITICAL — sole Western source"
-     }
-    },
-    {
-     "identity": {
-      "id": "mat043",
-      "name": "Sr-90 TEG (thermoelectric generator)",
-      "category": "other"
-     },
-     "properties": {
-      "density_kg_m3": 11340,
-      "corrosion_resistance": "Not specified (needs testing)",
-      "biocompatible": false,
-      "applications": [
-       "other"
-      ],
-      "description": "Sr-90 TEG (thermoelectric generator) (other), density 11340 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "User-provided list (2026-10-23)"
-      ],
-      "source": "Derived from component material string (Variant C normalization, 2026-10-20)",
-      "verified": true,
-      "verification_source": "Auto-filled from user-provided list",
-      "verification_date": "2026-10-23",
-      "verification_status": "VERIFIED",
-      "replaces": null,
-      "developer": "Unknown",
-      "year": 2026,
-      "description": "Sr-90 TEG (thermoelectric generator) — other material with density 11340 kg/m³"
-     },
-     "classification": {
-      "reality_status": "REAL",
-      "reality_note": "Real industrial material, available commercially",
-      "confidence_score": 0.8,
-      "usage_status": "in_use",
-      "usage_status_computed_date": "2026-10-21",
-      "usage_status_recomputed_phase": "task3-integrate-orphan-components"
-     },
-     "usage": {
-      "used_in_models": []
-     },
-     "_extras": {
-      "verification_type": "inferred_from_component"
-     }
-    },
-    {
-     "identity": {
-      "id": "mat044",
-      "name": "Thermophotovoltaic backup",
-      "category": "other"
-     },
-     "properties": {
-      "density_kg_m3": 8920,
-      "vickers_gpa": 0.5,
-      "melting_point_c": 1085,
-      "tensile_strength_mpa": 220,
-      "modulus_gpa": 110,
-      "hardness": "50 HV",
-      "specific_strength_kNm_kg": 0.02,
-      "thermal_conductivity_W_mK": 401,
-      "specific_heat_J_kgK": 385,
-      "thermal_expansion_10e6_K": 17,
-      "corrosion_resistance": "Good",
-      "biocompatible": false,
-      "applications": [
-       "other"
-      ],
-      "description": "Thermophotovoltaic backup (other), density 8920 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "User-provided list (2026-10-23)"
-      ],
-      "source": "Derived from component material string (Variant C normalization, 2026-10-20)",
-      "verified": true,
-      "verification_source": "Auto-filled from user-provided list",
-      "verification_date": "2026-10-23",
-      "verification_status": "VERIFIED",
-      "replaces": null,
-      "developer": "Unknown",
-      "year": 2026,
-      "description": "Thermophotovoltaic backup — other material with density 8920 kg/m³"
-     },
-     "classification": {
-      "reality_status": "SPECULATIVE",
-      "reality_note": "TPV backup (research-stage thermophotovoltaic)",
-      "confidence_score": 0.5,
-      "usage_status": "in_use",
-      "usage_status_computed_date": "2026-10-21",
-      "usage_status_recomputed_phase": "task3-integrate-orphan-components"
-     },
-     "usage": {
-      "used_in_models": []
-     },
-     "_extras": {
-      "verification_type": "inferred_from_component",
-      "electrical_conductivity_S_m": 59600000.0
-     }
-    },
-    {
-     "identity": {
-      "id": "mat045",
-      "name": "Capacitive proximity sensor (touch)",
-      "category": "other"
-     },
-     "properties": {
-      "density_kg_m3": 8960,
-      "corrosion_resistance": "Not specified (needs testing)",
-      "biocompatible": false,
-      "applications": [
-       "other"
-      ],
-      "description": "Capacitive proximity sensor (touch) (other), density 8960 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "User-provided list (2026-10-23)"
-      ],
-      "source": "Derived from component material string (Variant C normalization, 2026-10-20)",
-      "verified": true,
-      "verification_source": "Auto-filled from user-provided list",
-      "verification_date": "2026-10-23",
-      "verification_status": "VERIFIED",
-      "replaces": null,
-      "developer": "Unknown",
-      "year": 2026,
-      "description": "Capacitive proximity sensor (touch) — other material with density 8960 kg/m³"
-     },
-     "classification": {
-      "reality_status": "REAL",
-      "reality_note": "Capacitive proximity sensor (industrial, real)",
       "confidence_score": 0.8,
       "usage_status": "in_use",
       "usage_status_computed_date": "2026-10-21",
@@ -202387,65 +201489,6 @@
     },
     {
      "identity": {
-      "id": "mat121",
-      "name": "COPV (Carbon Overwrapped Pressure Vessel composite)",
-      "category": "pressure_vessel"
-     },
-     "properties": {
-      "density_kg_m3": 1400,
-      "corrosion_resistance": "Not specified (needs testing)",
-      "biocompatible": false,
-      "applications": [
-       "pressure_vessel"
-      ],
-      "description": "COPV (Carbon Overwrapped Pressure Vessel composite) (pressure_vessel), density 1400 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "Wikipedia Composite overwrapped pressure vessel",
-       "ASTM F2786"
-      ],
-      "source": "Alice v10.1 HTML 1-10.html — McKibben accumulator 0.6 L",
-      "verified": true,
-      "verification_source": "Auto-filled from user-provided list",
-      "verification_date": "2026-10-22T00:00:00+00:00",
-      "verification_status": "VERIFIED",
-      "replaces": null,
-      "developer": "Unknown",
-      "year": 2026,
-      "description": "COPV (Carbon Overwrapped Pressure Vessel composite) — pressure_vessel material with density 1400 kg/m³"
-     },
-     "classification": {
-      "reality_status": "REAL",
-      "reality_note": "Real aerospace technology — used in rockets (Falcon 9), satellite propulsion; Aluminum/Ti liner + carbon-fiber overwrap",
-      "confidence_score": 0.85,
-      "usage_status": "in_use",
-      "usage_status_computed_date": "2026-10-22",
-      "usage_status_recomputed_phase": "deep-hierarchy-mckibben"
-     },
-     "usage": {
-      "used_in_models": []
-     },
-     "_extras": {
-      "verification_type": "web_verified_from_alice_html",
-      "specifications": {
-       "liner_material": "Ti-6Al-4V or Al-6061",
-       "overwrap": "T700S carbon fiber + epoxy",
-       "working_pressure_MPa": 25,
-       "burst_pressure_MPa": 75,
-       "volume_L": 0.6,
-       "mass_kg": 0.45,
-       "fiber_tensile_uts_GPa": 4.9,
-       "applications": [
-        "hydraulic accumulator",
-        "gas storage",
-        "propellant tanks"
-       ]
-      }
-     }
-    },
-    {
-     "identity": {
       "id": "mat122",
       "name": "Hydraulic Fluid (water-glycol emulsion 21 MPa rated)",
       "category": "hydraulic_fluid"
@@ -202500,64 +201543,6 @@
         "McKibben PAM hydraulic drive",
         "foundry hydraulics",
         "mining"
-       ]
-      }
-     }
-    },
-    {
-     "identity": {
-      "id": "mat123",
-      "name": "Smart Braid (Kevlar + CNT strain-sensor hybrid)",
-      "category": "smart_fiber_composite"
-     },
-     "properties": {
-      "density_kg_m3": 1340,
-      "corrosion_resistance": "Not specified (needs testing)",
-      "biocompatible": false,
-      "applications": [
-       "smart_fiber_composite"
-      ],
-      "description": "Smart Braid (Kevlar + CNT strain-sensor hybrid) (smart_fiber_composite), density 1340 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "Wikipedia Carbon nanotube fibers as strain sensors",
-       "MIT smart textiles research"
-      ],
-      "source": "Alice v10.1 HTML 1-10.html — Smart Braid for joints",
-      "verified": true,
-      "verification_source": "Auto-filled from user-provided list",
-      "verification_date": "2026-10-22T00:00:00+00:00",
-      "verification_status": "VERIFIED",
-      "replaces": null,
-      "developer": "Unknown",
-      "year": 2026,
-      "description": "Smart Braid (Kevlar + CNT strain-sensor hybrid) — smart_fiber_composite material with density 1340 kg/m³"
-     },
-     "classification": {
-      "reality_status": "SPECULATIVE",
-      "reality_note": "Hybrid composite — Kevlar 49 load-bearing fibers + embedded CNT strain sensors; concept based on MIT/Rice research on smart textiles",
-      "confidence_score": 0.65,
-      "usage_status": "in_use",
-      "usage_status_computed_date": "2026-10-22",
-      "usage_status_recomputed_phase": "deep-hierarchy-joints"
-     },
-     "usage": {
-      "used_in_models": []
-     },
-     "_extras": {
-      "verification_type": "web_verified_from_alice_html",
-      "specifications": {
-       "load_fiber": "Kevlar 49 (3.6 GPa UTS)",
-       "sensor_fiber": "CNT cross-linked (cross-linked carbon nanotube)",
-       "gauge_factor": 25,
-       "strain_range_pct": 5,
-       "response_time_ms": 1,
-       "fatigue_cycles": "100M",
-       "applications": [
-        "joint load sensing",
-        "PAM stroke feedback",
-        "structural health monitoring"
        ]
       }
      }
@@ -202647,47 +201632,6 @@
      },
      "_extras": {
       "user_provided_status": "lab_record_not_scalable",
-      "type": "Дополнение"
-     }
-    },
-    {
-     "identity": {
-      "id": "mat126",
-      "name": "SLM Ti-Ta lattice (in-situ alloyed, 174 MPa)",
-      "category": "structural"
-     },
-     "properties": {
-      "density_kg_m3": 9320,
-      "corrosion_resistance": "Not specified (needs testing)",
-      "biocompatible": false,
-      "applications": [
-       "structural"
-      ],
-      "description": "SLM Ti-Ta lattice (in-situ alloyed, 174 MPa) (structural), density 9320 kg/m³"
-     },
-     "provenance": {
-      "sources": [
-       "User-provided list (2026-10-23)"
-      ],
-      "source": "Wikipedia (SLM_Ti-Ta_lattice) — auto-filled 2026-10-24",
-      "verified": true,
-      "verification_source": "User-provided status: real",
-      "verification_date": "2026-10-23",
-      "verification_status": "VERIFIED",
-      "replaces": null,
-      "developer": "Baskaran 2024",
-      "year": 2026,
-      "description": "Selective Laser Melted Ti-Ta lattice, in-situ alloyed, 174 MPa yield."
-     },
-     "classification": {
-      "reality_status": "REAL",
-      "confidence_score": 0.85
-     },
-     "usage": {
-      "used_in_models": []
-     },
-     "_extras": {
-      "user_provided_status": "real",
       "type": "Дополнение"
      }
     },
@@ -203369,24 +202313,6 @@
      },
      "classification": {
       "usage": "vehicle"
-     }
-    },
-    {
-     "identity": {
-      "id": "mat150",
-      "name": "Mimetic polyalloy (liquid metal)",
-      "category": "liquid_metal"
-     },
-     "properties": {
-      "density_kg_m3": 6440,
-      "description": "Mimetic polyalloy (liquid metal), density 6440 kg/m³. Ag-Sn-In-Cu alloy, shape-shifting, self-repairing"
-     },
-     "provenance": {
-      "source": "web-verified (Wikipedia)",
-      "verification_date": "2026-10-26"
-     },
-     "classification": {
-      "usage": "liquid_metal"
      }
     },
     {
@@ -474662,8 +473588,6 @@
       "default_count": 1,
       "material_ids": [
        "mat002",
-       "mat015",
-       "mat025",
        "mat027",
        "mat029",
        "mat030",
@@ -475963,7 +474887,6 @@
       "default_count": 2,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -476650,7 +475573,6 @@
       "default_count": 1,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -477034,13 +475956,12 @@
       "material_ids": [
        "mat002",
        "mat011",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
-       "mat035",
        "mat064",
        "mat072",
+       "mat087",
        "mat102",
        "mat103",
        "mat105",
@@ -477432,13 +476353,11 @@
       "material_ids": [
        "mat002",
        "mat006",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
        "mat072",
-       "mat125",
-       "mat126"
+       "mat125"
       ]
      },
      "inherited_params": {
@@ -477633,7 +476552,7 @@
       "material_ids": [
        "mat009",
        "mat010",
-       "mat036",
+       "mat087",
        "mat138",
        "mat143",
        "mat144",
@@ -478045,13 +476964,11 @@
       "material_ids": [
        "mat002",
        "mat006",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
        "mat072",
-       "mat125",
-       "mat126"
+       "mat125"
       ]
      },
      "inherited_params": {
@@ -478294,18 +477211,15 @@
       "material_ids": [
        "mat002",
        "mat006",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
+       "mat053",
        "mat072",
        "mat090",
        "mat103",
        "mat114",
-       "mat121",
-       "mat123",
        "mat125",
-       "mat126",
        "mat129",
        "mat133",
        "mat139",
@@ -478585,7 +477499,6 @@
       "default_count": 2,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -478934,13 +477847,11 @@
       "material_ids": [
        "mat002",
        "mat006",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
        "mat072",
-       "mat125",
-       "mat126"
+       "mat125"
       ]
      },
      "inherited_params": {
@@ -479241,14 +478152,12 @@
       "material_ids": [
        "mat002",
        "mat006",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
-       "mat035",
        "mat072",
-       "mat125",
-       "mat126"
+       "mat087",
+       "mat125"
       ]
      },
      "inherited_params": {
@@ -479549,12 +478458,10 @@
       "material_ids": [
        "mat002",
        "mat006",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
-       "mat072",
-       "mat126"
+       "mat072"
       ]
      },
      "inherited_params": {
@@ -479854,7 +478761,6 @@
       "default_count": 1,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -480123,13 +479029,11 @@
       "material_ids": [
        "mat002",
        "mat006",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
        "mat072",
-       "mat125",
-       "mat126"
+       "mat125"
       ]
      },
      "inherited_params": {
@@ -480405,7 +479309,6 @@
       "default_count": 7,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -480666,13 +479569,11 @@
       "material_ids": [
        "mat002",
        "mat006",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
        "mat072",
-       "mat125",
-       "mat126"
+       "mat125"
       ]
      },
      "inherited_params": {
@@ -481770,7 +480671,7 @@
       "default_count": 1,
       "material_ids": [
        "mat021",
-       "mat035"
+       "mat087"
       ]
      },
      "inherited_params": {
@@ -481880,7 +480781,7 @@
       "used_in_count": 0,
       "default_count": 1,
       "material_ids": [
-       "mat035",
+       "mat087",
        "mat135",
        "mat140"
       ]
@@ -482714,11 +481615,11 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat020",
        "mat031",
        "mat033",
-       "mat035",
-       "mat040",
        "mat046",
+       "mat087",
        "mat117",
        "mat141"
       ]
@@ -482913,12 +481814,12 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat020",
        "mat031",
        "mat032",
        "mat033",
-       "mat035",
-       "mat040",
        "mat046",
+       "mat087",
        "mat117",
        "mat145"
       ]
@@ -483295,14 +482196,13 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat002",
        "mat018",
        "mat034",
        "mat053",
        "mat081",
        "mat090",
        "mat122",
-       "mat123",
-       "mat126",
        "mat141"
       ]
      },
@@ -483584,6 +482484,7 @@
       },
       "default_count": 2,
       "material_ids": [
+       "mat002",
        "mat017",
        "mat018",
        "mat034",
@@ -483591,7 +482492,6 @@
        "mat095",
        "mat120",
        "mat122",
-       "mat126",
        "mat141",
        "mat164"
       ]
@@ -484650,8 +483550,8 @@
       "default_count": 1,
       "material_ids": [
        "mat003",
-       "mat035",
        "mat069",
+       "mat087",
        "mat135"
       ]
      },
@@ -484931,8 +483831,7 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat035",
-       "mat036"
+       "mat087"
       ]
      },
      "inherited_params": {
@@ -485139,8 +484038,7 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat035",
-       "mat036"
+       "mat087"
       ]
      },
      "inherited_params": {
@@ -485347,8 +484245,8 @@
       "material_ids": [
        "mat027",
        "mat030",
-       "mat037",
-       "mat063"
+       "mat063",
+       "mat087"
       ]
      },
      "inherited_params": {
@@ -485550,7 +484448,6 @@
       "default_count": 4,
       "material_ids": [
        "mat012",
-       "mat039",
        "mat054",
        "mat077"
       ]
@@ -485698,7 +484595,7 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat040"
+       "mat020"
       ],
       "default_count": 1
      },
@@ -485872,7 +484769,6 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat041",
        "mat056",
        "mat131"
       ],
@@ -486085,14 +484981,13 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat036",
-       "mat042",
        "mat047",
        "mat049",
        "mat056",
        "mat059",
        "mat060",
        "mat073",
+       "mat087",
        "mat094",
        "mat115",
        "mat124",
@@ -486348,7 +485243,6 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat043",
        "mat060",
        "mat078",
        "mat079",
@@ -486715,7 +485609,7 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat044"
+       "mat087"
       ]
      },
      "inherited_params": {
@@ -487711,8 +486605,8 @@
       "used_in_count": 129,
       "default_count": 2,
       "material_ids": [
-       "mat045",
-       "mat123"
+       "mat032",
+       "mat053"
       ]
      },
      "inherited_params": {
@@ -488150,7 +487044,6 @@
       "default_count": 4,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -488159,8 +487052,7 @@
        "mat066",
        "mat072",
        "mat081",
-       "mat090",
-       "mat123"
+       "mat090"
       ]
      },
      "inherited_params": {
@@ -488652,7 +487544,6 @@
       "default_count": 2,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -488660,8 +487551,7 @@
        "mat053",
        "mat072",
        "mat081",
-       "mat090",
-       "mat123"
+       "mat090"
       ]
      },
      "inherited_params": {
@@ -489153,7 +488043,6 @@
       "default_count": 2,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -489161,8 +488050,7 @@
        "mat053",
        "mat072",
        "mat081",
-       "mat090",
-       "mat123"
+       "mat090"
       ]
      },
      "inherited_params": {
@@ -489654,7 +488542,6 @@
       "default_count": 2,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -489664,8 +488551,7 @@
        "mat081",
        "mat090",
        "mat101",
-       "mat104",
-       "mat123"
+       "mat104"
       ]
      },
      "inherited_params": {
@@ -490157,7 +489043,6 @@
       "default_count": 2,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -490165,8 +489050,7 @@
        "mat053",
        "mat072",
        "mat081",
-       "mat090",
-       "mat123"
+       "mat090"
       ]
      },
      "inherited_params": {
@@ -490658,7 +489542,6 @@
       "default_count": 4,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -490666,8 +489549,7 @@
        "mat053",
        "mat072",
        "mat081",
-       "mat090",
-       "mat123"
+       "mat090"
       ]
      },
      "inherited_params": {
@@ -491159,7 +490041,6 @@
       "default_count": 4,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -491168,8 +490049,7 @@
        "mat069",
        "mat072",
        "mat081",
-       "mat090",
-       "mat123"
+       "mat090"
       ]
      },
      "inherited_params": {
@@ -491661,17 +490541,15 @@
       "default_count": 2,
       "material_ids": [
        "mat002",
-       "mat015",
+       "mat020",
        "mat027",
        "mat029",
        "mat030",
        "mat034",
-       "mat040",
        "mat053",
        "mat072",
        "mat081",
-       "mat090",
-       "mat123"
+       "mat090"
       ]
      },
      "inherited_params": {
@@ -492163,7 +491041,6 @@
       "default_count": 2,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -492171,8 +491048,7 @@
        "mat053",
        "mat072",
        "mat081",
-       "mat090",
-       "mat123"
+       "mat090"
       ]
      },
      "inherited_params": {
@@ -492664,7 +491540,6 @@
       "default_count": 10,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -492674,8 +491549,7 @@
        "mat053",
        "mat072",
        "mat081",
-       "mat090",
-       "mat123"
+       "mat090"
       ]
      },
      "inherited_params": {
@@ -495118,7 +493992,7 @@
       "material_ids": [
        "mat009",
        "mat022",
-       "mat036",
+       "mat087",
        "mat088"
       ]
      },
@@ -497864,7 +496738,7 @@
       "material_ids": [
        "mat002",
        "mat022",
-       "mat036"
+       "mat087"
       ]
      },
      "inherited_params": {
@@ -498427,7 +497301,7 @@
       "used_in_count": 129,
       "default_count": 2,
       "material_ids": [
-       "mat008",
+       "mat002",
        "mat022",
        "mat064",
        "mat110"
@@ -498797,7 +497671,7 @@
       "used_in_count": 129,
       "default_count": 2,
       "material_ids": [
-       "mat008",
+       "mat002",
        "mat022",
        "mat064",
        "mat110"
@@ -499167,7 +498041,7 @@
       "used_in_count": 129,
       "default_count": 2,
       "material_ids": [
-       "mat008",
+       "mat002",
        "mat022",
        "mat064",
        "mat072",
@@ -499538,7 +498412,7 @@
       "used_in_count": 129,
       "default_count": 2,
       "material_ids": [
-       "mat008",
+       "mat002",
        "mat022",
        "mat064",
        "mat110"
@@ -506303,8 +505177,7 @@
        "mat053",
        "mat080",
        "mat081",
-       "mat090",
-       "mat123"
+       "mat090"
       ],
       "technology_ids": [
        "tec273"
@@ -506749,7 +505622,6 @@
        "scale_factor": 1.0
       },
       "material_ids": [
-       "mat035",
        "mat087"
       ],
       "default_count": 1
@@ -507075,7 +505947,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
-       "mat040",
+       "mat020",
        "mat082"
       ],
       "default_count": 1
@@ -507408,6 +506280,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat006",
        "mat020",
        "mat074",
        "mat075",
@@ -507415,7 +506288,6 @@
        "mat090",
        "mat103",
        "mat114",
-       "mat121",
        "mat129",
        "mat133",
        "mat139"
@@ -508249,7 +507121,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
-       "mat040",
+       "mat020",
        "mat082"
       ],
       "default_count": 1
@@ -509181,7 +508053,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
-       "mat121",
+       "mat006",
        "mat140",
        "mat142"
       ],
@@ -510642,8 +509514,8 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat044",
-       "mat073"
+       "mat073",
+       "mat087"
       ]
      },
      "inherited_params": {
@@ -510861,8 +509733,7 @@
       "default_count": 1,
       "material_ids": [
        "mat012",
-       "mat039",
-       "mat040",
+       "mat020",
        "mat054",
        "mat077"
       ]
@@ -510979,7 +509850,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
-       "mat044",
+       "mat087",
        "mat142"
       ],
       "default_count": 1
@@ -511181,10 +510052,10 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat040",
-       "mat122",
-       "mat123",
-       "mat126"
+       "mat002",
+       "mat020",
+       "mat053",
+       "mat122"
       ]
      },
      "inherited_params": {
@@ -511408,8 +510279,8 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat045",
-       "mat123"
+       "mat032",
+       "mat053"
       ]
      },
      "inherited_params": {
@@ -511608,7 +510479,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
-       "mat037",
+       "mat087",
        "mat142",
        "mat144"
       ],
@@ -511810,10 +510681,10 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat006",
        "mat090",
        "mat103",
        "mat114",
-       "mat121",
        "mat129",
        "mat133",
        "mat139",
@@ -512851,8 +511722,8 @@
        "scale_factor": 1.0
       },
       "material_ids": [
-       "mat036",
        "mat072",
+       "mat087",
        "mat145"
       ],
       "default_count": 1
@@ -513053,9 +511924,9 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat020",
        "mat027",
        "mat030",
-       "mat040",
        "mat063"
       ],
       "default_count": 1
@@ -513282,7 +512153,7 @@
       },
       "material_ids": [
        "mat002",
-       "mat044"
+       "mat087"
       ],
       "default_count": 1
      },
@@ -513382,7 +512253,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
-       "mat044",
+       "mat087",
        "mat142"
       ],
       "default_count": 1
@@ -513922,7 +512793,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
-       "mat035",
+       "mat087",
        "mat128",
        "mat142",
        "mat144"
@@ -514026,7 +512897,7 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat042",
+       "mat047",
        "mat060"
       ]
      },
@@ -514143,7 +513014,6 @@
        "scale_factor": 1.0
       },
       "material_ids": [
-       "mat042",
        "mat047",
        "mat142"
       ],
@@ -514371,7 +513241,7 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat043",
+       "mat060",
        "mat069",
        "mat078",
        "mat091"
@@ -514482,15 +513352,13 @@
       "material_ids": [
        "mat002",
        "mat003",
-       "mat008",
-       "mat015",
        "mat022",
        "mat027",
        "mat029",
        "mat030",
-       "mat036",
        "mat063",
-       "mat072"
+       "mat072",
+       "mat087"
       ],
       "default_count": 1
      },
@@ -514631,7 +513499,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
-       "mat008",
+       "mat002",
        "mat019",
        "mat022",
        "mat059",
@@ -514778,8 +513646,8 @@
        "scale_factor": 1.0
       },
       "material_ids": [
-       "mat008",
-       "mat036"
+       "mat002",
+       "mat087"
       ],
       "default_count": 1
      },
@@ -514926,7 +513794,7 @@
       "material_ids": [
        "mat009",
        "mat010",
-       "mat040",
+       "mat020",
        "mat138",
        "mat143",
        "mat147",
@@ -515259,9 +514127,9 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat008",
+       "mat002",
        "mat022",
-       "mat036"
+       "mat087"
       ]
      },
      "inherited_params": {
@@ -515634,12 +514502,12 @@
       "default_count": 1,
       "material_ids": [
        "mat002",
-       "mat035",
-       "mat038",
+       "mat006",
        "mat050",
        "mat052",
        "mat055",
        "mat064",
+       "mat087",
        "mat090",
        "mat099",
        "mat100",
@@ -515650,7 +514518,6 @@
        "mat105",
        "mat110",
        "mat114",
-       "mat121",
        "mat127",
        "mat129",
        "mat133",
@@ -516433,8 +515300,8 @@
       "material_ids": [
        "mat003",
        "mat027",
-       "mat042",
-       "mat043",
+       "mat047",
+       "mat060",
        "mat089",
        "mat109",
        "mat110",
@@ -516557,9 +515424,9 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
+       "mat002",
        "mat072",
-       "mat122",
-       "mat126"
+       "mat122"
       ],
       "default_count": 1
      },
@@ -516988,9 +515855,7 @@
       "default_count": 1,
       "material_ids": [
        "mat002",
-       "mat035",
-       "mat036",
-       "mat037"
+       "mat087"
       ]
      },
      "inherited_params": {
@@ -517281,9 +516146,9 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat045",
+       "mat032",
+       "mat053",
        "mat089",
-       "mat123",
        "mat141"
       ],
       "default_count": 1
@@ -517472,8 +516337,8 @@
       "used_in_count": 0,
       "material_ids": [
        "mat002",
-       "mat035",
        "mat072",
+       "mat087",
        "mat091"
       ],
       "technology_ids": [
@@ -517565,8 +516430,8 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat035",
-       "mat040",
+       "mat020",
+       "mat087",
        "mat136"
       ],
       "technology_ids": [
@@ -518222,11 +517087,11 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
+       "mat002",
        "mat064",
        "mat066",
        "mat110",
-       "mat122",
-       "mat126"
+       "mat122"
       ],
       "default_count": 1
      },
@@ -518315,7 +517180,7 @@
       "used_in_count": 0,
       "default_count": 1,
       "material_ids": [
-       "mat035",
+       "mat087",
        "mat135",
        "mat140"
       ]
@@ -518494,10 +517359,10 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
+       "mat020",
        "mat027",
        "mat030",
-       "mat038",
-       "mat040",
+       "mat055",
        "mat063",
        "mat144"
       ],
@@ -518833,8 +517698,7 @@
        "mat053",
        "mat081",
        "mat090",
-       "mat122",
-       "mat123"
+       "mat122"
       ]
      },
      "inherited_params": {
@@ -519344,13 +518208,11 @@
       "default_count": 48,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
        "mat072",
-       "mat122",
-       "mat126"
+       "mat122"
       ]
      },
      "inherited_params": {
@@ -519835,7 +518697,7 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat042",
+       "mat047",
        "mat141"
       ]
      },
@@ -519998,7 +518860,7 @@
        "mat031",
        "mat032",
        "mat033",
-       "mat035",
+       "mat087",
        "mat133",
        "mat142",
        "mat144"
@@ -521853,7 +520715,6 @@
       "default_count": 48,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -522021,13 +520882,11 @@
       "default_count": 48,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
        "mat072",
-       "mat122",
-       "mat126"
+       "mat122"
       ]
      },
      "inherited_params": {
@@ -522750,11 +521609,11 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat007",
        "mat080",
        "mat118",
        "mat142",
        "mat144",
-       "mat150",
        "mat151"
       ]
      },
@@ -523005,13 +521864,11 @@
       },
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
        "mat072",
-       "mat122",
-       "mat126"
+       "mat122"
       ],
       "default_count": 1
      },
@@ -523725,13 +522582,11 @@
       },
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
        "mat072",
-       "mat122",
-       "mat126"
+       "mat122"
       ],
       "default_count": 1
      },
@@ -526190,11 +525045,11 @@
       "used_in_count": 67,
       "default_count": 1,
       "material_ids": [
+       "mat002",
        "mat009",
        "mat010",
-       "mat042",
+       "mat047",
        "mat122",
-       "mat126",
        "mat138",
        "mat141",
        "mat143",
@@ -526345,7 +525200,6 @@
       "default_count": 1,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -526730,12 +525584,12 @@
       ],
       "used_in_count": 34,
       "material_ids": [
+       "mat006",
        "mat009",
        "mat010",
        "mat090",
        "mat103",
        "mat114",
-       "mat121",
        "mat129",
        "mat133",
        "mat138",
@@ -526961,12 +525815,11 @@
       "used_in_count": 34,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
-       "mat038",
        "mat052",
+       "mat055",
        "mat072",
        "mat100",
        "mat101",
@@ -527116,9 +525969,9 @@
       "used_in_count": 34,
       "material_ids": [
        "mat017",
+       "mat020",
        "mat031",
        "mat033",
-       "mat040",
        "mat046",
        "mat116",
        "mat117",
@@ -527191,11 +526044,11 @@
       "used_in_count": 34,
       "material_ids": [
        "mat004",
+       "mat006",
        "mat066",
        "mat090",
        "mat103",
        "mat114",
-       "mat121",
        "mat128",
        "mat129",
        "mat133",
@@ -527639,9 +526492,9 @@
       ],
       "used_in_count": 34,
       "material_ids": [
+       "mat002",
        "mat009",
        "mat010",
-       "mat015",
        "mat138",
        "mat143",
        "mat147",
@@ -527716,7 +526569,7 @@
       "used_in_count": 34,
       "material_ids": [
        "mat028",
-       "mat042",
+       "mat047",
        "mat142"
       ],
       "technology_ids": [],
@@ -527784,7 +526637,7 @@
       ],
       "used_in_count": 34,
       "material_ids": [
-       "mat035",
+       "mat087",
        "mat135",
        "mat142"
       ],
@@ -528004,12 +526857,12 @@
       ],
       "used_in_count": 34,
       "material_ids": [
+       "mat006",
        "mat009",
        "mat010",
        "mat090",
        "mat103",
        "mat114",
-       "mat121",
        "mat129",
        "mat133",
        "mat138",
@@ -528087,8 +526940,8 @@
        "mat031",
        "mat032",
        "mat033",
-       "mat035",
-       "mat038",
+       "mat055",
+       "mat087",
        "mat142"
       ],
       "technology_ids": [],
@@ -528158,8 +527011,8 @@
       "material_ids": [
        "mat027",
        "mat030",
-       "mat035",
        "mat063",
+       "mat087",
        "mat135",
        "mat142"
       ],
@@ -528353,7 +527206,6 @@
       "used_in_count": 17,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
@@ -528409,10 +527261,10 @@
       ],
       "used_in_count": 17,
       "material_ids": [
+       "mat006",
        "mat090",
        "mat103",
        "mat114",
-       "mat121",
        "mat129",
        "mat133",
        "mat139",
@@ -528517,10 +527369,10 @@
       ],
       "used_in_count": 17,
       "material_ids": [
+       "mat006",
        "mat090",
        "mat103",
        "mat114",
-       "mat121",
        "mat129",
        "mat133",
        "mat139",
@@ -528575,12 +527427,11 @@
       "used_in_count": 17,
       "material_ids": [
        "mat002",
-       "mat015",
        "mat027",
        "mat029",
        "mat030",
-       "mat038",
        "mat052",
+       "mat055",
        "mat072",
        "mat100",
        "mat146"
@@ -528909,7 +527760,7 @@
       ],
       "used_in_count": 17,
       "material_ids": [
-       "mat035",
+       "mat087",
        "mat117",
        "mat142",
        "mat152"
@@ -529016,7 +527867,7 @@
       "material_ids": [
        "mat009",
        "mat010",
-       "mat036",
+       "mat087",
        "mat138",
        "mat143",
        "mat147",
@@ -529071,12 +527922,12 @@
       ],
       "used_in_count": 17,
       "material_ids": [
+       "mat006",
        "mat009",
        "mat010",
        "mat090",
        "mat103",
        "mat114",
-       "mat121",
        "mat129",
        "mat133",
        "mat138",
@@ -529193,7 +528044,7 @@
        "mat031",
        "mat032",
        "mat033",
-       "mat038",
+       "mat055",
        "mat142"
       ],
       "technology_ids": [],
@@ -529646,11 +528497,11 @@
       ],
       "used_in_count": 4,
       "material_ids": [
-       "mat035",
+       "mat006",
+       "mat087",
        "mat090",
        "mat103",
        "mat114",
-       "mat121",
        "mat129",
        "mat133",
        "mat139",
@@ -529957,7 +528808,7 @@
       "used_in_count": 7,
       "material_ids": [
        "mat005",
-       "mat038",
+       "mat055",
        "mat147"
       ],
       "technology_ids": [
@@ -530288,8 +529139,8 @@
       "material_ids": [
        "mat027",
        "mat030",
-       "mat035",
        "mat063",
+       "mat087",
        "mat108",
        "mat113",
        "mat135"
@@ -530384,8 +529235,8 @@
        "mat031",
        "mat032",
        "mat033",
-       "mat035",
-       "mat038",
+       "mat055",
+       "mat087",
        "mat142"
       ],
       "technology_ids": [],
@@ -530632,12 +529483,12 @@
       ],
       "used_in_count": 167,
       "material_ids": [
+       "mat007",
        "mat020",
        "mat074",
        "mat080",
        "mat118",
        "mat119",
-       "mat150",
        "mat151"
       ],
       "technology_ids": [],
@@ -531490,14 +530341,14 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat008",
+       "mat002",
+       "mat007",
        "mat027",
        "mat030",
        "mat032",
        "mat063",
        "mat080",
        "mat118",
-       "mat150",
        "mat151"
       ],
       "technology_ids": [],
@@ -531525,13 +530376,13 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat008",
+       "mat002",
+       "mat007",
        "mat027",
        "mat030",
        "mat063",
        "mat080",
        "mat118",
-       "mat150",
        "mat151"
       ],
       "technology_ids": [],
@@ -531559,13 +530410,13 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat008",
+       "mat002",
+       "mat007",
        "mat027",
        "mat030",
        "mat063",
        "mat080",
        "mat118",
-       "mat150",
        "mat151"
       ],
       "technology_ids": [],
