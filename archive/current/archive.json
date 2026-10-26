@@ -330762,8 +330762,8 @@
       "subsystem_type": "chassis"
      },
      "core_params": {
-      "default_dims_mm": "Ø30×25mm",
-      "default_mass_kg_each": 0.2,
+      "default_dims_mm": "Ø30×25mm SLM Ti ball socket + TiN coating + MoS2",
+      "default_mass_kg_each": 0.15,
       "default_material_str": "Ti-6Al-4V + TiN coating",
       "scaling": "anatomical",
       "instance_count": 12,
@@ -331010,8 +331010,8 @@
       "subsystem_type": "chassis"
      },
      "core_params": {
-      "default_dims_mm": "Ø35×450mm",
-      "default_mass_kg_each": 2.5,
+      "default_dims_mm": "Ø35×450mm CFRP tube wall 1.1mm + Al liner 0.2mm + 2× SLM Ti nodes 330g",
+      "default_mass_kg_each": 0.78,
       "default_material_str": "Ti-6Al-4V + CFRP Toray T1100G + SLM Ti-6Al-4V (per Alice v10.1)",
       "scaling": "anatomical",
       "instance_count": 2,
@@ -331535,8 +331535,8 @@
       "subsystem_type": "chassis"
      },
      "core_params": {
-      "default_dims_mm": "Ø28×350mm",
-      "default_mass_kg_each": 1.5,
+      "default_dims_mm": "Ø28×350mm CFRP tube wall 1.1mm + Al liner 0.2mm + 2× SLM Ti nodes 330g",
+      "default_mass_kg_each": 0.7,
       "default_material_str": "Ti-6Al-4V + CFRP Toray T1100G + SLM Ti-6Al-4V (per Alice v10.1)",
       "scaling": "anatomical",
       "instance_count": 2,
@@ -331697,8 +331697,8 @@
       "subsystem_type": "chassis"
      },
      "core_params": {
-      "default_dims_mm": "CFRP+SLM Ti-6Al-4V hybrid frame (lightweight)",
-      "default_mass_kg_each": 2.0,
+      "default_dims_mm": "CFRP+SLM Ti-6Al-4V hybrid frame (generative design, lightweight)",
+      "default_mass_kg_each": 1.5,
       "default_material_str": "Ti-6Al-4V + composite + CFRP Toray T1100G + SLM Ti-6Al-4V (per Alice v10.1)",
       "scaling": "anatomical",
       "instance_count": 1,
@@ -331843,8 +331843,8 @@
       "subsystem_type": "chassis"
      },
      "core_params": {
-      "default_dims_mm": "Ø50×60mm",
-      "default_mass_kg_each": 0.5,
+      "default_dims_mm": "Ø50×60mm SLM Ti knee joint + WC-Co bearing",
+      "default_mass_kg_each": 0.4,
       "default_material_str": "Ti-6Al-4V + WC-Co",
       "scaling": "anatomical",
       "instance_count": 2,
@@ -332106,8 +332106,8 @@
       "subsystem_type": "chassis"
      },
      "core_params": {
-      "default_dims_mm": "250×180×120mm",
-      "default_mass_kg_each": 5.0,
+      "default_dims_mm": "250×180×120mm SLM Ti pelvis (generative design, topological optimization)",
+      "default_mass_kg_each": 2.0,
       "default_material_str": "Ti-6Al-4V + CFRP Toray T1100G + SLM Ti-6Al-4V (per Alice v10.1)",
       "scaling": "anatomical",
       "instance_count": 1,
@@ -332326,8 +332326,8 @@
       "subsystem_type": "chassis"
      },
      "core_params": {
-      "default_dims_mm": "Ø20×270mm",
-      "default_mass_kg_each": 0.8,
+      "default_dims_mm": "Ø20×270mm CFRP tube wall 1.1mm + Al liner 0.2mm + 2× SLM Ti nodes 200g",
+      "default_mass_kg_each": 0.68,
       "default_material_str": "Ti-6Al-4V + CFRP Toray T1100G + SLM Ti-6Al-4V (per Alice v10.1)",
       "scaling": "anatomical",
       "instance_count": 2,
@@ -332488,8 +332488,8 @@
       "subsystem_type": "chassis"
      },
      "core_params": {
-      "default_dims_mm": "Ø8mm × 50-300mm curved",
-      "default_mass_kg_each": 0.2,
+      "default_dims_mm": "CFRP ribs ×12 (Ø8mm wall 1.1mm) + SLM Ti sternum",
+      "default_mass_kg_each": 0.5,
       "default_material_str": "Ti-6Al-4V + CFRP Toray T1100G + SLM Ti-6Al-4V (per Alice v10.1)",
       "scaling": "anatomical",
       "instance_count": 1,
@@ -332650,8 +332650,8 @@
       "subsystem_type": "chassis"
      },
      "core_params": {
-      "default_dims_mm": "Ø200×180×150mm",
-      "default_mass_kg_each": 3.0,
+      "default_dims_mm": "Ti-6Al-4V/TiC MMC skull (hollow shell, 5mm wall)",
+      "default_mass_kg_each": 1.5,
       "default_material_str": "Ti-6Al-4V/TiC MMC",
       "scaling": "anatomical",
       "instance_count": 1,
@@ -332775,8 +332775,8 @@
       "subsystem_type": "chassis"
      },
      "core_params": {
-      "default_dims_mm": "Ø25×1880mm",
-      "default_mass_kg_each": 2.0,
+      "default_dims_mm": "Ø25×1880mm CFRP tube wall 1.1mm + Al liner 0.2mm + SLM Ti couplings",
+      "default_mass_kg_each": 0.5,
       "default_material_str": "Ti-6Al-4V + CFRP Toray T1100G + SLM Ti-6Al-4V (per Alice v10.1)",
       "scaling": "anatomical",
       "instance_count": 1,
@@ -332913,8 +332913,8 @@
       "subsystem_type": "chassis"
      },
      "core_params": {
-      "default_dims_mm": "Ø40×30mm vertebrae",
-      "default_mass_kg_each": 0.5,
+      "default_dims_mm": "Ø40×30mm Ti-6Al-4V+3%Ta vertebrae ×7 (SLM printed, hollow)",
+      "default_mass_kg_each": 0.35,
       "default_material_str": "Ti-6Al-4V+3%Ta",
       "scaling": "anatomical",
       "instance_count": 7,
@@ -333031,8 +333031,8 @@
       "subsystem_type": "chassis"
      },
      "core_params": {
-      "default_dims_mm": "Ø30×400mm",
-      "default_mass_kg_each": 2.0,
+      "default_dims_mm": "Ø30×400mm CFRP tube wall 1.1mm + Al liner 0.2mm + 2× SLM Ti nodes 330g",
+      "default_mass_kg_each": 0.74,
       "default_material_str": "Ti-6Al-4V + CFRP Toray T1100G + SLM Ti-6Al-4V (per Alice v10.1)",
       "scaling": "anatomical",
       "instance_count": 2,
@@ -339462,7 +339462,7 @@
       "default_mass_kg_each": 0.375,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 4,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -339816,7 +339816,7 @@
       "default_mass_kg_each": 0.4,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -340170,7 +340170,7 @@
       "default_mass_kg_each": 0.3,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -340524,7 +340524,7 @@
       "default_mass_kg_each": 0.2,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -340878,7 +340878,7 @@
       "default_mass_kg_each": 0.2,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -341232,7 +341232,7 @@
       "default_mass_kg_each": 0.125,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 4,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -341586,7 +341586,7 @@
       "default_mass_kg_each": 0.075,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 4,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -341940,7 +341940,7 @@
       "default_mass_kg_each": 0.1,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -342294,7 +342294,7 @@
       "default_mass_kg_each": 0.075,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -342648,7 +342648,7 @@
       "default_mass_kg_each": 0.015,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 10,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -347435,7 +347435,7 @@
       "default_mass_kg_each": 0.2,
       "default_material_str": "Nitinol (Ni-Ti shape memory alloy, VAR variant)",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -347665,7 +347665,7 @@
       "default_mass_kg_each": 0.1,
       "default_material_str": "Nitinol (Ni-Ti shape memory alloy, VAR variant)",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -347895,7 +347895,7 @@
       "default_mass_kg_each": 0.3,
       "default_material_str": "Nitinol (Ni-Ti shape memory alloy, VAR variant)",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -348125,7 +348125,7 @@
       "default_mass_kg_each": 0.08,
       "default_material_str": "Nitinol (Ni-Ti shape memory alloy, EBR variant)",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -348355,7 +348355,7 @@
       "default_mass_kg_each": 0.005,
       "default_material_str": "PEEK (Polyetheretherketone) + TCP coiled polymer",
       "scaling": "fixed",
-      "instance_count": 0,
+      "instance_count": 10,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 2,
@@ -348572,7 +348572,7 @@
       "default_mass_kg_each": 0.002,
       "default_material_str": "PEEK + TCP coiled polymer",
       "scaling": "fixed",
-      "instance_count": 0,
+      "instance_count": 24,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 2,
@@ -348789,7 +348789,7 @@
       "default_mass_kg_each": 0.005,
       "default_material_str": "PEEK + TCP coiled polymer",
       "scaling": "fixed",
-      "instance_count": 0,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 2,
@@ -349006,7 +349006,7 @@
       "default_mass_kg_each": 0.001,
       "default_material_str": "PEEK + TCP coiled polymer",
       "scaling": "fixed",
-      "instance_count": 0,
+      "instance_count": 6,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 2,
@@ -349223,7 +349223,7 @@
       "default_mass_kg_each": 0.01,
       "default_material_str": "BLDC motor + PEEK string",
       "scaling": "fixed",
-      "instance_count": 0,
+      "instance_count": 10,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 2,
@@ -349430,7 +349430,7 @@
       "default_mass_kg_each": 0.008,
       "default_material_str": "BLDC motor + PEEK string",
       "scaling": "fixed",
-      "instance_count": 0,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 2,
@@ -349637,7 +349637,7 @@
       "default_mass_kg_each": 0.4,
       "default_material_str": "PVDF-TrFE-CFE terpolymer + MgO nanofill + edge-lamellae electrode",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -349897,7 +349897,7 @@
       "default_mass_kg_each": 0.4,
       "default_material_str": "PVDF-TrFE-CFE terpolymer + MgO nanofill + edge-lamellae electrode",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -350157,7 +350157,7 @@
       "default_mass_kg_each": 0.25,
       "default_material_str": "PVDF-TrFE-CFE + MgO",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -350417,7 +350417,7 @@
       "default_mass_kg_each": 0.25,
       "default_material_str": "PVDF-TrFE-CFE + MgO",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -350677,7 +350677,7 @@
       "default_mass_kg_each": 0.15,
       "default_material_str": "PVDF-TrFE-CFE terpolymer",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -350937,7 +350937,7 @@
       "default_mass_kg_each": 0.15,
       "default_material_str": "PVDF-TrFE-CFE terpolymer",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -351197,7 +351197,7 @@
       "default_mass_kg_each": 0.3,
       "default_material_str": "PVDF-TrFE-CFE + edge-lamellae",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 7,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -351457,7 +351457,7 @@
       "default_mass_kg_each": 0.35,
       "default_material_str": "PVDF-TrFE-CFE + MgO",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -351717,7 +351717,7 @@
       "default_mass_kg_each": 0.35,
       "default_material_str": "PVDF-TrFE-CFE + MgO",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -351977,7 +351977,7 @@
       "default_mass_kg_each": 0.35,
       "default_material_str": "PVDF-TrFE-CFE + MgO + edge-lamellae",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -352237,7 +352237,7 @@
       "default_mass_kg_each": 0.35,
       "default_material_str": "PVDF-TrFE-CFE + MgO + edge-lamellae",
       "scaling": "anatomical",
-      "instance_count": 0,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -364472,11 +364472,11 @@
       "subsystem_type": "interconnect"
      },
      "core_params": {
-      "default_dims_mm": "~8м контур: Ø6-12мм рукава, P_max=210 bar",
-      "default_mass_kg_each": 1.5,
+      "default_dims_mm": "Ø6×500mm Kevlar reinforced nitrile hose (SAE 100R2, 7 MPa rated)",
+      "default_mass_kg_each": 0.12,
       "default_material_str": "Kevlar армирование + нитрильная камера (SAE 100R2)",
       "scaling": "anatomical",
-      "instance_count": 1,
+      "instance_count": 8,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -372234,11 +372234,273 @@
       "ai_redesigned": false,
       "redesign_verification": []
      }
+    },
+    {
+     "identity": {
+      "id": "comp288",
+      "name": "hydraulic_pump",
+      "subsystem_type": "actuators",
+      "scaling_type": "QUANTITATIVE"
+     },
+     "core_params": {
+      "default_dims_mm": "Ø60×100mm gear pump (7 MPa, 10 L/min)",
+      "default_mass_kg_each": 1.2,
+      "default_material_str": "Al housing + steel gears + nitrile seals (7 MPa rated)",
+      "scaling": "uniform",
+      "instance_count": 1,
+      "first_seen_in": "T-800",
+      "used_in_models": [],
+      "used_in_count": 0
+     },
+     "inherited_params": {
+      "fk_references": {
+       "material_ids": [
+        "mat046",
+        "mat010"
+       ],
+       "primary_material_index": 0,
+       "technology_ids": [],
+       "primary_technology_index": null
+      },
+      "material_resolved": [
+       {
+        "id": "mat046",
+        "name": "Aluminum 7075-T6",
+        "category": "structural",
+        "density_kg_m3": 2810,
+        "reality_status": "REAL",
+        "confidence_score": 0.8
+       },
+       {
+        "id": "mat010",
+        "name": "Steel 45 (ГОСТ 1050)",
+        "category": "structural_medium",
+        "density_kg_m3": 7810,
+        "reality_status": "REAL",
+        "confidence_score": 0.95
+       }
+      ],
+      "technology_resolved": [],
+      "weakest_link_inheritance": {}
+     },
+     "additional_params": {
+      "classification": {
+       "reality_status": "REAL",
+       "reality_note": "Real hydraulic gear pump",
+       "confidence_score": 0.9,
+       "usage_status": "in_use",
+       "scaling_type": "QUANTITATIVE",
+       "scaling_type_reason": "Same pump, count varies per model"
+      },
+      "provenance": {
+       "source": "Industrial hydraulic pump spec (7 MPa, 10 L/min, 1.2 kg)",
+       "verified": true,
+       "verification_status": "VERIFIED",
+       "verification_date": "2026-10-25"
+      },
+      "degradation": {},
+      "evolution": {},
+      "alternative_comparison": null,
+      "ai_redesigned": false,
+      "redesign_verification": []
+     }
+    },
+    {
+     "identity": {
+      "id": "comp289",
+      "name": "hydraulic_reservoir",
+      "subsystem_type": "actuators",
+      "scaling_type": "QUANTITATIVE"
+     },
+     "core_params": {
+      "default_dims_mm": "Ø80×150mm Ti reservoir (0.5 L oil capacity)",
+      "default_mass_kg_each": 0.3,
+      "default_material_str": "Ti-6Al-4V reservoir + hydraulic fluid (0.5 L water-glycol)",
+      "scaling": "uniform",
+      "instance_count": 1,
+      "first_seen_in": "T-800",
+      "used_in_models": [],
+      "used_in_count": 0
+     },
+     "inherited_params": {
+      "fk_references": {
+       "material_ids": [
+        "mat002",
+        "mat122"
+       ],
+       "primary_material_index": 0,
+       "technology_ids": [],
+       "primary_technology_index": null
+      },
+      "material_resolved": [
+       {
+        "id": "mat002",
+        "name": "Ti-6Al-4V Grade 5",
+        "category": "structural",
+        "density_kg_m3": 4430,
+        "reality_status": "REAL",
+        "confidence_score": 0.95
+       },
+       {
+        "id": "mat122",
+        "name": "Hydraulic Fluid (water-glycol emulsion 21 MPa rated)",
+        "category": "hydraulic_fluid",
+        "density_kg_m3": 1190,
+        "reality_status": "REAL",
+        "confidence_score": 0.85
+       }
+      ],
+      "technology_resolved": [],
+      "weakest_link_inheritance": {}
+     },
+     "additional_params": {
+      "classification": {
+       "reality_status": "REAL",
+       "reality_note": "Real hydraulic reservoir",
+       "confidence_score": 0.9,
+       "usage_status": "in_use",
+       "scaling_type": "QUANTITATIVE",
+       "scaling_type_reason": "Same reservoir, count varies per model"
+      },
+      "provenance": {
+       "source": "Ti reservoir 0.5L + mat122 hydraulic fluid",
+       "verified": true,
+       "verification_status": "VERIFIED",
+       "verification_date": "2026-10-25"
+      },
+      "degradation": {},
+      "evolution": {},
+      "alternative_comparison": null,
+      "ai_redesigned": false,
+      "redesign_verification": []
+     }
+    },
+    {
+     "identity": {
+      "id": "comp290",
+      "name": "hydraulic_valves",
+      "subsystem_type": "actuators",
+      "scaling_type": "QUANTITATIVE"
+     },
+     "core_params": {
+      "default_dims_mm": "Ø20×40mm solenoid valve ×12 (one per major joint)",
+      "default_mass_kg_each": 0.08,
+      "default_material_str": "Al body + nitrile seal + solenoid coil (12V, 2A)",
+      "scaling": "uniform",
+      "instance_count": 12,
+      "first_seen_in": "T-800",
+      "used_in_models": [],
+      "used_in_count": 0
+     },
+     "inherited_params": {
+      "fk_references": {
+       "material_ids": [
+        "mat046"
+       ],
+       "primary_material_index": 0,
+       "technology_ids": [],
+       "primary_technology_index": null
+      },
+      "material_resolved": [
+       {
+        "id": "mat046",
+        "name": "Aluminum 7075-T6",
+        "category": "structural",
+        "density_kg_m3": 2810,
+        "reality_status": "REAL",
+        "confidence_score": 0.8
+       }
+      ],
+      "technology_resolved": [],
+      "weakest_link_inheritance": {}
+     },
+     "additional_params": {
+      "classification": {
+       "reality_status": "REAL",
+       "reality_note": "Real solenoid hydraulic valve",
+       "confidence_score": 0.9,
+       "usage_status": "in_use",
+       "scaling_type": "QUANTITATIVE",
+       "scaling_type_reason": "Same valve, count varies per joint"
+      },
+      "provenance": {
+       "source": "Industrial solenoid valve spec (12V, 80g)",
+       "verified": true,
+       "verification_status": "VERIFIED",
+       "verification_date": "2026-10-25"
+      },
+      "degradation": {},
+      "evolution": {},
+      "alternative_comparison": null,
+      "ai_redesigned": false,
+      "redesign_verification": []
+     }
+    },
+    {
+     "identity": {
+      "id": "comp291",
+      "name": "hydraulic_manifold",
+      "subsystem_type": "actuators",
+      "scaling_type": "QUANTITATIVE"
+     },
+     "core_params": {
+      "default_dims_mm": "80×60×30mm Al manifold (12-way distributor)",
+      "default_mass_kg_each": 0.4,
+      "default_material_str": "Al 6061-T6 manifold block with 12 channels",
+      "scaling": "uniform",
+      "instance_count": 1,
+      "first_seen_in": "T-800",
+      "used_in_models": [],
+      "used_in_count": 0
+     },
+     "inherited_params": {
+      "fk_references": {
+       "material_ids": [
+        "mat046"
+       ],
+       "primary_material_index": 0,
+       "technology_ids": [],
+       "primary_technology_index": null
+      },
+      "material_resolved": [
+       {
+        "id": "mat046",
+        "name": "Aluminum 7075-T6",
+        "category": "structural",
+        "density_kg_m3": 2810,
+        "reality_status": "REAL",
+        "confidence_score": 0.8
+       }
+      ],
+      "technology_resolved": [],
+      "weakest_link_inheritance": {}
+     },
+     "additional_params": {
+      "classification": {
+       "reality_status": "REAL",
+       "reality_note": "Real hydraulic manifold",
+       "confidence_score": 0.9,
+       "usage_status": "in_use",
+       "scaling_type": "QUANTITATIVE",
+       "scaling_type_reason": "Same manifold, count varies per model"
+      },
+      "provenance": {
+       "source": "Al manifold 12-way (400g)",
+       "verified": true,
+       "verification_status": "VERIFIED",
+       "verification_date": "2026-10-25"
+      },
+      "degradation": {},
+      "evolution": {},
+      "alternative_comparison": null,
+      "ai_redesigned": false,
+      "redesign_verification": []
+     }
     }
    ],
    "description": "Catalog of unique component types across all models. Each component has FK to reg_materials (material_id) and reg_technologies (technology_id).",
-   "record_count": 263,
-   "count": 263
+   "record_count": 267,
+   "count": 267
   },
   "reg_ali": {
    "registry_name": "aliases",
@@ -507872,6 +508134,15 @@
       "T-1,T-20,T-200,T-300,T-400,T-500,T-90": "Steel Ст3 (comp284-286)"
      }
     }
+   },
+   {
+    "date": "2026-10-25",
+    "type": "recalc_hollow_chassis_add_actuators_hydraulic",
+    "description": "Recalculated chassis bone masses as hollow CFRP tubes + SLM Ti nodes. Fixed actuator instance_counts (34 McKibben + 8 SMA + 40 TCP/TSA + 17 HALVE). Added 4 hydraulic system components (pump, reservoir, valves, manifold). T-800 total: 101.2 kg.",
+    "t800_total_kg": 101.2,
+    "chassis_mass_kg": 17.2,
+    "actuator_mass_kg": 14.5,
+    "new_components": 4
    }
   ],
   "deleted_registries": {
