@@ -1,9 +1,11 @@
 {
-  "latest_date": "2026-10-23",
-  "latest_iteration": 543,
-  "latest_file": "543.md",
-  "last_updated": "2026-10-23T20:00:00+00:00",
+  "latest_date": "2026-10-26",
+  "latest_iteration": 602,
+  "latest_file": "602.md",
+  "last_updated": "2026-10-26T16:00:00+00:00",
   "format": "counter-based",
-  "recovered_at": "2026-10-23 (HTML upload from 2026-10-23 session)",
-  "recovered_count": 9
+  "recovered_from_html": true,
+  "total_html_messages": 75,
+  "total_saved_iterations": 75,
+  "recovery_notes": "75 user+AI pairs from uploaded HTML. All now saved to GitHub."
 }
