@@ -1,7 +1,7 @@
-# Skynet Archive — Статья v2.12 (synchronized)
+# Skynet Archive — Статья vv2.12 (synchronized)
 
-**Дата генерации:** 2026-10-24 (synchronized with archive)
-**Версия архива:** v2.12
+**Дата генерации:** 2026-10-26 (synchronized with archive)
+**Версия архива:** vv2.12
 **Schema:** 2.0.2 (with implementation_references to algorithm_v3.md)
 **Pipeline:** v3.1 (pipeline.py orchestrator + pipeline_engine.py engine)
 
@@ -9,13 +9,13 @@
 
 ### Метрики
 - Schema: v2.0.2
-- Archive: v2.12
-- Registries: 22
+- Archive: vv2.12
+- Registries: 21
 - Models: 167
-- Components: 255 (с scaling_type: 255/255)
-- Materials: 134
-- Technologies: 182
-- Subsystem layouts: 167
+- Components: 336 (с scaling_type: 255/255)
+- Materials: 137
+- Technologies: 205
+- Subsystem layouts: 6450
 
 ### scaling_type классификация компонентов
 - QUANTITATIVE: 187
@@ -88,3 +88,21 @@
 - **v3.0** (2026-10-22): pipeline_v3.py + process_message.py orchestrator
 - **v3.1** (2026-10-24): переименование — pipeline.py (orchestrator) + pipeline_engine.py (engine),
   full mode по умолчанию, counter-based во всех фазах, implementation_references в schema
+
+
+## Синхронизация (2026-10-26)
+
+- Schema: 2.0.2 (21 registries defined)
+- Archive: v2.12 (21 registries)
+- Article: synchronized with archive
+- Scripts: 102 Python scripts in /scripts/
+
+### Актуальные метрики
+- Registries: 21
+- Models: 167
+- Components: 336
+- Materials: 137
+- Technologies: 205
+- Subsystem types: 13
+- Subsystem instances: 1550
+- reg_sub_layout variants: 6450

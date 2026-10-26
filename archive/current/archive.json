@@ -781993,7 +781993,10 @@
     "_external_files": 1
    },
    "total_fields_removed": 1029669
-  }
+  },
+  "sync_checked_at": "2026-10-26T06:01:27.318819+00:00",
+  "sync_status": "synchronized",
+  "sync_registries_count": 21
  },
  "root_block": {
   "count": 1,
