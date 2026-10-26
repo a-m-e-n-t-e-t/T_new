@@ -28,7 +28,8 @@
      "core_params": {
       "endoskeleton_base": "Ti-6Al-4V",
       "endoskeleton_material": "Ti-6Al-4V",
-      "additional_fields": {}
+      "additional_fields": {},
+      "base_model_note": "BASELINE for Ti-6Al-4V humanoid models"
      },
      "inherited_params": {
       "weakest_link_inheritance": {
@@ -2311,9 +2312,10 @@
       "wikipedia_summary": "T-1000 — fictional machine in the Terminator franchise. Main antagonist in 'Terminator 2: Judgment Day' (1991), portrayed by Robert Patrick. Made of mimetic polyalloy (liquid metal), allows shapeshifting. Created by Skynet AI. Sent back in time to kill John Connor at age 10. Lee Byung-hun played T-1000 in 'Terminator Genisys' (2015). Shapeshifting abilities reused for T-X, T-1001, and Rev-9."
      },
      "core_params": {
-      "endoskeleton_base": "Mimetic polyalloy (liquid metal)",
-      "endoskeleton_material": "Mimetic polyalloy",
-      "additional_fields": {}
+      "endoskeleton_base": "Gallinstan (liquid metal)",
+      "endoskeleton_material": "Gallinstan (liquid metal)",
+      "additional_fields": {},
+      "base_model_note": "BASELINE for liquid metal models (mimetic polyalloy → Gallinstan)"
      },
      "inherited_params": {
       "weakest_link_inheritance": {
@@ -2420,7 +2422,7 @@
        "mass_includes_3level_actuators": true
       },
       "mass_scale": 0.407,
-      "size_scale": 1.0,
+      "size_scale": 0.93,
       "scale_explanation": "mass_scale=0.407 (total mass ratio vs T-800), size_scale=1.000 (linear dim ratio; 1.0=same body form factor)",
       "total_mass_note": "Includes 3-level actuator system (+1.64 kg for SMA+TCP+TSA+HALVE)",
       "physics_validation": {
@@ -4294,9 +4296,10 @@
       "wikipedia_summary": null
      },
      "core_params": {
-      "endoskeleton_base": "Steel",
-      "endoskeleton_material": "Steel Ст3",
-      "additional_fields": {}
+      "endoskeleton_base": "Riveted mild steel",
+      "endoskeleton_material": "Riveted mild steel",
+      "additional_fields": {},
+      "base_model_note": "BASELINE for ранняя_наземная_единица (canon ~500 kg)"
      },
      "inherited_params": {
       "weakest_link_inheritance": {
@@ -4407,7 +4410,9 @@
        "thermal_balance_check": "PASS (heat_gen=1200W, cool=1200W)"
       },
       "canon_reference_mass_kg": "148.7 кг",
-      "derived_mass_kg": 143.035
+      "derived_mass_kg": 143.035,
+      "mass_scale": 1.0,
+      "size_scale": 1.0
      },
      "engineering": {
       "cost_breakdown": {
@@ -4947,9 +4952,10 @@
       "wikipedia_summary": "HK-Aerial (Hunter Killer Aerial) — Skynet VTOL non-humanoid aircraft with lasers/missiles/plasma cannons. Variants in T1 (1984), T2 (1991), T3, Salvation, Genisys, Dark Fate. Length ~44ft, ~6 tons. Dark Fate version has deployable Spider Tank."
      },
      "core_params": {
-      "endoskeleton_base": "Steel",
-      "endoskeleton_material": "Steel Ст3",
-      "additional_fields": {}
+      "endoskeleton_base": "Al 7075-T6",
+      "endoskeleton_material": "Al 7075-T6",
+      "additional_fields": {},
+      "base_model_note": "BASELINE for воздушный_HK models (canon ~6 tons)"
      },
      "inherited_params": {
       "weakest_link_inheritance": {
@@ -5067,7 +5073,9 @@
        "thermal_balance_check": "PASS (heat_gen=12500W, cool=12500W)"
       },
       "canon_reference_mass_kg": "3000 кг",
-      "derived_mass_kg": 1296.046
+      "derived_mass_kg": 1296.046,
+      "mass_scale": 1.0,
+      "size_scale": 1.0
      },
      "engineering": {
       "cost_breakdown": {
@@ -5674,9 +5682,10 @@
       "wikipedia_summary": "HK-Tank (Hunter Killer Tank) — Skynet's ground-based fire support unit. Tracked vehicle with two plasma cannons. Height ~32 ft (~10 m), weight ~60 tons (estimated). Featured in Terminator (1984) and T2 (1991). Slow but heavily armored. Treads are a known vulnerability. Prototype was T-1 (assault robot with dual .50 cal miniguns)."
      },
      "core_params": {
-      "endoskeleton_base": "Steel",
-      "endoskeleton_material": "Steel Ст3",
-      "additional_fields": {}
+      "endoskeleton_base": "RHA steel",
+      "endoskeleton_material": "RHA steel",
+      "additional_fields": {},
+      "base_model_note": "BASELINE for наземный_HK models (canon ~60 tons)"
      },
      "inherited_params": {
       "weakest_link_inheritance": {
@@ -5786,7 +5795,9 @@
        "thermal_balance_check": "PASS (heat_gen=80000W, cool=80000W)"
       },
       "canon_reference_mass_kg": "12797.9 кг",
-      "derived_mass_kg": 2641.396
+      "derived_mass_kg": 2641.396,
+      "mass_scale": 1.0,
+      "size_scale": 1.0
      },
      "engineering": {
       "cost_breakdown": {
@@ -6389,9 +6400,10 @@
       "wikipedia_summary": "T-X (Terminatrix) — fictional cyborg from 'Terminator 3: Rise of the Machines' (2003). Portrayed by Kristanna Loken. Hybrid: T-900 endoskeleton with mimetic polyalloy covering (similar to T-1000). Built by Skynet in 2032. Sent back to 2004 to kill John Connor's future lieutenants. Features onboard weapons (plasma cannon, flamethrower). More advanced than T-1000 in terms of internal weaponry."
      },
      "core_params": {
-      "endoskeleton_base": "T-900",
-      "endoskeleton_material": "Steel Ст3",
-      "additional_fields": {}
+      "endoskeleton_base": "Ti-6Al-4V + Gallinstan exterior",
+      "endoskeleton_material": "Ti-6Al-4V + Gallinstan exterior",
+      "additional_fields": {},
+      "base_model_note": "BASELINE for гибрид (Ti endoskeleton + liquid metal armor)"
      },
      "inherited_params": {
       "weakest_link_inheritance": {
@@ -6502,7 +6514,9 @@
        "thermal_balance_check": "PASS (heat_gen=1500W, cool=1500W)"
       },
       "canon_reference_mass_kg": "133.3 кг",
-      "derived_mass_kg": 164.824
+      "derived_mass_kg": 164.824,
+      "mass_scale": 0.95,
+      "size_scale": 0.97
      },
      "engineering": {
       "cost_breakdown": {
@@ -7276,9 +7290,10 @@
       "wikipedia_summary": "Rev-9 — fictional Terminator from 'Terminator: Dark Fate' (2019), portrayed by Gabriel Luna. Built by Legion (successor to Skynet in alternate timeline). Hybrid design: solid carbon-based endoskeleton surrounded by mimetic polyalloy outer shell (similar to T-X but more advanced). Can split into two separate units (endoskeleton + polyalloy shell) for simultaneous attack. Origin: alternate future where Legion replaced Skynet."
      },
      "core_params": {
-      "endoskeleton_base": "Steel",
-      "endoskeleton_material": "carbon-based",
-      "additional_fields": {}
+      "endoskeleton_base": "Carbon fiber composite",
+      "endoskeleton_material": "Carbon fiber composite",
+      "additional_fields": {},
+      "base_model_note": "BASELINE for альтернативный_производитель (carbon endoskeleton + liquid metal)"
      },
      "inherited_params": {
       "weakest_link_inheritance": {
@@ -7385,7 +7400,9 @@
        "thermal_balance_check": "PASS (heat_gen=1200W, cool=1200W)"
       },
       "canon_reference_mass_kg": "470.4 кг",
-      "derived_mass_kg": 440.196
+      "derived_mass_kg": 440.196,
+      "mass_scale": 0.467,
+      "size_scale": 0.95
      },
      "engineering": {
       "cost_breakdown": {
@@ -8133,7 +8150,8 @@
      "core_params": {
       "endoskeleton_base": "Steel 45",
       "endoskeleton_material": "Steel 45",
-      "additional_fields": {}
+      "additional_fields": {},
+      "base_model_note": "Early humanoid, Steel 45 chassis (canon 220 kg)"
      },
      "inherited_params": {
       "weakest_link_inheritance": {
@@ -8234,7 +8252,7 @@
        "source": "variant/category baseline: T-700 variant (canon: chassis 22kg, height 200cm)",
        "mass_includes_3level_actuators": true
       },
-      "mass_scale": 0.494,
+      "mass_scale": 0.607,
       "size_scale": 0.95,
       "scale_explanation": "mass_scale=0.494 (total mass ratio vs T-800), size_scale=0.950 (linear dim ratio; 1.0=same body form factor)",
       "total_mass_note": "Includes 3-level actuator system (+1.99 kg for SMA+TCP+TSA+HALVE)",
@@ -10071,7 +10089,8 @@
      "core_params": {
       "endoskeleton_base": "Steel 45",
       "endoskeleton_material": "Steel 45",
-      "additional_fields": {}
+      "additional_fields": {},
+      "base_model_note": "BASELINE for Steel 45 humanoid models (canon 800 lbs = 363 kg)"
      },
      "inherited_params": {
       "weakest_link_inheritance": {
@@ -41074,8 +41093,9 @@
      },
      "core_params": {
       "endoskeleton_base": "Ta-10W (coltan)",
-      "endoskeleton_material": "Ta-10W",
-      "additional_fields": {}
+      "endoskeleton_material": "Ta-10W (coltan)",
+      "additional_fields": {},
+      "base_model_note": "BASELINE for Ta-10W humanoid models"
      },
      "inherited_params": {
       "weakest_link_inheritance": {
@@ -41183,7 +41203,7 @@
        "mass_includes_3level_actuators": true
       },
       "mass_scale": 0.61,
-      "size_scale": 0.97,
+      "size_scale": 0.95,
       "scale_explanation": "mass_scale=0.610 (total mass ratio vs T-800), size_scale=0.970 (linear dim ratio; 1.0=same body form factor)",
       "total_mass_note": "Includes 3-level actuator system (+2.46 kg for SMA+TCP+TSA+HALVE)",
       "physics_validation": {
@@ -58033,9 +58053,10 @@
       "wikipedia_summary": null
      },
      "core_params": {
-      "endoskeleton_base": "Steel",
-      "endoskeleton_material": "Steel Ст3",
-      "additional_fields": {}
+      "endoskeleton_base": "Nanomachine composite (Ti-6Al-4V base)",
+      "endoskeleton_material": "Nanomachine composite (Ti-6Al-4V base)",
+      "additional_fields": {},
+      "base_model_note": "BASELINE for трансформированный models (nanomachine-enhanced human)"
      },
      "inherited_params": {
       "weakest_link_inheritance": {
@@ -58135,7 +58156,9 @@
        "thermal_balance_check": "PASS (heat_gen=50W, cool=50W)"
       },
       "canon_reference_mass_kg": "529.1 кг",
-      "derived_mass_kg": 500.025
+      "derived_mass_kg": 500.025,
+      "mass_scale": 0.45,
+      "size_scale": 0.93
      },
      "engineering": {
       "cost_breakdown": {
@@ -63950,9 +63973,10 @@
       "wikipedia_summary": null
      },
      "core_params": {
-      "endoskeleton_base": "Steel",
-      "endoskeleton_material": "Steel Ст3",
-      "additional_fields": {}
+      "endoskeleton_base": "DH36 marine steel",
+      "endoskeleton_material": "DH36 marine steel",
+      "additional_fields": {},
+      "base_model_note": "BASELINE for водный_HK models"
      },
      "inherited_params": {
       "weakest_link_inheritance": {
@@ -64052,7 +64076,9 @@
        "thermal_balance_check": "PASS (heat_gen=60W, cool=100W)"
       },
       "canon_reference_mass_kg": "500 кг",
-      "derived_mass_kg": 473.246
+      "derived_mass_kg": 473.246,
+      "mass_scale": 1.0,
+      "size_scale": 1.0
      },
      "engineering": {
       "cost_breakdown": {
@@ -156831,9 +156857,10 @@
       "wikipedia_summary": null
      },
      "core_params": {
-      "endoskeleton_base": "Steel",
-      "endoskeleton_material": "Steel Ст3",
-      "additional_fields": {}
+      "endoskeleton_base": "N/A (weapon)",
+      "endoskeleton_material": "N/A (weapon)",
+      "additional_fields": {},
+      "base_model_note": "BASELINE for прочее (plasma rifle, no endoskeleton)"
      },
      "inherited_params": {
       "weakest_link_inheritance": {
@@ -156890,7 +156917,9 @@
        "thermal_balance_check": "PASS (heat_gen=200W, cool=200W)"
       },
       "canon_reference_mass_kg": "455.1 кг",
-      "derived_mass_kg": 445.408
+      "derived_mass_kg": 445.408,
+      "mass_scale": 1.0,
+      "size_scale": 1.0
      },
      "engineering": {
       "cost_breakdown": {
