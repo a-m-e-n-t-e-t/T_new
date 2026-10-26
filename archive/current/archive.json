@@ -525048,7 +525048,6 @@
        "mat002",
        "mat009",
        "mat010",
-       "mat047",
        "mat122",
        "mat138",
        "mat141",
@@ -526569,7 +526568,6 @@
       "used_in_count": 34,
       "material_ids": [
        "mat028",
-       "mat047",
        "mat142"
       ],
       "technology_ids": [],
