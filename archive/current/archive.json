@@ -10016,7 +10016,7 @@
       "transitions_ref": "reg_evolution[model_id=T-70].transitions"
      },
      "totals": {
-      "total_mass_kg": 280.733,
+      "total_mass_kg": 204.811,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 411,
@@ -10039,7 +10039,7 @@
       "inherited_from_model": null,
       "placements_csv_ref": "internal:_csv_files.reg_placements",
       "subsystem_masses": {
-       "sub_T-70_001": 191.456,
+       "sub_T-70_001": 115.534,
        "sub_T-70_002": 20.025,
        "sub_T-70_003": 12.432,
        "sub_T-70_004": 3.2734,
@@ -13968,7 +13968,7 @@
       "transitions_ref": "reg_evolution[model_id=T-700].transitions"
      },
      "totals": {
-      "total_mass_kg": 257.6318,
+      "total_mass_kg": 187.4078,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 411,
@@ -13991,7 +13991,7 @@
       "inherited_from_model": null,
       "placements_csv_ref": "internal:_csv_files.reg_placements",
       "subsystem_masses": {
-       "sub_T-700_001": 168.356,
+       "sub_T-700_001": 98.132,
        "sub_T-700_002": 20.025,
        "sub_T-700_003": 12.432,
        "sub_T-700_004": 3.2734,
@@ -15626,7 +15626,7 @@
       "transitions_ref": "reg_evolution[model_id=T-710].transitions"
      },
      "totals": {
-      "total_mass_kg": 257.8644,
+      "total_mass_kg": 187.6404,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 446,
@@ -15649,7 +15649,7 @@
       "inherited_from_model": null,
       "placements_csv_ref": "internal:_csv_files.reg_placements",
       "subsystem_masses": {
-       "sub_T-710_001": 168.356,
+       "sub_T-710_001": 98.132,
        "sub_T-710_002": 20.025,
        "sub_T-710_003": 12.432,
        "sub_T-710_004": 3.2734,
@@ -17284,7 +17284,7 @@
       "transitions_ref": "reg_evolution[model_id=T-720].transitions"
      },
      "totals": {
-      "total_mass_kg": 257.8644,
+      "total_mass_kg": 187.6404,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 446,
@@ -17307,7 +17307,7 @@
       "inherited_from_model": null,
       "placements_csv_ref": "internal:_csv_files.reg_placements",
       "subsystem_masses": {
-       "sub_T-720_001": 168.356,
+       "sub_T-720_001": 98.132,
        "sub_T-720_002": 20.025,
        "sub_T-720_003": 12.432,
        "sub_T-720_004": 3.2734,
@@ -18942,7 +18942,7 @@
       "transitions_ref": "reg_evolution[model_id=T-799].transitions"
      },
      "totals": {
-      "total_mass_kg": 257.8644,
+      "total_mass_kg": 187.6404,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 446,
@@ -18965,7 +18965,7 @@
       "inherited_from_model": null,
       "placements_csv_ref": "internal:_csv_files.reg_placements",
       "subsystem_masses": {
-       "sub_T-799_001": 168.356,
+       "sub_T-799_001": 98.132,
        "sub_T-799_002": 20.025,
        "sub_T-799_003": 12.432,
        "sub_T-799_004": 3.2734,
@@ -48770,7 +48770,7 @@
       "transitions_ref": "reg_evolution[model_id=T-930].transitions"
      },
      "totals": {
-      "total_mass_kg": 205.1644,
+      "total_mass_kg": 200.2644,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 446,
@@ -48793,7 +48793,7 @@
       "inherited_from_model": null,
       "placements_csv_ref": "internal:_csv_files.reg_placements",
       "subsystem_masses": {
-       "sub_T-930_001": 115.656,
+       "sub_T-930_001": 110.756,
        "sub_T-930_002": 20.025,
        "sub_T-930_003": 12.432,
        "sub_T-930_004": 3.2734,
@@ -50727,7 +50727,7 @@
       "transitions_ref": "reg_evolution[model_id=T-940].transitions"
      },
      "totals": {
-      "total_mass_kg": 205.1644,
+      "total_mass_kg": 210.0644,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 446,
@@ -50750,7 +50750,7 @@
       "inherited_from_model": null,
       "placements_csv_ref": "internal:_csv_files.reg_placements",
       "subsystem_masses": {
-       "sub_T-940_001": 115.656,
+       "sub_T-940_001": 120.556,
        "sub_T-940_002": 20.025,
        "sub_T-940_003": 12.432,
        "sub_T-940_004": 3.2734,
@@ -52801,7 +52801,7 @@
       "transitions_ref": "reg_evolution[model_id=T-950].transitions"
      },
      "totals": {
-      "total_mass_kg": 210.0644,
+      "total_mass_kg": 205.1644,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 446,
@@ -52824,7 +52824,7 @@
       "inherited_from_model": null,
       "placements_csv_ref": "internal:_csv_files.reg_placements",
       "subsystem_masses": {
-       "sub_T-950_001": 120.556,
+       "sub_T-950_001": 115.656,
        "sub_T-950_002": 20.025,
        "sub_T-950_003": 12.432,
        "sub_T-950_004": 3.2734,
@@ -82704,7 +82704,7 @@
       "transitions_ref": "reg_evolution[model_id=T-900_Тяжёлый].transitions"
      },
      "totals": {
-      "total_mass_kg": 219.8644,
+      "total_mass_kg": 214.9644,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 446,
@@ -82727,7 +82727,7 @@
       "inherited_from_model": null,
       "placements_csv_ref": "internal:_csv_files.reg_placements",
       "subsystem_masses": {
-       "sub_T-900_Тяжёлый_001": 130.356,
+       "sub_T-900_Тяжёлый_001": 125.456,
        "sub_T-900_Тяжёлый_002": 20.025,
        "sub_T-900_Тяжёлый_003": 12.432,
        "sub_T-900_Тяжёлый_004": 3.2734,
@@ -110832,7 +110832,7 @@
       "transitions_ref": "reg_evolution[model_id=T-000].transitions"
      },
      "totals": {
-      "total_mass_kg": 288.6644,
+      "total_mass_kg": 224.7544,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 446,
@@ -110855,7 +110855,7 @@
       "inherited_from_model": null,
       "placements_csv_ref": "internal:_csv_files.reg_placements",
       "subsystem_masses": {
-       "sub_T-000_001": 199.156,
+       "sub_T-000_001": 135.246,
        "sub_T-000_002": 20.025,
        "sub_T-000_003": 12.432,
        "sub_T-000_004": 3.2734,
@@ -191446,7 +191446,7 @@
       "transitions_ref": "reg_evolution[model_id=T-900_Heavy].transitions"
      },
      "totals": {
-      "total_mass_kg": 214.8407,
+      "total_mass_kg": 209.9407,
       "total_power_W": 0.0,
       "total_heat_W": 0.0,
       "total_component_count": 411,
@@ -191469,7 +191469,7 @@
       "inherited_from_model": null,
       "placements_csv_ref": "internal:_csv_files.reg_placements",
       "subsystem_masses": {
-       "sub_T-900_Heavy_001": 130.356,
+       "sub_T-900_Heavy_001": 125.456,
        "sub_T-900_Heavy_002": 20.025,
        "sub_T-900_Heavy_003": 12.432,
        "sub_T-900_Heavy_004": 3.2734,
@@ -471633,11 +471633,11 @@
       "component_id": "comp277"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 6.08,
-      "derived_dims_mm": "Ø40×420mm (Steel 45, T-600 platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 3.1616,
+      "derived_dims_mm": "Ø40×420mm (Steel 45, T-600 platform) → Ø31.6×332.0mm (Steel 35.6, T-474.3 platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471654,11 +471654,11 @@
       "component_id": "comp278"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 4.75,
-      "derived_dims_mm": "Ø35×330mm (Steel 45, T-600 platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 2.47,
+      "derived_dims_mm": "Ø35×330mm (Steel 45, T-600 platform) → Ø27.7×260.9mm (Steel 35.6, T-474.3 platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471675,11 +471675,11 @@
       "component_id": "comp279"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 12,
       "count_actual": 12,
-      "derived_mass_kg": 96.9,
-      "derived_dims_mm": "Steel 45 ribcage (T-600 platform, 12 ribs) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 50.388,
+      "derived_dims_mm": "Steel 45 ribcage (T-600 platform, 12 ribs) → Steel 35.6 ribcage (T-474.3 platform, 9.5 ribs) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471696,11 +471696,11 @@
       "component_id": "comp281"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 5.32,
-      "derived_dims_mm": "Ø38×380mm (Steel 45, T-600 platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 2.7664,
+      "derived_dims_mm": "Ø38×380mm (Steel 45, T-600 platform) → Ø30.0×300.4mm (Steel 35.6, T-474.3 platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471717,11 +471717,11 @@
       "component_id": "comp284"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 7,
       "count_actual": 7,
-      "derived_mass_kg": 29.925,
-      "derived_dims_mm": "Steel Ст3 spine (basic tracked/early platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 15.561,
+      "derived_dims_mm": "Steel Ст3 spine (basic tracked/early platform) → Steel Ст2.4 spine (basic tracked/early platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471738,11 +471738,11 @@
       "component_id": "comp286"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 1,
       "count_actual": 1,
-      "derived_mass_kg": 3.325,
-      "derived_dims_mm": "Steel Ст3 skull housing (basic early platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 1.729,
+      "derived_dims_mm": "Steel Ст3 skull housing (basic early platform) → Steel Ст2.4 skull housing (basic early platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471759,11 +471759,11 @@
       "component_id": "comp277"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 6.08,
-      "derived_dims_mm": "Ø40×420mm (Steel 45, T-600 platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 3.1616,
+      "derived_dims_mm": "Ø40×420mm (Steel 45, T-600 platform) → Ø31.6×332.0mm (Steel 35.6, T-474.3 platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471780,11 +471780,11 @@
       "component_id": "comp278"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 4.75,
-      "derived_dims_mm": "Ø35×330mm (Steel 45, T-600 platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 2.47,
+      "derived_dims_mm": "Ø35×330mm (Steel 45, T-600 platform) → Ø27.7×260.9mm (Steel 35.6, T-474.3 platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471801,11 +471801,11 @@
       "component_id": "comp279"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 12,
       "count_actual": 12,
-      "derived_mass_kg": 96.9,
-      "derived_dims_mm": "Steel 45 ribcage (T-600 platform, 12 ribs) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 50.388,
+      "derived_dims_mm": "Steel 45 ribcage (T-600 platform, 12 ribs) → Steel 35.6 ribcage (T-474.3 platform, 9.5 ribs) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471822,11 +471822,11 @@
       "component_id": "comp281"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 5.32,
-      "derived_dims_mm": "Ø38×380mm (Steel 45, T-600 platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 2.7664,
+      "derived_dims_mm": "Ø38×380mm (Steel 45, T-600 platform) → Ø30.0×300.4mm (Steel 35.6, T-474.3 platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471843,11 +471843,11 @@
       "component_id": "comp284"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 7,
       "count_actual": 7,
-      "derived_mass_kg": 29.925,
-      "derived_dims_mm": "Steel Ст3 spine (basic tracked/early platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 15.561,
+      "derived_dims_mm": "Steel Ст3 spine (basic tracked/early platform) → Steel Ст2.4 spine (basic tracked/early platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471864,11 +471864,11 @@
       "component_id": "comp286"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 1,
       "count_actual": 1,
-      "derived_mass_kg": 3.325,
-      "derived_dims_mm": "Steel Ст3 skull housing (basic early platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 1.729,
+      "derived_dims_mm": "Steel Ст3 skull housing (basic early platform) → Steel Ст2.4 skull housing (basic early platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471885,11 +471885,11 @@
       "component_id": "comp277"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 6.08,
-      "derived_dims_mm": "Ø40×420mm (Steel 45, T-600 platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 3.1616,
+      "derived_dims_mm": "Ø40×420mm (Steel 45, T-600 platform) → Ø31.6×332.0mm (Steel 35.6, T-474.3 platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471906,11 +471906,11 @@
       "component_id": "comp278"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 4.75,
-      "derived_dims_mm": "Ø35×330mm (Steel 45, T-600 platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 2.47,
+      "derived_dims_mm": "Ø35×330mm (Steel 45, T-600 platform) → Ø27.7×260.9mm (Steel 35.6, T-474.3 platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471927,11 +471927,11 @@
       "component_id": "comp279"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 12,
       "count_actual": 12,
-      "derived_mass_kg": 96.9,
-      "derived_dims_mm": "Steel 45 ribcage (T-600 platform, 12 ribs) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 50.388,
+      "derived_dims_mm": "Steel 45 ribcage (T-600 platform, 12 ribs) → Steel 35.6 ribcage (T-474.3 platform, 9.5 ribs) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471948,11 +471948,11 @@
       "component_id": "comp281"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 5.32,
-      "derived_dims_mm": "Ø38×380mm (Steel 45, T-600 platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 2.7664,
+      "derived_dims_mm": "Ø38×380mm (Steel 45, T-600 platform) → Ø30.0×300.4mm (Steel 35.6, T-474.3 platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471969,11 +471969,11 @@
       "component_id": "comp284"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 7,
       "count_actual": 7,
-      "derived_mass_kg": 29.925,
-      "derived_dims_mm": "Steel Ст3 spine (basic tracked/early platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 15.561,
+      "derived_dims_mm": "Steel Ст3 spine (basic tracked/early platform) → Steel Ст2.4 spine (basic tracked/early platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -471990,11 +471990,11 @@
       "component_id": "comp286"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 1,
       "count_actual": 1,
-      "derived_mass_kg": 3.325,
-      "derived_dims_mm": "Steel Ст3 skull housing (basic early platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 1.729,
+      "derived_dims_mm": "Steel Ст3 skull housing (basic early platform) → Steel Ст2.4 skull housing (basic early platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -472011,11 +472011,11 @@
       "component_id": "comp277"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 6.08,
-      "derived_dims_mm": "Ø40×420mm (Steel 45, T-600 platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 3.1616,
+      "derived_dims_mm": "Ø40×420mm (Steel 45, T-600 platform) → Ø31.6×332.0mm (Steel 35.6, T-474.3 platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -472032,11 +472032,11 @@
       "component_id": "comp278"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 4.75,
-      "derived_dims_mm": "Ø35×330mm (Steel 45, T-600 platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 2.47,
+      "derived_dims_mm": "Ø35×330mm (Steel 45, T-600 platform) → Ø27.7×260.9mm (Steel 35.6, T-474.3 platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -472053,11 +472053,11 @@
       "component_id": "comp279"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 12,
       "count_actual": 12,
-      "derived_mass_kg": 96.9,
-      "derived_dims_mm": "Steel 45 ribcage (T-600 platform, 12 ribs) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 50.388,
+      "derived_dims_mm": "Steel 45 ribcage (T-600 platform, 12 ribs) → Steel 35.6 ribcage (T-474.3 platform, 9.5 ribs) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -472074,11 +472074,11 @@
       "component_id": "comp281"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 5.32,
-      "derived_dims_mm": "Ø38×380mm (Steel 45, T-600 platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 2.7664,
+      "derived_dims_mm": "Ø38×380mm (Steel 45, T-600 platform) → Ø30.0×300.4mm (Steel 35.6, T-474.3 platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -472095,11 +472095,11 @@
       "component_id": "comp284"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 7,
       "count_actual": 7,
-      "derived_mass_kg": 29.925,
-      "derived_dims_mm": "Steel Ст3 spine (basic tracked/early platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 15.561,
+      "derived_dims_mm": "Steel Ст3 spine (basic tracked/early platform) → Steel Ст2.4 spine (basic tracked/early platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -472116,11 +472116,11 @@
       "component_id": "comp286"
      },
      "variant": {
-      "scale_factor": 0.95,
+      "scale_factor": 0.494,
       "count_override": 1,
       "count_actual": 1,
-      "derived_mass_kg": 3.325,
-      "derived_dims_mm": "Steel Ст3 skull housing (basic early platform) → scaled ×0.95 (linear ×0.983)"
+      "derived_mass_kg": 1.729,
+      "derived_dims_mm": "Steel Ст3 skull housing (basic early platform) → Steel Ст2.4 skull housing (basic early platform) (scaled ×0.494)"
      },
      "provenance": {
       "verified": "true",
@@ -472137,11 +472137,11 @@
       "component_id": "comp277"
      },
      "variant": {
-      "scale_factor": 1.1,
+      "scale_factor": 0.607,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 7.04,
-      "derived_dims_mm": "Ø40×420mm (Steel 45, T-600 platform) → scaled ×1.10 (linear ×1.032)"
+      "derived_mass_kg": 3.8848,
+      "derived_dims_mm": "Ø40×420mm (Steel 45, T-600 platform) → Ø33.9×355.6mm (Steel 38.1, T-508.0 platform) (scaled ×0.607)"
      },
      "provenance": {
       "verified": "true",
@@ -472158,11 +472158,11 @@
       "component_id": "comp278"
      },
      "variant": {
-      "scale_factor": 1.1,
+      "scale_factor": 0.607,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 5.5,
-      "derived_dims_mm": "Ø35×330mm (Steel 45, T-600 platform) → scaled ×1.10 (linear ×1.032)"
+      "derived_mass_kg": 3.035,
+      "derived_dims_mm": "Ø35×330mm (Steel 45, T-600 platform) → Ø29.6×279.4mm (Steel 38.1, T-508.0 platform) (scaled ×0.607)"
      },
      "provenance": {
       "verified": "true",
@@ -472179,11 +472179,11 @@
       "component_id": "comp279"
      },
      "variant": {
-      "scale_factor": 1.1,
+      "scale_factor": 0.607,
       "count_override": 12,
       "count_actual": 12,
-      "derived_mass_kg": 112.2,
-      "derived_dims_mm": "Steel 45 ribcage (T-600 platform, 12 ribs) → scaled ×1.10 (linear ×1.032)"
+      "derived_mass_kg": 61.914,
+      "derived_dims_mm": "Steel 45 ribcage (T-600 platform, 12 ribs) → Steel 38.1 ribcage (T-508.0 platform, 10.2 ribs) (scaled ×0.607)"
      },
      "provenance": {
       "verified": "true",
@@ -472200,11 +472200,11 @@
       "component_id": "comp281"
      },
      "variant": {
-      "scale_factor": 1.1,
+      "scale_factor": 0.607,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 6.16,
-      "derived_dims_mm": "Ø38×380mm (Steel 45, T-600 platform) → scaled ×1.10 (linear ×1.032)"
+      "derived_mass_kg": 3.3992,
+      "derived_dims_mm": "Ø38×380mm (Steel 45, T-600 platform) → Ø32.2×321.7mm (Steel 38.1, T-508.0 platform) (scaled ×0.607)"
      },
      "provenance": {
       "verified": "true",
@@ -472221,11 +472221,11 @@
       "component_id": "comp284"
      },
      "variant": {
-      "scale_factor": 1.1,
+      "scale_factor": 0.607,
       "count_override": 7,
       "count_actual": 7,
-      "derived_mass_kg": 34.65,
-      "derived_dims_mm": "Steel Ст3 spine (basic tracked/early platform) → scaled ×1.10 (linear ×1.032)"
+      "derived_mass_kg": 19.1205,
+      "derived_dims_mm": "Steel Ст3 spine (basic tracked/early platform) → Steel Ст2.5 spine (basic tracked/early platform) (scaled ×0.607)"
      },
      "provenance": {
       "verified": "true",
@@ -472242,11 +472242,11 @@
       "component_id": "comp286"
      },
      "variant": {
-      "scale_factor": 1.1,
+      "scale_factor": 0.607,
       "count_override": 1,
       "count_actual": 1,
-      "derived_mass_kg": 3.85,
-      "derived_dims_mm": "Steel Ст3 skull housing (basic early platform) → scaled ×1.10 (linear ×1.032)"
+      "derived_mass_kg": 2.1245,
+      "derived_dims_mm": "Steel Ст3 skull housing (basic early platform) → Steel Ст2.5 skull housing (basic early platform) (scaled ×0.607)"
      },
      "provenance": {
       "verified": "true",
@@ -472263,11 +472263,11 @@
       "component_id": "comp277"
      },
      "variant": {
-      "scale_factor": 1.15,
+      "scale_factor": 0.735,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 7.36,
-      "derived_dims_mm": "Ø40×420mm (Steel 45, T-600 platform) → scaled ×1.15 (linear ×1.048)"
+      "derived_mass_kg": 4.704,
+      "derived_dims_mm": "Ø40×420mm (Steel 45, T-600 platform) → Ø36.1×379.0mm (Steel 40.6, T-541.5 platform) (scaled ×0.735)"
      },
      "provenance": {
       "verified": "true",
@@ -472284,11 +472284,11 @@
       "component_id": "comp278"
      },
      "variant": {
-      "scale_factor": 1.15,
+      "scale_factor": 0.735,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 5.75,
-      "derived_dims_mm": "Ø35×330mm (Steel 45, T-600 platform) → scaled ×1.15 (linear ×1.048)"
+      "derived_mass_kg": 3.675,
+      "derived_dims_mm": "Ø35×330mm (Steel 45, T-600 platform) → Ø31.6×297.8mm (Steel 40.6, T-541.5 platform) (scaled ×0.735)"
      },
      "provenance": {
       "verified": "true",
@@ -472305,11 +472305,11 @@
       "component_id": "comp279"
      },
      "variant": {
-      "scale_factor": 1.15,
+      "scale_factor": 0.735,
       "count_override": 12,
       "count_actual": 12,
-      "derived_mass_kg": 117.3,
-      "derived_dims_mm": "Steel 45 ribcage (T-600 platform, 12 ribs) → scaled ×1.15 (linear ×1.048)"
+      "derived_mass_kg": 74.97,
+      "derived_dims_mm": "Steel 45 ribcage (T-600 platform, 12 ribs) → Steel 40.6 ribcage (T-541.5 platform, 10.8 ribs) (scaled ×0.735)"
      },
      "provenance": {
       "verified": "true",
@@ -472326,11 +472326,11 @@
       "component_id": "comp281"
      },
      "variant": {
-      "scale_factor": 1.15,
+      "scale_factor": 0.735,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 6.44,
-      "derived_dims_mm": "Ø38×380mm (Steel 45, T-600 platform) → scaled ×1.15 (linear ×1.048)"
+      "derived_mass_kg": 4.116,
+      "derived_dims_mm": "Ø38×380mm (Steel 45, T-600 platform) → Ø34.3×342.9mm (Steel 40.6, T-541.5 platform) (scaled ×0.735)"
      },
      "provenance": {
       "verified": "true",
@@ -472347,11 +472347,11 @@
       "component_id": "comp284"
      },
      "variant": {
-      "scale_factor": 1.15,
+      "scale_factor": 0.735,
       "count_override": 7,
       "count_actual": 7,
-      "derived_mass_kg": 36.225,
-      "derived_dims_mm": "Steel Ст3 spine (basic tracked/early platform) → scaled ×1.15 (linear ×1.048)"
+      "derived_mass_kg": 23.1525,
+      "derived_dims_mm": "Steel Ст3 spine (basic tracked/early platform) → Steel Ст2.7 spine (basic tracked/early platform) (scaled ×0.735)"
      },
      "provenance": {
       "verified": "true",
@@ -472368,11 +472368,11 @@
       "component_id": "comp286"
      },
      "variant": {
-      "scale_factor": 1.15,
+      "scale_factor": 0.735,
       "count_override": 1,
       "count_actual": 1,
-      "derived_mass_kg": 4.025,
-      "derived_dims_mm": "Steel Ст3 skull housing (basic early platform) → scaled ×1.15 (linear ×1.048)"
+      "derived_mass_kg": 2.5725,
+      "derived_dims_mm": "Steel Ст3 skull housing (basic early platform) → Steel Ст2.7 skull housing (basic early platform) (scaled ×0.735)"
      },
      "provenance": {
       "verified": "true",
@@ -472641,11 +472641,11 @@
       "component_id": "comp3102"
      },
      "variant": {
-      "scale_factor": 1.2,
+      "scale_factor": 1.15,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 4.32,
-      "derived_dims_mm": "Ta-10W femur rod → scaled ×1.20 (linear ×1.063)"
+      "derived_mass_kg": 4.14,
+      "derived_dims_mm": "Ta-10W femur rod → Ta-10.5W femur rod (scaled ×1.150)"
      },
      "provenance": {
       "verified": "true",
@@ -472662,11 +472662,11 @@
       "component_id": "comp3103"
      },
      "variant": {
-      "scale_factor": 1.2,
+      "scale_factor": 1.15,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 3.84,
-      "derived_dims_mm": "Ta-10W humerus → scaled ×1.20 (linear ×1.063)"
+      "derived_mass_kg": 3.68,
+      "derived_dims_mm": "Ta-10W humerus → Ta-10.5W humerus (scaled ×1.150)"
      },
      "provenance": {
       "verified": "true",
@@ -472683,11 +472683,11 @@
       "component_id": "comp3104"
      },
      "variant": {
-      "scale_factor": 1.2,
+      "scale_factor": 1.15,
       "count_override": 12,
       "count_actual": 12,
-      "derived_mass_kg": 79.2,
-      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → scaled ×1.20 (linear ×1.063)"
+      "derived_mass_kg": 75.9,
+      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → Ta-10.5W ribcage (12.6 ribs) (scaled ×1.150)"
      },
      "provenance": {
       "verified": "true",
@@ -472704,11 +472704,11 @@
       "component_id": "comp3107"
      },
      "variant": {
-      "scale_factor": 1.2,
+      "scale_factor": 1.15,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 4.08,
-      "derived_dims_mm": "Ta-10W tibia → scaled ×1.20 (linear ×1.063)"
+      "derived_mass_kg": 3.91,
+      "derived_dims_mm": "Ta-10W tibia → Ta-10.5W tibia (scaled ×1.150)"
      },
      "provenance": {
       "verified": "true",
@@ -472725,11 +472725,11 @@
       "component_id": "comp3106"
      },
      "variant": {
-      "scale_factor": 1.2,
+      "scale_factor": 1.15,
       "count_override": 7,
       "count_actual": 7,
-      "derived_mass_kg": 23.52,
-      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → scaled ×1.20 (linear ×1.063)"
+      "derived_mass_kg": 22.54,
+      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → Ta-10.5W spine (7.3 vertebrae) (scaled ×1.150)"
      },
      "provenance": {
       "verified": "true",
@@ -472746,11 +472746,11 @@
       "component_id": "comp3105"
      },
      "variant": {
-      "scale_factor": 1.2,
+      "scale_factor": 1.15,
       "count_override": 1,
       "count_actual": 1,
-      "derived_mass_kg": 2.64,
-      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → scaled ×1.20 (linear ×1.063)"
+      "derived_mass_kg": 2.53,
+      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → Ta-10.5W skull (NIJ IV+) (scaled ×1.150)"
      },
      "provenance": {
       "verified": "true",
@@ -472771,7 +472771,7 @@
       "count_override": 2,
       "count_actual": 2,
       "derived_mass_kg": 3.42,
-      "derived_dims_mm": "Ta-10W femur rod → scaled ×0.95 (linear ×0.983)"
+      "derived_dims_mm": "Ta-10W femur rod → Ta-9.8W femur rod (scaled ×0.950)"
      },
      "provenance": {
       "verified": "true",
@@ -472792,7 +472792,7 @@
       "count_override": 2,
       "count_actual": 2,
       "derived_mass_kg": 3.04,
-      "derived_dims_mm": "Ta-10W humerus → scaled ×0.95 (linear ×0.983)"
+      "derived_dims_mm": "Ta-10W humerus → Ta-9.8W humerus (scaled ×0.950)"
      },
      "provenance": {
       "verified": "true",
@@ -472813,7 +472813,7 @@
       "count_override": 12,
       "count_actual": 12,
       "derived_mass_kg": 62.7,
-      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → scaled ×0.95 (linear ×0.983)"
+      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → Ta-9.8W ribcage (11.8 ribs) (scaled ×0.950)"
      },
      "provenance": {
       "verified": "true",
@@ -472834,7 +472834,7 @@
       "count_override": 2,
       "count_actual": 2,
       "derived_mass_kg": 3.23,
-      "derived_dims_mm": "Ta-10W tibia → scaled ×0.95 (linear ×0.983)"
+      "derived_dims_mm": "Ta-10W tibia → Ta-9.8W tibia (scaled ×0.950)"
      },
      "provenance": {
       "verified": "true",
@@ -472855,7 +472855,7 @@
       "count_override": 7,
       "count_actual": 7,
       "derived_mass_kg": 18.62,
-      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → scaled ×0.95 (linear ×0.983)"
+      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → Ta-9.8W spine (6.9 vertebrae) (scaled ×0.950)"
      },
      "provenance": {
       "verified": "true",
@@ -472876,7 +472876,7 @@
       "count_override": 1,
       "count_actual": 1,
       "derived_mass_kg": 2.09,
-      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → scaled ×0.95 (linear ×0.983)"
+      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → Ta-9.8W skull (NIJ IV+) (scaled ×0.950)"
      },
      "provenance": {
       "verified": "true",
@@ -473023,7 +473023,7 @@
       "count_override": 2,
       "count_actual": 2,
       "derived_mass_kg": 3.96,
-      "derived_dims_mm": "Ta-10W femur rod → scaled ×1.10 (linear ×1.032)"
+      "derived_dims_mm": "Ta-10W femur rod → Ta-10.3W femur rod (scaled ×1.100)"
      },
      "provenance": {
       "verified": "true",
@@ -473044,7 +473044,7 @@
       "count_override": 2,
       "count_actual": 2,
       "derived_mass_kg": 3.52,
-      "derived_dims_mm": "Ta-10W humerus → scaled ×1.10 (linear ×1.032)"
+      "derived_dims_mm": "Ta-10W humerus → Ta-10.3W humerus (scaled ×1.100)"
      },
      "provenance": {
       "verified": "true",
@@ -473065,7 +473065,7 @@
       "count_override": 12,
       "count_actual": 12,
       "derived_mass_kg": 72.6,
-      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → scaled ×1.10 (linear ×1.032)"
+      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → Ta-10.3W ribcage (12.4 ribs) (scaled ×1.100)"
      },
      "provenance": {
       "verified": "true",
@@ -473086,7 +473086,7 @@
       "count_override": 2,
       "count_actual": 2,
       "derived_mass_kg": 3.74,
-      "derived_dims_mm": "Ta-10W tibia → scaled ×1.10 (linear ×1.032)"
+      "derived_dims_mm": "Ta-10W tibia → Ta-10.3W tibia (scaled ×1.100)"
      },
      "provenance": {
       "verified": "true",
@@ -473107,7 +473107,7 @@
       "count_override": 7,
       "count_actual": 7,
       "derived_mass_kg": 21.56,
-      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → scaled ×1.10 (linear ×1.032)"
+      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → Ta-10.3W spine (7.2 vertebrae) (scaled ×1.100)"
      },
      "provenance": {
       "verified": "true",
@@ -473128,7 +473128,7 @@
       "count_override": 1,
       "count_actual": 1,
       "derived_mass_kg": 2.42,
-      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → scaled ×1.10 (linear ×1.032)"
+      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → Ta-10.3W skull (NIJ IV+) (scaled ×1.100)"
      },
      "provenance": {
       "verified": "true",
@@ -473275,7 +473275,7 @@
       "count_override": 2,
       "count_actual": 2,
       "derived_mass_kg": 3.42,
-      "derived_dims_mm": "Ta-10W femur rod → scaled ×0.95 (linear ×0.983)"
+      "derived_dims_mm": "Ta-10W femur rod → Ta-9.8W femur rod (scaled ×0.950)"
      },
      "provenance": {
       "verified": "true",
@@ -473296,7 +473296,7 @@
       "count_override": 2,
       "count_actual": 2,
       "derived_mass_kg": 3.04,
-      "derived_dims_mm": "Ta-10W humerus → scaled ×0.95 (linear ×0.983)"
+      "derived_dims_mm": "Ta-10W humerus → Ta-9.8W humerus (scaled ×0.950)"
      },
      "provenance": {
       "verified": "true",
@@ -473317,7 +473317,7 @@
       "count_override": 12,
       "count_actual": 12,
       "derived_mass_kg": 62.7,
-      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → scaled ×0.95 (linear ×0.983)"
+      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → Ta-9.8W ribcage (11.8 ribs) (scaled ×0.950)"
      },
      "provenance": {
       "verified": "true",
@@ -473338,7 +473338,7 @@
       "count_override": 2,
       "count_actual": 2,
       "derived_mass_kg": 3.23,
-      "derived_dims_mm": "Ta-10W tibia → scaled ×0.95 (linear ×0.983)"
+      "derived_dims_mm": "Ta-10W tibia → Ta-9.8W tibia (scaled ×0.950)"
      },
      "provenance": {
       "verified": "true",
@@ -473359,7 +473359,7 @@
       "count_override": 7,
       "count_actual": 7,
       "derived_mass_kg": 18.62,
-      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → scaled ×0.95 (linear ×0.983)"
+      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → Ta-9.8W spine (6.9 vertebrae) (scaled ×0.950)"
      },
      "provenance": {
       "verified": "true",
@@ -473380,7 +473380,7 @@
       "count_override": 1,
       "count_actual": 1,
       "derived_mass_kg": 2.09,
-      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → scaled ×0.95 (linear ×0.983)"
+      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → Ta-9.8W skull (NIJ IV+) (scaled ×0.950)"
      },
      "provenance": {
       "verified": "true",
@@ -473397,11 +473397,11 @@
       "component_id": "comp3102"
      },
      "variant": {
-      "scale_factor": 1.2,
+      "scale_factor": 1.15,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 4.32,
-      "derived_dims_mm": "Ta-10W femur rod → scaled ×1.20 (linear ×1.063)"
+      "derived_mass_kg": 4.14,
+      "derived_dims_mm": "Ta-10W femur rod → Ta-10.5W femur rod (scaled ×1.150)"
      },
      "provenance": {
       "verified": "true",
@@ -473418,11 +473418,11 @@
       "component_id": "comp3103"
      },
      "variant": {
-      "scale_factor": 1.2,
+      "scale_factor": 1.15,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 3.84,
-      "derived_dims_mm": "Ta-10W humerus → scaled ×1.20 (linear ×1.063)"
+      "derived_mass_kg": 3.68,
+      "derived_dims_mm": "Ta-10W humerus → Ta-10.5W humerus (scaled ×1.150)"
      },
      "provenance": {
       "verified": "true",
@@ -473439,11 +473439,11 @@
       "component_id": "comp3104"
      },
      "variant": {
-      "scale_factor": 1.2,
+      "scale_factor": 1.15,
       "count_override": 12,
       "count_actual": 12,
-      "derived_mass_kg": 79.2,
-      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → scaled ×1.20 (linear ×1.063)"
+      "derived_mass_kg": 75.9,
+      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → Ta-10.5W ribcage (12.6 ribs) (scaled ×1.150)"
      },
      "provenance": {
       "verified": "true",
@@ -473460,11 +473460,11 @@
       "component_id": "comp3107"
      },
      "variant": {
-      "scale_factor": 1.2,
+      "scale_factor": 1.15,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 4.08,
-      "derived_dims_mm": "Ta-10W tibia → scaled ×1.20 (linear ×1.063)"
+      "derived_mass_kg": 3.91,
+      "derived_dims_mm": "Ta-10W tibia → Ta-10.5W tibia (scaled ×1.150)"
      },
      "provenance": {
       "verified": "true",
@@ -473481,11 +473481,11 @@
       "component_id": "comp3106"
      },
      "variant": {
-      "scale_factor": 1.2,
+      "scale_factor": 1.15,
       "count_override": 7,
       "count_actual": 7,
-      "derived_mass_kg": 23.52,
-      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → scaled ×1.20 (linear ×1.063)"
+      "derived_mass_kg": 22.54,
+      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → Ta-10.5W spine (7.3 vertebrae) (scaled ×1.150)"
      },
      "provenance": {
       "verified": "true",
@@ -473502,11 +473502,11 @@
       "component_id": "comp3105"
      },
      "variant": {
-      "scale_factor": 1.2,
+      "scale_factor": 1.15,
       "count_override": 1,
       "count_actual": 1,
-      "derived_mass_kg": 2.64,
-      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → scaled ×1.20 (linear ×1.063)"
+      "derived_mass_kg": 2.53,
+      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → Ta-10.5W skull (NIJ IV+) (scaled ×1.150)"
      },
      "provenance": {
       "verified": "true",
@@ -473653,7 +473653,7 @@
       "count_override": 2,
       "count_actual": 2,
       "derived_mass_kg": 3.78,
-      "derived_dims_mm": "Ta-10W femur rod → scaled ×1.05 (linear ×1.016)"
+      "derived_dims_mm": "Ta-10W femur rod → Ta-10.2W femur rod (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -473674,7 +473674,7 @@
       "count_override": 2,
       "count_actual": 2,
       "derived_mass_kg": 3.36,
-      "derived_dims_mm": "Ta-10W humerus → scaled ×1.05 (linear ×1.016)"
+      "derived_dims_mm": "Ta-10W humerus → Ta-10.2W humerus (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -473695,7 +473695,7 @@
       "count_override": 12,
       "count_actual": 12,
       "derived_mass_kg": 69.3,
-      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → scaled ×1.05 (linear ×1.016)"
+      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → Ta-10.2W ribcage (12.2 ribs) (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -473716,7 +473716,7 @@
       "count_override": 2,
       "count_actual": 2,
       "derived_mass_kg": 3.57,
-      "derived_dims_mm": "Ta-10W tibia → scaled ×1.05 (linear ×1.016)"
+      "derived_dims_mm": "Ta-10W tibia → Ta-10.2W tibia (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -473737,7 +473737,7 @@
       "count_override": 7,
       "count_actual": 7,
       "derived_mass_kg": 20.58,
-      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → scaled ×1.05 (linear ×1.016)"
+      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → Ta-10.2W spine (7.1 vertebrae) (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -473758,7 +473758,7 @@
       "count_override": 1,
       "count_actual": 1,
       "derived_mass_kg": 2.31,
-      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → scaled ×1.05 (linear ×1.016)"
+      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → Ta-10.2W skull (NIJ IV+) (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -473779,7 +473779,7 @@
       "count_override": 2,
       "count_actual": 2,
       "derived_mass_kg": 3.78,
-      "derived_dims_mm": "Ta-10W femur rod → scaled ×1.05 (linear ×1.016)"
+      "derived_dims_mm": "Ta-10W femur rod → Ta-10.2W femur rod (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -473800,7 +473800,7 @@
       "count_override": 2,
       "count_actual": 2,
       "derived_mass_kg": 3.36,
-      "derived_dims_mm": "Ta-10W humerus → scaled ×1.05 (linear ×1.016)"
+      "derived_dims_mm": "Ta-10W humerus → Ta-10.2W humerus (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -473821,7 +473821,7 @@
       "count_override": 12,
       "count_actual": 12,
       "derived_mass_kg": 69.3,
-      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → scaled ×1.05 (linear ×1.016)"
+      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → Ta-10.2W ribcage (12.2 ribs) (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -473842,7 +473842,7 @@
       "count_override": 2,
       "count_actual": 2,
       "derived_mass_kg": 3.57,
-      "derived_dims_mm": "Ta-10W tibia → scaled ×1.05 (linear ×1.016)"
+      "derived_dims_mm": "Ta-10W tibia → Ta-10.2W tibia (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -473863,7 +473863,7 @@
       "count_override": 7,
       "count_actual": 7,
       "derived_mass_kg": 20.58,
-      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → scaled ×1.05 (linear ×1.016)"
+      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → Ta-10.2W spine (7.1 vertebrae) (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -473884,7 +473884,7 @@
       "count_override": 1,
       "count_actual": 1,
       "derived_mass_kg": 2.31,
-      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → scaled ×1.05 (linear ×1.016)"
+      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → Ta-10.2W skull (NIJ IV+) (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -473901,11 +473901,11 @@
       "component_id": "comp3102"
      },
      "variant": {
-      "scale_factor": 1.05,
+      "scale_factor": 1.0,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 3.78,
-      "derived_dims_mm": "Ta-10W femur rod → scaled ×1.05 (linear ×1.016)"
+      "derived_mass_kg": 3.6,
+      "derived_dims_mm": "Ta-10W femur rod"
      },
      "provenance": {
       "verified": "true",
@@ -473922,11 +473922,11 @@
       "component_id": "comp3103"
      },
      "variant": {
-      "scale_factor": 1.05,
+      "scale_factor": 1.0,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 3.36,
-      "derived_dims_mm": "Ta-10W humerus → scaled ×1.05 (linear ×1.016)"
+      "derived_mass_kg": 3.2,
+      "derived_dims_mm": "Ta-10W humerus"
      },
      "provenance": {
       "verified": "true",
@@ -473943,11 +473943,11 @@
       "component_id": "comp3104"
      },
      "variant": {
-      "scale_factor": 1.05,
+      "scale_factor": 1.0,
       "count_override": 12,
       "count_actual": 12,
-      "derived_mass_kg": 69.3,
-      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → scaled ×1.05 (linear ×1.016)"
+      "derived_mass_kg": 66.0,
+      "derived_dims_mm": "Ta-10W ribcage (12 ribs)"
      },
      "provenance": {
       "verified": "true",
@@ -473964,11 +473964,11 @@
       "component_id": "comp3107"
      },
      "variant": {
-      "scale_factor": 1.05,
+      "scale_factor": 1.0,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 3.57,
-      "derived_dims_mm": "Ta-10W tibia → scaled ×1.05 (linear ×1.016)"
+      "derived_mass_kg": 3.4,
+      "derived_dims_mm": "Ta-10W tibia"
      },
      "provenance": {
       "verified": "true",
@@ -473985,11 +473985,11 @@
       "component_id": "comp3106"
      },
      "variant": {
-      "scale_factor": 1.05,
+      "scale_factor": 1.0,
       "count_override": 7,
       "count_actual": 7,
-      "derived_mass_kg": 20.58,
-      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → scaled ×1.05 (linear ×1.016)"
+      "derived_mass_kg": 19.6,
+      "derived_dims_mm": "Ta-10W spine (7 vertebrae)"
      },
      "provenance": {
       "verified": "true",
@@ -474006,11 +474006,11 @@
       "component_id": "comp3105"
      },
      "variant": {
-      "scale_factor": 1.05,
+      "scale_factor": 1.0,
       "count_override": 1,
       "count_actual": 1,
-      "derived_mass_kg": 2.31,
-      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → scaled ×1.05 (linear ×1.016)"
+      "derived_mass_kg": 2.2,
+      "derived_dims_mm": "Ta-10W skull (NIJ IV+)"
      },
      "provenance": {
       "verified": "true",
@@ -474027,11 +474027,11 @@
       "component_id": "comp3102"
      },
      "variant": {
-      "scale_factor": 1.05,
+      "scale_factor": 1.1,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 3.78,
-      "derived_dims_mm": "Ta-10W femur rod → scaled ×1.05 (linear ×1.016)"
+      "derived_mass_kg": 3.96,
+      "derived_dims_mm": "Ta-10W femur rod → Ta-10.3W femur rod (scaled ×1.100)"
      },
      "provenance": {
       "verified": "true",
@@ -474048,11 +474048,11 @@
       "component_id": "comp3103"
      },
      "variant": {
-      "scale_factor": 1.05,
+      "scale_factor": 1.1,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 3.36,
-      "derived_dims_mm": "Ta-10W humerus → scaled ×1.05 (linear ×1.016)"
+      "derived_mass_kg": 3.52,
+      "derived_dims_mm": "Ta-10W humerus → Ta-10.3W humerus (scaled ×1.100)"
      },
      "provenance": {
       "verified": "true",
@@ -474069,11 +474069,11 @@
       "component_id": "comp3104"
      },
      "variant": {
-      "scale_factor": 1.05,
+      "scale_factor": 1.1,
       "count_override": 12,
       "count_actual": 12,
-      "derived_mass_kg": 69.3,
-      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → scaled ×1.05 (linear ×1.016)"
+      "derived_mass_kg": 72.6,
+      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → Ta-10.3W ribcage (12.4 ribs) (scaled ×1.100)"
      },
      "provenance": {
       "verified": "true",
@@ -474090,11 +474090,11 @@
       "component_id": "comp3107"
      },
      "variant": {
-      "scale_factor": 1.05,
+      "scale_factor": 1.1,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 3.57,
-      "derived_dims_mm": "Ta-10W tibia → scaled ×1.05 (linear ×1.016)"
+      "derived_mass_kg": 3.74,
+      "derived_dims_mm": "Ta-10W tibia → Ta-10.3W tibia (scaled ×1.100)"
      },
      "provenance": {
       "verified": "true",
@@ -474111,11 +474111,11 @@
       "component_id": "comp3106"
      },
      "variant": {
-      "scale_factor": 1.05,
+      "scale_factor": 1.1,
       "count_override": 7,
       "count_actual": 7,
-      "derived_mass_kg": 20.58,
-      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → scaled ×1.05 (linear ×1.016)"
+      "derived_mass_kg": 21.56,
+      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → Ta-10.3W spine (7.2 vertebrae) (scaled ×1.100)"
      },
      "provenance": {
       "verified": "true",
@@ -474132,11 +474132,11 @@
       "component_id": "comp3105"
      },
      "variant": {
-      "scale_factor": 1.05,
+      "scale_factor": 1.1,
       "count_override": 1,
       "count_actual": 1,
-      "derived_mass_kg": 2.31,
-      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → scaled ×1.05 (linear ×1.016)"
+      "derived_mass_kg": 2.42,
+      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → Ta-10.3W skull (NIJ IV+) (scaled ×1.100)"
      },
      "provenance": {
       "verified": "true",
@@ -474153,11 +474153,11 @@
       "component_id": "comp3102"
      },
      "variant": {
-      "scale_factor": 1.1,
+      "scale_factor": 1.05,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 3.96,
-      "derived_dims_mm": "Ta-10W femur rod → scaled ×1.10 (linear ×1.032)"
+      "derived_mass_kg": 3.78,
+      "derived_dims_mm": "Ta-10W femur rod → Ta-10.2W femur rod (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -474174,11 +474174,11 @@
       "component_id": "comp3103"
      },
      "variant": {
-      "scale_factor": 1.1,
+      "scale_factor": 1.05,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 3.52,
-      "derived_dims_mm": "Ta-10W humerus → scaled ×1.10 (linear ×1.032)"
+      "derived_mass_kg": 3.36,
+      "derived_dims_mm": "Ta-10W humerus → Ta-10.2W humerus (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -474195,11 +474195,11 @@
       "component_id": "comp3104"
      },
      "variant": {
-      "scale_factor": 1.1,
+      "scale_factor": 1.05,
       "count_override": 12,
       "count_actual": 12,
-      "derived_mass_kg": 72.6,
-      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → scaled ×1.10 (linear ×1.032)"
+      "derived_mass_kg": 69.3,
+      "derived_dims_mm": "Ta-10W ribcage (12 ribs) → Ta-10.2W ribcage (12.2 ribs) (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -474216,11 +474216,11 @@
       "component_id": "comp3107"
      },
      "variant": {
-      "scale_factor": 1.1,
+      "scale_factor": 1.05,
       "count_override": 2,
       "count_actual": 2,
-      "derived_mass_kg": 3.74,
-      "derived_dims_mm": "Ta-10W tibia → scaled ×1.10 (linear ×1.032)"
+      "derived_mass_kg": 3.57,
+      "derived_dims_mm": "Ta-10W tibia → Ta-10.2W tibia (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -474237,11 +474237,11 @@
       "component_id": "comp3106"
      },
      "variant": {
-      "scale_factor": 1.1,
+      "scale_factor": 1.05,
       "count_override": 7,
       "count_actual": 7,
-      "derived_mass_kg": 21.56,
-      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → scaled ×1.10 (linear ×1.032)"
+      "derived_mass_kg": 20.58,
+      "derived_dims_mm": "Ta-10W spine (7 vertebrae) → Ta-10.2W spine (7.1 vertebrae) (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
@@ -474258,11 +474258,11 @@
       "component_id": "comp3105"
      },
      "variant": {
-      "scale_factor": 1.1,
+      "scale_factor": 1.05,
       "count_override": 1,
       "count_actual": 1,
-      "derived_mass_kg": 2.42,
-      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → scaled ×1.10 (linear ×1.032)"
+      "derived_mass_kg": 2.31,
+      "derived_dims_mm": "Ta-10W skull (NIJ IV+) → Ta-10.2W skull (NIJ IV+) (scaled ×1.050)"
      },
      "provenance": {
       "verified": "true",
