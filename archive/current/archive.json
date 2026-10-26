@@ -328739,7 +328739,7 @@
       "default_mass_kg_each": 0.5,
       "default_material_str": "Ti-6Al-4V combat knife",
       "scaling": "uniform",
-      "instance_count": 112,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -328964,7 +328964,7 @@
       "default_mass_kg_each": 5.0,
       "default_material_str": "Westinghouse M-25 plasma rifle 40W",
       "scaling": "uniform",
-      "instance_count": 112,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -329123,7 +329123,7 @@
       "default_mass_kg_each": 3.0,
       "default_material_str": "12-gauge shotgun",
       "scaling": "uniform",
-      "instance_count": 112,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -329344,11 +329344,11 @@
       "subsystem_type": "armor"
      },
      "core_params": {
-      "default_dims_mm": "3-layer (Ti-MMC + WC-Co + CP-Ti)",
-      "default_mass_kg_each": 13.5,
+      "default_dims_mm": "Ti-MMC 3mm + B4C 8mm + UHMWPE 6mm (Level IV)",
+      "default_mass_kg_each": 2.5,
       "default_material_str": "Ti-MMC + WC-Co + CP-Ti",
       "scaling": "anatomical",
-      "instance_count": 16,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "specialized": {
        "armor_layers": [
@@ -329624,11 +329624,11 @@
       "subsystem_type": "armor"
      },
      "core_params": {
-      "default_dims_mm": "3-layer (Ti-MMC 8-10mm + WC-Co 5-8mm + CP-Ti 6-10mm) + W-Ni-Fe экран",
-      "default_mass_kg_each": 27.5,
+      "default_dims_mm": "Ti-MMC 3mm + B4C 10mm + UHMWPE 8mm + W-Ni-Fe 2mm (Level IV+)",
+      "default_mass_kg_each": 3.0,
       "default_material_str": "Ti-MMC + WC-Co + CP-Ti + W-Ni-Fe",
       "scaling": "anatomical",
-      "instance_count": 16,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "specialized": {
        "armor_layers": [
@@ -329911,11 +329911,11 @@
       "subsystem_type": "armor"
      },
      "core_params": {
-      "default_dims_mm": "Ti-6Al-4V+Ta single 3-5mm",
-      "default_mass_kg_each": 5.0,
+      "default_dims_mm": "Ti-MMC 2mm + B4C 5mm + UHMWPE 4mm (Level III+)",
+      "default_mass_kg_each": 1.5,
       "default_material_str": "Ti-6Al-4V+3%Ta",
       "scaling": "uniform",
-      "instance_count": 16,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "specialized": {
        "armor_layers": [
@@ -330198,11 +330198,11 @@
       "subsystem_type": "armor"
      },
      "core_params": {
-      "default_dims_mm": "3-layer compact",
-      "default_mass_kg_each": 5.0,
+      "default_dims_mm": "Ti-MMC 3mm + B4C 6mm + UHMWPE 6mm (Level IV)",
+      "default_mass_kg_each": 2.0,
       "default_material_str": "Ti-MMC + WC-Co + CP-Ti",
       "scaling": "anatomical",
-      "instance_count": 16,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "specialized": {
        "armor_layers": [
@@ -330475,11 +330475,11 @@
       "subsystem_type": "armor"
      },
      "core_params": {
-      "default_dims_mm": "Ti-6Al-4V/TiC MMC 8mm",
-      "default_mass_kg_each": 3.0,
+      "default_dims_mm": "Ti-6Al-4V/TiC MMC 5mm (Level III+)",
+      "default_mass_kg_each": 1.5,
       "default_material_str": "Ti-6Al-4V/TiC MMC",
       "scaling": "anatomical",
-      "instance_count": 16,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "specialized": {
        "armor_layers": [
@@ -330766,7 +330766,7 @@
       "default_mass_kg_each": 0.2,
       "default_material_str": "Ti-6Al-4V + TiN coating",
       "scaling": "anatomical",
-      "instance_count": 49,
+      "instance_count": 12,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -331014,7 +331014,7 @@
       "default_mass_kg_each": 2.5,
       "default_material_str": "Ti-6Al-4V + CFRP Toray T1100G + SLM Ti-6Al-4V (per Alice v10.1)",
       "scaling": "anatomical",
-      "instance_count": 49,
+      "instance_count": 2,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -331176,7 +331176,7 @@
       "default_mass_kg_each": 348.84,
       "default_material_str": "Steel 45 (ГОСТ 1050) — structural frame for non-humanoid models",
       "scaling": "anatomical",
-      "instance_count": 105,
+      "instance_count": 0,
       "first_seen_in": "HK-Воздушный",
       "used_in_models": [
        "HK-Воздушный",
@@ -331407,7 +331407,7 @@
       "default_mass_kg_each": 41.86,
       "default_material_str": "Steel plate frame",
       "scaling": "anatomical",
-      "instance_count": 7,
+      "instance_count": 0,
       "first_seen_in": "T-1",
       "used_in_models": [
        "T-1",
@@ -331539,7 +331539,7 @@
       "default_mass_kg_each": 1.5,
       "default_material_str": "Ti-6Al-4V + CFRP Toray T1100G + SLM Ti-6Al-4V (per Alice v10.1)",
       "scaling": "anatomical",
-      "instance_count": 49,
+      "instance_count": 2,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -331697,8 +331697,8 @@
       "subsystem_type": "chassis"
      },
      "core_params": {
-      "default_dims_mm": "180×60×40cm",
-      "default_mass_kg_each": 41.86,
+      "default_dims_mm": "CFRP+SLM Ti-6Al-4V hybrid frame (lightweight)",
+      "default_mass_kg_each": 2.0,
       "default_material_str": "Ti-6Al-4V + composite + CFRP Toray T1100G + SLM Ti-6Al-4V (per Alice v10.1)",
       "scaling": "anatomical",
       "instance_count": 1,
@@ -331847,7 +331847,7 @@
       "default_mass_kg_each": 0.5,
       "default_material_str": "Ti-6Al-4V + WC-Co",
       "scaling": "anatomical",
-      "instance_count": 49,
+      "instance_count": 2,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -332110,7 +332110,7 @@
       "default_mass_kg_each": 5.0,
       "default_material_str": "Ti-6Al-4V + CFRP Toray T1100G + SLM Ti-6Al-4V (per Alice v10.1)",
       "scaling": "anatomical",
-      "instance_count": 49,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -332330,7 +332330,7 @@
       "default_mass_kg_each": 0.8,
       "default_material_str": "Ti-6Al-4V + CFRP Toray T1100G + SLM Ti-6Al-4V (per Alice v10.1)",
       "scaling": "anatomical",
-      "instance_count": 49,
+      "instance_count": 2,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -332492,7 +332492,7 @@
       "default_mass_kg_each": 0.2,
       "default_material_str": "Ti-6Al-4V + CFRP Toray T1100G + SLM Ti-6Al-4V (per Alice v10.1)",
       "scaling": "anatomical",
-      "instance_count": 49,
+      "instance_count": 1,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -332654,7 +332654,7 @@
       "default_mass_kg_each": 3.0,
       "default_material_str": "Ti-6Al-4V/TiC MMC",
       "scaling": "anatomical",
-      "instance_count": 49,
+      "instance_count": 1,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -332779,7 +332779,7 @@
       "default_mass_kg_each": 2.0,
       "default_material_str": "Ti-6Al-4V + CFRP Toray T1100G + SLM Ti-6Al-4V (per Alice v10.1)",
       "scaling": "anatomical",
-      "instance_count": 49,
+      "instance_count": 1,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -332917,7 +332917,7 @@
       "default_mass_kg_each": 0.5,
       "default_material_str": "Ti-6Al-4V+3%Ta",
       "scaling": "anatomical",
-      "instance_count": 49,
+      "instance_count": 7,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -333035,7 +333035,7 @@
       "default_mass_kg_each": 2.0,
       "default_material_str": "Ti-6Al-4V + CFRP Toray T1100G + SLM Ti-6Al-4V (per Alice v10.1)",
       "scaling": "anatomical",
-      "instance_count": 49,
+      "instance_count": 2,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -333197,7 +333197,7 @@
       "default_mass_kg_each": 15.7,
       "default_material_str": "Steel + rubber track",
       "scaling": "anatomical",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-X",
       "used_in_models": [
        "T-X"
@@ -333323,7 +333323,7 @@
       "default_mass_kg_each": 10.47,
       "default_material_str": "Steel",
       "scaling": "anatomical",
-      "instance_count": 7,
+      "instance_count": 0,
       "first_seen_in": "T-1",
       "used_in_models": [
        "T-1",
@@ -333455,7 +333455,7 @@
       "default_mass_kg_each": 0.2,
       "default_material_str": "Patch + whip antenna array",
       "scaling": "fixed",
-      "instance_count": 162,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -333718,7 +333718,7 @@
       "default_mass_kg_each": 0.005,
       "default_material_str": "u-blox NEO-M9N (multi-GNSS, GPS+Galileo+BeiDou)",
       "scaling": "fixed",
-      "instance_count": 162,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -333992,7 +333992,7 @@
       "default_mass_kg_each": 0.02,
       "default_material_str": "IFF transponder (AN/APX-119 class military)",
       "scaling": "fixed",
-      "instance_count": 162,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -334266,7 +334266,7 @@
       "default_mass_kg_each": 0.075,
       "default_material_str": "Iridium SBD 9602 (1.6 GHz satellite, global)",
       "scaling": "fixed",
-      "instance_count": 162,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -334540,7 +334540,7 @@
       "default_mass_kg_each": 0.025,
       "default_material_str": "Digi XBee S2C ZigBee (2.4 GHz mesh, 100m)",
       "scaling": "fixed",
-      "instance_count": 162,
+      "instance_count": 1,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -334643,7 +334643,7 @@
       "default_mass_kg_each": 0.18,
       "default_material_str": "Brushless DC fan (Maxon EC",
       "scaling": "uniform",
-      "instance_count": 49,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -334823,7 +334823,7 @@
       "default_mass_kg_each": 0.066,
       "default_material_str": "Copper heat pipe (water working fluid)",
       "scaling": "uniform",
-      "instance_count": 50,
+      "instance_count": 4,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -334934,7 +334934,7 @@
       "default_mass_kg_each": 1.06,
       "default_material_str": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg)",
       "scaling": "anatomical",
-      "instance_count": 49,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -335104,7 +335104,7 @@
       "default_mass_kg_each": 5.23,
       "default_material_str": "Aluminum fin radiator (passive)",
       "scaling": "fixed",
-      "instance_count": 113,
+      "instance_count": 1,
       "first_seen_in": "T-1",
       "used_in_models": [
        "T-1",
@@ -335338,7 +335338,7 @@
       "default_mass_kg_each": 1.42,
       "default_material_str": "Aluminum fin radiator (Cu tubes)",
       "scaling": "uniform",
-      "instance_count": 49,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -335507,7 +335507,7 @@
       "default_mass_kg_each": 0.35,
       "default_material_str": "Arctic Silver thermal paste (8.9 W/m·K)",
       "scaling": "uniform",
-      "instance_count": 49,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -335676,7 +335676,7 @@
       "default_mass_kg_each": 1.0,
       "default_material_str": "Polyurethane + Kevlar (impact resistance)",
       "scaling": "anatomical",
-      "instance_count": 22,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -335806,7 +335806,7 @@
       "default_mass_kg_each": 0.3,
       "default_material_str": "Silicone elastomer (facial expressions)",
       "scaling": "anatomical",
-      "instance_count": 22,
+      "instance_count": 1,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -335907,7 +335907,7 @@
       "default_mass_kg_each": 0.35,
       "default_material_str": "High-density rubber (impact absorption)",
       "scaling": "anatomical",
-      "instance_count": 22,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -336037,7 +336037,7 @@
       "default_mass_kg_each": 0.8,
       "default_material_str": "Polyurethane (flexible, abrasion-resistant)",
       "scaling": "uniform",
-      "instance_count": 22,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -336167,7 +336167,7 @@
       "default_mass_kg_each": 0.15,
       "default_material_str": "High-friction silicone (grip)",
       "scaling": "anatomical",
-      "instance_count": 22,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -336297,7 +336297,7 @@
       "default_mass_kg_each": 0.4,
       "default_material_str": "Silicone + synthetic hair + capillary cooling",
       "scaling": "anatomical",
-      "instance_count": 22,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -336434,7 +336434,7 @@
       "default_mass_kg_each": 0.01,
       "default_material_str": "BrainChip Akida 2 (1.2M neurons, ~30mW per chip)",
       "scaling": "uniform",
-      "instance_count": 40,
+      "instance_count": 5,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -336642,7 +336642,7 @@
       "default_mass_kg_each": 0.01,
       "default_material_str": "ARM Cortex-A78AE (8-core 2GHz, 10W)",
       "scaling": "anatomical",
-      "instance_count": 40,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -336887,7 +336887,7 @@
       "default_mass_kg_each": 0.005,
       "default_material_str": "GR801 RISC-V rad-hard SoC (1 GHz, 1.5W)",
       "scaling": "uniform",
-      "instance_count": 40,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -337060,7 +337060,7 @@
       "default_mass_kg_each": 0.002,
       "default_material_str": "SOT-MRAM (32 MB non-volatile, radiation-hard)",
       "scaling": "uniform",
-      "instance_count": 40,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -337231,7 +337231,7 @@
       "default_mass_kg_each": 0.001,
       "default_material_str": "Triple Modular Redundant flip-flops (critical)",
       "scaling": "uniform",
-      "instance_count": 40,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -337402,7 +337402,7 @@
       "default_mass_kg_each": 0.4,
       "default_material_str": "M-rGO supercaps (Monash 2025, 199 Wh)",
       "scaling": "uniform",
-      "instance_count": 40,
+      "instance_count": 4,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -337591,7 +337591,7 @@
       "default_mass_kg_each": 1.1,
       "default_material_str": "NH3 SOFC (Lyten, 500W recharge, 10 min)",
       "scaling": "uniform",
-      "instance_count": 40,
+      "instance_count": 1,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -337758,7 +337758,7 @@
       "default_mass_kg_each": 0.8,
       "default_material_str": "Ni-63 betavoltaic (0.143W, 50y standby)",
       "scaling": "uniform",
-      "instance_count": 40,
+      "instance_count": 2,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -337882,11 +337882,11 @@
       "subsystem_type": "power_source"
      },
      "core_params": {
-      "default_dims_mm": "Ø119.9×119.9mm",
-      "default_mass_kg_each": 24.7,
+      "default_dims_mm": "Ø120×120mm (Am-241 isotope 14.5kg + Ti housing 0.2kg)",
+      "default_mass_kg_each": 14.7,
       "default_material_str": "Am-241 RTG capsule (14.5kg isotope + 10kg housing)",
       "scaling": "uniform",
-      "instance_count": 40,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "specialized": {
        "alternative_isotope_note": "U-235 alternative for NASA Kilopower (tec123) microreactor — 1-10 kW, 50 kg"
@@ -338084,7 +338084,7 @@
       "default_mass_kg_each": 0.3,
       "default_material_str": "Sr-90 TEG (thermoelectric generator)",
       "scaling": "uniform",
-      "instance_count": 40,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "specialized": {
        "teg_cascade_date": "2026-10-21",
@@ -338443,7 +338443,7 @@
       "default_mass_kg_each": 0.2,
       "default_material_str": "Thermophotovoltaic backup",
       "scaling": "anatomical",
-      "instance_count": 40,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -338616,7 +338616,7 @@
       "default_mass_kg_each": 0.1,
       "default_material_str": "u-blox NEO-M9N GPS patch (multi-GNSS)",
       "scaling": "uniform",
-      "instance_count": 19,
+      "instance_count": 1,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -338754,7 +338754,7 @@
       "default_mass_kg_each": 0.005,
       "default_material_str": "BNO085 IMU (6-axis accel+gyro)",
       "scaling": "uniform",
-      "instance_count": 19,
+      "instance_count": 1,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -338866,7 +338866,7 @@
       "default_mass_kg_each": 0.005,
       "default_material_str": "FLIR Lepton 3.5 IR camera (30 fps)",
       "scaling": "uniform",
-      "instance_count": 19,
+      "instance_count": 1,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -338979,7 +338979,7 @@
       "default_mass_kg_each": 0.16,
       "default_material_str": "Velodyne Puck LiDAR (360° horizontal, 100m range)",
       "scaling": "uniform",
-      "instance_count": 19,
+      "instance_count": 1,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -339092,7 +339092,7 @@
       "default_mass_kg_each": 0.002,
       "default_material_str": "MEMS microphone (20Hz-20kHz)",
       "scaling": "uniform",
-      "instance_count": 19,
+      "instance_count": 4,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -339221,7 +339221,7 @@
       "default_mass_kg_each": 0.003,
       "default_material_str": "Capacitive proximity sensor (touch)",
       "scaling": "anatomical",
-      "instance_count": 19,
+      "instance_count": 2,
       "first_seen_in": "T-800"
      },
      "inherited_params": {
@@ -339333,7 +339333,7 @@
       "default_mass_kg_each": 0.001,
       "default_material_str": "Maxbotix ultrasonic (40-200 kHz)",
       "scaling": "uniform",
-      "instance_count": 19,
+      "instance_count": 2,
       "first_seen_in": "T-800",
       "used_in_models": [
        "T-800",
@@ -339462,7 +339462,7 @@
       "default_mass_kg_each": 0.375,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -339816,7 +339816,7 @@
       "default_mass_kg_each": 0.4,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -340170,7 +340170,7 @@
       "default_mass_kg_each": 0.3,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -340524,7 +340524,7 @@
       "default_mass_kg_each": 0.2,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -340878,7 +340878,7 @@
       "default_mass_kg_each": 0.2,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -341232,7 +341232,7 @@
       "default_mass_kg_each": 0.125,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -341586,7 +341586,7 @@
       "default_mass_kg_each": 0.075,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -341940,7 +341940,7 @@
       "default_mass_kg_each": 0.1,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -342294,7 +342294,7 @@
       "default_mass_kg_each": 0.075,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -342648,7 +342648,7 @@
       "default_mass_kg_each": 0.015,
       "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -343002,7 +343002,7 @@
       "default_mass_kg_each": 100,
       "default_material_str": "Hydraulic cylinder ISO 6020-2 + Maxon EC-4less 200 brushless",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid",
       "used_in_models": [
        "HK-Воздушный",
@@ -343284,7 +343284,7 @@
       "default_mass_kg_each": 50,
       "default_material_str": "Maxon EC-4less 200 brushless motor",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid",
       "used_in_models": [
        "FK_Hover",
@@ -343542,7 +343542,7 @@
       "default_mass_kg_each": 1,
       "default_material_str": "Industrial servo actuator",
       "scaling": "fixed",
-      "instance_count": 2,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid"
      },
      "inherited_params": {
@@ -343681,7 +343681,7 @@
       "default_mass_kg_each": 500.0,
       "default_material_str": "Parker heavy hydraulic track drive motor",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid",
       "used_in_models": [
        "HK-Tank"
@@ -343938,7 +343938,7 @@
       "default_mass_kg_each": 500,
       "default_material_str": "Slewing ring bearing (heavy turret rotation)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid",
       "used_in_models": [
        "HK-Tank"
@@ -344150,7 +344150,7 @@
       "default_mass_kg_each": 100,
       "default_material_str": "Parker hydraulic arm cylinder",
       "scaling": "fixed",
-      "instance_count": 2,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid",
       "used_in_models": [
        "HK-Tank",
@@ -344420,7 +344420,7 @@
       "default_mass_kg_each": 80.0,
       "default_material_str": "Massive hydraulic leg cylinder (Harvester-class)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid",
       "used_in_models": [
        "Harvester"
@@ -344689,7 +344689,7 @@
       "default_mass_kg_each": 20,
       "default_material_str": "Plasma cannon actuator (heavy)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid",
       "used_in_models": [
        "Harvester"
@@ -344904,7 +344904,7 @@
       "default_mass_kg_each": 100,
       "default_material_str": "Boston Dynamics Spot-class quadrupedal hydraulic leg cylinder",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid",
       "used_in_models": [
        "Spider_tank"
@@ -345182,7 +345182,7 @@
       "default_mass_kg_each": 10,
       "default_material_str": "Hydraulic claw cylinder (T-7T crab)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid",
       "used_in_models": [
        "T-7T"
@@ -345451,7 +345451,7 @@
       "default_mass_kg_each": 10,
       "default_material_str": "Energica Ego+ 107 kW in-wheel hub motor",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid",
       "used_in_models": [
        "Mototerminator"
@@ -345699,7 +345699,7 @@
       "default_mass_kg_each": 2,
       "default_material_str": "Serpentine joint cylinder IP68 (Hydrobot-class)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid",
       "used_in_models": [
        "Hydrobot"
@@ -345968,7 +345968,7 @@
       "default_mass_kg_each": 1,
       "default_material_str": "Hydraulic jaw actuator (Hydrobot-class)",
       "scaling": "fixed",
-      "instance_count": 2,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid"
      },
      "inherited_params": {
@@ -346229,7 +346229,7 @@
       "default_mass_kg_each": 10,
       "default_material_str": "Large propulsion pump IP68 (Serpent-class)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid"
      },
      "inherited_params": {
@@ -346409,7 +346409,7 @@
       "default_mass_kg_each": 0.05,
       "default_material_str": "Sub-micro servo (Aerostat-class)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid",
       "used_in_models": [
        "Aerostat"
@@ -346556,7 +346556,7 @@
       "default_mass_kg_each": 0.05,
       "default_material_str": "Maxon EC-4less 15 micro brushless motor",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid",
       "used_in_models": [
        "Aerostat"
@@ -346804,7 +346804,7 @@
       "default_mass_kg_each": 5,
       "default_material_str": "Maxon EC-4less 80 brushless motor (ducted fan)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid",
       "used_in_models": [
        "Mini-Hunter"
@@ -347052,7 +347052,7 @@
       "default_mass_kg_each": 5,
       "default_material_str": "Turret rotation servo (M-25 plasma cannon)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid",
       "used_in_models": [
        "M-25"
@@ -347288,7 +347288,7 @@
       "default_mass_kg_each": 0.5,
       "default_material_str": "Trigger actuator (electric)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "various non-humanoid",
       "used_in_models": [
        "M-25"
@@ -347435,7 +347435,7 @@
       "default_mass_kg_each": 0.2,
       "default_material_str": "Nitinol (Ni-Ti shape memory alloy, VAR variant)",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -347665,7 +347665,7 @@
       "default_mass_kg_each": 0.1,
       "default_material_str": "Nitinol (Ni-Ti shape memory alloy, VAR variant)",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -347895,7 +347895,7 @@
       "default_mass_kg_each": 0.3,
       "default_material_str": "Nitinol (Ni-Ti shape memory alloy, VAR variant)",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -348125,7 +348125,7 @@
       "default_mass_kg_each": 0.08,
       "default_material_str": "Nitinol (Ni-Ti shape memory alloy, EBR variant)",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 1,
@@ -348355,7 +348355,7 @@
       "default_mass_kg_each": 0.005,
       "default_material_str": "PEEK (Polyetheretherketone) + TCP coiled polymer",
       "scaling": "fixed",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 2,
@@ -348572,7 +348572,7 @@
       "default_mass_kg_each": 0.002,
       "default_material_str": "PEEK + TCP coiled polymer",
       "scaling": "fixed",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 2,
@@ -348789,7 +348789,7 @@
       "default_mass_kg_each": 0.005,
       "default_material_str": "PEEK + TCP coiled polymer",
       "scaling": "fixed",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 2,
@@ -349006,7 +349006,7 @@
       "default_mass_kg_each": 0.001,
       "default_material_str": "PEEK + TCP coiled polymer",
       "scaling": "fixed",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 2,
@@ -349223,7 +349223,7 @@
       "default_mass_kg_each": 0.01,
       "default_material_str": "BLDC motor + PEEK string",
       "scaling": "fixed",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 2,
@@ -349430,7 +349430,7 @@
       "default_mass_kg_each": 0.008,
       "default_material_str": "BLDC motor + PEEK string",
       "scaling": "fixed",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 2,
@@ -349637,7 +349637,7 @@
       "default_mass_kg_each": 0.4,
       "default_material_str": "PVDF-TrFE-CFE terpolymer + MgO nanofill + edge-lamellae electrode",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -349897,7 +349897,7 @@
       "default_mass_kg_each": 0.4,
       "default_material_str": "PVDF-TrFE-CFE terpolymer + MgO nanofill + edge-lamellae electrode",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -350157,7 +350157,7 @@
       "default_mass_kg_each": 0.25,
       "default_material_str": "PVDF-TrFE-CFE + MgO",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -350417,7 +350417,7 @@
       "default_mass_kg_each": 0.25,
       "default_material_str": "PVDF-TrFE-CFE + MgO",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -350677,7 +350677,7 @@
       "default_mass_kg_each": 0.15,
       "default_material_str": "PVDF-TrFE-CFE terpolymer",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -350937,7 +350937,7 @@
       "default_mass_kg_each": 0.15,
       "default_material_str": "PVDF-TrFE-CFE terpolymer",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -351197,7 +351197,7 @@
       "default_mass_kg_each": 0.3,
       "default_material_str": "PVDF-TrFE-CFE + edge-lamellae",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -351457,7 +351457,7 @@
       "default_mass_kg_each": 0.35,
       "default_material_str": "PVDF-TrFE-CFE + MgO",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -351717,7 +351717,7 @@
       "default_mass_kg_each": 0.35,
       "default_material_str": "PVDF-TrFE-CFE + MgO",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -351977,7 +351977,7 @@
       "default_mass_kg_each": 0.35,
       "default_material_str": "PVDF-TrFE-CFE + MgO + edge-lamellae",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -352237,7 +352237,7 @@
       "default_mass_kg_each": 0.35,
       "default_material_str": "PVDF-TrFE-CFE + MgO + edge-lamellae",
       "scaling": "anatomical",
-      "instance_count": 24,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "metadata": {
        "actuator_level": 3,
@@ -352497,7 +352497,7 @@
       "default_mass_kg_each": 0.3,
       "default_material_str": "Kevlar XP 600D + MXene 2D",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-L",
       "used_in_models": [
        "GRACE-L",
@@ -352706,7 +352706,7 @@
       "default_mass_kg_each": 0.05,
       "default_material_str": "Graphene 0.3% mass dispersion",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-L",
       "used_in_models": [
        "GRACE-L",
@@ -352823,7 +352823,7 @@
       "default_mass_kg_each": 0.005,
       "default_material_str": "Parylene C chemical coating",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-L",
       "used_in_models": [
        "GRACE-L",
@@ -352933,7 +352933,7 @@
       "default_mass_kg_each": 0.005,
       "default_material_str": "FD-SOI 256MB + 6G 100GHz uplink",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-L",
       "used_in_models": [
        "GRACE-L",
@@ -353051,7 +353051,7 @@
       "default_mass_kg_each": 0.005,
       "default_material_str": "BrainCo 1024-channel FDA 2024",
       "scaling": "fixed",
-      "instance_count": 2,
+      "instance_count": 0,
       "first_seen_in": "GRACE-L",
       "used_in_models": [
        "GRACE-L",
@@ -353152,7 +353152,7 @@
       "default_mass_kg_each": 0,
       "default_material_str": "CRISPR-Cas9 PON1 upregulation ×40 (VX/sarin neutralization)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-L",
       "used_in_models": [
        "GRACE-L",
@@ -353260,7 +353260,7 @@
       "default_mass_kg_each": 0,
       "default_material_str": "Perftoran PFC 15% volume (40+ min no breathing)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-L",
       "used_in_models": [
        "GRACE-L",
@@ -353361,7 +353361,7 @@
       "default_mass_kg_each": 0,
       "default_material_str": "Anodisc 47 Al2O3 200nm filter",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-L",
       "used_in_models": [
        "GRACE-L",
@@ -353471,7 +353471,7 @@
       "default_mass_kg_each": 0,
       "default_material_str": "Bio-silicon + artificial basal membrane (40+ year no dialysis)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-L",
       "used_in_models": [
        "GRACE-L",
@@ -353589,7 +353589,7 @@
       "default_mass_kg_each": 0,
       "default_material_str": "LLZO+ZTA valves + FD-SOI pacemaker (120+ year)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-L",
       "used_in_models": [
        "GRACE-L",
@@ -353707,7 +353707,7 @@
       "default_mass_kg_each": 2.5,
       "default_material_str": "spine ×4 strength",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -353827,7 +353827,7 @@
       "default_mass_kg_each": 1.5,
       "default_material_str": "stops 7.62×39 FMJ",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -353947,7 +353947,7 @@
       "default_mass_kg_each": 0.8,
       "default_material_str": "×6 bending strength, 50 km/h running",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -354067,7 +354067,7 @@
       "default_mass_kg_each": 0.5,
       "default_material_str": "2.5m jumping",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -354187,7 +354187,7 @@
       "default_mass_kg_each": 0.6,
       "default_material_str": "3kN punch no fracture",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -354307,7 +354307,7 @@
       "default_mass_kg_each": 0.18,
       "default_material_str": "50W electric, 200W thermal, 10+ years",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -354425,7 +354425,7 @@
       "default_mass_kg_each": 0,
       "default_material_str": "+30% O2 transport, 40+ min no breathing",
       "scaling": "fixed",
-      "instance_count": 2,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -354535,7 +354535,7 @@
       "default_mass_kg_each": 4.5,
       "default_material_str": "NIJ IV (stops 7.62 NATO M80)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -354656,7 +354656,7 @@
       "default_mass_kg_each": 2.0,
       "default_material_str": "NIJ III+ (stops 5.56 M855)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -354777,7 +354777,7 @@
       "default_mass_kg_each": 0.5,
       "default_material_str": "NIJ IIIA (stops 9mm + .44 Mag)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -354898,7 +354898,7 @@
       "default_mass_kg_each": 3.0,
       "default_material_str": "NIJ II (stops 9mm FMJ)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -355019,7 +355019,7 @@
       "default_mass_kg_each": 0.005,
       "default_material_str": "hidden in cervical vertebra",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -355127,7 +355127,7 @@
       "default_mass_kg_each": 0.01,
       "default_material_str": "sub-dermal IR camera (cheeks/forehead)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -355235,7 +355235,7 @@
       "default_mass_kg_each": 0.005,
       "default_material_str": "behind ear",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -355345,7 +355345,7 @@
       "default_mass_kg_each": 0.01,
       "default_material_str": "tactile enhancement",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -355462,7 +355462,7 @@
       "default_mass_kg_each": 0.02,
       "default_material_str": "proprioception boost",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -355563,7 +355563,7 @@
       "default_mass_kg_each": 0,
       "default_material_str": "VX/sarin neutralization",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -355671,7 +355671,7 @@
       "default_mass_kg_each": 0,
       "default_material_str": "smell ×3 enhancement",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -355779,7 +355779,7 @@
       "default_mass_kg_each": 0,
       "default_material_str": "Th-232 reactor assists metabolism",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-S",
       "used_in_models": [
        "GRACE-L",
@@ -355887,7 +355887,7 @@
       "default_mass_kg_each": 5.0,
       "default_material_str": "spine full replacement, NIJ IV",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-H",
       "used_in_models": [
        "GRACE-L",
@@ -356095,7 +356095,7 @@
       "default_mass_kg_each": 3.5,
       "default_material_str": "ribcage reinforcement, NIJ IV",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-H",
       "used_in_models": [
        "GRACE-L",
@@ -356215,7 +356215,7 @@
       "default_mass_kg_each": 3.0,
       "default_material_str": "pelvis armor",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-H",
       "used_in_models": [
        "GRACE-L",
@@ -356335,7 +356335,7 @@
       "default_mass_kg_each": 3.5,
       "default_material_str": "long bones full replacement",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-H",
       "used_in_models": [
        "GRACE-L",
@@ -356455,7 +356455,7 @@
       "default_mass_kg_each": 1.5,
       "default_material_str": "skull NIJ IV+ (stops .30-06 M2AP)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-H",
       "used_in_models": [
        "GRACE-L",
@@ -356576,7 +356576,7 @@
       "default_mass_kg_each": 0.5,
       "default_material_str": "hands/feet NIJ II",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-H",
       "used_in_models": [
        "GRACE-L",
@@ -356696,7 +356696,7 @@
       "default_mass_kg_each": 0.5,
       "default_material_str": "primary power",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-H",
       "used_in_models": [
        "GRACE-L",
@@ -356814,7 +356814,7 @@
       "default_mass_kg_each": 0.5,
       "default_material_str": "backup power",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-H",
       "used_in_models": [
        "GRACE-L",
@@ -356932,7 +356932,7 @@
       "default_mass_kg_each": 0,
       "default_material_str": "tissues + native muscles",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-H",
       "used_in_models": [
        "GRACE-L",
@@ -357033,7 +357033,7 @@
       "default_mass_kg_each": 1.0,
       "default_material_str": "500 Wh peak, 15 sec burst power",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-H",
       "used_in_models": [
        "GRACE-L",
@@ -357150,7 +357150,7 @@
       "default_mass_kg_each": 0.08,
       "default_material_str": "parallel to native heart",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-H",
       "used_in_models": [
        "GRACE-L",
@@ -357351,7 +357351,7 @@
       "default_mass_kg_each": 2.0,
       "default_material_str": "40+ min no breathing",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-H",
       "used_in_models": [
        "GRACE-L",
@@ -357468,7 +357468,7 @@
       "default_mass_kg_each": 0.5,
       "default_material_str": "40+ year no dialysis",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-H",
       "used_in_models": [
        "GRACE-L",
@@ -357576,7 +357576,7 @@
       "default_mass_kg_each": 0.05,
       "default_material_str": "120+ year no diabetes",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-H",
       "used_in_models": [
        "GRACE-L",
@@ -357777,7 +357777,7 @@
       "default_mass_kg_each": 0.01,
       "default_material_str": "neural interface",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-H",
       "used_in_models": [
        "GRACE-L",
@@ -357978,7 +357978,7 @@
       "default_mass_kg_each": 2.1,
       "default_material_str": "skull full replacement",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -358098,7 +358098,7 @@
       "default_mass_kg_each": 0.4,
       "default_material_str": "GitS-style brain protection",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -358332,7 +358332,7 @@
       "default_mass_kg_each": 3.5,
       "default_material_str": "spine full replacement",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -358452,7 +358452,7 @@
       "default_mass_kg_each": 4.8,
       "default_material_str": "ribcage (native bone as cover)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -358572,7 +358572,7 @@
       "default_mass_kg_each": 3.0,
       "default_material_str": "pelvis full replacement",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -358692,7 +358692,7 @@
       "default_mass_kg_each": 4.2,
       "default_material_str": "long bones ×4 full replacement",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -358812,7 +358812,7 @@
       "default_mass_kg_each": 1.5,
       "default_material_str": "hands/feet ×4 full replacement",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -359019,7 +359019,7 @@
       "default_mass_kg_each": 0.01,
       "default_material_str": "Marcus-canon 'one human cortex, one machine'",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -359220,7 +359220,7 @@
       "default_mass_kg_each": 0.01,
       "default_material_str": "streaming tactics + override mode",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -359328,7 +359328,7 @@
       "default_mass_kg_each": 1.5,
       "default_material_str": "100+ year artificial vascular network",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -359445,7 +359445,7 @@
       "default_mass_kg_each": 0,
       "default_material_str": "filter + immune function",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -359546,7 +359546,7 @@
       "default_mass_kg_each": 0.06,
       "default_material_str": "or keep native heart as backup",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -359747,7 +359747,7 @@
       "default_mass_kg_each": 2.5,
       "default_material_str": "4-8h no breathing",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -359864,7 +359864,7 @@
       "default_mass_kg_each": 1.0,
       "default_material_str": "8h cycle CO2 scrubbing",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -359975,7 +359975,7 @@
       "default_mass_kg_each": 0.3,
       "default_material_str": "thermal exchange",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -360085,7 +360085,7 @@
       "default_mass_kg_each": 0,
       "default_material_str": "for smell + social masking",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -360186,7 +360186,7 @@
       "default_mass_kg_each": 0.6,
       "default_material_str": "T½ 28.8y, 90% power at 15y",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -360304,7 +360304,7 @@
       "default_mass_kg_each": 5.0,
       "default_material_str": "T½ 432y but 0.06 W/g (8.3× lower)",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -360421,7 +360421,7 @@
       "default_mass_kg_each": 0,
       "default_material_str": "brain doesn't reject artificial vascular network",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -360529,7 +360529,7 @@
       "default_mass_kg_each": 0,
       "default_material_str": "two strategies",
       "scaling": "fixed",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "GRACE-X",
       "used_in_models": [
        "GRACE-L",
@@ -360630,7 +360630,7 @@
       "default_mass_kg_each": 5.0,
       "default_material_str": "Hyper-alloy frame (canon); modern analogue: Ti-MMC (Ti-6Al-4V+10%TiC)",
       "scaling": "uniform",
-      "instance_count": 8,
+      "instance_count": 0,
       "first_seen_in": "T-800",
       "specialized": {
        "barrel_length_mm": 600,
@@ -360772,7 +360772,7 @@
       "default_mass_kg_each": 15.59,
       "default_material_str": "Hyper-alloy + Pu-238 + Po-210 + MgSO4 PCM",
       "scaling": "uniform",
-      "instance_count": 11,
+      "instance_count": 0,
       "first_seen_in": "T-900 family",
       "specialized": {
        "composite_technologies": [
@@ -360921,7 +360921,7 @@
       "default_mass_kg_each": 8.5,
       "default_material_str": "Hyper-alloy + Skynet-proprietary cannon",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-900 family",
       "specialized": {
        "composite_technologies": [
@@ -361059,7 +361059,7 @@
       "default_mass_kg_each": 38.5,
       "default_material_str": "Steel 4140 + barrel cluster",
       "scaling": "uniform",
-      "instance_count": 8,
+      "instance_count": 0,
       "first_seen_in": "T-800 with minigun",
       "specialized": {
        "barrel_count": 6,
@@ -361209,7 +361209,7 @@
       "default_mass_kg_each": 6.0,
       "default_material_str": "Steel + plasma cartridge",
       "scaling": "uniform",
-      "instance_count": 28,
+      "instance_count": 0,
       "first_seen_in": "M-95 / Self IS",
       "specialized": {
        "caliber": "7mm × 50mm plasma pulse cartridge (M109T5 PPC)",
@@ -361362,7 +361362,7 @@
       "default_mass_kg_each": 12.0,
       "default_material_str": "Hyper-alloy + plasma chamber ×2",
       "scaling": "uniform",
-      "instance_count": 7,
+      "instance_count": 0,
       "first_seen_in": "HK-Tank",
       "specialized": {
        "caliber": [
@@ -361516,7 +361516,7 @@
       "default_mass_kg_each": 30.0,
       "default_material_str": "Steel + barrel cluster ×2",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-X",
       "specialized": {
        "barrel_count_per_gun": 6,
@@ -361659,7 +361659,7 @@
       "default_mass_kg_each": 1.5,
       "default_material_str": "Composite: MarM-247 hot head + SiC mono piston + Inconel 625 flexures + He gas + DLC/Nikasil/CrN coatings",
       "scaling": "uniform",
-      "instance_count": 42,
+      "instance_count": 1,
       "first_seen_in": "T-800 (Alice v10.1 expert design v3)",
       "specialized": {
        "evolution_context": {
@@ -362468,7 +362468,7 @@
       "default_mass_kg_each": 0.2,
       "default_material_str": "3D-printed micro-hydraulics for hand joints.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -362544,7 +362544,7 @@
       "default_mass_kg_each": 0.3,
       "default_material_str": "HASEL actuators for leg locomotion (new application).",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -362620,7 +362620,7 @@
       "default_mass_kg_each": 0.5,
       "default_material_str": "HASEL Donut actuator for medium joints. 5-10 kN average force.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -362708,7 +362708,7 @@
       "default_mass_kg_each": 33600,
       "default_material_str": "30 MJ electromagnetic railgun. Revived May 2026. x3 muzzle energy for HK-Tank.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -362888,7 +362888,7 @@
       "default_mass_kg_each": 1.5,
       "default_material_str": "Magnetorheological pump. -90% pulsation vs piezo.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -362969,7 +362969,7 @@
       "default_mass_kg_each": 2.3,
       "default_material_str": "Long-range cooled MWIR camera.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -363060,7 +363060,7 @@
       "default_mass_kg_each": 0.6,
       "default_material_str": "LiDAR+camera fusion module. -40% mass.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -363141,7 +363141,7 @@
       "default_mass_kg_each": 0.47,
       "default_material_str": "Hemispheric LiDAR, 700g, solid-state.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -363232,7 +363232,7 @@
       "default_mass_kg_each": 0.05,
       "default_material_str": "4-chip cascade imaging radar. +12 dB SNR, <5 cm resolution.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -363313,7 +363313,7 @@
       "default_mass_kg_each": 3.0,
       "default_material_str": "28 GHz GaN AESA for miniaturized radar.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -363404,7 +363404,7 @@
       "default_mass_kg_each": 0.5,
       "default_material_str": "Cold atom IMU. x100 stability vs HG9900.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -363485,7 +363485,7 @@
       "default_mass_kg_each": 0.1,
       "default_material_str": "Programmable optical metasurface for active color mimicry.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -363573,7 +363573,7 @@
       "default_mass_kg_each": 270,
       "default_material_str": "10 kW single-mode fiber laser.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -363654,7 +363654,7 @@
       "default_mass_kg_each": 300,
       "default_material_str": "Coherent combined 10.4 kW fiber laser.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -363735,7 +363735,7 @@
       "default_mass_kg_each": 150,
       "default_material_str": "Ultra-short pulse laser: 1 mJ, 30 fs, 1 kW avg.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -363816,7 +363816,7 @@
       "default_mass_kg_each": 500,
       "default_material_str": "100 kJ pulsed power supply for coilgun.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -363897,7 +363897,7 @@
       "default_mass_kg_each": 230,
       "default_material_str": "Compact High Power Microwave weapon.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -363978,7 +363978,7 @@
       "default_mass_kg_each": 0.295,
       "default_material_str": "Mobile ad-hoc mesh network radio.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -364059,7 +364059,7 @@
       "default_mass_kg_each": 1.5,
       "default_material_str": "Satellite communication: Starlink + Iridium PTT.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -364140,7 +364140,7 @@
       "default_mass_kg_each": 2.0,
       "default_material_str": "Free-space optical communication, 100 Gbit/s, 50 km.",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-800 (user-provided)"
      },
      "inherited_params": {
@@ -364857,8 +364857,8 @@
       "subsystem_type": "interconnect"
      },
      "core_params": {
-      "default_dims_mm": "~30m трасс: жгуты 0.5-6 мм² Cu, изоляция PVC/XLPE",
-      "default_mass_kg_each": 5.0,
+      "default_dims_mm": "Cu wires + PVC/XLPE insulation (~30m traces)",
+      "default_mass_kg_each": 1.5,
       "default_material_str": "Cu провода + PVC/XLPE изоляция (жгуты по анатомическим трассам)",
       "scaling": "anatomical",
       "instance_count": 1,
@@ -365112,11 +365112,11 @@
       "subsystem_type": "chassis"
      },
      "core_params": {
-      "default_dims_mm": "Not specified",
-      "default_mass_kg_each": 0.288,
+      "default_dims_mm": "Ø5×20mm (Ti-6Al-4V, ULS 1100 MPa)",
+      "default_mass_kg_each": 0.005,
       "default_material_str": "M5 bolt+nut (Ti-6Al-4V, ULS 1100 MPa)",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 48,
       "first_seen_in": "?",
       "used_in_models": [
        "T-800",
@@ -366197,7 +366197,7 @@
       "default_mass_kg_each": 1.5,
       "default_material_str": "BLDC controller",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "T-800",
@@ -366298,7 +366298,7 @@
       "default_mass_kg_each": 3.0,
       "default_material_str": "Thrust bearing",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "T-800",
@@ -366399,7 +366399,7 @@
       "default_mass_kg_each": 0.75,
       "default_material_str": "Al bracket",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "T-800",
@@ -367479,11 +367479,11 @@
       "subsystem_type": "covering"
      },
      "core_params": {
-      "default_dims_mm": "Not specified",
-      "default_mass_kg_each": 0.26,
+      "default_dims_mm": "Clip/rivet Ø5×10mm (Ti-6Al-4V)",
+      "default_mass_kg_each": 0.005,
       "default_material_str": "Clip/rivet (Ti-6Al-4V, per Alice v10.1 armor attachment)",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 48,
       "first_seen_in": "?",
       "used_in_models": [
        "T-800",
@@ -367588,11 +367588,11 @@
       "subsystem_type": "armor"
      },
      "core_params": {
-      "default_dims_mm": "Not specified",
-      "default_mass_kg_each": 1.0,
+      "default_dims_mm": "Ø8×25mm (Ti-6Al-4V, ULS 1100 MPa)",
+      "default_mass_kg_each": 0.008,
       "default_material_str": "M8 bolt (Ti-6Al-4V, ULS 1100 MPa)",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 48,
       "first_seen_in": "?",
       "used_in_models": [
        "T-800",
@@ -367696,11 +367696,11 @@
       "subsystem_type": "armor"
      },
      "core_params": {
-      "default_dims_mm": "Not specified",
-      "default_mass_kg_each": 0.5,
+      "default_dims_mm": "Ø10×1mm conical (Ti-6Al-4V, 4 per bolt)",
+      "default_mass_kg_each": 0.001,
       "default_material_str": "Rubber damper",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 48,
       "first_seen_in": "?",
       "used_in_models": [
        "T-800",
@@ -367805,7 +367805,7 @@
       "default_mass_kg_each": 0.5,
       "default_material_str": "Barrel/rail",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "T-800",
@@ -367997,7 +367997,7 @@
       "default_mass_kg_each": 0.5,
       "default_material_str": "Magazine",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "T-800",
@@ -368189,7 +368189,7 @@
       "default_mass_kg_each": 1.0,
       "default_material_str": "Loading drive",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "T-800",
@@ -368381,7 +368381,7 @@
       "default_mass_kg_each": 0.5,
       "default_material_str": "Weapon enclosure",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "T-800",
@@ -368573,7 +368573,7 @@
       "default_mass_kg_each": 0.3,
       "default_material_str": "Iron sight",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "T-800",
@@ -369269,7 +369269,7 @@
       "default_mass_kg_each": 0.048,
       "default_material_str": "M5 bolt+nut (Ti-6Al-4V, ULS 1100 MPa)",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "T-1",
@@ -370158,7 +370158,7 @@
       "default_mass_kg_each": 0.024,
       "default_material_str": "M5 bolt+nut (Ti-6Al-4V, ULS 1100 MPa)",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "HK-Воздушный",
@@ -370353,7 +370353,7 @@
       "default_mass_kg_each": 0.3,
       "default_material_str": "BLDC controller",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "HK-Воздушный",
@@ -370447,7 +370447,7 @@
       "default_mass_kg_each": 0.4,
       "default_material_str": "Thrust bearing",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "HK-Воздушный",
@@ -370530,7 +370530,7 @@
       "default_mass_kg_each": 0.1,
       "default_material_str": "Al bracket",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "HK-Воздушный",
@@ -370623,7 +370623,7 @@
       "default_mass_kg_each": 0.9,
       "default_material_str": "BLDC controller",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "HK-Tank",
@@ -370702,7 +370702,7 @@
       "default_mass_kg_each": 0.6,
       "default_material_str": "Thrust bearing",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "HK-Tank",
@@ -370780,7 +370780,7 @@
       "default_mass_kg_each": 0.15,
       "default_material_str": "Al bracket",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "HK-Tank",
@@ -370868,7 +370868,7 @@
       "default_mass_kg_each": 0.1,
       "default_material_str": "Thrust bearing",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "T-X",
@@ -370952,7 +370952,7 @@
       "default_mass_kg_each": 0.05,
       "default_material_str": "Al bracket",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "T-X",
@@ -371052,7 +371052,7 @@
       "default_mass_kg_each": 0.6,
       "default_material_str": "BLDC controller",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "Aerostat",
@@ -371129,7 +371129,7 @@
       "default_mass_kg_each": 0.8,
       "default_material_str": "Thrust bearing",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?"
      },
      "inherited_params": {
@@ -371191,7 +371191,7 @@
       "default_mass_kg_each": 0.2,
       "default_material_str": "Al bracket",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?"
      },
      "inherited_params": {
@@ -371263,7 +371263,7 @@
       "default_mass_kg_each": 0.6,
       "default_material_str": "Al bracket",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?"
      },
      "inherited_params": {
@@ -371335,7 +371335,7 @@
       "default_mass_kg_each": 0.2,
       "default_material_str": "Thrust bearing",
       "scaling": "function_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "FK_Hover",
@@ -371491,7 +371491,7 @@
       "default_mass_kg_each": 30.567,
       "default_material_str": "Ti 5mm; S=1.38 m² × 5mm × ρ=4430",
       "scaling": "geometry_derived",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "?",
       "used_in_models": [
        "T-800",
@@ -371751,7 +371751,7 @@
       "default_mass_kg_each": 3.2,
       "default_material_str": "Steel 45 (ГОСТ 1050) — T-600 chassis femur",
       "scaling": "uniform",
-      "instance_count": 2,
+      "instance_count": 0,
       "first_seen_in": "T-600",
       "used_in_models": [],
       "used_in_count": 0
@@ -371813,7 +371813,7 @@
       "default_mass_kg_each": 2.5,
       "default_material_str": "Steel 45 (ГОСТ 1050) — T-600 chassis humerus",
       "scaling": "uniform",
-      "instance_count": 2,
+      "instance_count": 0,
       "first_seen_in": "T-600",
       "used_in_models": [],
       "used_in_count": 0
@@ -371875,7 +371875,7 @@
       "default_mass_kg_each": 8.5,
       "default_material_str": "Steel 45 (ГОСТ 1050) — T-600 chassis ribcage",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-600",
       "used_in_models": [],
       "used_in_count": 0
@@ -371937,7 +371937,7 @@
       "default_mass_kg_each": 5.8,
       "default_material_str": "Steel 45 (ГОСТ 1050) — T-600 chassis pelvis",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-600",
       "used_in_models": [],
       "used_in_count": 0
@@ -371999,7 +371999,7 @@
       "default_mass_kg_each": 2.8,
       "default_material_str": "Steel 45 (ГОСТ 1050) — T-600 chassis tibia",
       "scaling": "uniform",
-      "instance_count": 2,
+      "instance_count": 0,
       "first_seen_in": "T-600",
       "used_in_models": [],
       "used_in_count": 0
@@ -372061,7 +372061,7 @@
       "default_mass_kg_each": 4.5,
       "default_material_str": "Steel Ст3 (ГОСТ 380) — early model chassis spine",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-1",
       "used_in_models": [],
       "used_in_count": 0
@@ -372123,7 +372123,7 @@
       "default_mass_kg_each": 15.0,
       "default_material_str": "Steel Ст3 (ГОСТ 380) — early model chassis frame",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-1",
       "used_in_models": [],
       "used_in_count": 0
@@ -372185,7 +372185,7 @@
       "default_mass_kg_each": 3.5,
       "default_material_str": "Steel Ст3 (ГОСТ 380) — early model chassis skull",
       "scaling": "uniform",
-      "instance_count": 1,
+      "instance_count": 0,
       "first_seen_in": "T-1",
       "used_in_models": [],
       "used_in_count": 0
