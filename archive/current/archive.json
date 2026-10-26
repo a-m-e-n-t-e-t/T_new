@@ -193800,7 +193800,7 @@
    "registry_name": "materials",
    "schema_field": "reg_mat",
    "prefix": "mat",
-   "count": 137,
+   "count": 153,
    "records": [
     {
      "identity": {
@@ -203369,6 +203369,294 @@
      },
      "classification": {
       "usage": "vehicle"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat150",
+      "name": "Mimetic polyalloy (liquid metal)",
+      "category": "liquid_metal"
+     },
+     "properties": {
+      "density_kg_m3": 6440,
+      "description": "Mimetic polyalloy (liquid metal), density 6440 kg/m³. Ag-Sn-In-Cu alloy, shape-shifting, self-repairing"
+     },
+     "provenance": {
+      "source": "web-verified (Wikipedia)",
+      "verification_date": "2026-10-26"
+     },
+     "classification": {
+      "usage": "liquid_metal"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat151",
+      "name": "Li-metal anode",
+      "category": "battery_anode"
+     },
+     "properties": {
+      "density_kg_m3": 5340,
+      "description": "Li-metal anode, density 5340 kg/m³. Lithium metal anode for solid-state batteries"
+     },
+     "provenance": {
+      "source": "web-verified (Wikipedia)",
+      "verification_date": "2026-10-26"
+     },
+     "classification": {
+      "usage": "battery_anode"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat152",
+      "name": "GaAs (Gallium Arsenide)",
+      "category": "semiconductor"
+     },
+     "properties": {
+      "density_kg_m3": 5316,
+      "description": "GaAs (Gallium Arsenide), density 5316 kg/m³. GaAs RF semiconductor for high-frequency electronics"
+     },
+     "provenance": {
+      "source": "web-verified (Wikipedia)",
+      "verification_date": "2026-10-26"
+     },
+     "classification": {
+      "usage": "semiconductor"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat153",
+      "name": "Niobium (Nb)",
+      "category": "superconductor"
+     },
+     "properties": {
+      "density_kg_m3": 8570,
+      "description": "Niobium (Nb), density 8570 kg/m³. Niobium for superconducting magnets and RF cavities"
+     },
+     "provenance": {
+      "source": "web-verified (Wikipedia)",
+      "verification_date": "2026-10-26"
+     },
+     "classification": {
+      "usage": "superconductor"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat154",
+      "name": "Sapphire (Al2O3 single crystal)",
+      "category": "ceramic_crystal"
+     },
+     "properties": {
+      "density_kg_m3": 3980,
+      "description": "Sapphire (Al2O3 single crystal), density 3980 kg/m³. Sapphire optical windows and bearings"
+     },
+     "provenance": {
+      "source": "web-verified (Wikipedia)",
+      "verification_date": "2026-10-26"
+     },
+     "classification": {
+      "usage": "ceramic_crystal"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat155",
+      "name": "Gold (Au)",
+      "category": "noble_metal"
+     },
+     "properties": {
+      "density_kg_m3": 19300,
+      "description": "Gold (Au), density 19300 kg/m³. Gold for electrical contacts, plating, reflectors"
+     },
+     "provenance": {
+      "source": "web-verified (Wikipedia)",
+      "verification_date": "2026-10-26"
+     },
+     "classification": {
+      "usage": "noble_metal"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat156",
+      "name": "Silver (Ag)",
+      "category": "noble_metal"
+     },
+     "properties": {
+      "density_kg_m3": 10490,
+      "description": "Silver (Ag), density 10490 kg/m³. Silver for electrical contacts, antimicrobial"
+     },
+     "provenance": {
+      "source": "web-verified (Wikipedia)",
+      "verification_date": "2026-10-26"
+     },
+     "classification": {
+      "usage": "noble_metal"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat157",
+      "name": "Platinum (Pt)",
+      "category": "noble_metal"
+     },
+     "properties": {
+      "density_kg_m3": 21450,
+      "description": "Platinum (Pt), density 21450 kg/m³. Platinum for catalysts, sensors"
+     },
+     "provenance": {
+      "source": "web-verified (Wikipedia)",
+      "verification_date": "2026-10-26"
+     },
+     "classification": {
+      "usage": "noble_metal"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat158",
+      "name": "Palladium (Pd)",
+      "category": "noble_metal"
+     },
+     "properties": {
+      "density_kg_m3": 12020,
+      "description": "Palladium (Pd), density 12020 kg/m³. Palladium for hydrogen storage, catalysts"
+     },
+     "provenance": {
+      "source": "web-verified (Wikipedia)",
+      "verification_date": "2026-10-26"
+     },
+     "classification": {
+      "usage": "noble_metal"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat159",
+      "name": "Rhenium (Re)",
+      "category": "refractory"
+     },
+     "properties": {
+      "density_kg_m3": 21020,
+      "description": "Rhenium (Re), density 21020 kg/m³. Rhenium for high-temperature superalloys"
+     },
+     "provenance": {
+      "source": "web-verified (Wikipedia)",
+      "verification_date": "2026-10-26"
+     },
+     "classification": {
+      "usage": "refractory"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat160",
+      "name": "Hafnium (Hf)",
+      "category": "refractory"
+     },
+     "properties": {
+      "density_kg_m3": 13310,
+      "description": "Hafnium (Hf), density 13310 kg/m³. Hafnium for nuclear control rods, high-k dielectrics"
+     },
+     "provenance": {
+      "source": "web-verified (Wikipedia)",
+      "verification_date": "2026-10-26"
+     },
+     "classification": {
+      "usage": "refractory"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat161",
+      "name": "Zirconium (Zr)",
+      "category": "structural"
+     },
+     "properties": {
+      "density_kg_m3": 6520,
+      "description": "Zirconium (Zr), density 6520 kg/m³. Zirconium for nuclear cladding, surgical tools"
+     },
+     "provenance": {
+      "source": "web-verified (Wikipedia)",
+      "verification_date": "2026-10-26"
+     },
+     "classification": {
+      "usage": "structural"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat162",
+      "name": "Polycarbonate (PC)",
+      "category": "polymer"
+     },
+     "properties": {
+      "density_kg_m3": 1200,
+      "description": "Polycarbonate (PC), density 1200 kg/m³. Polycarbonate for optical windows, armor"
+     },
+     "provenance": {
+      "source": "web-verified (Wikipedia)",
+      "verification_date": "2026-10-26"
+     },
+     "classification": {
+      "usage": "polymer"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat163",
+      "name": "Nylon (Polyamide)",
+      "category": "polymer"
+     },
+     "properties": {
+      "density_kg_m3": 1150,
+      "description": "Nylon (Polyamide), density 1150 kg/m³. Nylon for bearings, gears, insulators"
+     },
+     "provenance": {
+      "source": "web-verified (Wikipedia)",
+      "verification_date": "2026-10-26"
+     },
+     "classification": {
+      "usage": "polymer"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat164",
+      "name": "ABS (Acrylonitrile Butadiene Styrene)",
+      "category": "polymer"
+     },
+     "properties": {
+      "density_kg_m3": 1050,
+      "description": "ABS (Acrylonitrile Butadiene Styrene), density 1050 kg/m³. ABS for housings, structural"
+     },
+     "provenance": {
+      "source": "web-verified (Wikipedia)",
+      "verification_date": "2026-10-26"
+     },
+     "classification": {
+      "usage": "polymer"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat165",
+      "name": "PVC (Polyvinyl Chloride)",
+      "category": "polymer"
+     },
+     "properties": {
+      "density_kg_m3": 1380,
+      "description": "PVC (Polyvinyl Chloride), density 1380 kg/m³. PVC for wire insulation, pipes"
+     },
+     "provenance": {
+      "source": "web-verified (Wikipedia)",
+      "verification_date": "2026-10-26"
+     },
+     "classification": {
+      "usage": "polymer"
      }
     }
    ],
@@ -474374,6 +474662,10 @@
       "default_count": 1,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
        "mat072"
       ]
      },
@@ -474595,7 +474887,9 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat064"
+       "mat022",
+       "mat064",
+       "mat110"
       ]
      },
      "inherited_params": {
@@ -474983,6 +475277,7 @@
       "default_count": 1,
       "material_ids": [
        "mat027",
+       "mat030",
        "mat068"
       ]
      },
@@ -475319,6 +475614,8 @@
       "default_count": 1,
       "material_ids": [
        "mat005",
+       "mat027",
+       "mat030",
        "mat068"
       ]
      },
@@ -475665,6 +475962,10 @@
       "default_count": 2,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
        "mat072"
       ]
      },
@@ -476011,6 +476312,7 @@
       "default_count": 1,
       "material_ids": [
        "mat027",
+       "mat030",
        "mat068"
       ]
      },
@@ -476347,6 +476649,11 @@
       "default_count": 1,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat063",
        "mat072"
       ]
      },
@@ -476725,7 +477032,17 @@
       "default_count": 12,
       "material_ids": [
        "mat002",
-       "mat072"
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat035",
+       "mat064",
+       "mat072",
+       "mat102",
+       "mat103",
+       "mat105",
+       "mat110"
       ]
      },
      "inherited_params": {
@@ -477112,7 +477429,12 @@
       "material_ids": [
        "mat002",
        "mat006",
-       "mat072"
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat072",
+       "mat126"
       ]
      },
      "inherited_params": {
@@ -477305,8 +477627,14 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat009",
        "mat010",
+       "mat036",
+       "mat138",
+       "mat143",
        "mat144",
+       "mat147",
+       "mat148",
        "mat149"
       ]
      },
@@ -477447,7 +477775,12 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat009",
        "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
        "mat149"
       ]
      },
@@ -477708,7 +478041,12 @@
       "material_ids": [
        "mat002",
        "mat006",
-       "mat072"
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat072",
+       "mat126"
       ]
      },
      "inherited_params": {
@@ -477951,7 +478289,20 @@
       "material_ids": [
        "mat002",
        "mat006",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
        "mat072",
+       "mat090",
+       "mat103",
+       "mat114",
+       "mat121",
+       "mat123",
+       "mat126",
+       "mat129",
+       "mat133",
+       "mat139",
        "mat141"
       ]
      },
@@ -478228,6 +478579,10 @@
       "default_count": 2,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
        "mat068",
        "mat072"
       ]
@@ -478573,7 +478928,12 @@
       "material_ids": [
        "mat002",
        "mat006",
-       "mat072"
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat072",
+       "mat126"
       ]
      },
      "inherited_params": {
@@ -478874,7 +479234,13 @@
       "material_ids": [
        "mat002",
        "mat006",
-       "mat072"
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat035",
+       "mat072",
+       "mat126"
       ]
      },
      "inherited_params": {
@@ -479175,7 +479541,12 @@
       "material_ids": [
        "mat002",
        "mat006",
-       "mat072"
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat072",
+       "mat126"
       ]
      },
      "inherited_params": {
@@ -479475,6 +479846,11 @@
       "default_count": 1,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat063",
        "mat072"
       ]
      },
@@ -479739,7 +480115,12 @@
       "material_ids": [
        "mat002",
        "mat006",
-       "mat072"
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat072",
+       "mat126"
       ]
      },
      "inherited_params": {
@@ -480015,6 +480396,10 @@
       "default_count": 7,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
        "mat072"
       ]
      },
@@ -480272,7 +480657,12 @@
       "material_ids": [
        "mat002",
        "mat006",
-       "mat072"
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat072",
+       "mat126"
       ]
      },
      "inherited_params": {
@@ -480449,8 +480839,14 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat009",
        "mat010",
+       "mat017",
        "mat120",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
        "mat149"
       ]
      },
@@ -480593,7 +480989,12 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat009",
        "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
        "mat149"
       ]
      },
@@ -480801,6 +481202,7 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat072",
        "mat142"
       ]
      },
@@ -481357,7 +481759,8 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat021"
+       "mat021",
+       "mat035"
       ]
      },
      "inherited_params": {
@@ -481467,7 +481870,9 @@
       "used_in_count": 0,
       "default_count": 1,
       "material_ids": [
-       "mat135"
+       "mat035",
+       "mat135",
+       "mat140"
       ]
      },
      "inherited_params": {
@@ -481908,7 +482313,10 @@
       "used_in_count": 129,
       "default_count": 4,
       "material_ids": [
-       "mat032"
+       "mat032",
+       "mat101",
+       "mat122",
+       "mat133"
       ]
      },
      "inherited_params": {
@@ -482099,6 +482507,8 @@
       "default_count": 1,
       "material_ids": [
        "mat019",
+       "mat031",
+       "mat033",
        "mat093"
       ]
      },
@@ -482292,6 +482702,10 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat031",
+       "mat033",
+       "mat035",
+       "mat040",
        "mat046",
        "mat117",
        "mat141"
@@ -482487,6 +482901,11 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat031",
+       "mat032",
+       "mat033",
+       "mat035",
+       "mat040",
        "mat046",
        "mat117",
        "mat145"
@@ -482679,9 +483098,14 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat027",
+       "mat028",
+       "mat030",
        "mat063",
+       "mat133",
        "mat141",
-       "mat144"
+       "mat144",
+       "mat156"
       ]
      },
      "inherited_params": {
@@ -482860,7 +483284,12 @@
       "default_count": 1,
       "material_ids": [
        "mat034",
+       "mat053",
+       "mat081",
+       "mat090",
+       "mat122",
        "mat123",
+       "mat126",
        "mat141"
       ]
      },
@@ -482969,6 +483398,7 @@
       "used_in_count": 0,
       "material_ids": [
        "mat017",
+       "mat087",
        "mat099",
        "mat141",
        "mat144"
@@ -483140,8 +483570,14 @@
       },
       "default_count": 2,
       "material_ids": [
+       "mat017",
+       "mat034",
+       "mat066",
        "mat120",
-       "mat141"
+       "mat122",
+       "mat126",
+       "mat141",
+       "mat164"
       ]
      },
      "inherited_params": {
@@ -483479,6 +483915,8 @@
       "default_count": 2,
       "material_ids": [
        "mat017",
+       "mat066",
+       "mat087",
        "mat099",
        "mat141"
       ]
@@ -483649,7 +484087,12 @@
       "default_count": 1,
       "material_ids": [
        "mat017",
+       "mat027",
+       "mat030",
+       "mat063",
+       "mat087",
        "mat099",
+       "mat117",
        "mat141"
       ]
      },
@@ -483895,6 +484338,7 @@
       "used_in_count": 129,
       "default_count": 5,
       "material_ids": [
+       "mat072",
        "mat142"
       ]
      },
@@ -484186,6 +484630,9 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat003",
+       "mat035",
+       "mat069",
        "mat135"
       ]
      },
@@ -484465,7 +484912,8 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat035"
+       "mat035",
+       "mat036"
       ]
      },
      "inherited_params": {
@@ -484672,6 +485120,7 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat035",
        "mat036"
       ]
      },
@@ -484877,7 +485326,10 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat037"
+       "mat027",
+       "mat030",
+       "mat037",
+       "mat063"
       ]
      },
      "inherited_params": {
@@ -485078,7 +485530,10 @@
       },
       "default_count": 4,
       "material_ids": [
-       "mat039"
+       "mat012",
+       "mat039",
+       "mat054",
+       "mat077"
       ]
      },
      "inherited_params": {
@@ -485398,7 +485853,8 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat041"
+       "mat041",
+       "mat056"
       ],
       "default_count": 1
      },
@@ -485609,7 +486065,16 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat036",
        "mat042",
+       "mat047",
+       "mat049",
+       "mat056",
+       "mat059",
+       "mat060",
+       "mat073",
+       "mat094",
+       "mat115",
        "mat141"
       ]
      },
@@ -485862,7 +486327,14 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat043"
+       "mat043",
+       "mat060",
+       "mat078",
+       "mat091",
+       "mat109",
+       "mat110",
+       "mat111",
+       "mat141"
       ]
      },
      "inherited_params": {
@@ -487217,7 +487689,8 @@
       "used_in_count": 129,
       "default_count": 2,
       "material_ids": [
-       "mat045"
+       "mat045",
+       "mat123"
       ]
      },
      "inherited_params": {
@@ -487408,7 +487881,8 @@
       },
       "default_count": 2,
       "material_ids": [
-       "mat002"
+       "mat002",
+       "mat066"
       ]
      },
      "inherited_params": {
@@ -487654,7 +488128,16 @@
       "default_count": 4,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat034",
+       "mat053",
+       "mat066",
        "mat072",
+       "mat081",
+       "mat090",
        "mat123"
       ]
      },
@@ -488147,7 +488630,15 @@
       "default_count": 2,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat034",
+       "mat053",
        "mat072",
+       "mat081",
+       "mat090",
        "mat123"
       ]
      },
@@ -488640,7 +489131,15 @@
       "default_count": 2,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat034",
+       "mat053",
        "mat072",
+       "mat081",
+       "mat090",
        "mat123"
       ]
      },
@@ -489133,7 +489632,17 @@
       "default_count": 2,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat034",
+       "mat053",
        "mat072",
+       "mat081",
+       "mat090",
+       "mat101",
+       "mat104",
        "mat123"
       ]
      },
@@ -489626,7 +490135,15 @@
       "default_count": 2,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat034",
+       "mat053",
        "mat072",
+       "mat081",
+       "mat090",
        "mat123"
       ]
      },
@@ -490119,7 +490636,15 @@
       "default_count": 4,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat034",
+       "mat053",
        "mat072",
+       "mat081",
+       "mat090",
        "mat123"
       ]
      },
@@ -490612,7 +491137,16 @@
       "default_count": 4,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat034",
+       "mat053",
+       "mat069",
        "mat072",
+       "mat081",
+       "mat090",
        "mat123"
       ]
      },
@@ -491105,7 +491639,16 @@
       "default_count": 2,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat034",
+       "mat040",
+       "mat053",
        "mat072",
+       "mat081",
+       "mat090",
        "mat123"
       ]
      },
@@ -491598,7 +492141,15 @@
       "default_count": 2,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat034",
+       "mat053",
        "mat072",
+       "mat081",
+       "mat090",
        "mat123"
       ]
      },
@@ -492091,7 +492642,17 @@
       "default_count": 10,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat031",
+       "mat033",
+       "mat034",
+       "mat053",
        "mat072",
+       "mat081",
+       "mat090",
        "mat123"
       ]
      },
@@ -493164,6 +493725,7 @@
       "used_in_count": 129,
       "default_count": 6,
       "material_ids": [
+       "mat088",
        "mat142",
        "mat144"
       ]
@@ -493653,7 +494215,8 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat002"
+       "mat002",
+       "mat104"
       ]
      },
      "inherited_params": {
@@ -494218,6 +494781,7 @@
       },
       "default_count": 4,
       "material_ids": [
+       "mat089",
        "mat122",
        "mat141"
       ]
@@ -494530,7 +495094,10 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat009"
+       "mat009",
+       "mat022",
+       "mat036",
+       "mat088"
       ]
      },
      "inherited_params": {
@@ -495644,7 +496211,8 @@
       },
       "default_count": 8,
       "material_ids": [
-       "mat064"
+       "mat064",
+       "mat110"
       ]
      },
      "inherited_params": {
@@ -496046,6 +496614,7 @@
       "used_in_count": 129,
       "default_count": 2,
       "material_ids": [
+       "mat088",
        "mat122"
       ]
      },
@@ -497271,7 +497840,9 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat002"
+       "mat002",
+       "mat022",
+       "mat036"
       ]
      },
      "inherited_params": {
@@ -497549,7 +498120,8 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat009"
+       "mat009",
+       "mat088"
       ]
      },
      "inherited_params": {
@@ -497833,7 +498405,10 @@
       "used_in_count": 129,
       "default_count": 2,
       "material_ids": [
-       "mat022"
+       "mat008",
+       "mat022",
+       "mat064",
+       "mat110"
       ]
      },
      "inherited_params": {
@@ -498200,7 +498775,10 @@
       "used_in_count": 129,
       "default_count": 2,
       "material_ids": [
-       "mat022"
+       "mat008",
+       "mat022",
+       "mat064",
+       "mat110"
       ]
      },
      "inherited_params": {
@@ -498567,7 +499145,11 @@
       "used_in_count": 129,
       "default_count": 2,
       "material_ids": [
-       "mat022"
+       "mat008",
+       "mat022",
+       "mat064",
+       "mat072",
+       "mat110"
       ]
      },
      "inherited_params": {
@@ -498934,7 +499516,10 @@
       "used_in_count": 129,
       "default_count": 2,
       "material_ids": [
-       "mat022"
+       "mat008",
+       "mat022",
+       "mat064",
+       "mat110"
       ]
      },
      "inherited_params": {
@@ -499301,7 +499886,11 @@
       "used_in_count": 129,
       "default_count": 10,
       "material_ids": [
-       "mat057"
+       "mat023",
+       "mat031",
+       "mat033",
+       "mat057",
+       "mat129"
       ]
      },
      "inherited_params": {
@@ -499655,7 +500244,9 @@
       "used_in_count": 129,
       "default_count": 24,
       "material_ids": [
-       "mat057"
+       "mat023",
+       "mat057",
+       "mat129"
       ]
      },
      "inherited_params": {
@@ -500009,7 +500600,9 @@
       "used_in_count": 129,
       "default_count": 2,
       "material_ids": [
-       "mat057"
+       "mat023",
+       "mat057",
+       "mat129"
       ]
      },
      "inherited_params": {
@@ -500363,7 +500956,9 @@
       "used_in_count": 129,
       "default_count": 6,
       "material_ids": [
-       "mat057"
+       "mat023",
+       "mat057",
+       "mat129"
       ]
      },
      "inherited_params": {
@@ -500717,6 +501312,9 @@
       "used_in_count": 129,
       "default_count": 10,
       "material_ids": [
+       "mat023",
+       "mat031",
+       "mat033",
        "mat057"
       ]
      },
@@ -501061,6 +501659,7 @@
       "used_in_count": 129,
       "default_count": 2,
       "material_ids": [
+       "mat023",
        "mat057"
       ]
      },
@@ -501405,7 +502004,11 @@
       "used_in_count": 129,
       "default_count": 1,
       "material_ids": [
-       "mat058"
+       "mat058",
+       "mat064",
+       "mat065",
+       "mat076",
+       "mat129"
       ]
      },
      "inherited_params": {
@@ -501802,7 +502405,11 @@
       "used_in_count": 129,
       "default_count": 1,
       "material_ids": [
-       "mat058"
+       "mat058",
+       "mat064",
+       "mat065",
+       "mat076",
+       "mat129"
       ]
      },
      "inherited_params": {
@@ -502199,7 +502806,10 @@
       "used_in_count": 129,
       "default_count": 1,
       "material_ids": [
-       "mat058"
+       "mat058",
+       "mat064",
+       "mat065",
+       "mat076"
       ]
      },
      "inherited_params": {
@@ -502596,7 +503206,10 @@
       "used_in_count": 129,
       "default_count": 1,
       "material_ids": [
-       "mat058"
+       "mat058",
+       "mat064",
+       "mat065",
+       "mat076"
       ]
      },
      "inherited_params": {
@@ -502993,7 +503606,10 @@
       "used_in_count": 129,
       "default_count": 1,
       "material_ids": [
-       "mat058"
+       "mat058",
+       "mat064",
+       "mat065",
+       "mat129"
       ]
      },
      "inherited_params": {
@@ -503390,7 +504006,10 @@
       "used_in_count": 129,
       "default_count": 1,
       "material_ids": [
-       "mat058"
+       "mat058",
+       "mat064",
+       "mat065",
+       "mat129"
       ]
      },
      "inherited_params": {
@@ -503787,7 +504406,9 @@
       "used_in_count": 129,
       "default_count": 7,
       "material_ids": [
-       "mat058"
+       "mat058",
+       "mat064",
+       "mat065"
       ]
      },
      "inherited_params": {
@@ -504184,7 +504805,10 @@
       "used_in_count": 129,
       "default_count": 1,
       "material_ids": [
-       "mat058"
+       "mat058",
+       "mat064",
+       "mat065",
+       "mat076"
       ]
      },
      "inherited_params": {
@@ -504581,7 +505205,10 @@
       "used_in_count": 129,
       "default_count": 1,
       "material_ids": [
-       "mat058"
+       "mat058",
+       "mat064",
+       "mat065",
+       "mat076"
       ]
      },
      "inherited_params": {
@@ -504978,7 +505605,11 @@
       "used_in_count": 129,
       "default_count": 1,
       "material_ids": [
-       "mat058"
+       "mat058",
+       "mat064",
+       "mat065",
+       "mat072",
+       "mat076"
       ]
      },
      "inherited_params": {
@@ -505375,7 +506006,11 @@
       "used_in_count": 129,
       "default_count": 1,
       "material_ids": [
-       "mat058"
+       "mat058",
+       "mat064",
+       "mat065",
+       "mat072",
+       "mat076"
       ]
      },
      "inherited_params": {
@@ -505639,7 +506274,12 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat020",
+       "mat034",
+       "mat053",
        "mat080",
+       "mat081",
+       "mat090",
        "mat123"
       ],
       "technology_ids": [
@@ -505851,6 +506491,8 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat028",
+       "mat054",
        "mat089",
        "mat141"
       ],
@@ -505969,6 +506611,11 @@
       },
       "material_ids": [
        "mat016",
+       "mat064",
+       "mat102",
+       "mat103",
+       "mat105",
+       "mat110",
        "mat144"
       ],
       "default_count": 1
@@ -506078,6 +506725,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat035",
        "mat087"
       ],
       "default_count": 1
@@ -506196,6 +506844,7 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat132",
        "mat135"
       ]
      },
@@ -506402,6 +507051,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat040",
        "mat082"
       ],
       "default_count": 1
@@ -506502,7 +507152,8 @@
        "scale_factor": 1.0
       },
       "material_ids": [
-       "mat013"
+       "mat013",
+       "mat154"
       ],
       "default_count": 1
      },
@@ -506611,7 +507262,10 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat013",
+       "mat087",
        "mat099",
+       "mat116",
        "mat141",
        "mat144"
       ],
@@ -506730,7 +507384,17 @@
        "scale_factor": 1.0
       },
       "material_ids": [
-       "mat074"
+       "mat020",
+       "mat074",
+       "mat075",
+       "mat087",
+       "mat090",
+       "mat103",
+       "mat114",
+       "mat121",
+       "mat129",
+       "mat133",
+       "mat139"
       ],
       "default_count": 1
      },
@@ -507442,6 +508106,8 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat028",
+       "mat073",
        "mat142"
       ],
       "default_count": 1
@@ -507559,6 +508225,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat040",
        "mat082"
       ],
       "default_count": 1
@@ -507668,6 +508335,9 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat001",
+       "mat127",
+       "mat128",
        "mat142"
       ],
       "technology_ids": [
@@ -507791,6 +508461,9 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat001",
+       "mat127",
+       "mat128",
        "mat142"
       ],
       "technology_ids": [
@@ -508268,6 +508941,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat069",
        "mat141",
        "mat144"
       ],
@@ -508483,6 +509157,8 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat121",
+       "mat140",
        "mat142"
       ],
       "default_count": 1
@@ -508911,6 +509587,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat073",
        "mat141"
       ],
       "default_count": 1
@@ -509225,6 +509902,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat140",
        "mat142"
       ],
       "default_count": 1
@@ -509583,7 +510261,10 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat002"
+       "mat001",
+       "mat002",
+       "mat127",
+       "mat128"
       ]
      },
      "inherited_params": {
@@ -509819,7 +510500,9 @@
        "scale_factor": 1.0
       },
       "default_count": 1,
-      "material_ids": []
+      "material_ids": [
+       "mat073"
+      ]
      },
      "inherited_params": {
       "fk_references": {
@@ -509934,7 +510617,10 @@
        "scale_factor": 1.0
       },
       "default_count": 1,
-      "material_ids": []
+      "material_ids": [
+       "mat044",
+       "mat073"
+      ]
      },
      "inherited_params": {
       "fk_references": {
@@ -510149,7 +510835,13 @@
        "scale_factor": 1.0
       },
       "default_count": 1,
-      "material_ids": []
+      "material_ids": [
+       "mat012",
+       "mat039",
+       "mat040",
+       "mat054",
+       "mat077"
+      ]
      },
      "inherited_params": {
       "fk_references": {
@@ -510263,6 +510955,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat044",
        "mat142"
       ],
       "default_count": 1
@@ -510463,7 +511156,12 @@
        "scale_factor": 1.0
       },
       "default_count": 1,
-      "material_ids": []
+      "material_ids": [
+       "mat040",
+       "mat122",
+       "mat123",
+       "mat126"
+      ]
      },
      "inherited_params": {
       "fk_references": {
@@ -510685,7 +511383,10 @@
        "scale_factor": 1.0
       },
       "default_count": 1,
-      "material_ids": []
+      "material_ids": [
+       "mat045",
+       "mat123"
+      ]
      },
      "inherited_params": {
       "fk_references": {
@@ -510883,6 +511584,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat037",
        "mat142",
        "mat144"
       ],
@@ -511084,6 +511786,13 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat090",
+       "mat103",
+       "mat114",
+       "mat121",
+       "mat129",
+       "mat133",
+       "mat139",
        "mat142"
       ],
       "default_count": 1
@@ -512118,6 +512827,8 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat036",
+       "mat072",
        "mat145"
       ],
       "default_count": 1
@@ -512318,6 +513029,9 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat027",
+       "mat030",
+       "mat040",
        "mat063"
       ],
       "default_count": 1
@@ -512543,7 +513257,8 @@
        "scale_factor": 1.0
       },
       "material_ids": [
-       "mat002"
+       "mat002",
+       "mat044"
       ],
       "default_count": 1
      },
@@ -512643,6 +513358,7 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat044",
        "mat142"
       ],
       "default_count": 1
@@ -512957,7 +513673,10 @@
        "scale_factor": 1.0
       },
       "default_count": 1,
-      "material_ids": []
+      "material_ids": [
+       "mat084",
+       "mat085"
+      ]
      },
      "inherited_params": {
       "fk_references": {
@@ -513066,6 +513785,10 @@
       },
       "material_ids": [
        "mat013",
+       "mat019",
+       "mat028",
+       "mat032",
+       "mat133",
        "mat144"
       ],
       "default_count": 1
@@ -513175,6 +513898,8 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat035",
+       "mat128",
        "mat142",
        "mat144"
       ],
@@ -513276,7 +514001,10 @@
        "scale_factor": 1.0
       },
       "default_count": 1,
-      "material_ids": []
+      "material_ids": [
+       "mat042",
+       "mat060"
+      ]
      },
      "inherited_params": {
       "fk_references": {
@@ -513391,6 +514119,8 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat042",
+       "mat047",
        "mat142"
       ],
       "default_count": 1
@@ -513616,7 +514346,12 @@
        "scale_factor": 1.0
       },
       "default_count": 1,
-      "material_ids": []
+      "material_ids": [
+       "mat043",
+       "mat069",
+       "mat078",
+       "mat091"
+      ]
      },
      "inherited_params": {
       "fk_references": {
@@ -513722,6 +514457,15 @@
       },
       "material_ids": [
        "mat002",
+       "mat003",
+       "mat008",
+       "mat015",
+       "mat022",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat036",
+       "mat063",
        "mat072"
       ],
       "default_count": 1
@@ -513864,7 +514608,11 @@
       },
       "material_ids": [
        "mat008",
-       "mat093"
+       "mat019",
+       "mat022",
+       "mat059",
+       "mat093",
+       "mat094"
       ],
       "default_count": 1
      },
@@ -514006,7 +514754,8 @@
        "scale_factor": 1.0
       },
       "material_ids": [
-       "mat008"
+       "mat008",
+       "mat036"
       ],
       "default_count": 1
      },
@@ -514151,7 +514900,13 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat009",
        "mat010",
+       "mat040",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
        "mat149"
       ],
       "technology_ids": [
@@ -514294,7 +515049,13 @@
        "scale_factor": 1.0
       },
       "material_ids": [
+       "mat009",
        "mat010",
+       "mat022",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
        "mat149"
       ],
       "default_count": 1
@@ -514474,7 +515235,9 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat008"
+       "mat008",
+       "mat022",
+       "mat036"
       ]
      },
      "inherited_params": {
@@ -514627,7 +515390,12 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat009",
        "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
        "mat149"
       ]
      },
@@ -514841,7 +515609,28 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat002",
+       "mat035",
        "mat038",
+       "mat050",
+       "mat052",
+       "mat055",
+       "mat064",
+       "mat090",
+       "mat099",
+       "mat100",
+       "mat101",
+       "mat102",
+       "mat103",
+       "mat104",
+       "mat105",
+       "mat110",
+       "mat114",
+       "mat121",
+       "mat127",
+       "mat129",
+       "mat133",
+       "mat139",
        "mat141",
        "mat146"
       ]
@@ -515618,6 +516407,15 @@
       "used_in_count": 129,
       "default_count": 1,
       "material_ids": [
+       "mat003",
+       "mat027",
+       "mat042",
+       "mat043",
+       "mat089",
+       "mat109",
+       "mat110",
+       "mat111",
+       "mat119",
        "mat141",
        "mat142"
       ]
@@ -515735,7 +516533,9 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat122"
+       "mat072",
+       "mat122",
+       "mat126"
       ],
       "default_count": 1
      },
@@ -515817,7 +516617,8 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat002"
+       "mat002",
+       "mat088"
       ],
       "default_count": 1
      },
@@ -515899,6 +516700,7 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
+       "mat088",
        "mat141"
       ],
       "default_count": 1
@@ -515994,7 +516796,10 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat063"
+       "mat027",
+       "mat030",
+       "mat063",
+       "mat130"
       ],
       "technology_ids": [
        "tec283"
@@ -516158,7 +516963,10 @@
       "used_in_count": 71,
       "default_count": 1,
       "material_ids": [
-       "mat002"
+       "mat002",
+       "mat035",
+       "mat036",
+       "mat037"
       ]
      },
      "inherited_params": {
@@ -516449,6 +517257,9 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
+       "mat045",
+       "mat089",
+       "mat123",
        "mat141"
       ],
       "default_count": 1
@@ -516538,6 +517349,7 @@
       "used_in_count": 0,
       "default_count": 1,
       "material_ids": [
+       "mat119",
        "mat135"
       ]
      },
@@ -516635,7 +517447,10 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat002"
+       "mat002",
+       "mat035",
+       "mat072",
+       "mat091"
       ],
       "technology_ids": [
        "tec279"
@@ -516726,6 +517541,8 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
+       "mat035",
+       "mat040",
        "mat136"
       ],
       "technology_ids": [
@@ -516914,7 +517731,10 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
+       "mat027",
+       "mat030",
        "mat063",
+       "mat132",
        "mat144"
       ],
       "default_count": 1
@@ -517010,7 +517830,13 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat141"
+       "mat012",
+       "mat023",
+       "mat026",
+       "mat053",
+       "mat137",
+       "mat141",
+       "mat154"
       ],
       "default_count": 1
      },
@@ -517099,6 +517925,10 @@
       "used_in_count": 0,
       "default_count": 1,
       "material_ids": [
+       "mat012",
+       "mat023",
+       "mat026",
+       "mat053",
        "mat135"
       ]
      },
@@ -517187,6 +518017,11 @@
       "used_in_count": 0,
       "default_count": 1,
       "material_ids": [
+       "mat012",
+       "mat023",
+       "mat026",
+       "mat053",
+       "mat066",
        "mat135"
       ]
      },
@@ -517362,7 +518197,11 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat064"
+       "mat064",
+       "mat066",
+       "mat110",
+       "mat122",
+       "mat126"
       ],
       "default_count": 1
      },
@@ -517451,7 +518290,9 @@
       "used_in_count": 0,
       "default_count": 1,
       "material_ids": [
-       "mat135"
+       "mat035",
+       "mat135",
+       "mat140"
       ]
      },
      "inherited_params": {
@@ -517538,7 +518379,9 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat021"
+       "mat021",
+       "mat116",
+       "mat117"
       ],
       "default_count": 1
      },
@@ -517626,6 +518469,10 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
+       "mat027",
+       "mat030",
+       "mat038",
+       "mat040",
        "mat063",
        "mat144"
       ],
@@ -517957,7 +518804,11 @@
       },
       "default_count": 8,
       "material_ids": [
+       "mat034",
+       "mat053",
+       "mat081",
        "mat090",
+       "mat122",
        "mat123"
       ]
      },
@@ -518299,7 +519150,9 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat145"
+       "mat032",
+       "mat145",
+       "mat165"
       ]
      },
      "inherited_params": {
@@ -518466,7 +519319,13 @@
       "default_count": 48,
       "material_ids": [
        "mat002",
-       "mat072"
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat072",
+       "mat122",
+       "mat126"
       ]
      },
      "inherited_params": {
@@ -518951,6 +519810,7 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat042",
        "mat141"
       ]
      },
@@ -519110,6 +519970,11 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat031",
+       "mat032",
+       "mat033",
+       "mat035",
+       "mat133",
        "mat142",
        "mat144"
       ]
@@ -519435,7 +520300,8 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat009"
+       "mat009",
+       "mat104"
       ]
      },
      "inherited_params": {
@@ -519514,6 +520380,7 @@
       },
       "material_ids": [
        "mat064",
+       "mat110",
        "mat144"
       ],
       "default_count": 1
@@ -519848,6 +520715,10 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat031",
+       "mat032",
+       "mat033",
+       "mat133",
        "mat141",
        "mat142",
        "mat144"
@@ -520504,6 +521375,7 @@
       "default_count": 1,
       "material_ids": [
        "mat064",
+       "mat110",
        "mat144"
       ]
      },
@@ -520661,6 +521533,8 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat066",
+       "mat089",
        "mat142"
       ]
      },
@@ -520806,6 +521680,8 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat077",
+       "mat106",
        "mat141"
       ]
      },
@@ -520952,6 +521828,10 @@
       "default_count": 48,
       "material_ids": [
        "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
        "mat072"
       ]
      },
@@ -521116,7 +521996,13 @@
       "default_count": 48,
       "material_ids": [
        "mat002",
-       "mat072"
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat072",
+       "mat122",
+       "mat126"
       ]
      },
      "inherited_params": {
@@ -521279,6 +522165,7 @@
       },
       "default_count": 48,
       "material_ids": [
+       "mat017",
        "mat120"
       ]
      },
@@ -521682,6 +522569,9 @@
        "_unit_mass_kg_per_m2": 0.3
       },
       "material_ids": [
+       "mat005",
+       "mat027",
+       "mat030",
        "mat063",
        "mat141"
       ],
@@ -521835,8 +522725,12 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat080",
+       "mat118",
        "mat142",
-       "mat144"
+       "mat144",
+       "mat150",
+       "mat151"
       ]
      },
      "inherited_params": {
@@ -522086,7 +522980,13 @@
       },
       "material_ids": [
        "mat002",
-       "mat072"
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat072",
+       "mat122",
+       "mat126"
       ],
       "default_count": 1
      },
@@ -522552,7 +523452,8 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat142"
+       "mat142",
+       "mat165"
       ]
      },
      "inherited_params": {
@@ -522709,6 +523610,8 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat032",
+       "mat122",
        "mat142"
       ]
      },
@@ -522797,7 +523700,13 @@
       },
       "material_ids": [
        "mat002",
-       "mat072"
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat072",
+       "mat122",
+       "mat126"
       ],
       "default_count": 1
      },
@@ -522968,7 +523877,8 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat009"
+       "mat009",
+       "mat104"
       ]
      },
      "inherited_params": {
@@ -523047,6 +523957,7 @@
       },
       "material_ids": [
        "mat064",
+       "mat110",
        "mat144"
       ],
       "default_count": 1
@@ -523216,7 +524127,8 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat009"
+       "mat009",
+       "mat104"
       ]
      },
      "inherited_params": {
@@ -523295,6 +524207,7 @@
       },
       "material_ids": [
        "mat064",
+       "mat110",
        "mat144"
       ],
       "default_count": 1
@@ -523385,7 +524298,8 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat009"
+       "mat009",
+       "mat104"
       ]
      },
      "inherited_params": {
@@ -523464,6 +524378,7 @@
       },
       "material_ids": [
        "mat064",
+       "mat110",
        "mat144"
       ],
       "default_count": 1
@@ -523753,7 +524668,8 @@
       "used_in_count": 129,
       "default_count": 1,
       "material_ids": [
-       "mat009"
+       "mat009",
+       "mat104"
       ]
      },
      "inherited_params": {
@@ -523953,6 +524869,7 @@
       "default_count": 1,
       "material_ids": [
        "mat064",
+       "mat110",
        "mat144"
       ]
      },
@@ -524163,6 +525080,7 @@
       "default_count": 1,
       "material_ids": [
        "mat064",
+       "mat110",
        "mat144"
       ]
      },
@@ -524252,7 +525170,8 @@
       },
       "default_count": 1,
       "material_ids": [
-       "mat009"
+       "mat009",
+       "mat104"
       ]
      },
      "inherited_params": {
@@ -524406,6 +525325,7 @@
       },
       "default_count": 1,
       "material_ids": [
+       "mat022",
        "mat142"
       ]
      },
@@ -524482,7 +525402,8 @@
        "_spec_unit": "area_m2"
       },
       "material_ids": [
-       "mat064"
+       "mat064",
+       "mat110"
       ],
       "default_count": 1
      },
@@ -524571,8 +525492,13 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
+       "mat009",
        "mat010",
+       "mat138",
        "mat141",
+       "mat143",
+       "mat147",
+       "mat148",
        "mat149"
       ],
       "default_count": 1
@@ -524640,8 +525566,13 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
+       "mat009",
        "mat010",
+       "mat138",
        "mat141",
+       "mat143",
+       "mat147",
+       "mat148",
        "mat149"
       ],
       "default_count": 1
@@ -524709,8 +525640,13 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
+       "mat009",
        "mat010",
+       "mat138",
        "mat141",
+       "mat143",
+       "mat147",
+       "mat148",
        "mat149"
       ],
       "default_count": 1
@@ -524778,8 +525714,13 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
+       "mat009",
        "mat010",
+       "mat138",
        "mat141",
+       "mat143",
+       "mat147",
+       "mat148",
        "mat149"
       ],
       "default_count": 1
@@ -524847,8 +525788,13 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
+       "mat009",
        "mat010",
+       "mat138",
        "mat141",
+       "mat143",
+       "mat147",
+       "mat148",
        "mat149"
       ],
       "default_count": 1
@@ -524917,7 +525863,16 @@
       "used_in_count": 0,
       "material_ids": [
        "mat009",
+       "mat010",
+       "mat099",
+       "mat103",
+       "mat104",
+       "mat127",
+       "mat138",
        "mat141",
+       "mat143",
+       "mat147",
+       "mat148",
        "mat149"
       ],
       "default_count": 1
@@ -524986,7 +525941,16 @@
       "used_in_count": 0,
       "material_ids": [
        "mat009",
+       "mat010",
+       "mat099",
+       "mat103",
+       "mat104",
+       "mat127",
+       "mat138",
        "mat141",
+       "mat143",
+       "mat147",
+       "mat148",
        "mat149"
       ],
       "default_count": 1
@@ -525055,7 +526019,16 @@
       "used_in_count": 0,
       "material_ids": [
        "mat009",
+       "mat010",
+       "mat099",
+       "mat103",
+       "mat104",
+       "mat127",
+       "mat138",
        "mat141",
+       "mat143",
+       "mat147",
+       "mat148",
        "mat149"
       ],
       "default_count": 1
@@ -525192,9 +526165,17 @@
       "used_in_count": 67,
       "default_count": 1,
       "material_ids": [
+       "mat009",
        "mat010",
+       "mat042",
+       "mat122",
+       "mat126",
+       "mat138",
        "mat141",
+       "mat143",
        "mat144",
+       "mat147",
+       "mat148",
        "mat149"
       ]
      },
@@ -525339,7 +526320,13 @@
       "default_count": 1,
       "material_ids": [
        "mat002",
-       "mat072"
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat032",
+       "mat072",
+       "mat122"
       ]
      },
      "inherited_params": {
@@ -525617,6 +526604,7 @@
       "used_in_count": 67,
       "default_count": 1,
       "material_ids": [
+       "mat031",
        "mat122",
        "mat144"
       ]
@@ -525717,7 +526705,20 @@
       ],
       "used_in_count": 34,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat090",
+       "mat103",
+       "mat114",
+       "mat121",
+       "mat129",
+       "mat133",
+       "mat138",
+       "mat139",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -525784,7 +526785,16 @@
       ],
       "used_in_count": 34,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat087",
+       "mat115",
+       "mat138",
+       "mat140",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -525851,7 +526861,14 @@
       ],
       "used_in_count": 34,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat139",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -525918,6 +526935,17 @@
       ],
       "used_in_count": 34,
       "material_ids": [
+       "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat038",
+       "mat052",
+       "mat072",
+       "mat100",
+       "mat101",
+       "mat104",
        "mat146"
       ],
       "technology_ids": [
@@ -525987,7 +527015,13 @@
       ],
       "used_in_count": 34,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [
        "tec271"
@@ -526056,6 +527090,14 @@
       ],
       "used_in_count": 34,
       "material_ids": [
+       "mat017",
+       "mat031",
+       "mat033",
+       "mat040",
+       "mat046",
+       "mat116",
+       "mat117",
+       "mat120",
        "mat142"
       ],
       "technology_ids": [],
@@ -526123,9 +527165,17 @@
       ],
       "used_in_count": 34,
       "material_ids": [
+       "mat004",
        "mat066",
+       "mat090",
+       "mat103",
+       "mat114",
+       "mat121",
        "mat128",
+       "mat129",
+       "mat133",
        "mat138",
+       "mat139",
        "mat141"
       ],
       "technology_ids": [
@@ -526195,7 +527245,14 @@
       ],
       "used_in_count": 34,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat141",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [
        "tec273"
@@ -526264,6 +527321,7 @@
       ],
       "used_in_count": 34,
       "material_ids": [
+       "mat135",
        "mat142"
       ],
       "technology_ids": [
@@ -526333,7 +527391,15 @@
       ],
       "used_in_count": 34,
       "material_ids": [
-       "mat147"
+       "mat009",
+       "mat010",
+       "mat017",
+       "mat120",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -526400,7 +527466,13 @@
       ],
       "used_in_count": 34,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -526467,7 +527539,15 @@
       ],
       "used_in_count": 34,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat017",
+       "mat120",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -526534,7 +527614,14 @@
       ],
       "used_in_count": 34,
       "material_ids": [
-       "mat148"
+       "mat009",
+       "mat010",
+       "mat015",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [
        "tec276"
@@ -526603,6 +527690,8 @@
       ],
       "used_in_count": 34,
       "material_ids": [
+       "mat028",
+       "mat042",
        "mat142"
       ],
       "technology_ids": [],
@@ -526670,6 +527759,8 @@
       ],
       "used_in_count": 34,
       "material_ids": [
+       "mat035",
+       "mat135",
        "mat142"
       ],
       "technology_ids": [
@@ -526739,7 +527830,13 @@
       ],
       "used_in_count": 34,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [
        "tec274"
@@ -526808,7 +527905,14 @@
       ],
       "used_in_count": 34,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat129",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -526875,7 +527979,20 @@
       ],
       "used_in_count": 34,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat090",
+       "mat103",
+       "mat114",
+       "mat121",
+       "mat129",
+       "mat133",
+       "mat138",
+       "mat139",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -526942,6 +528059,11 @@
       ],
       "used_in_count": 34,
       "material_ids": [
+       "mat031",
+       "mat032",
+       "mat033",
+       "mat035",
+       "mat038",
        "mat142"
       ],
       "technology_ids": [],
@@ -527009,6 +528131,11 @@
       ],
       "used_in_count": 34,
       "material_ids": [
+       "mat027",
+       "mat030",
+       "mat035",
+       "mat063",
+       "mat135",
        "mat142"
       ],
       "technology_ids": [],
@@ -527076,6 +528203,7 @@
       ],
       "used_in_count": 34,
       "material_ids": [
+       "mat135",
        "mat142"
       ],
       "technology_ids": [],
@@ -527143,7 +528271,13 @@
       ],
       "used_in_count": 34,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -527193,6 +528327,13 @@
       ],
       "used_in_count": 17,
       "material_ids": [
+       "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat046",
+       "mat072",
        "mat142"
       ],
       "technology_ids": [],
@@ -527243,6 +528384,13 @@
       ],
       "used_in_count": 17,
       "material_ids": [
+       "mat090",
+       "mat103",
+       "mat114",
+       "mat121",
+       "mat129",
+       "mat133",
+       "mat139",
        "mat142"
       ],
       "technology_ids": [],
@@ -527293,6 +528441,7 @@
       ],
       "used_in_count": 17,
       "material_ids": [
+       "mat046",
        "mat142"
       ],
       "technology_ids": [],
@@ -527343,6 +528492,13 @@
       ],
       "used_in_count": 17,
       "material_ids": [
+       "mat090",
+       "mat103",
+       "mat114",
+       "mat121",
+       "mat129",
+       "mat133",
+       "mat139",
        "mat142"
       ],
       "technology_ids": [],
@@ -527393,6 +528549,15 @@
       ],
       "used_in_count": 17,
       "material_ids": [
+       "mat002",
+       "mat015",
+       "mat027",
+       "mat029",
+       "mat030",
+       "mat038",
+       "mat052",
+       "mat072",
+       "mat100",
        "mat146"
       ],
       "technology_ids": [
@@ -527445,6 +528610,10 @@
       ],
       "used_in_count": 17,
       "material_ids": [
+       "mat017",
+       "mat116",
+       "mat117",
+       "mat120",
        "mat142"
       ],
       "technology_ids": [],
@@ -527495,6 +528664,8 @@
       ],
       "used_in_count": 17,
       "material_ids": [
+       "mat117",
+       "mat141",
        "mat142"
       ],
       "technology_ids": [
@@ -527547,6 +528718,7 @@
       ],
       "used_in_count": 17,
       "material_ids": [
+       "mat135",
        "mat142"
       ],
       "technology_ids": [
@@ -527599,7 +528771,14 @@
       ],
       "used_in_count": 17,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat122",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -527649,7 +528828,13 @@
       ],
       "used_in_count": 17,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -527699,7 +528884,10 @@
       ],
       "used_in_count": 17,
       "material_ids": [
-       "mat142"
+       "mat035",
+       "mat117",
+       "mat142",
+       "mat152"
       ],
       "technology_ids": [
        "tec279"
@@ -527801,7 +528989,14 @@
       ],
       "used_in_count": 17,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat036",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -527851,7 +529046,20 @@
       ],
       "used_in_count": 17,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat090",
+       "mat103",
+       "mat114",
+       "mat121",
+       "mat129",
+       "mat133",
+       "mat138",
+       "mat139",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -527901,7 +529109,13 @@
       ],
       "used_in_count": 17,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -527951,6 +529165,10 @@
       ],
       "used_in_count": 17,
       "material_ids": [
+       "mat031",
+       "mat032",
+       "mat033",
+       "mat038",
        "mat142"
       ],
       "technology_ids": [],
@@ -528001,6 +529219,10 @@
       ],
       "used_in_count": 17,
       "material_ids": [
+       "mat027",
+       "mat030",
+       "mat063",
+       "mat135",
        "mat142"
       ],
       "technology_ids": [],
@@ -528051,6 +529273,8 @@
       ],
       "used_in_count": 17,
       "material_ids": [
+       "mat032",
+       "mat129",
        "mat145"
       ],
       "technology_ids": [],
@@ -528088,7 +529312,14 @@
       ],
       "used_in_count": 4,
       "material_ids": [
-       "mat143"
+       "mat009",
+       "mat010",
+       "mat072",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -528125,7 +529356,15 @@
       ],
       "used_in_count": 4,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat012",
+       "mat077",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -528162,7 +529401,14 @@
       ],
       "used_in_count": 4,
       "material_ids": [
-       "mat138"
+       "mat005",
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [
        "tec280"
@@ -528201,7 +529447,13 @@
       ],
       "used_in_count": 4,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [
        "tec281"
@@ -528240,6 +529492,7 @@
       ],
       "used_in_count": 4,
       "material_ids": [
+       "mat143",
        "mat144"
       ],
       "technology_ids": [
@@ -528279,7 +529532,14 @@
       ],
       "used_in_count": 4,
       "material_ids": [
-       "mat138"
+       "mat005",
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -528316,7 +529576,13 @@
       ],
       "used_in_count": 4,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [
        "tec282"
@@ -528355,6 +529621,14 @@
       ],
       "used_in_count": 4,
       "material_ids": [
+       "mat035",
+       "mat090",
+       "mat103",
+       "mat114",
+       "mat121",
+       "mat129",
+       "mat133",
+       "mat139",
        "mat142"
       ],
       "technology_ids": [
@@ -528394,7 +529668,13 @@
       ],
       "used_in_count": 4,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [
        "tec283"
@@ -528433,7 +529713,13 @@
       ],
       "used_in_count": 4,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -528470,6 +529756,8 @@
       ],
       "used_in_count": 4,
       "material_ids": [
+       "mat032",
+       "mat122",
        "mat145"
       ],
       "technology_ids": [],
@@ -528507,6 +529795,8 @@
       ],
       "used_in_count": 4,
       "material_ids": [
+       "mat072",
+       "mat135",
        "mat142"
       ],
       "technology_ids": [],
@@ -528547,6 +529837,12 @@
       ],
       "used_in_count": 7,
       "material_ids": [
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
        "mat149"
       ],
       "technology_ids": [],
@@ -528587,7 +529883,13 @@
       ],
       "used_in_count": 7,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [
        "tec284"
@@ -528629,6 +529931,8 @@
       ],
       "used_in_count": 7,
       "material_ids": [
+       "mat005",
+       "mat038",
        "mat147"
       ],
       "technology_ids": [
@@ -528671,7 +529975,16 @@
       ],
       "used_in_count": 7,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat111",
+       "mat116",
+       "mat117",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -528711,7 +530024,13 @@
       ],
       "used_in_count": 7,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [
        "tec284"
@@ -528753,7 +530072,14 @@
       ],
       "used_in_count": 7,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat032",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [
        "tec285"
@@ -528795,7 +530121,13 @@
       ],
       "used_in_count": 7,
       "material_ids": [
-       "mat147"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -528835,7 +530167,13 @@
       ],
       "used_in_count": 7,
       "material_ids": [
-       "mat147"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -528875,7 +530213,15 @@
       ],
       "used_in_count": 7,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat017",
+       "mat120",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -528915,7 +530261,12 @@
       ],
       "used_in_count": 7,
       "material_ids": [
-       "mat063"
+       "mat027",
+       "mat030",
+       "mat035",
+       "mat063",
+       "mat108",
+       "mat135"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -528955,7 +530306,14 @@
       ],
       "used_in_count": 7,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat114",
+       "mat138",
+       "mat143",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [
        "tec283"
@@ -528997,6 +530355,11 @@
       ],
       "used_in_count": 7,
       "material_ids": [
+       "mat031",
+       "mat032",
+       "mat033",
+       "mat035",
+       "mat038",
        "mat142"
       ],
       "technology_ids": [],
@@ -529037,7 +530400,14 @@
       ],
       "used_in_count": 7,
       "material_ids": [
-       "mat138"
+       "mat009",
+       "mat010",
+       "mat138",
+       "mat143",
+       "mat144",
+       "mat147",
+       "mat148",
+       "mat149"
       ],
       "technology_ids": [],
       "derived_specs": {
@@ -529235,7 +530605,15 @@
        "HK-Mini_Walker"
       ],
       "used_in_count": 167,
-      "material_ids": [],
+      "material_ids": [
+       "mat020",
+       "mat074",
+       "mat080",
+       "mat118",
+       "mat119",
+       "mat150",
+       "mat151"
+      ],
       "technology_ids": [],
       "default_count": 1
      },
@@ -529430,8 +530808,13 @@
       ],
       "used_in_count": 167,
       "material_ids": [
+       "mat017",
        "mat032",
-       "mat017"
+       "mat099",
+       "mat103",
+       "mat104",
+       "mat127",
+       "mat133"
       ],
       "technology_ids": [],
       "default_count": 1
@@ -529628,6 +531011,7 @@
       "used_in_count": 167,
       "material_ids": [
        "mat017",
+       "mat087",
        "mat135"
       ],
       "technology_ids": [],
@@ -529852,7 +531236,12 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat003"
+       "mat003",
+       "mat005",
+       "mat014",
+       "mat027",
+       "mat068",
+       "mat129"
       ],
       "technology_ids": [],
       "default_count": 1
@@ -529879,7 +531268,8 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat003"
+       "mat003",
+       "mat014"
       ],
       "technology_ids": [],
       "default_count": 1
@@ -529906,7 +531296,8 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat003"
+       "mat003",
+       "mat014"
       ],
       "technology_ids": [],
       "default_count": 1
@@ -529933,7 +531324,8 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat003"
+       "mat003",
+       "mat014"
       ],
       "technology_ids": [],
       "default_count": 1
@@ -529960,7 +531352,8 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat003"
+       "mat003",
+       "mat014"
       ],
       "technology_ids": [],
       "default_count": 1
@@ -529987,7 +531380,8 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat003"
+       "mat003",
+       "mat014"
       ],
       "technology_ids": [],
       "default_count": 1
@@ -530014,7 +531408,8 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat003"
+       "mat003",
+       "mat014"
       ],
       "technology_ids": [],
       "default_count": 1
@@ -530041,7 +531436,8 @@
       "used_in_models": [],
       "used_in_count": 0,
       "material_ids": [
-       "mat003"
+       "mat003",
+       "mat014"
       ],
       "technology_ids": [],
       "default_count": 1
@@ -530067,7 +531463,17 @@
       "first_seen_in": "T-1000",
       "used_in_models": [],
       "used_in_count": 0,
-      "material_ids": [],
+      "material_ids": [
+       "mat008",
+       "mat027",
+       "mat030",
+       "mat032",
+       "mat063",
+       "mat080",
+       "mat118",
+       "mat150",
+       "mat151"
+      ],
       "technology_ids": [],
       "default_count": 1
      },
@@ -530092,7 +531498,16 @@
       "first_seen_in": "T-1000",
       "used_in_models": [],
       "used_in_count": 0,
-      "material_ids": [],
+      "material_ids": [
+       "mat008",
+       "mat027",
+       "mat030",
+       "mat063",
+       "mat080",
+       "mat118",
+       "mat150",
+       "mat151"
+      ],
       "technology_ids": [],
       "default_count": 1
      },
@@ -530117,7 +531532,16 @@
       "first_seen_in": "T-1000",
       "used_in_models": [],
       "used_in_count": 0,
-      "material_ids": [],
+      "material_ids": [
+       "mat008",
+       "mat027",
+       "mat030",
+       "mat063",
+       "mat080",
+       "mat118",
+       "mat150",
+       "mat151"
+      ],
       "technology_ids": [],
       "default_count": 1
      },
