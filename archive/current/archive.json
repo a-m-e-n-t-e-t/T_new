@@ -193161,7 +193161,7 @@
    "registry_name": "materials",
    "schema_field": "reg_mat",
    "prefix": "mat",
-   "count": 135,
+   "count": 138,
    "records": [
     {
      "identity": {
@@ -201944,6 +201944,107 @@
      },
      "classification": {
       "usage": "polymer"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat021",
+      "name": "Latex Rubber (Natural Rubber)",
+      "category": "elastomer"
+     },
+     "properties": {
+      "density_kg_m3": 920,
+      "tensile_strength_mpa": 25,
+      "elongation_pct": 700,
+      "hardness": "Shore A 30-40",
+      "melting_point_c": 60,
+      "color": "milky white (transparent)",
+      "gas_permeability": "high (suitable for pneumatic bladders)",
+      "service_life_cycles": 10000,
+      "typical_use": "McKibben PAM bladder (classic material)",
+      "description": "Natural latex rubber, high elongation, used in McKibben air muscle bladders since 1950s."
+     },
+     "provenance": {
+      "source": "Instructables.com: How to Make Air Muscles (McKibben)",
+      "source_url": "https://www.instructables.com/How-to-make-air-muscles!/",
+      "verified": true,
+      "verification_date": "2026-10-27T03:55:51.711607+00:00",
+      "verification_source": "Instructables + OpenSoftMachines + Wikipedia Pneumatic Artificial Muscle",
+      "wikipedia_summary": "Latex rubber — natural rubber material used in McKibben pneumatic artificial muscle bladders.",
+      "description": "Latex rubber — classic bladder material for McKibben PAM."
+     },
+     "classification": {
+      "reality_status": "REAL",
+      "confidence_score": 0.95,
+      "usage_status": "in_use",
+      "verification_status": "VERIFIED"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat033b",
+      "name": "Polyester Braided Mesh Sleeve",
+      "category": "structural_fiber"
+     },
+     "properties": {
+      "density_kg_m3": 1380,
+      "tensile_strength_mpa": 800,
+      "elongation_pct": 15,
+      "melting_point_c": 250,
+      "braid_type": "expandable tubular braid",
+      "diameter_range_mm": "6-25",
+      "color": "black (PET monofilament)",
+      "typical_use": "McKibben PAM braided sleeve (alternative to nylon)",
+      "supplier_mcmaster_carr": "9284K2",
+      "description": "Polyester (PET) expandable braided mesh, used as McKibben sleeve."
+     },
+     "provenance": {
+      "source": "OpenSoftMachines.com: Mini McKibben Pneumatic Artificial Muscle",
+      "source_url": "https://opensoftmachines.com/2018/04/mini-mckibben",
+      "verified": true,
+      "verification_date": "2026-10-27T03:55:51.711607+00:00",
+      "verification_source": "OpenSoftMachines + McMaster-Carr catalog",
+      "wikipedia_summary": "Polyester braided mesh — alternative to nylon in McKibben PAM.",
+      "description": "Polyester braided mesh sleeve — alternative to nylon for McKibben PAM."
+     },
+     "classification": {
+      "reality_status": "REAL",
+      "confidence_score": 0.92,
+      "usage_status": "in_use",
+      "verification_status": "VERIFIED"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat034b",
+      "name": "Polyurethane (TPU Thermoplastic)",
+      "category": "polymer"
+     },
+     "properties": {
+      "density_kg_m3": 1200,
+      "tensile_strength_mpa": 30,
+      "elongation_pct": 500,
+      "hardness": "Shore A 85-95",
+      "melting_point_c": 175,
+      "color": "transparent (clear tubing)",
+      "typical_use": "McKibben PAM air supply tube (1/8\" ID × 1/4\" OD)",
+      "supplier_smc": "TIUB01 (3.2mm OD × 2mm ID)",
+      "description": "Thermoplastic polyurethane (TPU), used for pneumatic supply tubing."
+     },
+     "provenance": {
+      "source": "OpenSoftMachines.com: Mini McKibben Pneumatic Artificial Muscle",
+      "source_url": "https://opensoftmachines.com/2018/04/mini-mckibben",
+      "verified": true,
+      "verification_date": "2026-10-27T03:55:51.711607+00:00",
+      "verification_source": "OpenSoftMachines + SMC pneumatics catalog",
+      "wikipedia_summary": "TPU polyurethane — pneumatic supply tube for McKibben PAM systems.",
+      "description": "Polyurethane TPU — pneumatic supply tube for McKibben PAM."
+     },
+     "classification": {
+      "reality_status": "REAL",
+      "confidence_score": 0.93,
+      "usage_status": "in_use",
+      "verification_status": "VERIFIED"
      }
     }
    ],
@@ -486751,7 +486852,7 @@
      "core_params": {
       "default_dims_mm": "Ø70×350mm",
       "default_mass_kg_each": 0.375,
-      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
       "scaling": "anatomical",
       "instance_count": 4,
       "first_seen_in": "T-800",
@@ -486903,8 +487004,23 @@
        "mat066",
        "mat072",
        "mat081",
-       "mat090"
-      ]
+       "mat090",
+       "mat017",
+       "mat021"
+      ],
+      "mckibben_components_v2_5_5": {
+       "bladder_materials": [
+        "mat017 (Silicone Rubber bladder)",
+        "mat021 (Latex Rubber bladder, classic)"
+       ],
+       "sleeve_materials": [
+        "mat053 (Kevlar)",
+        "mat081 (Kevlar XP 600D)"
+       ],
+       "updated_at": "2026-10-27T03:55:51.711681+00:00",
+       "note": "Updated per Instructables.com McKibben construction guide"
+      },
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
      },
      "inherited_params": {
       "fk_references": {
@@ -487251,7 +487367,7 @@
      "core_params": {
       "default_dims_mm": "Ø60×400mm",
       "default_mass_kg_each": 0.4,
-      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -487402,8 +487518,23 @@
        "mat053",
        "mat072",
        "mat081",
-       "mat090"
-      ]
+       "mat090",
+       "mat017",
+       "mat021"
+      ],
+      "mckibben_components_v2_5_5": {
+       "bladder_materials": [
+        "mat017 (Silicone Rubber bladder)",
+        "mat021 (Latex Rubber bladder, classic)"
+       ],
+       "sleeve_materials": [
+        "mat053 (Kevlar)",
+        "mat081 (Kevlar XP 600D)"
+       ],
+       "updated_at": "2026-10-27T03:55:51.711711+00:00",
+       "note": "Updated per Instructables.com McKibben construction guide"
+      },
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
      },
      "inherited_params": {
       "fk_references": {
@@ -487750,7 +487881,7 @@
      "core_params": {
       "default_dims_mm": "Ø50×200mm",
       "default_mass_kg_each": 0.3,
-      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -487901,8 +488032,23 @@
        "mat053",
        "mat072",
        "mat081",
-       "mat090"
-      ]
+       "mat090",
+       "mat017",
+       "mat021"
+      ],
+      "mckibben_components_v2_5_5": {
+       "bladder_materials": [
+        "mat017 (Silicone Rubber bladder)",
+        "mat021 (Latex Rubber bladder, classic)"
+       ],
+       "sleeve_materials": [
+        "mat053 (Kevlar)",
+        "mat081 (Kevlar XP 600D)"
+       ],
+       "updated_at": "2026-10-27T03:55:51.711719+00:00",
+       "note": "Updated per Instructables.com McKibben construction guide"
+      },
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
      },
      "inherited_params": {
       "fk_references": {
@@ -488249,7 +488395,7 @@
      "core_params": {
       "default_dims_mm": "Ø50×250mm",
       "default_mass_kg_each": 0.2,
-      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -488402,8 +488548,23 @@
        "mat081",
        "mat090",
        "mat101",
-       "mat104"
-      ]
+       "mat104",
+       "mat017",
+       "mat021"
+      ],
+      "mckibben_components_v2_5_5": {
+       "bladder_materials": [
+        "mat017 (Silicone Rubber bladder)",
+        "mat021 (Latex Rubber bladder, classic)"
+       ],
+       "sleeve_materials": [
+        "mat053 (Kevlar)",
+        "mat081 (Kevlar XP 600D)"
+       ],
+       "updated_at": "2026-10-27T03:55:51.711724+00:00",
+       "note": "Updated per Instructables.com McKibben construction guide"
+      },
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
      },
      "inherited_params": {
       "fk_references": {
@@ -488750,7 +488911,7 @@
      "core_params": {
       "default_dims_mm": "Ø50×150mm",
       "default_mass_kg_each": 0.2,
-      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -488901,8 +489062,23 @@
        "mat053",
        "mat072",
        "mat081",
-       "mat090"
-      ]
+       "mat090",
+       "mat017",
+       "mat021"
+      ],
+      "mckibben_components_v2_5_5": {
+       "bladder_materials": [
+        "mat017 (Silicone Rubber bladder)",
+        "mat021 (Latex Rubber bladder, classic)"
+       ],
+       "sleeve_materials": [
+        "mat053 (Kevlar)",
+        "mat081 (Kevlar XP 600D)"
+       ],
+       "updated_at": "2026-10-27T03:55:51.711729+00:00",
+       "note": "Updated per Instructables.com McKibben construction guide"
+      },
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
      },
      "inherited_params": {
       "fk_references": {
@@ -489249,7 +489425,7 @@
      "core_params": {
       "default_dims_mm": "Ø40×200mm",
       "default_mass_kg_each": 0.125,
-      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
       "scaling": "anatomical",
       "instance_count": 4,
       "first_seen_in": "T-800",
@@ -489400,8 +489576,23 @@
        "mat053",
        "mat072",
        "mat081",
-       "mat090"
-      ]
+       "mat090",
+       "mat017",
+       "mat021"
+      ],
+      "mckibben_components_v2_5_5": {
+       "bladder_materials": [
+        "mat017 (Silicone Rubber bladder)",
+        "mat021 (Latex Rubber bladder, classic)"
+       ],
+       "sleeve_materials": [
+        "mat053 (Kevlar)",
+        "mat081 (Kevlar XP 600D)"
+       ],
+       "updated_at": "2026-10-27T03:55:51.711733+00:00",
+       "note": "Updated per Instructables.com McKibben construction guide"
+      },
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
      },
      "inherited_params": {
       "fk_references": {
@@ -489748,7 +489939,7 @@
      "core_params": {
       "default_dims_mm": "Ø25×100mm",
       "default_mass_kg_each": 0.075,
-      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
       "scaling": "anatomical",
       "instance_count": 4,
       "first_seen_in": "T-800",
@@ -489900,8 +490091,23 @@
        "mat069",
        "mat072",
        "mat081",
-       "mat090"
-      ]
+       "mat090",
+       "mat017",
+       "mat021"
+      ],
+      "mckibben_components_v2_5_5": {
+       "bladder_materials": [
+        "mat017 (Silicone Rubber bladder)",
+        "mat021 (Latex Rubber bladder, classic)"
+       ],
+       "sleeve_materials": [
+        "mat053 (Kevlar)",
+        "mat081 (Kevlar XP 600D)"
+       ],
+       "updated_at": "2026-10-27T03:55:51.711739+00:00",
+       "note": "Updated per Instructables.com McKibben construction guide"
+      },
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
      },
      "inherited_params": {
       "fk_references": {
@@ -490248,7 +490454,7 @@
      "core_params": {
       "default_dims_mm": "Ø40×150mm",
       "default_mass_kg_each": 0.1,
-      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -490400,8 +490606,23 @@
        "mat053",
        "mat072",
        "mat081",
-       "mat090"
-      ]
+       "mat090",
+       "mat017",
+       "mat021"
+      ],
+      "mckibben_components_v2_5_5": {
+       "bladder_materials": [
+        "mat017 (Silicone Rubber bladder)",
+        "mat021 (Latex Rubber bladder, classic)"
+       ],
+       "sleeve_materials": [
+        "mat053 (Kevlar)",
+        "mat081 (Kevlar XP 600D)"
+       ],
+       "updated_at": "2026-10-27T03:55:51.711743+00:00",
+       "note": "Updated per Instructables.com McKibben construction guide"
+      },
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
      },
      "inherited_params": {
       "fk_references": {
@@ -490748,7 +490969,7 @@
      "core_params": {
       "default_dims_mm": "Ø30×100mm",
       "default_mass_kg_each": 0.075,
-      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -490899,8 +491120,23 @@
        "mat053",
        "mat072",
        "mat081",
-       "mat090"
-      ]
+       "mat090",
+       "mat017",
+       "mat021"
+      ],
+      "mckibben_components_v2_5_5": {
+       "bladder_materials": [
+        "mat017 (Silicone Rubber bladder)",
+        "mat021 (Latex Rubber bladder, classic)"
+       ],
+       "sleeve_materials": [
+        "mat053 (Kevlar)",
+        "mat081 (Kevlar XP 600D)"
+       ],
+       "updated_at": "2026-10-27T03:55:51.711747+00:00",
+       "note": "Updated per Instructables.com McKibben construction guide"
+      },
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
      },
      "inherited_params": {
       "fk_references": {
@@ -491247,7 +491483,7 @@
      "core_params": {
       "default_dims_mm": "Ø10×50mm",
       "default_mass_kg_each": 0.015,
-      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
       "scaling": "anatomical",
       "instance_count": 10,
       "first_seen_in": "T-800",
@@ -491400,8 +491636,23 @@
        "mat053",
        "mat072",
        "mat081",
-       "mat090"
-      ]
+       "mat090",
+       "mat017",
+       "mat021"
+      ],
+      "mckibben_components_v2_5_5": {
+       "bladder_materials": [
+        "mat017 (Silicone Rubber bladder)",
+        "mat021 (Latex Rubber bladder, classic)"
+       ],
+       "sleeve_materials": [
+        "mat053 (Kevlar)",
+        "mat081 (Kevlar XP 600D)"
+       ],
+       "updated_at": "2026-10-27T03:55:51.711751+00:00",
+       "note": "Updated per Instructables.com McKibben construction guide"
+      },
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
      },
      "inherited_params": {
       "fk_references": {
