@@ -39144,7 +39144,7 @@
      "subsystem_type": "power_source",
      "default_dims_mm": "Ø80×70mm",
      "default_mass_kg_each": 1.3,
-     "default_material_str": "FPSE (Free Piston Stirling Engine), 46% efficiency",
+     "default_material_str": "FPSE Stirling engine (complete unit): displacer + power piston + comp110 flexure bearings + comp111 regenerator + comp112 linear alternator. NASA ASC-e heritage, 46% efficiency.",
      "original_material_ids": [
       "mat052"
      ],
@@ -40246,11 +40246,71 @@
       "tec004"
      ],
      "improved_technology_ids": []
+    },
+    {
+     "id": "comp110",
+     "name": "stirling_flexure_bearings",
+     "subsystem_type": "power_source",
+     "default_dims_mm": "Ø40×2mm (3-stack flexure disc, Be-Cu or Ti-6Al-4V)",
+     "default_mass_kg_each": 0.05,
+     "default_material_str": "Beryllium Copper (Be-Cu) flexure discs or Ti-6Al-4V (NASA ASC-e heritage, 62,000h life)",
+     "original_material_ids": [
+      "mat002",
+      "mat023"
+     ],
+     "improved_material_ids": [
+      "mat052",
+      "mat055"
+     ],
+     "original_technology_ids": [
+      "tec020"
+     ],
+     "improved_technology_ids": [
+      "tec044"
+     ]
+    },
+    {
+     "id": "comp111",
+     "name": "stirling_regenerator",
+     "subsystem_type": "power_source",
+     "default_dims_mm": "Ø30×25mm (porous metal foam or wire mesh regenerator)",
+     "default_mass_kg_each": 0.08,
+     "default_material_str": "Stainless steel 316L wire mesh or Fe-Cr-Al alloy foam (NASA ASC regenerator)",
+     "original_material_ids": [
+      "mat010"
+     ],
+     "improved_material_ids": [
+      "mat052"
+     ],
+     "original_technology_ids": [
+      "tec044"
+     ],
+     "improved_technology_ids": [
+      "tec003"
+     ]
+    },
+    {
+     "id": "comp112",
+     "name": "stirling_linear_alternator",
+     "subsystem_type": "power_source",
+     "default_dims_mm": "Ø50×40mm (tubular permanent magnet linear alternator)",
+     "default_mass_kg_each": 0.3,
+     "default_material_str": "NdFeB permanent magnets + Cu coils + Fe-Si laminated core (NASA SP-100 design)",
+     "original_material_ids": [
+      "mat032"
+     ],
+     "improved_material_ids": [],
+     "original_technology_ids": [
+      "tec044"
+     ],
+     "improved_technology_ids": [
+      "tec003"
+     ]
     }
    ],
    "description": "Catalog of unique component types across all models. Each component has FK to reg_materials (material_id) and reg_technologies (technology_id).",
    "record_count": 110,
-   "count": 103
+   "count": 106
   }
  },
  "_meta": {
