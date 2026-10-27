@@ -1,16 +1,16 @@
 ---
 date: 2026-10-27
-iteration_number: 639
-captured_at: 2026-10-27T08:44:05.517561+00:00
+iteration_number: 640
+captured_at: 2026-10-27T08:51:20.909458+00:00
 source: unified_pipeline
 ---
 
-# Iteration #639
+# Iteration #640
 
 ## User Request
 
-reg_sub_layout углубленно проанализируй и оптимизируй
+проверь реестр компоненты мне кажется там лишняя исторические записи
 
 ## AI Response
 
-Углублённая оптимизация reg_sub_layout: удалено 177 top-level полей (cost_breakdown 375KB, power_budget 145KB, thermal_budget 91KB — все 36% coverage) + 1914 subsystem_layout item полей (source 77KB template, muscle_groups 81KB deprecated, verification_type 18KB template, 13 вычисляемых полей). Осталась чистая структура: 10 top-level + 6 subsystem_layout + 3 components полей. Archive: 2.11→1.06 MB (50%!). Total session: 22.14 MB → 1.06 MB (95% reduction!). Commit bd1673f.
+Найдено и удалено 21 поле (1485 field values): 11 исторических (pre_v2_5_9/10/11 backup fields, industrial_source, tech_source, merge tracking) + 10 избыточных (material_id 62% null, technology_id, verification_type, technology_description, body_part_function, scaling, first_seen_in, actuator_level, instance_count, verified). Осталось 10 чистых полей: id, name, subsystem_type, default_mass_kg_each, default_dims_mm, default_material_str, original_material_ids, improved_material_ids, original_technology_ids, improved_technology_ids. Archive: 1.06→1.00 MB. Total: 22.14 MB → 1.00 MB (95.5%!). Commit 8fd468e.
