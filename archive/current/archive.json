@@ -486852,7 +486852,7 @@
      "core_params": {
       "default_dims_mm": "Ø70×350mm",
       "default_mass_kg_each": 0.375,
-      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
       "scaling": "anatomical",
       "instance_count": 4,
       "first_seen_in": "T-800",
@@ -487020,7 +487020,22 @@
        "updated_at": "2026-10-27T03:55:51.711681+00:00",
        "note": "Updated per Instructables.com McKibben construction guide"
       },
-      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "pre_v2_5_6_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "mckibben_layers_v2_5_6": {
+       "layer_1_bladder": "Silicone (mat017) or Latex (mat021) rubber — classic McKibben bladder",
+       "layer_2_inner_reinforcement": "Ti-6Al-4V+3%Ta (mat029) braided mesh — Skynet upgrade, replaces inelastic braid, prevents bladder rupture at high pressure (10+ bar)",
+       "layer_3_outer_sleeve": "Kevlar XP 600D (mat081) or Kevlar (mat053) braided sleeve — replaces nylon/polyester classic",
+       "end_fittings": "Ti-6Al-4V+3%Ta (mat029) barbed fittings — replaces brass/aluminum classic",
+       "replaced_classic_materials": [
+        "brass → Ti-6Al-4V+3%Ta (end fittings: 350→950 MPa tensile, 8500→4520 kg/m³ density)",
+        "aluminum → Ti-6Al-4V+3%Ta (end fittings: 300→950 MPa tensile, better corrosion)",
+        "nylon/polyester → Kevlar (outer sleeve: 800→3000 MPa tensile, better wear resistance)"
+       ],
+       "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
+       "updated_at": "2026-10-27T04:06:00.563629+00:00",
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+      }
      },
      "inherited_params": {
       "fk_references": {
@@ -487367,7 +487382,7 @@
      "core_params": {
       "default_dims_mm": "Ø60×400mm",
       "default_mass_kg_each": 0.4,
-      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -487534,7 +487549,22 @@
        "updated_at": "2026-10-27T03:55:51.711711+00:00",
        "note": "Updated per Instructables.com McKibben construction guide"
       },
-      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "pre_v2_5_6_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "mckibben_layers_v2_5_6": {
+       "layer_1_bladder": "Silicone (mat017) or Latex (mat021) rubber — classic McKibben bladder",
+       "layer_2_inner_reinforcement": "Ti-6Al-4V+3%Ta (mat029) braided mesh — Skynet upgrade, replaces inelastic braid, prevents bladder rupture at high pressure (10+ bar)",
+       "layer_3_outer_sleeve": "Kevlar XP 600D (mat081) or Kevlar (mat053) braided sleeve — replaces nylon/polyester classic",
+       "end_fittings": "Ti-6Al-4V+3%Ta (mat029) barbed fittings — replaces brass/aluminum classic",
+       "replaced_classic_materials": [
+        "brass → Ti-6Al-4V+3%Ta (end fittings: 350→950 MPa tensile, 8500→4520 kg/m³ density)",
+        "aluminum → Ti-6Al-4V+3%Ta (end fittings: 300→950 MPa tensile, better corrosion)",
+        "nylon/polyester → Kevlar (outer sleeve: 800→3000 MPa tensile, better wear resistance)"
+       ],
+       "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
+       "updated_at": "2026-10-27T04:06:00.563708+00:00",
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+      }
      },
      "inherited_params": {
       "fk_references": {
@@ -487881,7 +487911,7 @@
      "core_params": {
       "default_dims_mm": "Ø50×200mm",
       "default_mass_kg_each": 0.3,
-      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -488048,7 +488078,22 @@
        "updated_at": "2026-10-27T03:55:51.711719+00:00",
        "note": "Updated per Instructables.com McKibben construction guide"
       },
-      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "pre_v2_5_6_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "mckibben_layers_v2_5_6": {
+       "layer_1_bladder": "Silicone (mat017) or Latex (mat021) rubber — classic McKibben bladder",
+       "layer_2_inner_reinforcement": "Ti-6Al-4V+3%Ta (mat029) braided mesh — Skynet upgrade, replaces inelastic braid, prevents bladder rupture at high pressure (10+ bar)",
+       "layer_3_outer_sleeve": "Kevlar XP 600D (mat081) or Kevlar (mat053) braided sleeve — replaces nylon/polyester classic",
+       "end_fittings": "Ti-6Al-4V+3%Ta (mat029) barbed fittings — replaces brass/aluminum classic",
+       "replaced_classic_materials": [
+        "brass → Ti-6Al-4V+3%Ta (end fittings: 350→950 MPa tensile, 8500→4520 kg/m³ density)",
+        "aluminum → Ti-6Al-4V+3%Ta (end fittings: 300→950 MPa tensile, better corrosion)",
+        "nylon/polyester → Kevlar (outer sleeve: 800→3000 MPa tensile, better wear resistance)"
+       ],
+       "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
+       "updated_at": "2026-10-27T04:06:00.563717+00:00",
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+      }
      },
      "inherited_params": {
       "fk_references": {
@@ -488395,7 +488440,7 @@
      "core_params": {
       "default_dims_mm": "Ø50×250mm",
       "default_mass_kg_each": 0.2,
-      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -488564,7 +488609,22 @@
        "updated_at": "2026-10-27T03:55:51.711724+00:00",
        "note": "Updated per Instructables.com McKibben construction guide"
       },
-      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "pre_v2_5_6_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "mckibben_layers_v2_5_6": {
+       "layer_1_bladder": "Silicone (mat017) or Latex (mat021) rubber — classic McKibben bladder",
+       "layer_2_inner_reinforcement": "Ti-6Al-4V+3%Ta (mat029) braided mesh — Skynet upgrade, replaces inelastic braid, prevents bladder rupture at high pressure (10+ bar)",
+       "layer_3_outer_sleeve": "Kevlar XP 600D (mat081) or Kevlar (mat053) braided sleeve — replaces nylon/polyester classic",
+       "end_fittings": "Ti-6Al-4V+3%Ta (mat029) barbed fittings — replaces brass/aluminum classic",
+       "replaced_classic_materials": [
+        "brass → Ti-6Al-4V+3%Ta (end fittings: 350→950 MPa tensile, 8500→4520 kg/m³ density)",
+        "aluminum → Ti-6Al-4V+3%Ta (end fittings: 300→950 MPa tensile, better corrosion)",
+        "nylon/polyester → Kevlar (outer sleeve: 800→3000 MPa tensile, better wear resistance)"
+       ],
+       "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
+       "updated_at": "2026-10-27T04:06:00.563722+00:00",
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+      }
      },
      "inherited_params": {
       "fk_references": {
@@ -488911,7 +488971,7 @@
      "core_params": {
       "default_dims_mm": "Ø50×150mm",
       "default_mass_kg_each": 0.2,
-      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -489078,7 +489138,22 @@
        "updated_at": "2026-10-27T03:55:51.711729+00:00",
        "note": "Updated per Instructables.com McKibben construction guide"
       },
-      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "pre_v2_5_6_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "mckibben_layers_v2_5_6": {
+       "layer_1_bladder": "Silicone (mat017) or Latex (mat021) rubber — classic McKibben bladder",
+       "layer_2_inner_reinforcement": "Ti-6Al-4V+3%Ta (mat029) braided mesh — Skynet upgrade, replaces inelastic braid, prevents bladder rupture at high pressure (10+ bar)",
+       "layer_3_outer_sleeve": "Kevlar XP 600D (mat081) or Kevlar (mat053) braided sleeve — replaces nylon/polyester classic",
+       "end_fittings": "Ti-6Al-4V+3%Ta (mat029) barbed fittings — replaces brass/aluminum classic",
+       "replaced_classic_materials": [
+        "brass → Ti-6Al-4V+3%Ta (end fittings: 350→950 MPa tensile, 8500→4520 kg/m³ density)",
+        "aluminum → Ti-6Al-4V+3%Ta (end fittings: 300→950 MPa tensile, better corrosion)",
+        "nylon/polyester → Kevlar (outer sleeve: 800→3000 MPa tensile, better wear resistance)"
+       ],
+       "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
+       "updated_at": "2026-10-27T04:06:00.563725+00:00",
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+      }
      },
      "inherited_params": {
       "fk_references": {
@@ -489425,7 +489500,7 @@
      "core_params": {
       "default_dims_mm": "Ø40×200mm",
       "default_mass_kg_each": 0.125,
-      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
       "scaling": "anatomical",
       "instance_count": 4,
       "first_seen_in": "T-800",
@@ -489592,7 +489667,22 @@
        "updated_at": "2026-10-27T03:55:51.711733+00:00",
        "note": "Updated per Instructables.com McKibben construction guide"
       },
-      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "pre_v2_5_6_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "mckibben_layers_v2_5_6": {
+       "layer_1_bladder": "Silicone (mat017) or Latex (mat021) rubber — classic McKibben bladder",
+       "layer_2_inner_reinforcement": "Ti-6Al-4V+3%Ta (mat029) braided mesh — Skynet upgrade, replaces inelastic braid, prevents bladder rupture at high pressure (10+ bar)",
+       "layer_3_outer_sleeve": "Kevlar XP 600D (mat081) or Kevlar (mat053) braided sleeve — replaces nylon/polyester classic",
+       "end_fittings": "Ti-6Al-4V+3%Ta (mat029) barbed fittings — replaces brass/aluminum classic",
+       "replaced_classic_materials": [
+        "brass → Ti-6Al-4V+3%Ta (end fittings: 350→950 MPa tensile, 8500→4520 kg/m³ density)",
+        "aluminum → Ti-6Al-4V+3%Ta (end fittings: 300→950 MPa tensile, better corrosion)",
+        "nylon/polyester → Kevlar (outer sleeve: 800→3000 MPa tensile, better wear resistance)"
+       ],
+       "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
+       "updated_at": "2026-10-27T04:06:00.563729+00:00",
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+      }
      },
      "inherited_params": {
       "fk_references": {
@@ -489939,7 +490029,7 @@
      "core_params": {
       "default_dims_mm": "Ø25×100mm",
       "default_mass_kg_each": 0.075,
-      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
       "scaling": "anatomical",
       "instance_count": 4,
       "first_seen_in": "T-800",
@@ -490107,7 +490197,22 @@
        "updated_at": "2026-10-27T03:55:51.711739+00:00",
        "note": "Updated per Instructables.com McKibben construction guide"
       },
-      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "pre_v2_5_6_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "mckibben_layers_v2_5_6": {
+       "layer_1_bladder": "Silicone (mat017) or Latex (mat021) rubber — classic McKibben bladder",
+       "layer_2_inner_reinforcement": "Ti-6Al-4V+3%Ta (mat029) braided mesh — Skynet upgrade, replaces inelastic braid, prevents bladder rupture at high pressure (10+ bar)",
+       "layer_3_outer_sleeve": "Kevlar XP 600D (mat081) or Kevlar (mat053) braided sleeve — replaces nylon/polyester classic",
+       "end_fittings": "Ti-6Al-4V+3%Ta (mat029) barbed fittings — replaces brass/aluminum classic",
+       "replaced_classic_materials": [
+        "brass → Ti-6Al-4V+3%Ta (end fittings: 350→950 MPa tensile, 8500→4520 kg/m³ density)",
+        "aluminum → Ti-6Al-4V+3%Ta (end fittings: 300→950 MPa tensile, better corrosion)",
+        "nylon/polyester → Kevlar (outer sleeve: 800→3000 MPa tensile, better wear resistance)"
+       ],
+       "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
+       "updated_at": "2026-10-27T04:06:00.563733+00:00",
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+      }
      },
      "inherited_params": {
       "fk_references": {
@@ -490454,7 +490559,7 @@
      "core_params": {
       "default_dims_mm": "Ø40×150mm",
       "default_mass_kg_each": 0.1,
-      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -490622,7 +490727,22 @@
        "updated_at": "2026-10-27T03:55:51.711743+00:00",
        "note": "Updated per Instructables.com McKibben construction guide"
       },
-      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "pre_v2_5_6_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "mckibben_layers_v2_5_6": {
+       "layer_1_bladder": "Silicone (mat017) or Latex (mat021) rubber — classic McKibben bladder",
+       "layer_2_inner_reinforcement": "Ti-6Al-4V+3%Ta (mat029) braided mesh — Skynet upgrade, replaces inelastic braid, prevents bladder rupture at high pressure (10+ bar)",
+       "layer_3_outer_sleeve": "Kevlar XP 600D (mat081) or Kevlar (mat053) braided sleeve — replaces nylon/polyester classic",
+       "end_fittings": "Ti-6Al-4V+3%Ta (mat029) barbed fittings — replaces brass/aluminum classic",
+       "replaced_classic_materials": [
+        "brass → Ti-6Al-4V+3%Ta (end fittings: 350→950 MPa tensile, 8500→4520 kg/m³ density)",
+        "aluminum → Ti-6Al-4V+3%Ta (end fittings: 300→950 MPa tensile, better corrosion)",
+        "nylon/polyester → Kevlar (outer sleeve: 800→3000 MPa tensile, better wear resistance)"
+       ],
+       "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
+       "updated_at": "2026-10-27T04:06:00.563737+00:00",
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+      }
      },
      "inherited_params": {
       "fk_references": {
@@ -490969,7 +491089,7 @@
      "core_params": {
       "default_dims_mm": "Ø30×100mm",
       "default_mass_kg_each": 0.075,
-      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -491136,7 +491256,22 @@
        "updated_at": "2026-10-27T03:55:51.711747+00:00",
        "note": "Updated per Instructables.com McKibben construction guide"
       },
-      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "pre_v2_5_6_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "mckibben_layers_v2_5_6": {
+       "layer_1_bladder": "Silicone (mat017) or Latex (mat021) rubber — classic McKibben bladder",
+       "layer_2_inner_reinforcement": "Ti-6Al-4V+3%Ta (mat029) braided mesh — Skynet upgrade, replaces inelastic braid, prevents bladder rupture at high pressure (10+ bar)",
+       "layer_3_outer_sleeve": "Kevlar XP 600D (mat081) or Kevlar (mat053) braided sleeve — replaces nylon/polyester classic",
+       "end_fittings": "Ti-6Al-4V+3%Ta (mat029) barbed fittings — replaces brass/aluminum classic",
+       "replaced_classic_materials": [
+        "brass → Ti-6Al-4V+3%Ta (end fittings: 350→950 MPa tensile, 8500→4520 kg/m³ density)",
+        "aluminum → Ti-6Al-4V+3%Ta (end fittings: 300→950 MPa tensile, better corrosion)",
+        "nylon/polyester → Kevlar (outer sleeve: 800→3000 MPa tensile, better wear resistance)"
+       ],
+       "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
+       "updated_at": "2026-10-27T04:06:00.563740+00:00",
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+      }
      },
      "inherited_params": {
       "fk_references": {
@@ -491483,7 +491618,7 @@
      "core_params": {
       "default_dims_mm": "Ø10×50mm",
       "default_mass_kg_each": 0.015,
-      "default_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
       "scaling": "anatomical",
       "instance_count": 10,
       "first_seen_in": "T-800",
@@ -491652,7 +491787,22 @@
        "updated_at": "2026-10-27T03:55:51.711751+00:00",
        "note": "Updated per Instructables.com McKibben construction guide"
       },
-      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve"
+      "pre_v2_5_5_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
+      "pre_v2_5_6_material_str": "Silicone/Latex bladder + braided Kevlar sleeve (McKibben PAM)",
+      "mckibben_layers_v2_5_6": {
+       "layer_1_bladder": "Silicone (mat017) or Latex (mat021) rubber — classic McKibben bladder",
+       "layer_2_inner_reinforcement": "Ti-6Al-4V+3%Ta (mat029) braided mesh — Skynet upgrade, replaces inelastic braid, prevents bladder rupture at high pressure (10+ bar)",
+       "layer_3_outer_sleeve": "Kevlar XP 600D (mat081) or Kevlar (mat053) braided sleeve — replaces nylon/polyester classic",
+       "end_fittings": "Ti-6Al-4V+3%Ta (mat029) barbed fittings — replaces brass/aluminum classic",
+       "replaced_classic_materials": [
+        "brass → Ti-6Al-4V+3%Ta (end fittings: 350→950 MPa tensile, 8500→4520 kg/m³ density)",
+        "aluminum → Ti-6Al-4V+3%Ta (end fittings: 300→950 MPa tensile, better corrosion)",
+        "nylon/polyester → Kevlar (outer sleeve: 800→3000 MPa tensile, better wear resistance)"
+       ],
+       "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
+       "updated_at": "2026-10-27T04:06:00.563744+00:00",
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+      }
      },
      "inherited_params": {
       "fk_references": {
