@@ -1,16 +1,16 @@
 ---
 date: 2026-10-27
-iteration_number: 640
-captured_at: 2026-10-27T08:51:20.909458+00:00
+iteration_number: 641
+captured_at: 2026-10-27T08:58:44.290363+00:00
 source: unified_pipeline
 ---
 
-# Iteration #640
+# Iteration #641
 
 ## User Request
 
-проверь реестр компоненты мне кажется там лишняя исторические записи
+углубленно проанализируй материалы мне кажется там есть технологии
 
 ## AI Response
 
-Найдено и удалено 21 поле (1485 field values): 11 исторических (pre_v2_5_9/10/11 backup fields, industrial_source, tech_source, merge tracking) + 10 избыточных (material_id 62% null, technology_id, verification_type, technology_description, body_part_function, scaling, first_seen_in, actuator_level, instance_count, verified). Осталось 10 чистых полей: id, name, subsystem_type, default_mass_kg_each, default_dims_mm, default_material_str, original_material_ids, improved_material_ids, original_technology_ids, improved_technology_ids. Archive: 1.06→1.00 MB. Total: 22.14 MB → 1.00 MB (95.5%!). Commit 8fd468e.
+Найдено: mat035 (GR801 RISC-V SoC) и mat045 (Capacitive proximity sensor) — это ТЕХНОЛОГИИ, не материалы. Перемещены в technologies как tec035 и tec055. Категории исправлены: mat022 Nitinol actuator→smart_alloy, mat024 PHDE dielectric_elastomer→electroactive_polymer. Удалено 84 избыточных поля (used_in_models 34.9KB вычисляемое, used_in_count, sources). Materials: 45→43, Technologies: 54→56. Archive: 1.00→0.95 MB. Total: 22.14→0.95 MB (95.7%!). Commit 6fcf856.
