@@ -4410,7 +4410,7 @@
      "description": "1.6 GHz satellite, global"
     },
     {
-     "id": "tec035",
+     "id": "tec056",
      "name": "Digi XBee S2C ZigBee",
      "category": "communication",
      "developer": "Digi International",
@@ -4948,7 +4948,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "actuator_level": 3,
@@ -4962,7 +4962,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "actuator_level": 3,
@@ -4976,7 +4976,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "actuator_level": 3,
@@ -4997,7 +4997,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "actuator_level": 3,
@@ -5011,7 +5011,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "actuator_level": 3,
@@ -5576,7 +5576,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "scale_factor": 0.407,
@@ -5592,7 +5592,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "scale_factor": 0.407,
@@ -5608,7 +5608,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "scale_factor": 0.407,
@@ -5632,7 +5632,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "scale_factor": 0.407,
@@ -5648,7 +5648,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "scale_factor": 0.407,
@@ -7144,7 +7144,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "scale_factor": 1.279,
@@ -7160,7 +7160,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "scale_factor": 1.279,
@@ -7176,7 +7176,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "scale_factor": 1.279,
@@ -7200,7 +7200,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "scale_factor": 1.279,
@@ -7216,7 +7216,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "scale_factor": 1.279,
@@ -7692,7 +7692,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "scale_factor": 2.11,
@@ -7708,7 +7708,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "scale_factor": 2.11,
@@ -7724,7 +7724,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "scale_factor": 2.11,
@@ -7748,7 +7748,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "scale_factor": 2.11,
@@ -7764,7 +7764,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "scale_factor": 2.11,
@@ -8249,7 +8249,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "scale_factor": 1.279,
@@ -8265,7 +8265,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "scale_factor": 1.279,
@@ -8281,7 +8281,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "scale_factor": 1.279,
@@ -8305,7 +8305,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "scale_factor": 1.279,
@@ -8321,7 +8321,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "scale_factor": 1.279,
@@ -9367,7 +9367,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "actuator_level": 3,
@@ -9381,7 +9381,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "actuator_level": 3,
@@ -9395,7 +9395,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "actuator_level": 3,
@@ -9416,7 +9416,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "actuator_level": 3,
@@ -9430,7 +9430,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "actuator_level": 3,
@@ -9954,7 +9954,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "actuator_level": 3,
@@ -9968,7 +9968,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "actuator_level": 3,
@@ -9982,7 +9982,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "actuator_level": 3,
@@ -10003,7 +10003,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "actuator_level": 3,
@@ -10017,7 +10017,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "actuator_level": 3,
@@ -10541,7 +10541,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "actuator_level": 3,
@@ -10555,7 +10555,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "actuator_level": 3,
@@ -10569,7 +10569,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "actuator_level": 3,
@@ -10590,7 +10590,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "actuator_level": 3,
@@ -10604,7 +10604,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "actuator_level": 3,
@@ -11128,7 +11128,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "actuator_level": 3,
@@ -11142,7 +11142,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "actuator_level": 3,
@@ -11156,7 +11156,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "actuator_level": 3,
@@ -11177,7 +11177,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "actuator_level": 3,
@@ -11191,7 +11191,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "actuator_level": 3,
@@ -11715,7 +11715,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "actuator_level": 3,
@@ -11729,7 +11729,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "actuator_level": 3,
@@ -11743,7 +11743,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "actuator_level": 3,
@@ -11764,7 +11764,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "actuator_level": 3,
@@ -11778,7 +11778,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "actuator_level": 3,
@@ -12333,7 +12333,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "scale_factor": 0.64,
@@ -12349,7 +12349,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "scale_factor": 0.64,
@@ -12365,7 +12365,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "scale_factor": 0.64,
@@ -12389,7 +12389,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "scale_factor": 0.64,
@@ -12405,7 +12405,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "scale_factor": 0.64,
@@ -12963,7 +12963,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "scale_factor": 0.64,
@@ -12979,7 +12979,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "scale_factor": 0.64,
@@ -12995,7 +12995,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "scale_factor": 0.64,
@@ -13019,7 +13019,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "scale_factor": 0.64,
@@ -13035,7 +13035,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "scale_factor": 0.64,
@@ -13561,7 +13561,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "actuator_level": 3,
@@ -13575,7 +13575,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "actuator_level": 3,
@@ -13589,7 +13589,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "actuator_level": 3,
@@ -13610,7 +13610,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "actuator_level": 3,
@@ -13624,7 +13624,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "actuator_level": 3,
@@ -14148,7 +14148,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "actuator_level": 3,
@@ -14162,7 +14162,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "actuator_level": 3,
@@ -14176,7 +14176,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "actuator_level": 3,
@@ -14197,7 +14197,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "actuator_level": 3,
@@ -14211,7 +14211,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "actuator_level": 3,
@@ -14747,7 +14747,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "scale_factor": 0.64,
@@ -14763,7 +14763,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "scale_factor": 0.64,
@@ -14779,7 +14779,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "scale_factor": 0.64,
@@ -14803,7 +14803,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "scale_factor": 0.64,
@@ -14819,7 +14819,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "scale_factor": 0.64,
@@ -15380,7 +15380,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "scale_factor": 0.61,
@@ -15396,7 +15396,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "scale_factor": 0.61,
@@ -15412,7 +15412,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "scale_factor": 0.61,
@@ -15436,7 +15436,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "scale_factor": 0.61,
@@ -15452,7 +15452,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "scale_factor": 0.61,
@@ -16850,7 +16850,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "scale_factor": 0.407,
@@ -16866,7 +16866,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "scale_factor": 0.407,
@@ -16882,7 +16882,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "scale_factor": 0.407,
@@ -16906,7 +16906,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "scale_factor": 0.407,
@@ -16922,7 +16922,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "scale_factor": 0.407,
@@ -17410,7 +17410,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "scale_factor": 5.814,
@@ -17426,7 +17426,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "scale_factor": 5.814,
@@ -17442,7 +17442,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "scale_factor": 5.814,
@@ -17466,7 +17466,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "scale_factor": 5.814,
@@ -17482,7 +17482,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "scale_factor": 5.814,
@@ -17928,7 +17928,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "scale_factor": 0.64,
@@ -17944,7 +17944,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "scale_factor": 0.64,
@@ -17960,7 +17960,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "scale_factor": 0.64,
@@ -17984,7 +17984,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "scale_factor": 0.64,
@@ -18000,7 +18000,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "scale_factor": 0.64,
@@ -21456,7 +21456,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "scale_factor": 116.279,
@@ -21472,7 +21472,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "scale_factor": 116.279,
@@ -21488,7 +21488,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "scale_factor": 116.279,
@@ -21512,7 +21512,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "scale_factor": 116.279,
@@ -21528,7 +21528,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "scale_factor": 116.279,
@@ -33626,7 +33626,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "scale_factor": 1.163,
@@ -33642,7 +33642,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "scale_factor": 1.163,
@@ -33658,7 +33658,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "scale_factor": 1.163,
@@ -33682,7 +33682,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "scale_factor": 1.163,
@@ -33698,7 +33698,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "scale_factor": 1.163,
@@ -34147,7 +34147,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "scale_factor": 1.163,
@@ -34163,7 +34163,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "scale_factor": 1.163,
@@ -34179,7 +34179,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "scale_factor": 1.163,
@@ -34203,7 +34203,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "scale_factor": 1.163,
@@ -34219,7 +34219,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "scale_factor": 1.163,
@@ -34668,7 +34668,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "scale_factor": 1.163,
@@ -34684,7 +34684,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "scale_factor": 1.163,
@@ -34700,7 +34700,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "scale_factor": 1.163,
@@ -34724,7 +34724,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "scale_factor": 1.163,
@@ -34740,7 +34740,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "scale_factor": 1.163,
@@ -35189,7 +35189,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp101",
+         "component_id": "comp100",
          "position": "halve knee right",
          "count": 1,
          "scale_factor": 1.163,
@@ -35205,7 +35205,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp103",
+         "component_id": "comp102",
          "position": "halve ankle right",
          "count": 1,
          "scale_factor": 1.163,
@@ -35221,7 +35221,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp105",
+         "component_id": "comp104",
          "position": "halve wrist right",
          "count": 1,
          "scale_factor": 1.163,
@@ -35245,7 +35245,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp108",
+         "component_id": "comp107",
          "position": "halve shoulder right",
          "count": 1,
          "scale_factor": 1.163,
@@ -35261,7 +35261,7 @@
          "body_part_function": "variable_stiffness"
         },
         {
-         "component_id": "comp110",
+         "component_id": "comp109",
          "position": "halve hip right",
          "count": 1,
          "scale_factor": 1.163,
@@ -35508,7 +35508,7 @@
     },
     {
      "id": "comp005",
-     "name": "chest",
+     "name": "armor_chest",
      "subsystem_type": "armor",
      "default_dims_mm": "3-layer (Ti-MMC 8-10mm + WC-Co 5-8mm + CP-Ti 6-10mm) + W-Ni-Fe экран",
      "default_mass_kg_each": 27.5,
@@ -35530,7 +35530,7 @@
     },
     {
      "id": "comp006",
-     "name": "limbs",
+     "name": "armor_limbs",
      "subsystem_type": "armor",
      "default_dims_mm": "Ti-6Al-4V+Ta single 3-5mm",
      "default_mass_kg_each": 5.0,
@@ -35550,7 +35550,7 @@
     },
     {
      "id": "comp007",
-     "name": "pelvis",
+     "name": "armor_pelvis",
      "subsystem_type": "armor",
      "default_dims_mm": "3-layer compact",
      "default_mass_kg_each": 5.0,
@@ -35568,7 +35568,7 @@
     },
     {
      "id": "comp008",
-     "name": "skull",
+     "name": "armor_skull",
      "subsystem_type": "armor",
      "default_dims_mm": "Ti-6Al-4V/TiC MMC 8mm",
      "default_mass_kg_each": 3.0,
@@ -35719,7 +35719,7 @@
     },
     {
      "id": "comp016",
-     "name": "pelvis",
+     "name": "chassis_pelvis",
      "subsystem_type": "chassis",
      "default_dims_mm": "250×180×120mm",
      "default_mass_kg_each": 5.0,
@@ -35775,7 +35775,7 @@
     },
     {
      "id": "comp019",
-     "name": "skull",
+     "name": "chassis_skull",
      "subsystem_type": "chassis",
      "default_dims_mm": "Ø200×180×150mm",
      "default_mass_kg_each": 3.0,
@@ -36077,7 +36077,7 @@
     },
     {
      "id": "comp036",
-     "name": "chest",
+     "name": "covering_chest",
      "subsystem_type": "covering",
      "default_dims_mm": "2.0mm synthetic + 0.5mm Kevlar underlayer",
      "default_mass_kg_each": 1.0,
@@ -36131,7 +36131,7 @@
     },
     {
      "id": "comp039",
-     "name": "limbs",
+     "name": "covering_limbs",
      "subsystem_type": "covering",
      "default_dims_mm": "1.5mm synthetic polyurethane (over articulated joints)",
      "default_mass_kg_each": 0.8,
@@ -36792,42 +36792,6 @@
      ]
     },
     {
-     "id": "comp071",
-     "name": "hydraulic_cylinder_aerial",
-     "subsystem_type": "actuators",
-     "default_dims_mm": "Ø60×300mm",
-     "default_mass_kg_each": 100,
-     "default_material_str": "Hydraulic cylinder ISO 6020-2 + Maxon EC-4less 200 brushless",
-     "original_material_ids": [
-      "mat010"
-     ],
-     "improved_material_ids": [
-      "mat002"
-     ],
-     "original_technology_ids": [
-      "tec005"
-     ],
-     "improved_technology_ids": [
-      "tec004"
-     ]
-    },
-    {
-     "id": "comp072",
-     "name": "brushless_motor_lift_fan",
-     "subsystem_type": "actuators",
-     "default_dims_mm": "Ø200×400mm",
-     "default_mass_kg_each": 50,
-     "default_material_str": "Maxon EC-4less 200 brushless motor",
-     "original_material_ids": [
-      "mat031"
-     ],
-     "improved_material_ids": [],
-     "original_technology_ids": [
-      "tec036"
-     ],
-     "improved_technology_ids": []
-    },
-    {
      "id": "comp073",
      "name": "servo_control_surface",
      "subsystem_type": "actuators",
@@ -37419,7 +37383,8 @@
     }
    ],
    "description": "Catalog of unique component types across all models. Each component has FK to reg_materials (material_id) and reg_technologies (technology_id).",
-   "record_count": 110
+   "record_count": 110,
+   "count": 103
   }
  },
  "_meta": {
