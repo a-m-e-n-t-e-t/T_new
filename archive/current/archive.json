@@ -62349,7 +62349,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "тройная броня hyper-alloy (гиперсплав) боевое шасси (канон) — современный аналог: Ti-6Al-4V (Grade 5) + 3% Ta, плотность ~4.5 г/см³, UTS 950-1150 МПа, твёрдость ~380 HV"
       },
       {
        "subsystem": "cooling",
@@ -62480,7 +62481,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "два водородных топливных элемента (один основной, один резервный)"
       },
       {
        "subsystem": "actuators",
@@ -62861,7 +62863,8 @@
         "level_3_variable_stiffness": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 kV, PVDF-TrFE-CFE + MgO)",
         "redundancy": "Each joint has ≥2 independent actuator types with different failure mechanisms",
         "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich + IEEE"
-       }
+       },
+       "canon": "аксиальные двигатели, ключичные тяги, подшипники без трения, servo-actuated, hydraulic cylinders"
       },
       {
        "subsystem": "cpu",
@@ -62896,7 +62899,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "Neural Net Processor CPU (learning computer), switchable read-write / read-only, protected  inertial shock dampers, ~35 мм, 3D-гиперкуб"
       },
       {
        "subsystem": "sensors",
@@ -62942,7 +62946,8 @@
        ],
        "total_mass_g": 2.65,
        "source": "Multi-component sensors array (anatomically/per-function distributed) — verified multi-source",
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "HUD targeting, atmospheric analysis, body language analysis, internal chronometer, dual auditory сенсорs (full-дальность + filter)"
       },
       {
        "subsystem": "covering",
@@ -62982,7 +62987,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "living human tissue (cryogenic hyperbmatrix storage) — гниёт за 10 дней без nutrient bath (как T-700)"
       },
       {
        "subsystem": "armor",
@@ -63042,7 +63048,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "triple-бронированный (канон) — выдерживает пулемёт, иногда прямое попадание из гранатомёта; уязвим к .50 BMG AP и обеднённому урану"
       },
       {
        "subsystem": "armament",
@@ -63067,7 +63074,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "M-25 Phased Plasma Rifle (40W дальность); Westinghouse M-95 railgun; general small arms"
       }
      ],
      "source": "1-10.html (verified)",
@@ -63438,7 +63446,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "Кибердайн Systems Model 101 (T-800)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Терминатор (1984)",
+     "verification_status": "верифицировано"
     },
     {
      "id": "lay_T-1000",
@@ -63528,7 +63540,8 @@
          "count": 2,
          "scale_factor": 0.74
         }
-       ]
+       ],
+       "canon": "mimetic polyalloy (liquid metal, nanorobotics)"
       },
       {
        "subsystem": "cooling",
@@ -63659,7 +63672,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "не_верифицировано"
       },
       {
        "subsystem": "actuators",
@@ -64071,7 +64085,8 @@
         "level_3_variable_stiffness": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 kV, PVDF-TrFE-CFE + MgO)",
         "redundancy": "Each joint has ≥2 independent actuator types with different failure mechanisms",
         "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich + IEEE"
-       }
+       },
+       "canon": "mimetic polyalloy self-actuation (no servos)"
       },
       {
        "subsystem": "cpu",
@@ -64106,7 +64121,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "liquid molecular brain"
       },
       {
        "subsystem": "sensors",
@@ -64153,7 +64169,8 @@
        ],
        "total_mass_g": 2.65,
        "source": "Multi-component sensors array (anatomically/per-function distributed) — verified multi-source",
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "integrated into polyalloy (no separate сенсорs)"
       },
       {
        "subsystem": "armament",
@@ -64178,7 +64195,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "bladed оружиеs formed из polyalloy (swords, hooks, spikes); can mimic firearms but they are non-functional"
       }
      ],
      "source": "alice_specs",
@@ -64549,7 +64567,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-1000 Mimetic Polyalloy",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Терминатор 2: Судный день (1991)",
+     "verification_status": "верифицировано"
     },
     {
      "id": "lay_T-1",
@@ -64584,7 +64606,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "гусеничный chassis, twin Gatling gun turret"
       },
       {
        "subsystem": "cooling",
@@ -64689,7 +64712,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "internal combustion (early), later electric гибрид"
       },
       {
        "subsystem": "cpu",
@@ -64724,7 +64748,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"alisa_soc\": \"STM32H7 + TinyML (10K нейронов)\", \"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}"
       },
       {
        "subsystem": "armament",
@@ -64749,10 +64774,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "twin Gatling guns"
       }
      ],
-     "source": "alice_specs"
+     "source": "alice_specs",
+     "model_name": "T-1 Наземный Штурм Unit",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Терминатор 3: Восстание машин (2003) — referenced в pre-Judgment Day lore",
+     "verification_status": "верифицировано"
     },
     {
      "id": "lay_HK-Воздушный",
@@ -64780,7 +64810,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "бронированный airframe, VTOL-capable"
       },
       {
        "subsystem": "cooling",
@@ -64875,7 +64906,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "jet fuel / ядерный"
       },
       {
        "subsystem": "actuators",
@@ -65028,7 +65060,8 @@
          "dims_mm": "Ø25.9×129.7",
          "material": "McKibben PAM (braided Kevlar sleeve)"
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Jet/rocket propulsion (VTOL) → современный: Rolls-Royce LiftSystem (89 kN = 20,000 lb thrust, E13 FIXED — Alice's 24 kN was 3.7× understated; верифицировано через Defence News 20"
       },
       {
        "subsystem": "cpu",
@@ -65063,7 +65096,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Автономный fлёгкий computer (реактивное движение, плазменная пушкаs)\", \"modern_analogue\": \"NVIDIA Jetson Orin AGX (275 TOPS, 60 Вт) + Intel Loihi 2 для ta"
       },
       {
        "subsystem": "armor",
@@ -65098,7 +65132,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "{\"alisa_броня\": \"—\", \"verification\": {\"source_url\": \"en.wikipedia.org/wiki/Boron_carbide\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia: B4C >30 GPa верифицировано\", \"h7_per_parameter_verification\": true}}"
       },
       {
        "subsystem": "armament",
@@ -65123,10 +65158,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "плазменная пушкаs, ракетаs, deployed Mini Hunters (автономный small HK units)"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Охотник-Убийца Воздушный",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Терминатор (1984)",
+     "verification_status": "верифицировано"
     },
     {
      "id": "lay_HK-Tank",
@@ -65154,7 +65194,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "heavily бронированный гусеничный chassis, multi-turreted"
       },
       {
        "subsystem": "cooling",
@@ -65259,7 +65300,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "ядерный"
       },
       {
        "subsystem": "actuators",
@@ -65285,7 +65327,8 @@
          "position": "varies",
          "count": 2
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Tracked chassis (multi-turreted, ядерный) → современный: AbramsX гибрид diesel-electric tracks (General Dynamics) + Ripsaw M5 unmanned + multi-turret servos\", \"verification\": {\"s"
       },
       {
        "subsystem": "cpu",
@@ -65320,7 +65363,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Боевой computer (multi-turret coordination, ядерный safety)\", \"modern_analogue\": \"Lockheed Martin Aegis боевой system (ship-grade) + GR801 для наземный op"
       },
       {
        "subsystem": "armament",
@@ -65345,10 +65389,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "плазменная пушкаs (multiple turrets)"
       }
      ],
-     "source": "alice_specs"
+     "source": "alice_specs",
+     "model_name": "Охотник-Убийца Tank",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Терминатор (1984)",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_T-X",
@@ -65379,7 +65428,8 @@
          "count": 2
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "T-900 chassis + mimetic polyalloy covering (гибрид  T-900 + T-1000)"
       },
       {
        "subsystem": "cooling",
@@ -65479,7 +65529,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "plasma мощность cell"
       },
       {
        "subsystem": "actuators",
@@ -65632,7 +65683,8 @@
          "dims_mm": "Ø10.2×50.8",
          "material": "McKibben PAM (braided Kevlar sleeve) + polyalloy assist"
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"T-900 endoskeleton + polyalloy exterior (гибрид solid+liquid) → современный: Same T-900 actuators + HALVE для polyalloy covering reconfiguration\", \"verification\": {\"source_url\": "
       },
       {
        "subsystem": "cpu",
@@ -65667,7 +65719,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Продвинутый CPU (anti-Terminator боевой unit, hacking capability)\", \"modern_analogue\": \"GR801 + Akida 2 + SOT-MRAM + cyber-warfare module (GNU Radio + Hac"
       },
       {
        "subsystem": "armament",
@@ -65692,10 +65745,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "onboard плазменная пушка, nanotechnological injectors, flame-thrower, circular saw"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "T-X Terminatrix",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Терминатор 3: Восстание машин (2003)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Rev-9",
@@ -65721,7 +65779,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "carbon endoskeleton + mimetic polyalloy exterior (гибрид: solid + liquid)"
       },
       {
        "subsystem": "cooling",
@@ -65819,7 +65878,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "energy cell (тип не уточнён)"
       },
       {
        "subsystem": "actuators",
@@ -65827,7 +65887,8 @@
        "mass_kg": 5.81,
        "thermal": "medium",
        "source": "web-verified canon baseline: T-900 endo + polyalloy covering (replaces Alice HTML speculative)",
-       "components": []
+       "components": [],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Carbon endoskeleton + polyalloy exterior (can split into 2 units) → современный: Same T-800 3-level + modular split mechanism (DARPA OFFSET swarm robotics, 2024+) + carbon-fiber "
       },
       {
        "subsystem": "cpu",
@@ -65862,7 +65923,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Легион-designed CPU (successor до T-X, can split)\", \"modern_analogue\": \"GR801 + Akida 2 + dual-core резервирование (one для endoskeleton, one для polyallo"
       },
       {
        "subsystem": "armament",
@@ -65887,10 +65949,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "formed bladed оружиеs из polyalloy; can form multiple melee оружиеs"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Rev-9",
+     "manufacturer": "Легион (преемник Скайнет)",
+     "first_appearance": "Терминатор: Тёмная судьба (2019)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-70",
@@ -65977,7 +66044,8 @@
          "count": 2,
          "scale_factor": 0.8
         }
-       ]
+       ],
+       "canon": "primitive hyper-alloy prototype (titanium-based)"
       },
       {
        "subsystem": "cooling",
@@ -66108,7 +66176,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"en.wikipedia.org (изотоп) + Alice v10.1 (67.html)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia изотоп + Алиса рассчитано\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_изотоп\": {\"изотоп\": \"Внутренний сгорания (ICE, бензин/дизель), ~30 кВт (как автомобильный двигатель)\", \"modern_analogue\": \"BMW S100RR engine (~30 кВт/л) или Caterpillar C7 (168 к"
       },
       {
        "subsystem": "actuators",
@@ -66520,7 +66589,8 @@
         "level_3_variable_stiffness": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 kV, PVDF-TrFE-CFE + MgO)",
         "redundancy": "Each joint has ≥2 independent actuator types with different failure mechanisms",
         "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich + IEEE"
-       }
+       },
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Primitive hydraulic servos (bulky, 1980s tech) → современный: Parker Hannifin 3L pneumatic cylinders (10 кН, 700 кПа)\", \"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieee"
       },
       {
        "subsystem": "cpu",
@@ -66555,7 +66625,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Hardwired logic (no learning, 1980s tech)\", \"modern_analogue\": \"ARM Cortex-A78AE (automotive/industrial, 8-core, 2 GHz, ~10 Вт)\", \"verification\": {\"source"
       },
       {
        "subsystem": "armor",
@@ -66616,7 +66687,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "{\"alisa_броня\": \"Ti-MMC 3 мм + B4C 4 мм + UHMWPE 5 мм (Level IV)\", \"verification\": {\"source_url\": \"en.wikipedia.org/wiki/Boron_carbide\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia: B4C >30 GPa верифицировано\", \"h7_per_parameter_verification\": true}}"
       },
       {
        "subsystem": "armament",
@@ -66641,7 +66713,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "basic infantry оружиеs, Phase-1 плазменная винтовкаs prototypes"
       }
      ],
      "source": "alice_specs",
@@ -67012,7 +67085,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "Кибердайн Systems T-70",
+     "manufacturer": "Кибердайн Systems (pre-Judgment Day)",
+     "first_appearance": "T2 3-D: Battle Across Time (1996)",
+     "verification_status": "верифицировано"
     },
     {
      "id": "lay_T-600",
@@ -67095,7 +67172,8 @@
          "count": 2,
          "scale_factor": 1.02
         }
-       ]
+       ],
+       "canon": "titanium-based hyper-alloy (pre-coltan)"
       },
       {
        "subsystem": "cooling",
@@ -67226,7 +67304,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"en.wikipedia.org (изотоп) + Alice v10.1 (67.html)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia изотоп + Алиса рассчитано\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_изотоп\": {\"изотоп\": \"Single hydrogen топливный элемент (prototype, less efficient)\", \"modern_analogue\": \"Toyota Mirai топливный элемент stack (114 кВт, 5 кг H₂)\", \"verification\":"
       },
       {
        "subsystem": "actuators",
@@ -67638,7 +67717,8 @@
         "level_3_variable_stiffness": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 kV, PVDF-TrFE-CFE + MgO)",
         "redundancy": "Each joint has ≥2 independent actuator types with different failure mechanisms",
         "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich + IEEE"
-       }
+       },
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Bulky servo-actuated (rubber skin, 6'+, 230 кг) → современный: Unitree H1 (1.8m, 47 кг, 3.3 m/s) + Hanson Robotics Sophia silicone skin\", \"verification\": {\"source_url\": \"srl.ethz"
       },
       {
        "subsystem": "cpu",
@@ -67673,7 +67753,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Basic microprocessor (no learning, servo-actuated)\", \"modern_analogue\": \"ARM Cortex-A72 (4-core, 1.5 GHz, ~5 Вт) + RTOS\", \"verification\": {\"source_url\": \""
       },
       {
        "subsystem": "covering",
@@ -67713,7 +67794,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "rubber skin (NOT living tissue) — easy до spot due до uncanny appearance"
       },
       {
        "subsystem": "armament",
@@ -67738,7 +67820,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "M-25 Phased Plasma Rifle prototypes, Westinghouse M-95, small arms"
       }
      ],
      "source": "alice_specs",
@@ -68109,7 +68192,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "Кибердайн Systems T-600 ( Ходок)",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator (1984, mentioned); Terminator Salvation (2009, seen)",
+     "verification_status": "верифицировано"
     },
     {
      "id": "lay_T-700",
@@ -68196,7 +68283,8 @@
          "count": 2,
          "scale_factor": 0.8
         }
-       ]
+       ],
+       "canon": "стандартный metals (NOT hyper-alloy)"
       },
       {
        "subsystem": "cooling",
@@ -68327,7 +68415,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"en.wikipedia.org (изотоп) + Alice v10.1 (67.html)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia изотоп + Алиса рассчитано\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_изотоп\": {\"изотоп\": \"Single hydrogen топливный элемент (improved, living tissue requires nutrient bath)\", \"modern_analogue\": \"Toyota Mirai 2nd gen (128 кВт, 5.6 кг H₂)\", \"verific"
       },
       {
        "subsystem": "actuators",
@@ -68739,7 +68828,8 @@
         "level_3_variable_stiffness": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 kV, PVDF-TrFE-CFE + MgO)",
         "redundancy": "Each joint has ≥2 independent actuator types with different failure mechanisms",
         "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich + IEEE"
-       }
+       },
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Improved servo (living tissue, IR scanning) → современный: Unitree H1 (47 кг) + Lab-grown tissue (биопечать, stem cells)\", \"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + i"
       },
       {
        "subsystem": "cpu",
@@ -68774,7 +68864,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Improved microprocessor (IR scanning mode, no constant HUD)\", \"modern_analogue\": \"Intel Atom x6200E (4-core, 1.8 GHz, 12 Вт) + edge AI\", \"verification\": {"
       },
       {
        "subsystem": "sensors",
@@ -68821,7 +68912,8 @@
        ],
        "total_mass_g": 2.65,
        "source": "Multi-component sensors array (anatomically/per-function distributed) — verified multi-source",
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "less продвинутый than T-800; NO constant HUD; IR scanning mode causes eyes до gleam red (hidden  sunglasses)"
       },
       {
        "subsystem": "covering",
@@ -68861,7 +68953,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "living tissue (necrotizing) — rots в 10 days сout nutrient bath"
       },
       {
        "subsystem": "armament",
@@ -68886,7 +68979,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "M-25 Phased Plasma Rifle, Westinghouse M-95, small arms"
       }
      ],
      "source": "alice_specs",
@@ -69257,7 +69351,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "Кибердайн Series 700 Infiltration Unit (Dog-Killer)",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator novel; T2 script (1990);  Terminator RPG",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_T-710",
@@ -69344,7 +69442,8 @@
          "count": 2,
          "scale_factor": 0.8
         }
-       ]
+       ],
+       "canon": "стандартный metals (variant  T-700)"
       },
       {
        "subsystem": "cooling",
@@ -69439,7 +69538,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "same как T-700"
       }
      ],
      "source": "template",
@@ -69810,7 +69910,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-710 (variant  T-700)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Canonical mention",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-720",
@@ -69897,7 +70001,8 @@
          "count": 2,
          "scale_factor": 0.8
         }
-       ]
+       ],
+       "canon": "T-700 chassis variant"
       },
       {
        "subsystem": "cooling",
@@ -69992,7 +70097,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "same как T-700"
       }
      ],
      "source": "template",
@@ -70363,7 +70469,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-720 (Genisys timeline variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys timeline",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-799",
@@ -70450,7 +70560,8 @@
          "count": 2,
          "scale_factor": 0.8
         }
-       ]
+       ],
+       "canon": "продвинутый T-700 variant"
       },
       {
        "subsystem": "cooling",
@@ -70545,7 +70656,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "same как T-700"
       }
      ],
      "source": "template",
@@ -70916,7 +71028,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-799 (Скайнет's World timeline variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Скайнет's World timeline ( Terminator RPG)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-808",
@@ -70992,7 +71108,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "T-800 hyper-alloy chassis (variant)"
       },
       {
        "subsystem": "cooling",
@@ -71705,7 +71822,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "flamethrower с large red fuel tank (NOT Plasma Rifles); fuel tank vulnerable"
       }
      ],
      "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — T-800 variant (Flamethrower) — inherits T-800 baseline ×1.00",
@@ -72076,7 +72194,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-808 (Flamethrower variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator: Сопротивление (2019 video game)",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_T-810",
@@ -72152,7 +72274,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "T-800 hyper-alloy chassis (variant)"
       },
       {
        "subsystem": "cooling",
@@ -72865,7 +72988,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "same как T-800"
       }
      ],
      "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — T-800 variant — inherits T-800 baseline ×1.00",
@@ -73236,7 +73360,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-810 (T-800 variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Various timelines (canonical mention)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-820",
@@ -73312,7 +73440,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "T-800 hyper-alloy chassis (variant)"
       },
       {
        "subsystem": "cooling",
@@ -74025,7 +74154,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "same как T-800 (M-25 Phased Plasma Rifle)"
       }
      ],
      "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — T-800 variant — inherits T-800 baseline ×1.00",
@@ -74396,7 +74526,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-820 (T-800 variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Various timelines (canonical mention в 8xx series)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-831",
@@ -74472,7 +74606,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "T-800 hyper-alloy chassis (variant)"
       },
       {
        "subsystem": "cooling",
@@ -75185,7 +75320,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "same как T-800"
       }
      ],
      "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — T-800 variant — inherits T-800 baseline ×1.00",
@@ -75556,7 +75692,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-831 (T-800 variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Canonical mention в Series 8xx lists",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-835",
@@ -75632,7 +75772,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "T-800 hyper-alloy chassis (variant)"
       },
       {
        "subsystem": "cooling",
@@ -76345,7 +76486,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "same как T-800"
       }
      ],
      "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — T-800 variant — inherits T-800 baseline ×1.00",
@@ -76716,7 +76858,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-835 (T-800 variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Canonical mention",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-850",
@@ -76801,7 +76947,8 @@
          "count": 2,
          "scale_factor": 1.04
         }
-       ]
+       ],
+       "canon": "hyper-alloy боевой chassis (improved over T-800)"
       },
       {
        "subsystem": "cooling",
@@ -76931,7 +77078,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "two hydrogen топливный элементs (each encased, provides greater мощность и longer life than T-800 single cell); if one removed, continues до function на  reосновнойing cell"
       },
       {
        "subsystem": "actuators",
@@ -77340,7 +77488,8 @@
         "level_3_variable_stiffness": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 kV, PVDF-TrFE-CFE + MgO)",
         "redundancy": "Each joint has ≥2 independent actuator types with different failure mechanisms",
         "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich + IEEE"
-       }
+       },
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Enhanced servo (2x hydrogen cells, improved батарея) → современный: Same 3-level как T-800 + Lyten Li-S backup (600 Wh/kg) + action network circuits (Overdrive mode)\", \"verificat"
       },
       {
        "subsystem": "cpu",
@@ -77375,7 +77524,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "Neural Net Processor с read-write learning capabilities (similar до T-800 but enhanced)"
       },
       {
        "subsystem": "sensors",
@@ -77520,7 +77670,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "{\"alisa_броня\": \"2–5 мм\", \"verification\": {\"source_url\": \"en.wikipedia.org/wiki/Boron_carbide\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia: B4C >30 GPa верифицировано\", \"h7_per_parameter_verification\": true}}"
       },
       {
        "subsystem": "armament",
@@ -77545,7 +77696,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "M-25 Phased Plasma Rifle, Westinghouse M-95 railgun, general small arms (same как T-800)"
       }
      ],
      "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — Improved T-800 (Alice alisa_mass 98 vs 89.5 kg) → scale ×1.095",
@@ -77916,7 +78068,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "Кибердайн Systems Series 850 Terminator",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Терминатор 3: Восстание машин (2003)",
+     "verification_status": "верифицировано"
     },
     {
      "id": "lay_T-853",
@@ -78001,7 +78157,8 @@
          "count": 2,
          "scale_factor": 1.04
         }
-       ]
+       ],
+       "canon": "T-850 hyper-alloy chassis (variant)"
       },
       {
        "subsystem": "cooling",
@@ -78746,7 +78903,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "same как T-850"
       }
      ],
      "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — T-850 variant (Alice 94 vs 89.5 → ×1.05 over T-850 = ×1.150 over T-800)",
@@ -79117,7 +79275,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-853 (variant  T-850)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Canonical mention в Series 8xx lists",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_T-870",
@@ -79193,7 +79355,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "T-800 hyper-alloy chassis (variant)"
       },
       {
        "subsystem": "cooling",
@@ -79906,7 +80069,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "same как T-800"
       }
      ],
      "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — T-800 variant — inherits T-800 baseline ×1.00",
@@ -80277,7 +80441,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-870 (T-800 variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Canonical mention",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-882",
@@ -80353,7 +80521,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "T-800 hyper-alloy chassis (variant)"
       },
       {
        "subsystem": "cooling",
@@ -81066,7 +81235,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "same как T-800"
       }
      ],
      "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — T-800 variant — inherits T-800 baseline ×1.00",
@@ -81437,7 +81607,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-882 (T-800 variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Canonical mention",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-888",
@@ -81513,7 +81687,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "hyper-alloy с coltan (superior heat resistance)"
       },
       {
        "subsystem": "cooling",
@@ -81643,7 +81818,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "shielded ядерный энергозаряд в chest cavity (different из T-850's potentially explosive hydrogen топливный элементs)"
       },
       {
        "subsystem": "actuators",
@@ -82042,7 +82218,8 @@
         "level_3_variable_stiffness": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 kV, PVDF-TrFE-CFE + MgO)",
         "redundancy": "Each joint has ≥2 independent actuator types with different failure mechanisms",
         "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich + IEEE"
-       }
+       },
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Enhanced servo + Thigh Blades (decapitation оружие) + back броня → современный: Same 3-level + WC-Co Thigh Blades (1500-2500 HV) + Ti-MMC back броня plating\", \"verification\": {\"s"
       },
       {
        "subsystem": "cpu",
@@ -82077,7 +82254,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "Neural Net Processor с read/write learning (similar shape до T-800 but completely black с red stripes); later модельs have phosphorous compound igniting на oxygen exposure (prevents reprogramming); can control body wirelessly if separated из torso"
       },
       {
        "subsystem": "sensors",
@@ -82162,7 +82340,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "living tissue sheath с remarkable regeneration rate; can last decades сout decay (more durable than T-800 skin which ages/dies); anatomically correct, capable  sexual activity"
       },
       {
        "subsystem": "armor",
@@ -82247,7 +82426,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "M-25 Phased Plasma Rifle, Thigh Blades (melee decapitation), small arms"
       }
      ],
      "source": "proportional from T-800 baseline (1-10.html verified, commit 362129f) — Coltan hyper-alloy (T:SCC) — same mass-class as T-800 (Alice 89.5 kg) ×1.00",
@@ -82618,7 +82798,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "Кибердайн Systems Series 888 Terminator (T:SCC)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Терминатор: Битва за будущее (2008-2009)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-900",
@@ -82705,7 +82889,8 @@
          "count": 2,
          "scale_factor": 0.84
         }
-       ]
+       ],
+       "canon": "hyper-alloy броня (improved over T-850)"
       },
       {
        "subsystem": "cooling",
@@ -82835,7 +83020,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "plasma reactor"
       },
       {
        "subsystem": "actuators",
@@ -83247,7 +83433,8 @@
         "level_3_variable_stiffness": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 kV, PVDF-TrFE-CFE + MgO)",
         "redundancy": "Each joint has ≥2 independent actuator types with different failure mechanisms",
         "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich + IEEE"
-       }
+       },
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Plasma-reactor-мощностьed (2x T-850, stronger/faster/durable) → современный: Same 3-level hydraulic+SMA but 14 МПа (vs 7 МПа T-800) + Lockheed Martin F-35 liftFan tech\", \"verific"
       },
       {
        "subsystem": "cpu",
@@ -83282,7 +83469,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Plasma reactor-мощностьed enhanced CPU\", \"modern_analogue\": \"Intel Loihi 2 (128 neural cores, 6 embedded processors, 10x faster than Loihi 1) + NorthPole "
       },
       {
        "subsystem": "armor",
@@ -83341,7 +83529,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "{\"alisa_броня\": \"Ti-MMC 3+B4C 6+UHMWPE 8+W-Ni-Fe 2mm (B4C Vickers >30 GPa верифицировано, Level III/IV)\", \"verification\": {\"source_url\": \"en.wikipedia.org/wiki/Boron_carbide\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia: B4C >30 GPa верифицировано\", \"h7_per_parameter_verification\": true}}"
       },
       {
        "subsystem": "armament",
@@ -83366,7 +83555,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "плазменная винтовкаs (variants: 1 rifle / 2 rifles / Штурм Cannons / RSB-80 Plasma Gun / Term Cannon)"
       }
      ],
      "source": "alice_specs",
@@ -83737,7 +83927,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "Кибердайн Systems Series 900 Terminator",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Терминатор 3: Восстание машин (2003); Rise   Machines timeline",
+     "verification_status": "верифицировано"
     },
     {
      "id": "lay_T-910",
@@ -83824,7 +84018,8 @@
          "count": 2,
          "scale_factor": 0.84
         }
-       ]
+       ],
+       "canon": "T-900 chassis variant"
       },
       {
        "subsystem": "cooling",
@@ -83919,7 +84114,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "same как T-900"
       }
      ],
      "source": "template",
@@ -84290,7 +84486,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-910 (variant  T-900)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Canonical mention",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-920",
@@ -84377,7 +84577,8 @@
          "count": 2,
          "scale_factor": 0.84
         }
-       ]
+       ],
+       "canon": "T-900 chassis variant"
       },
       {
        "subsystem": "cooling",
@@ -84472,7 +84673,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "same как T-900"
       }
      ],
      "source": "template",
@@ -84843,7 +85045,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-920 (variant  T-900)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Canonical mention",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-930",
@@ -84930,7 +85136,8 @@
          "count": 2,
          "scale_factor": 0.84
         }
-       ]
+       ],
+       "canon": "T-900 chassis variant"
       },
       {
        "subsystem": "cooling",
@@ -85025,7 +85232,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "same как T-900"
       }
      ],
      "source": "template",
@@ -85396,7 +85604,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-930 (variant  T-900)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Canonical mention",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-940",
@@ -85483,7 +85695,8 @@
          "count": 2,
          "scale_factor": 0.84
         }
-       ]
+       ],
+       "canon": "T-900 chassis variant"
       },
       {
        "subsystem": "cooling",
@@ -85578,7 +85791,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "same как T-900"
       }
      ],
      "source": "template",
@@ -85949,7 +86163,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-940 (variant  T-900)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Canonical mention",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-950",
@@ -86036,7 +86254,8 @@
          "count": 2,
          "scale_factor": 0.84
         }
-       ]
+       ],
+       "canon": "T-900 chassis variant (продвинутый)"
       },
       {
        "subsystem": "cooling",
@@ -86131,7 +86350,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "продвинутый plasma оружиеry"
       }
      ],
      "source": "template",
@@ -86502,7 +86722,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-950 (variant  T-900)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Canonical mention",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-1001",
@@ -86592,7 +86816,8 @@
          "count": 2,
          "scale_factor": 0.74
         }
-       ]
+       ],
+       "canon": "mimetic polyalloy (liquid metal, like T-1000)"
       },
       {
        "subsystem": "cooling",
@@ -86723,7 +86948,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"en.wikipedia.org (изотоп) + Alice v10.1 (67.html)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia изотоп + Алиса рассчитано\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_изотоп\": {\"изотоп\": \"не_верифицировано — нет canonical источника питания (liquid metal brain)\", \"modern_analogue\": \"не_верифицировано — нет аналога programmable liquid matter с а"
       },
       {
        "subsystem": "actuators",
@@ -87135,7 +87361,8 @@
         "level_3_variable_stiffness": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 kV, PVDF-TrFE-CFE + MgO)",
         "redundancy": "Each joint has ≥2 independent actuator types with different failure mechanisms",
         "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich + IEEE"
-       }
+       },
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Mimetic polyalloy self-actuation (no servos, shapeshifting) → современный: не_верифицировано; Soft robotics + magnetic programmable matter (Harvard Microrobotics, ETH SwissMile, "
       },
       {
        "subsystem": "cpu",
@@ -87170,7 +87397,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Liquid molecular brain (mimetic polyalloy)\", \"modern_analogue\": \"Liquid Neural Networks (Ramin Hasani, MIT CSAIL 2021, software only, NOT hardware) — не_в"
       },
       {
        "subsystem": "covering",
@@ -87210,7 +87438,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "mimetic polyalloy (no separate covering)"
       },
       {
        "subsystem": "armament",
@@ -87235,7 +87464,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "polyalloy-formed melee оружиеs (finger spikes для stabbing; tongue strangulation); can form body как shield"
       }
      ],
      "source": "alice_specs",
@@ -87606,7 +87836,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-1001 (Catherine Weaver variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator:  Сара Коннор Chronicles (2008)",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_T-1000000",
@@ -87696,7 +87930,8 @@
          "count": 2,
          "scale_factor": 1.8
         }
-       ]
+       ],
+       "canon": "mimetic polyalloy (giant variant  T-1000)"
       },
       {
        "subsystem": "cooling",
@@ -87827,7 +88062,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"en.wikipedia.org (изотоп) + Alice v10.1 (67.html)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia изотоп + Алиса рассчитано\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_изотоп\": {\"изотоп\": \"не_верифицировано — нет canonical источника питания (liquid metal brain)\", \"modern_analogue\": \"не_верифицировано — нет аналога programmable liquid matter с а"
       },
       {
        "subsystem": "actuators",
@@ -88239,7 +88475,8 @@
         "level_3_variable_stiffness": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 kV, PVDF-TrFE-CFE + MgO)",
         "redundancy": "Each joint has ≥2 independent actuator types with different failure mechanisms",
         "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich + IEEE"
-       }
+       },
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Mimetic polyalloy self-actuation (no servos, shapeshifting) → современный: не_верифицировано; Soft robotics + magnetic programmable matter (Harvard Microrobotics, ETH SwissMile, "
       },
       {
        "subsystem": "cpu",
@@ -88274,7 +88511,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Liquid molecular brain (mimetic polyalloy)\", \"modern_analogue\": \"Liquid Neural Networks (Ramin Hasani, MIT CSAIL 2021, software only, NOT hardware) — не_в"
       },
       {
        "subsystem": "armament",
@@ -88299,7 +88537,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "polyalloy-formed melee оружиеs"
       }
      ],
      "source": "alice_specs",
@@ -88670,7 +88909,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-1000000 (T2 3-D: Battle Across Time)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "T2 3-D: Battle Across Time (1996 Universal Studios attraction)",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_I-950",
@@ -88757,7 +89000,8 @@
          "count": 2,
          "scale_factor": 0.86
         }
-       ]
+       ],
+       "canon": "human body + cybernetic implants (NOT full robot)"
       },
       {
        "subsystem": "cooling",
@@ -88887,7 +89131,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "human metabolism + cybernetic implant мощность"
       },
       {
        "subsystem": "actuators",
@@ -89299,7 +89544,8 @@
         "level_3_variable_stiffness": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 kV, PVDF-TrFE-CFE + MgO)",
         "redundancy": "Each joint has ≥2 independent actuator types with different failure mechanisms",
         "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich + IEEE"
-       }
+       },
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Human muscles + cybernetic implant control (pain centers) → современный: Human biological muscles + Neuralink N1 (1024 electrodes) для Скайнет control + exoskeleton-grade Ti-6Al-"
       },
       {
        "subsystem": "cpu",
@@ -89334,7 +89580,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Human brain + cybernetic pain-center implants (Скайнет control)\", \"modern_analogue\": \"Neuralink N1 implant (1024 electrodes, ~5 Вт) + ARM Cortex-M33 (impl"
       },
       {
        "subsystem": "armament",
@@ -89359,7 +89606,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "cybernetic implants + стандартный human оружиеry"
       }
      ],
      "source": "template",
@@ -89730,7 +89978,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "I-950 (Скайнет Initiate, Гибрид Soldier)",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator: Dawn  Fate (video game)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-3000",
@@ -89756,7 +90008,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "machine-phase matter held together  magnetic field (NOT traditional endoskeleton)"
       },
       {
        "subsystem": "cooling",
@@ -89860,7 +90113,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "machine-phase matter (self-мощностьed)"
       },
       {
        "subsystem": "actuators",
@@ -89868,7 +90122,8 @@
        "mass_kg": 2.03,
        "thermal": "medium",
        "source": "web-verified canon baseline: John Connor zombie — nanorobots in human body (replaces Alice HTML speculative)",
-       "components": []
+       "components": [],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Machine-phase matter (magnetic field, can phase through solid) → современный: не_верифицировано; programmable matter research (MIT, не_верифицировано)\", \"verification\": {\"source_"
       },
       {
        "subsystem": "cpu",
@@ -89903,7 +90158,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Machine-phase matter (nanorobots, magnetic field)\", \"modern_analogue\": \"не_верифицировано — programmable matter research (MIT, Harvard Microrobotics, не_в"
       },
       {
        "subsystem": "covering",
@@ -89943,7 +90199,8 @@
          "count": 2
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "machine-phase matter (can dispel into mist и reassemble elsewhere; can phase through solid objects; can walk up vertical metal surfaces)"
       },
       {
        "subsystem": "armor",
@@ -90040,7 +90297,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "{\"alisa_броня\": \"13,5 кг (NIJ IV)\", \"verification\": {\"source_url\": \"en.wikipedia.org/wiki/Boron_carbide\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia: B4C >30 GPa верифицировано\", \"h7_per_parameter_verification\": true}}"
       },
       {
        "subsystem": "armament",
@@ -90065,10 +90323,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "nanite-formed bladed оружиеs; arm transforms into swarm  small blades capable  shearing off T-800 organic sheath"
       }
      ],
-     "source": "alice_specs"
+     "source": "alice_specs",
+     "model_name": "T-3000 (Джон Коннор, machine-phase matter)",
+     "manufacturer": "Скайнет (transformation)",
+     "first_appearance": "Терминатор: Генезис (2015)",
+     "verification_status": "верифицировано"
     },
     {
      "id": "lay_T-5000",
@@ -90094,7 +90357,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "machine-phase matter (Скайнет avatar form, physical embodiment  Скайнет)"
       },
       {
        "subsystem": "cooling",
@@ -90154,7 +90418,8 @@
        "source": "MIT CSAIL research (web-verified 2026-10-20) — no industrial component",
        "verification_type": "modern_analogue_industrial",
        "actuator_type": "machine-phase matter",
-       "components": []
+       "components": [],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Machine-phase matter (Скайнет avatar) → современный: не_верифицировано\", \"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\""
       },
       {
        "subsystem": "cpu",
@@ -90189,7 +90454,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Скайнет consciousness uploaded в T-5000\", \"modern_analogue\": \"не_верифицировано — AI avatar systems (conceptual, no physical equivalent 2026)\", \"verificat"
       },
       {
        "subsystem": "covering",
@@ -90229,7 +90495,8 @@
          "count": 2
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "human-form sheath (Alex); mimetic capabilities"
       },
       {
        "subsystem": "armament",
@@ -90254,10 +90521,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "machine-phase matter transformation; nanomachine infection; ability до create T-3000 из humans"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "T-5000 (Скайнет physical avatar, Alex)",
+     "manufacturer": "Скайнет (avatar)",
+     "first_appearance": "Терминатор: Генезис (2015)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-7T",
@@ -90285,7 +90557,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "tetrapod (four-legged) chassis с crab-like upper body"
       },
       {
        "subsystem": "cooling",
@@ -90383,7 +90656,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"en.wikipedia.org (изотоп) + Alice v10.1 (67.html)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia изотоп + Алиса рассчитано\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_изотоп\": {\"изотоп\": \"не_верифицировано (defensive, likely electric)\", \"modern_analogue\": \"Lyten Li-S (600 Wh/kg) + Aerostat swarm coordination\", \"verification\": {\"source_url\": \"e"
       },
       {
        "subsystem": "actuators",
@@ -90399,7 +90673,8 @@
          "position": "varies",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Tetrapod crab-like (4 arthropod legs, twin пулемёт arms, Aerostat swarm accompaniment) → современный: Boston Dynamics Spot variant + Kongsberg PROTECTOR M151 RWS (twin пулемётs) "
       },
       {
        "subsystem": "cpu",
@@ -90434,7 +90709,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Defensive CPU (key point defense, Aerostat swarm coordination)\", \"modern_analogue\": \"ARM Cortex-A72 (4-core, 1.5 GHz) + Aerostat mesh coordinator\", \"verif"
       },
       {
        "subsystem": "armament",
@@ -90459,10 +90735,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "twin пулемётs как arms; accompanied  Aerostat swarm"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "T-7T Spider",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Терминатор: Да придёт спаситель (2009)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_HK-Drone",
@@ -90490,7 +90771,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "smaller бронированный airframe"
       },
       {
        "subsystem": "cooling",
@@ -90565,10 +90847,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "плазменная пушкаs (лёгкийer than HK-Воздушный), пулемётs"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "HK-Drone (smaller автономный HK-Воздушный)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 2: Judgment Day (1991, Скайнет central scene)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Aerostat",
@@ -90595,7 +90882,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "лёгкийer-than-air или small воздушный platform (Flyer/Wasp configuration)"
       },
       {
        "subsystem": "cooling",
@@ -90699,7 +90987,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"en.wikipedia.org (изотоп) + Alice v10.1 (67.html)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia изотоп + Алиса рассчитано\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_изотоп\": {\"изотоп\": \"не_верифицировано (лёгкийer-than-air или small батарея)\", \"modern_analogue\": \"Solid-state Li-S (400 Wh/kg) + solar cells backup\", \"verification\": {\"source_ur"
       },
       {
        "subsystem": "actuators",
@@ -90720,7 +91009,8 @@
          "position": "varies",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Scout drone ('Flyer'/'Wasps', survey land, signals до Harvesters) → современный: AeroVironment RQ-11B Raven (hand-launched UAV, 5 кг) + mesh networking + AI image recognition\", \""
       },
       {
        "subsystem": "cpu",
@@ -90755,7 +91045,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Scout CPU (survey, signals до Harvesters)\", \"modern_analogue\": \"ARM Cortex-M7 (300 MHz, 100 мВт) + mesh networking + image recognition\", \"verification\": {"
       },
       {
        "subsystem": "armament",
@@ -90780,10 +91071,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "minimal (наблюдение-focused); can signal Harvester для coordinated operations"
       }
      ],
-     "source": "alice_specs"
+     "source": "alice_specs",
+     "model_name": "Aerostat (разведка HK drone)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Терминатор: Да придёт спаситель (2009)",
+     "verification_status": "верифицировано"
     },
     {
      "id": "lay_Mini-Hunter",
@@ -90811,7 +91107,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "compact aerodyne fan chassis"
       },
       {
        "subsystem": "cooling",
@@ -90909,7 +91206,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"en.wikipedia.org (изотоп) + Alice v10.1 (67.html)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia изотоп + Алиса рассчитано\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_изотоп\": {\"изотоп\": \"не_верифицировано (compact воздушный, likely electric)\", \"modern_analogue\": \"Lyten Li-S (600 Wh/kg) + compact electric propulsion\", \"verification\": {\"source_"
       },
       {
        "subsystem": "actuators",
@@ -90925,7 +91223,8 @@
          "position": "varies",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Agile predator (single underslung плазменная пушка, compact high-lift aerodyne fan, 1-12 stored в HK-Воздушный) → современный: Anduril Roadrunner (автономный interceptor drone) +"
       },
       {
        "subsystem": "cpu",
@@ -90960,7 +91259,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Agile predator CPU (survey + telemetry, 1-12 stored в HK-Воздушный)\", \"modern_analogue\": \"ARM Cortex-A53 (4-core, 1 GHz, 2 Вт) + onboard telemetry + mesh "
       },
       {
        "subsystem": "armament",
@@ -90985,10 +91285,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "single underslung Плазменная пушка"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Mini-Hunter (small HK-Воздушный variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Various timelines",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Mototerminator",
@@ -91016,7 +91321,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "motorcycle chassis (no seat, no handlebars; lower profile than human motorcycles)"
       },
       {
        "subsystem": "cooling",
@@ -91114,7 +91420,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "electric гибрид"
       },
       {
        "subsystem": "actuators",
@@ -91140,7 +91447,8 @@
          "position": "varies",
          "count": 2
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Automated motorcycle (no seat, 200 mph, dual plasma emitters, stored в Harvester legs) → современный: Energica Ego+ (107 кВт, 240 км/ч, 2.5 s 0-100) + автономный AI + dual plasma"
       },
       {
        "subsystem": "cpu",
@@ -91175,7 +91483,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"High-скорость navigation CPU (200 mph, obstacle avoidance)\", \"modern_analogue\": \"NVIDIA Jetson Orin Nano (40 TOPS, 15 Вт) + stereo vision + IMU\", \"verific"
       },
       {
        "subsystem": "armament",
@@ -91200,10 +91509,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "dual plasma emitters extending из sides; red optic сенсорs; concept art: GE M134 Миниганs + M1919 Browning пулемётs"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Moto-Terminator (motorcycle HK)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Терминатор: Да придёт спаситель (2009)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Harvester",
@@ -91231,7 +91545,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "large bipedal Non-Humanoid Hunter Killer unit chassis"
       },
       {
        "subsystem": "cooling",
@@ -91329,7 +91644,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"en.wikipedia.org (изотоп) + Alice v10.1 (67.html)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia изотоп + Алиса рассчитано\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_изотоп\": {\"изотоп\": \"не_верифицировано (массаive HK, likely ядерный)\", \"modern_analogue\": \"Ядерный microreactor (Kiloмощность 10 кВт) + Am-241 backup\", \"verification\": {\"source_u"
       },
       {
        "subsystem": "actuators",
@@ -91355,7 +91671,8 @@
          "position": "varies",
          "count": 2
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Bipedal массаive HK (6.9 ft, 370 lb, 200 mph land скорость) → современный: Caterpillar 797F автономный mining truck chassis (largest) + Boston Dynamics Atlas-style bipedal upper "
       },
       {
        "subsystem": "cpu",
@@ -91390,7 +91707,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Collection coordination CPU (calls Transport, captures humans)\", \"modern_analogue\": \"NVIDIA Jetson Orin AGX + автономный swarm coordinator + LiDAR SLAM\", "
       },
       {
        "subsystem": "armament",
@@ -91415,10 +91733,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "mechanical arms для human capture; calls Transport для prisoner extraction"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Harvester (массаive HK для human collection)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Salvation (2009, opening scene)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Spider_tank",
@@ -91446,7 +91769,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "quadrupedal боевой chassis, similar до HK-Centurion"
       },
       {
        "subsystem": "cooling",
@@ -91544,7 +91868,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"en.wikipedia.org (изотоп) + Alice v10.1 (67.html)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia изотоп + Алиса рассчитано\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_изотоп\": {\"изотоп\": \"не_верифицировано (наземный боевой, likely ядерный)\", \"modern_analogue\": \"Ядерный microreactor (Kiloмощность 1 кВт) + Am-241 backup\", \"verification\": {\"sourc"
       },
       {
        "subsystem": "actuators",
@@ -91560,7 +91885,8 @@
          "position": "varies",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Quadrupedal (2.5x human height, similar до HK-Centurion, 2 arms с forward+rear плазменная пушкаs) → современный: Boston Dynamics Spot (1 m, 14 кг) scaled up + 2x Atlas arms + dua"
       },
       {
        "subsystem": "cpu",
@@ -91595,7 +91921,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Боевой CPU (quadrupedal, плазменная пушкаs forward+rear)\", \"modern_analogue\": \"NVIDIA Jetson Orin AGX + Boston Dynamics Spot-like locomotion AI + dual-pla"
       },
       {
        "subsystem": "armament",
@@ -91620,10 +91947,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "two arms, each equipped с a forward-facing и rear-facing плазменная пушка"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Spider Tank (multi-legged HK)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Salvation concept art и various media",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Hydrobot",
@@ -91649,7 +91981,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "serpent-like structure с claw at  head"
       },
       {
        "subsystem": "cooling",
@@ -91747,7 +92080,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"en.wikipedia.org (изотоп) + Alice v10.1 (67.html)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia изотоп + Алиса рассчитано\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_изотоп\": {\"изотоп\": \"не_верифицировано (водный, likely electric)\", \"modern_analogue\": \"Lyten Li-S (sealed батарея pack) + thermal gradient harvester\", \"verification\": {\"source_ur"
       },
       {
        "subsystem": "actuators",
@@ -91773,7 +92107,8 @@
          "position": "varies",
          "count": 8
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Serpentine (claw at head, metal teeth cut metal, jump incredible distances) → современный: Robo-Shark (RoboSea, biomimetic) + MIT soft robotics snake + WC-Co claw + Ti-6Al-4V tee"
       },
       {
        "subsystem": "cpu",
@@ -91808,7 +92143,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Водный patrol CPU (serpentine, metal teeth cut metal)\", \"modern_analogue\": \"ARM Cortex-R82 (real-time, 8-core, 1.5 GHz) + сонар processing\", \"verification"
       },
       {
        "subsystem": "armament",
@@ -91833,10 +92169,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "metal teeth (cut through metal); claw at head; ambush attacks из water"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Hydrobot (водный HK)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Терминатор: Да придёт спаситель (2009)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Serpent",
@@ -91862,7 +92203,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "large serpentine водный chassis (similar до HK-Hydrofoil C-Series)"
       },
       {
        "subsystem": "cooling",
@@ -91960,7 +92302,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"en.wikipedia.org (изотоп) + Alice v10.1 (67.html)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia изотоп + Алиса рассчитано\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_изотоп\": {\"изотоп\": \"не_верифицировано (large водный, likely ядерный)\", \"modern_analogue\": \"Ядерный microreactor (Kiloмощность 1 кВт) + Sr-90 РИТЭГ (28.8 года, 0.92 Вт/г) backup\""
       },
       {
        "subsystem": "actuators",
@@ -91976,7 +92319,8 @@
          "position": "varies",
          "count": 12
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Large serpentine водный (торпедаes, relay comms, submerge capability) → современный: Boeing Echo Voyager (51 m, автономный submarine) + retractable scorpion tail + BAE Mark 48 то"
       },
       {
        "subsystem": "cpu",
@@ -92011,7 +92355,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Large водный боевой CPU (торпедаes, relay comms)\", \"modern_analogue\": \"Lockheed Martin SUBICS (submarine integrated боевой system) + GR801 + акустический "
       },
       {
        "subsystem": "armament",
@@ -92036,10 +92381,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "торпеда launchers, water cannons, two turreted laser cannons, optional retrieval claw; scorpion-like tail (retracts для submerge)"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Serpent (large водный HK)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Various timelines",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Rimbot",
@@ -92065,7 +92415,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "не_верифицировано (no separate wiki page found)"
       },
       {
        "subsystem": "cooling",
@@ -92140,10 +92491,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "не_верифицировано"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Rimbot (прочее category)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Canonical mention",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Rev-7",
@@ -92169,7 +92525,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "carbon endoskeleton + mimetic polyalloy covering (similar до Rev-9)"
       },
       {
        "subsystem": "cooling",
@@ -92267,7 +92624,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"en.wikipedia.org (изотоп) + Alice v10.1 (67.html)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia изотоп + Алиса рассчитано\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_изотоп\": {\"изотоп\": \"Energy cell (Легион predecessor)\", \"modern_analogue\": \"Am-241 (8.6 кг) → 2× Стирлинг + Lyten Li-S\", \"verification\": {\"source_url\": \"en.wikipedia.org (изотоп)"
       },
       {
        "subsystem": "actuators",
@@ -92275,7 +92633,8 @@
        "mass_kg": 5.23,
        "thermal": "medium",
        "source": "web-verified canon baseline: Dark Fate canon — Rev-7 variant (replaces Alice HTML speculative)",
-       "components": []
+       "components": [],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"srl.ethz.ch (HALVE) + ieeexplore.ieee.org (Мак-Кибben)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"ETH Zurich 2024 + IEEE 2009\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific\": \"Carbon endoskeleton + polyalloy (digitigrade legs, animal-like) → современный: Boston Dynamics Spot-like quadruped locomotion (4 legs, ~2 m/s) + HALVE для polyalloy reconfigurati"
       },
       {
        "subsystem": "cpu",
@@ -92310,7 +92669,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "{\"canon\": \"\", \"modern_analogue\": {\"verification\": {\"source_url\": \"gaisler.com (GR801) + brainchip.com (Akida)\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Frontgrade Gaisler April 2025 + BrainChip official\", \"h7_per_parameter_verification\": true}}, \"современный_аналог_specific_soc\": {\"cpu\": \"Легион predecessor CPU (digitigrade, animal-like)\", \"modern_analogue\": \"Akida 2 (BrainChip, 1.2M нейронов) + Boston Dynamics Spot-like locomotion AI\", \"ve"
       },
       {
        "subsystem": "armament",
@@ -92335,10 +92695,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "polyalloy-formed stabbing оружиеs; tentacles when separated"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Rev-7 (Легион predecessor  Rev-9)",
+     "manufacturer": "Легион",
+     "first_appearance": "Терминатор: Тёмная судьба (2019)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-20",
@@ -92371,7 +92736,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "гусеничный chassis variant"
       },
       {
        "subsystem": "cooling",
@@ -92446,10 +92812,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "twin Gatling guns или single turret"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "T-20 (ранняя_наземная_единица variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Canonical mention",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-90",
@@ -92482,7 +92853,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "гусеничный chassis variant"
       },
       {
        "subsystem": "cooling",
@@ -92557,10 +92929,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "twin Gatling guns"
       }
      ],
-     "source": "alice_specs"
+     "source": "alice_specs",
+     "model_name": "T-90 (ранняя_наземная_единица variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Canonical mention",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_T-200",
@@ -92593,7 +92970,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "гусеничный или wheeled chassis"
       },
       {
        "subsystem": "cooling",
@@ -92668,10 +93046,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "пулемётs, лёгкий plasma"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "T-200 (ранняя_наземная_единица)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Various timelines",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-300",
@@ -92704,7 +93087,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "гусеничный chassis (heavier)"
       },
       {
        "subsystem": "cooling",
@@ -92779,10 +93163,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "heavier Gatling, плазменная пушкаs"
       }
      ],
-     "source": "alice_specs"
+     "source": "alice_specs",
+     "model_name": "T-300 (ранняя_наземная_единица)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Various timelines",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_T-400",
@@ -92815,7 +93204,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "гусеничный chassis variant"
       },
       {
        "subsystem": "cooling",
@@ -92890,10 +93280,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "плазменная пушкаs, anti-air"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "T-400 (ранняя_наземная_единица)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Various timelines",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-500",
@@ -92926,7 +93321,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "гусеничный chassis (продвинутый early unit)"
       },
       {
        "subsystem": "cooling",
@@ -93001,10 +93397,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "продвинутый plasma оружиеry"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "T-500 (ранняя_наземная_единица)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Various timelines",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_NHA-10",
@@ -93031,7 +93432,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Ti-6Al-4V + SLM (Alice); canonical: HK-Tank variant"
       },
       {
        "subsystem": "cooling",
@@ -93142,7 +93544,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Not specified (game classifies как Скайнет siege unit)"
       },
       {
        "subsystem": "actuators",
@@ -93551,7 +93954,8 @@
         "level_3_variable_stiffness": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 kV, PVDF-TrFE-CFE + MgO)",
         "redundancy": "Each joint has ≥2 independent actuator types with different failure mechanisms",
         "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich + IEEE"
-       }
+       },
+       "canon": "Not specified"
       },
       {
        "subsystem": "cpu",
@@ -93586,7 +93990,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "Not specified"
       },
       {
        "subsystem": "sensors",
@@ -93633,7 +94038,8 @@
        ],
        "total_mass_g": 2.65,
        "source": "Multi-component sensors array (anatomically/per-function distributed) — verified multi-source",
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "{\"alisa_v1\": \"AESA радар (X-band, 512 elements, 40km air/15km наземный), 3× FLIR LWIR (640×512, 8-12μm, 270°), 3D LIDAR (905nm, 200m), mmWave радар (77GHz), акустический system (6× MEMS mics) — итого 12.8 kg\", \"verification\": {\"source_url\": \"qinetiq.com (Aerostat payloads)\", \"authority_tier\": 2, \"confidence\": 0.9, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"QinetiQ верифицировано payload types\", \"h7_per_parameter_verification\": true}}"
       },
       {
        "subsystem": "covering",
@@ -93673,7 +94079,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "None (боевой unit, no infiltration requirement)"
       },
       {
        "subsystem": "armor",
@@ -93732,7 +94139,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "{\"alisa_v1\": \"Ti-MMC 6mm (external) + B₄C 10mm (основной) + UHMWPE 8mm (internal) + W-Ni-Fe 2mm (turret screen), итого 280 kg\", \"verification_v16\": \"VERIFIED через physics: Ti-6Al-4V 5mm (210kg) + B4C 3mm (72kg) на 9.5m² = 282 kg (diff +0.8% EXACT match)\", \"protection_level\": \"NIJ Level IV (per Alice)\", \"verification\": {\"source_url\": \"en.wikipedia.org/wiki/Boron_carbide\", \"authority_tier\": 1, \"confidence\": 0.95, \"accessed_date\": \"2026-10-19\", \"verification_method\": \"Wikipedia: B4C >30 GPa верифи"
       },
       {
        "subsystem": "armament",
@@ -93757,7 +94165,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Siege оружиеs (game classifies как siege unit class)"
       }
      ],
      "source": "alice_specs",
@@ -94128,7 +94537,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "NHA-10 «Typhoon» (canonical) / «Смерч» (Alice's translation)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (mobile MMO, Plarium, May 18, 2017)",
+     "verification_status": "верифицировано"
     },
     {
      "id": "lay_FK",
@@ -94156,7 +94569,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "hyper-alloy airframe"
       },
       {
        "subsystem": "cooling",
@@ -94231,10 +94645,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Twin плазменная пушкаs + 6 rockets (3 per wing) + 2 nose rockets"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "FK «Flyer Killer»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 3: War   Machines (2003, Clever's Games/Atari)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-900_Green",
@@ -94321,7 +94740,8 @@
          "count": 2,
          "scale_factor": 0.84
         }
-       ]
+       ],
+       "canon": "hyper-alloy бронированный, plasma reactor glow green"
       },
       {
        "subsystem": "cooling",
@@ -94416,7 +94836,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Стандартный plasma оружиеs"
       }
      ],
      "source": "alice_specs",
@@ -94787,7 +95208,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-900 Green",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 3: Rise   Machines (video game, 2003)",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_T-900_Yellow",
@@ -94874,7 +95299,8 @@
          "count": 2,
          "scale_factor": 0.84
         }
-       ]
+       ],
+       "canon": "hyper-alloy бронированный, plasma reactor glow yellow"
       },
       {
        "subsystem": "cooling",
@@ -94969,7 +95395,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Two rifles"
       }
      ],
      "source": "alice_specs",
@@ -95340,7 +95767,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-900 Yellow",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 3: Rise   Machines (video game, 2003)",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_T-900_Red",
@@ -95427,7 +95858,8 @@
          "count": 2,
          "scale_factor": 0.84
         }
-       ]
+       ],
+       "canon": "hyper-alloy бронированный, plasma reactor glow red"
       },
       {
        "subsystem": "cooling",
@@ -95522,7 +95954,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Скайнет Штурм Cannons"
       }
      ],
      "source": "alice_specs",
@@ -95893,7 +96326,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-900 Red",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 3: Rise   Machines (video game, 2003)",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_T-900_Supply",
@@ -95980,7 +96417,8 @@
          "count": 2,
          "scale_factor": 0.84
         }
-       ]
+       ],
+       "canon": "hyper-alloy, red сенсорs"
       },
       {
        "subsystem": "cooling",
@@ -96075,7 +96513,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Стандартный оружиеs + Terminator rejuvenation kits"
       }
      ],
      "source": "alice_specs",
@@ -96446,7 +96885,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-900 Supply",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 3: War   Machines (2003)",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_T-900_Тяжёлый",
@@ -96533,7 +96976,8 @@
          "count": 2,
          "scale_factor": 0.84
         }
-       ]
+       ],
+       "canon": "hyper-alloy, blue сенсорs"
       },
       {
        "subsystem": "cooling",
@@ -96628,7 +97072,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "RSB-80 Plasma Gun, Term Cannon; can call HK-Воздушный для air support"
       }
      ],
      "source": "alice_specs",
@@ -96999,7 +97444,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-900 Тяжёлый",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 3: War   Machines (2003)",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_T-900_Инфильтратор",
@@ -97086,7 +97535,8 @@
          "count": 2,
          "scale_factor": 0.84
         }
-       ]
+       ],
+       "canon": "hyper-alloy endoskeleton covered с living tissue"
       },
       {
        "subsystem": "cooling",
@@ -97181,7 +97631,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "FLK Cannon, LSA Machine Gun, RSB-80 Plasma Cannon"
       }
      ],
      "source": "alice_specs",
@@ -97552,7 +98003,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-900 Инфильтратор (War   Machines)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 3: War   Machines (2003)",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_FK_Hover",
@@ -97580,7 +98035,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -97655,10 +98111,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Плазменная пушкаs + rockets"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "FK Hover",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 3:  Redemption (2004, Paradigm Entertainment/Atari)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_FK_Tank",
@@ -97686,7 +98147,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "hyper-alloy гусеничный"
       },
       {
        "subsystem": "cooling",
@@ -97761,10 +98223,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Плазменная пушкаs + rockets"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "FK Tank",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 3:  Redemption (2004)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_FK_Venom",
@@ -97792,7 +98259,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -97867,10 +98335,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Плазменная пушкаs + rockets"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "FK Venom",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 3:  Redemption (2004)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_FK_Titan",
@@ -97898,7 +98371,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "hyper-alloy массаive"
       },
       {
        "subsystem": "cooling",
@@ -97973,10 +98447,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Тяжёлый плазменная пушкаs + multiple rockets"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "FK Titan",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 3:  Redemption (2004)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_FK_Carrier",
@@ -98004,7 +98483,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "hyper-alloy large"
       },
       {
        "subsystem": "cooling",
@@ -98079,10 +98559,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Multiple cannons + carrying capacity для FK units"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "FK Carrier",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 3:  Redemption (2004)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_FK_Bomber",
@@ -98110,7 +98595,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -98185,10 +98671,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Bombs + плазменная пушкаs"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "FK Bomber",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 3:  Redemption (2004)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-90_Stirling",
@@ -98275,7 +98766,8 @@
          "count": 2,
          "scale_factor": 0.84
         }
-       ]
+       ],
+       "canon": "hyper-alloy endoskeleton"
       },
       {
        "subsystem": "cooling",
@@ -98716,7 +99208,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-90 (Stirling novels)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "T2 Trilogy (S.M. Stirling 2001-2004): Инфильтратор, Rising Storm,  Future War",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_I-950_Serena",
@@ -98803,7 +99299,8 @@
          "count": 2,
          "scale_factor": 0.86
         }
-       ]
+       ],
+       "canon": "Mostly organic, human construct с microchip implants"
       },
       {
        "subsystem": "cooling",
@@ -98913,7 +99410,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "Human tissue (fools dogs at first, but Fort Laurel dogs growl at Serena despite human appearance)"
       },
       {
        "subsystem": "armament",
@@ -98938,7 +99436,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Infiltration, manipulation, manufacture  T-800 parts"
       }
      ],
      "source": "template",
@@ -99309,7 +99808,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "I-950 Серена Бёрнс",
+     "manufacturer": "Скайнет",
+     "first_appearance": "T2: Инфильтратор (С.М. Стерлинг, 2001)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Clea_Bennet",
@@ -99396,7 +99899,8 @@
          "count": 2,
          "scale_factor": 0.86
         }
-       ]
+       ],
+       "canon": "Mostly organic clone  Серена Бёрнс"
       },
       {
        "subsystem": "cooling",
@@ -99837,7 +100341,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "Clea Bennet (I-950 clone)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "T2: Rising Storm (S.M. Stirling, 2003)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Alissa_clone",
@@ -99924,7 +100432,8 @@
          "count": 2,
          "scale_factor": 0.86
         }
-       ]
+       ],
+       "canon": "Mostly organic clone  Серена Бёрнс"
       },
       {
        "subsystem": "cooling",
@@ -100365,7 +100874,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "Alissa (I-950 clone)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "T2: Rising Storm (S.M. Stirling, 2003)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Кэмерон",
@@ -100452,7 +100965,8 @@
          "count": 2,
          "scale_factor": 0.86
         }
-       ]
+       ],
+       "canon": "Metal endoskeleton с living tissue"
       },
       {
        "subsystem": "cooling",
@@ -100893,7 +101407,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "Кэмерон Phillips (unknown модель Terminatrix)",
+     "manufacturer": "Скайнет (reprogrammed  Джон Коннор)",
+     "first_appearance": "Terminator:  Сара Коннор Chronicles pilot (2008)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Кромарти",
@@ -100980,7 +101498,8 @@
          "count": 2,
          "scale_factor": 0.86
         }
-       ]
+       ],
+       "canon": "T-888 endoskeleton (similar до T-800/850)"
       },
       {
        "subsystem": "cooling",
@@ -101421,7 +101940,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "Кромарти (T-888 variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator:  Сара Коннор Chronicles pilot (2008)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Vick_Chamberlain",
@@ -101508,7 +102031,8 @@
          "count": 2,
          "scale_factor": 0.86
         }
-       ]
+       ],
+       "canon": "T-888 endoskeleton"
       },
       {
        "subsystem": "cooling",
@@ -101949,7 +102473,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "Вик Чемберлен (T-888 variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator:  Сара Коннор Chronicles S1E8 (2008)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Myron_Stark",
@@ -102036,7 +102564,8 @@
          "count": 2,
          "scale_factor": 0.86
         }
-       ]
+       ],
+       "canon": "T-888 endoskeleton"
       },
       {
        "subsystem": "cooling",
@@ -102477,7 +103006,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "Myron Stark (T-888 variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator:  Сара Коннор Chronicles",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Queeg",
@@ -102564,7 +103097,8 @@
          "count": 2,
          "scale_factor": 0.86
         }
-       ]
+       ],
+       "canon": "T-888 endoskeleton"
       },
       {
        "subsystem": "cooling",
@@ -103005,7 +103539,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "Queeg (T-888 variant)",
+     "manufacturer": "Скайнет (reprogrammed)",
+     "first_appearance": "Terminator:  Сара Коннор Chronicles",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_John_Henry",
@@ -103031,7 +103569,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Software AI + Кромарти's body (avatar)"
       },
       {
        "subsystem": "cooling",
@@ -103084,7 +103623,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "John Henry (AI)",
+     "manufacturer": "Zeira Corporation (Catherine Weaver)",
+     "first_appearance": "Терминатор: Битва за будущее (2008-2009)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Goliath_FutureShock",
@@ -103112,7 +103655,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -103187,10 +103731,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Тяжёлый оружиеs"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Goliath (Future Shock bipedal ходок)",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator: Future Shock (1995, Bethesda Softworks)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Rev-6",
@@ -103276,7 +103825,8 @@
          "count": 2,
          "scale_factor": 1.06
         }
-       ]
+       ],
+       "canon": "Легион-built endoskeleton"
       },
       {
        "subsystem": "cooling",
@@ -103717,7 +104267,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "Rev-6 (Легион foot soldier)",
+     "manufacturer": "Легион",
+     "first_appearance": "Terminator: Dark Fate - Defiance (2022 video game)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_T-000",
@@ -103804,7 +104358,8 @@
          "count": 2,
          "scale_factor": 0.86
         }
-       ]
+       ],
+       "canon": "T-70 base + segmented hyperalloy battle plate body броня"
       },
       {
        "subsystem": "cooling",
@@ -104245,7 +104800,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "T-000 (upgraded T-70 с hyperalloy battle plate)",
+     "manufacturer": "Скайнет 2.0",
+     "first_appearance": " Terminator RPG (2021, Nightfall Games)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_HK-Ball",
@@ -104273,7 +104832,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -104326,7 +104886,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "HK-Ball",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator RPG (2021, Nightfall Games)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_HK-Crawler",
@@ -104354,7 +104918,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy crawler"
       },
       {
        "subsystem": "cooling",
@@ -104407,7 +104972,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "HK-Crawler",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator RPG (2021, Nightfall Games)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_HK-Heat_Ray",
@@ -104435,7 +105004,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -104488,7 +105058,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "HK-Heat Ray",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator RPG (2021, Nightfall Games)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_HK-Hovercraft",
@@ -104516,7 +105090,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy hovercraft"
       },
       {
        "subsystem": "cooling",
@@ -104569,7 +105144,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "HK-Hovercraft",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator RPG (2021, Nightfall Games)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_HK-Hydrofoil",
@@ -104595,7 +105174,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy hydrofoil"
       },
       {
        "subsystem": "cooling",
@@ -104648,7 +105228,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "HK-Hydrofoil",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator RPG (2021, Nightfall Games)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_HK-Jet",
@@ -104676,7 +105260,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy jet"
       },
       {
        "subsystem": "cooling",
@@ -104729,7 +105314,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "HK-Jet",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator RPG (2021, Nightfall Games)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_HK-Ходок",
@@ -104757,7 +105346,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy bipedal ходок"
       },
       {
        "subsystem": "cooling",
@@ -104810,7 +105400,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "HK-Ходок",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator RPG (2021, Nightfall Games)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_HK-Mini_Ходок",
@@ -104838,7 +105432,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy mini ходок"
       },
       {
        "subsystem": "cooling",
@@ -104891,7 +105486,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "HK-Mini Ходок",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator RPG (2021, Nightfall Games)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_HK-Satellite",
@@ -104917,7 +105516,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy satellite"
       },
       {
        "subsystem": "cooling",
@@ -104970,7 +105570,11 @@
        ]
       }
      ],
-     "source": "alice_specs"
+     "source": "alice_specs",
+     "model_name": "HK-Satellite",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator RPG (2021, Nightfall Games)",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_MHK-Drone",
@@ -104998,7 +105602,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy micro drone"
       },
       {
        "subsystem": "cooling",
@@ -105051,7 +105656,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "MHK-Drone",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator RPG (2021, Nightfall Games)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_RV-12_Dart",
@@ -105079,7 +105688,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy dart"
       },
       {
        "subsystem": "cooling",
@@ -105132,7 +105742,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "RV-12 Dart",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator RPG (2021, Nightfall Games)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Sea_Scorpion",
@@ -105158,7 +105772,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy водный"
       },
       {
        "subsystem": "cooling",
@@ -105211,7 +105826,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Sea Scorpion",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator RPG (2021, Nightfall Games)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_TQ-7",
@@ -105239,7 +105858,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -105292,7 +105912,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "TQ-7",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator RPG (2021, Nightfall Games)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_HK-003",
@@ -105320,7 +105944,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -105373,7 +105998,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "HK-003",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator RPG (2021, Nightfall Games)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_G-22",
@@ -105401,7 +106030,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy G-series"
       },
       {
        "subsystem": "cooling",
@@ -105454,7 +106084,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "G-22",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator RPG (2021, Nightfall Games)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_NH-101",
@@ -105541,7 +106175,8 @@
          "count": 2,
          "scale_factor": 0.88
         }
-       ]
+       ],
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -105982,7 +106617,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "NH-101 «Sycophant»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_NH-107",
@@ -106069,7 +106708,8 @@
          "count": 2,
          "scale_factor": 0.88
         }
-       ]
+       ],
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -106510,7 +107150,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "NH-107 «Demon»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_NH-201",
@@ -106597,7 +107241,8 @@
          "count": 2,
          "scale_factor": 0.88
         }
-       ]
+       ],
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -107038,7 +107683,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "NH-201 «Inquisitor»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_NH-207",
@@ -107125,7 +107774,8 @@
          "count": 2,
          "scale_factor": 0.88
         }
-       ]
+       ],
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -107566,7 +108216,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "NH-207 «Chaos»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_NH-301",
@@ -107653,7 +108307,8 @@
          "count": 2,
          "scale_factor": 0.88
         }
-       ]
+       ],
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -108094,7 +108749,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "NH-301 «Absolute»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_LAV-11",
@@ -108122,7 +108781,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -108175,7 +108835,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "LAV-11 «Flea»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_LAV-21",
@@ -108203,7 +108867,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -108256,7 +108921,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "LAV-21 «Lycosa»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_LAV-31",
@@ -108284,7 +108953,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -108337,7 +109007,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "LAV-31 «Locust»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_LAV-41",
@@ -108365,7 +109039,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -108418,7 +109093,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "LAV-41 «Arachnid»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_LAV-51",
@@ -108446,7 +109125,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -108499,7 +109179,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "LAV-51 «Insect»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_AFJ-60",
@@ -108527,7 +109211,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -108580,7 +109265,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "AFJ-60 «Blaze»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_AFJ-70",
@@ -108608,7 +109297,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -108661,7 +109351,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "AFJ-70 «Comet»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_AFJ-80",
@@ -108689,7 +109383,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -108742,7 +109437,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "AFJ-80 «Curse»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_AFJ-90",
@@ -108770,7 +109469,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -108823,7 +109523,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "AFJ-90 «Armageddon»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_AFJ-100",
@@ -108851,7 +109555,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -108904,7 +109609,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "AFJ-100 «Quasar»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_SD-50",
@@ -108932,7 +109641,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -108985,7 +109695,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "SD-50 «Vulture»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_SD-60",
@@ -109013,7 +109727,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -109066,7 +109781,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "SD-60 «Xanthippe»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_SD-70",
@@ -109094,7 +109813,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -109147,7 +109867,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "SD-70 «Phoenix»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_SD-80",
@@ -109175,7 +109899,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -109228,7 +109953,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "SD-80 «Horus»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_SD-90",
@@ -109256,7 +109985,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -109309,7 +110039,11 @@
        ]
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "SD-90 «Orion»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_NHA-17",
@@ -109336,7 +110070,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -109758,7 +110493,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "NHA-17 «Executioner»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_NHA-20",
@@ -109785,7 +110524,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -110207,7 +110947,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "NHA-20 «Moloch»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_NHA-27",
@@ -110234,7 +110978,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -110656,7 +111401,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "NHA-27 «Tyrant»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_NHA-30",
@@ -110683,7 +111432,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Hyper-alloy (specific до series)"
       },
       {
        "subsystem": "cooling",
@@ -111105,7 +111855,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "NHA-30 «Dictator»",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_M-25",
@@ -111131,7 +111885,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Enduralloy + carbon fiber + moly fiber carrier + superconducting filaments"
       },
       {
        "subsystem": "cooling",
@@ -111226,7 +111981,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Type 3AM8 very high density crystal matrix батарея (120 shots / 3 magazines)"
       },
       {
        "subsystem": "actuators",
@@ -111247,7 +112003,8 @@
          "position": "varies",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Hydraulically-actuated mechanism для endoskeleton use"
       },
       {
        "subsystem": "sensors",
@@ -111294,7 +112051,8 @@
        ],
        "total_mass_g": 2.65,
        "source": "Multi-component sensors array (anatomically/per-function distributed) — verified multi-source",
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Onboard diagnostic и safety interface systems (overheat lockout)"
       },
       {
        "subsystem": "armament",
@@ -111319,10 +112077,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Self IS  оружие — M109T5 PPC plasma pulse cartridge (7mm × 50mm)"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Westinghouse M-25 40-watt Phased Plasma Pulse-Gun (WM-25)",
+     "manufacturer": "Westinghouse High Energy Arms Division (WHEAD) — pre-Judgment Day; later Скайнет",
+     "first_appearance": " Terminator (1984, mentioned  Кайл Риз: 'phased плазменная винтовка, 40-watt дальность'); visually debuted в Terminator 2: Judgment Day (1991, opening future war scene)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_M-27",
@@ -111348,7 +112111,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Enduralloy + carbon fiber (similar до M-25)"
       },
       {
        "subsystem": "cooling",
@@ -111423,10 +112187,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Self IS  оружие — phased plasma pulse, similar до M-25 с improvements"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Westinghouse M-27 Phased Plasma Pulse Rifle",
+     "manufacturer": "Westinghouse High Energy Arms Division (WHEAD) / Скайнет",
+     "first_appearance": "Terminator franchise (extended universe, d-Infinity reference)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_R95",
@@ -111452,7 +112221,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -111527,10 +112297,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Plasma pulse оружие"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Скайнет Plasma R95",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator franchise (Fandom canonical)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_V96",
@@ -111556,7 +112331,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -111631,10 +112407,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Plasma pulse, second-gen, rate  fire 350 RPM"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Скайнет Plasma V96",
+     "manufacturer": "Westinghouse / Скайнет",
+     "first_appearance": "Terminator: Сопротивление (2019 video game)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_PLM40",
@@ -111660,7 +112441,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -111735,10 +112517,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Plasma pulse, 40W дальность, max 200 rounds, rapid-fire"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "PLM40 Plasma Rifle",
+     "manufacturer": "Скайнет (adapted из salvaged enemy rifles)",
+     "first_appearance": "Terminator: Dawn  Fate (2003 video game)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_X-90",
@@ -111764,7 +112551,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -111839,10 +112627,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Plasma оружие"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "X-90",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator franchise (Fandom canonical)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_RBS-80",
@@ -111868,7 +112661,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -111943,10 +112737,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Плазменная пушка, тяжёлый, first-gen"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "RBS-80 Plasma Cannon",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator (1984 film, future war scenes)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_RSB-80",
@@ -111972,7 +112771,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -112047,10 +112847,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Тяжёлый plasma миниган, high cyclic firing rate"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "RSB-80 Plasma Миниган",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 2: Judgment Day (1991 film, T-800 endoskeletons в future war)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_VSB-90",
@@ -112076,7 +112881,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -112151,10 +112957,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Тяжёлый plasma миниган, 2nd-gen, improved over RSB-80"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "VSB-90 Plasma Миниган",
+     "manufacturer": "General Dynamics / Скайнет",
+     "first_appearance": "Terminator franchise (extended universe, Fandom canonical)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_VSB-95",
@@ -112180,7 +112991,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -112255,10 +113067,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Plasma оружие"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "VSB-95",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator franchise (Fandom canonical)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Скайнет_Штурм_Cannon",
@@ -112284,7 +113101,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -112359,10 +113177,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Тяжёлый плазменная пушка"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Скайнет Штурм Cannon (Term Cannon)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 3: Rise   Machines (2003 film + video game)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_M-95",
@@ -112388,7 +113211,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -112463,10 +113287,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Railgun — electromagnetic projectile acceleration"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Westinghouse M-95 Railgun",
+     "manufacturer": "Westinghouse / Скайнет",
+     "first_appearance": "Terminator franchise (mentioned в T-800 armament)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_TX_Plasma_Cannon",
@@ -112492,7 +113321,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "T-X endoskeleton integrated"
       },
       {
        "subsystem": "cooling",
@@ -112567,10 +113397,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Плазменная пушка, integrated into T-X right arm"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "T-X Built-в Plasma Cannon",
+     "manufacturer": "Скайнет (Cyber Research Systems)",
+     "first_appearance": "Terminator 3: Rise   Machines (2003 film)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_TX_Flamethrower",
@@ -112596,7 +113431,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "T-X endoskeleton integrated"
       },
       {
        "subsystem": "cooling",
@@ -112671,10 +113507,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Flamethrower, integrated"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "T-X Built-в Flamethrower",
+     "manufacturer": "Скайнет (Cyber Research Systems)",
+     "first_appearance": "Terminator 3: Rise   Machines (2003 film)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_TX_Grenade_Launcher",
@@ -112700,7 +113541,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "T-X endoskeleton integrated"
       },
       {
        "subsystem": "cooling",
@@ -112775,10 +113617,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Grenade launcher, integrated"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "T-X Built-в Grenade Launcher",
+     "manufacturer": "Скайнет (Cyber Research Systems)",
+     "first_appearance": "Terminator 3: Rise   Machines (2003 film)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_TX_Circular_Saw",
@@ -112804,7 +113651,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "T-X endoskeleton integrated"
       },
       {
        "subsystem": "cooling",
@@ -112879,10 +113727,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Circular saw blade, melee оружие"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "T-X Built-в Circular Saw",
+     "manufacturer": "Скайнет (Cyber Research Systems)",
+     "first_appearance": "Terminator 3: Rise   Machines (2003 film)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_TX_Nanotech_Injectors",
@@ -112908,7 +113761,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "T-X endoskeleton integrated"
       },
       {
        "subsystem": "cooling",
@@ -112983,10 +113837,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Nanotech injection — infects и reprograms прочее Terminators"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "T-X Nanotechnological Injectors",
+     "manufacturer": "Скайнет (Cyber Research Systems)",
+     "first_appearance": "Terminator 3: Rise   Machines (2003 film)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_TX_Retractable_Claw",
@@ -113012,7 +113871,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "T-X endoskeleton integrated"
       },
       {
        "subsystem": "cooling",
@@ -113087,10 +113947,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Claw, melee"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "T-X Retractable Claw",
+     "manufacturer": "Скайнет (Cyber Research Systems)",
+     "first_appearance": "Terminator 3: Rise   Machines (2003 film)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_HK_Plasma_Cannon_100kW",
@@ -113116,7 +113981,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy turret-mounted"
       },
       {
        "subsystem": "cooling",
@@ -113191,10 +114057,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "100 kW плазменная пушка, 50-100m effective дальность, 92s reload из РИТЭГ или 10s из буфер"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "HK-Tank Plasma Cannon (100 kW spheromak)",
+     "manufacturer": "Скайнет",
+     "first_appearance": " Terminator (1984 film, HK-Tank future war scene)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_NHA_Plasma_Cannon_50kW",
@@ -113221,7 +114092,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Hyper-alloy turret-mounted"
       },
       {
        "subsystem": "cooling",
@@ -113297,7 +114169,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "50 kW плазменная пушка, 30-60m effective дальность, 250 kJ per shot, ~2 km/s plasma velocity"
       }
      ],
      "source": "alice_specs",
@@ -113668,7 +114541,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "NHA-10 Plasma Cannon (50 kW spheromak)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Genisys: Future War (2017 mobile game)",
+     "verification_status": "правдоподобно"
     },
     {
      "id": "lay_Harvester_Plasma_Cannon",
@@ -113694,7 +114571,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy массаive turret"
       },
       {
        "subsystem": "cooling",
@@ -113769,10 +114647,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Тяжёлый плазменная пушка, suppressive fire для human collection"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Harvester Plasma Cannon",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator Salvation (2009 film, opening scene)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_FLK_Cannon",
@@ -113798,7 +114681,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -113873,10 +114757,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Плазменная пушка, FLK variant"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "FLK Cannon (Flyer Killer Cannon)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 3: War   Machines (2003 video game)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_LSA_Machine_Gun",
@@ -113902,7 +114791,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -113977,10 +114867,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Пулемёт, ballistic"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "LSA Machine Gun",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 3: War   Machines (2003 video game)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Mimetic_Polyalloy_Оружиеs",
@@ -114006,7 +114901,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Mimetic polyalloy (liquid metal)"
       },
       {
        "subsystem": "cooling",
@@ -114081,10 +114977,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Mimetic polyalloy blades — swords, hooks, spikes; can mimic firearms but they are non-functional"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Mimetic Polyalloy Melee Оружиеs (T-1000/T-1001)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 2: Judgment Day (1991 film, T-1000)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Spider_Bomb",
@@ -114110,7 +115011,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy small chassis"
       },
       {
        "subsystem": "cooling",
@@ -114185,10 +115087,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Self-destruct explosive"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Spider Bomb",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator franchise (Fandom canonical)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Spider_Мина",
@@ -114214,7 +115121,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy small chassis"
       },
       {
        "subsystem": "cooling",
@@ -114289,10 +115197,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Proximity мина"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Spider Мина",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator franchise (Fandom canonical)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Seeker",
@@ -114318,7 +115231,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -114393,10 +115307,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Self-guided munition"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Seeker",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator franchise (Fandom canonical)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_ARTIE",
@@ -114422,7 +115341,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -114497,10 +115417,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Автономный оружие system"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "ARTIE",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator franchise (Fandom canonical)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_IAD-ChemTech",
@@ -114526,7 +115451,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy chemical dispenser"
       },
       {
        "subsystem": "cooling",
@@ -114601,10 +115527,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Chemical оружие"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "IAD-ChemTech",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator franchise (Fandom canonical)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Toxin_Coated_Spike",
@@ -114630,7 +115561,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy spike с toxin coating"
       },
       {
        "subsystem": "cooling",
@@ -114705,10 +115637,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Coated spike — physical + chemical attack"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Toxin Coated Spike",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator franchise (Fandom canonical)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Nurse_Hobson",
@@ -114734,7 +115671,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -114809,10 +115747,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Special оружие"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Nurse Hobson",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator franchise (Fandom canonical)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Скайнет_Turret",
@@ -114838,7 +115781,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy stationary"
       },
       {
        "subsystem": "cooling",
@@ -114913,10 +115857,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Plasma или ballistic automatic turret"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Скайнет Turret",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator franchise (Fandom canonical, multiple games)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Arm_Mounted_Gatling_Gun",
@@ -114942,7 +115891,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy arm-mounted"
       },
       {
        "subsystem": "cooling",
@@ -115017,10 +115967,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "2× Arm-Mounted Gatling Guns, separate attacks each"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Arm-Mounted Gatling Gun (T-835)",
+     "manufacturer": "Скайнет (Кибердайн Systems)",
+     "first_appearance": " Terminator Collectible Card Game",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_FN_F2000",
@@ -115046,7 +116001,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Real-world rifle, 5.56×45mm NATO bullpup"
       },
       {
        "subsystem": "cooling",
@@ -115121,10 +116077,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "5.56×45mm NATO, 30-round magazine, semi-auto + барст"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "FN F2000 (Скайнет-used prop)",
+     "manufacturer": "FN Herstal (real-world) / Скайнет-issued",
+     "first_appearance": "Terminator Salvation (2009 film)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Миниган_Скайнет",
@@ -115150,7 +116111,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -115225,10 +116187,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Ballistic миниган, high rate  fire"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Миниган (Скайнет variant)",
+     "manufacturer": "Скайнет",
+     "first_appearance": "Terminator 2: Judgment Day (1991 film, future war scenes)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_FL-4H_v4",
@@ -115254,7 +116221,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Ta-10W (3080°C melting, 16.7 g/cm³)"
       },
       {
        "subsystem": "cooling",
@@ -115329,10 +116297,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "3 laser channels: 500J pulsed Nd:YAG + 360W CW Yb-fiber + plasma EMP channel"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "ФЛ-4H v4 (Alice's современный directed-energy оружие)",
+     "manufacturer": "Скайнет (Alice concept 2026)",
+     "first_appearance": "Alice concept (2026, derived из M-25 как inspiration)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_M134_Миниган_Скайнет",
@@ -115358,7 +116331,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy mounted"
       },
       {
        "subsystem": "cooling",
@@ -115433,10 +116407,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "7.62×51mm NATO, 6-barrel rotary, 2000-6000 rpm"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "M134 Миниган (Скайнет-mounted)",
+     "manufacturer": "Скайнет (modified General Electric M134)",
+     "first_appearance": "Terminator 2: Judgment Day (1991 film, T-1 и T-70 units)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Gatling_600rpm_T70",
@@ -115462,7 +116441,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy mounted"
       },
       {
        "subsystem": "cooling",
@@ -115537,10 +116517,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Gatling gun, 600 rpm, motion-tracking laser designator"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "T-70 Gatling Gun (600 rpm с Motion-Tracking Laser Designator)",
+     "manufacturer": "Кибердайн Systems / Скайнет",
+     "first_appearance": "T2 3-D: Battle Across Time (1996 Universal Studios)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_Rev9_Polyalloy_Оружиеs",
@@ -115566,7 +116551,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Carbon endoskeleton + mimetic polyalloy exterior"
       },
       {
        "subsystem": "cooling",
@@ -115641,10 +116627,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Polyalloy-formed melee оружиеs (blades, spikes) + can use firearms when в human form"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "Rev-9 Polyalloy Оружиеs (endoskeleton half)",
+     "manufacturer": "Легион (Dark Fate timeline)",
+     "first_appearance": "Terminator: Dark Fate (2019 film)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_EMP_emitter_NHA10",
@@ -115670,7 +116661,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy"
       },
       {
        "subsystem": "cooling",
@@ -115745,10 +116737,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "100 kJ EMP pulse, disables electronics сin дальность"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "EMP Emitter (NHA-10 variant)",
+     "manufacturer": "Скайнет (Alice concept)",
+     "first_appearance": "Alice's NHA-10 spec (2026 concept)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_APKWS_Rockets",
@@ -115774,7 +116771,8 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "Hyper-alloy launcher"
       },
       {
        "subsystem": "cooling",
@@ -115849,10 +116847,15 @@
          "count": 1
         }
        ],
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "12× APKWS-type guided rockets"
       }
      ],
-     "source": "template"
+     "source": "template",
+     "model_name": "APKWS Rockets (HK-Tank)",
+     "manufacturer": "Скайнет (adapted APKWS system)",
+     "first_appearance": "Alice's HK-Tank spec (2026 concept)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_GRACE-L",
@@ -115878,7 +116881,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Native skeleton pрезервныйd (no endoskeleton replacement)"
       },
       {
        "subsystem": "cooling",
@@ -115988,7 +116992,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "native metabolism (no мощность cell)"
       },
       {
        "subsystem": "actuators",
@@ -116397,7 +117402,8 @@
         "level_3_variable_stiffness": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 kV, PVDF-TrFE-CFE + MgO)",
         "redundancy": "Each joint has ≥2 independent actuator types with different failure mechanisms",
         "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich + IEEE"
-       }
+       },
+       "canon": "native muscles (no actuators)"
       },
       {
        "subsystem": "cpu",
@@ -116432,7 +117438,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "native brain + Akida 2.0 TMR backup"
       },
       {
        "subsystem": "sensors",
@@ -116479,7 +117486,8 @@
        ],
        "total_mass_g": 2.65,
        "source": "Multi-component sensors array (anatomically/per-function distributed) — verified multi-source",
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "native + sub-dermal FLIR Lepton 3.5 + IMU 10x"
       },
       {
        "subsystem": "covering",
@@ -116519,7 +117527,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "native skin (pрезервныйd)"
       },
       {
        "subsystem": "armament",
@@ -116544,7 +117553,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "none (external оружиеs only)"
       }
      ],
      "source": "template",
@@ -116915,7 +117925,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "GRACE-L Лёгкий Инфильтратор (augmented human)",
+     "manufacturer": "Скайнет (human donor + cybernetic augmentation)",
+     "first_appearance": "Extrapolation из Аугмент-concept (Dark Fate 2019)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_GRACE-S",
@@ -116941,7 +117955,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Ti-6Al-4V endoskeleton struts (spine C1-L5, ribs 1-7, femur, tibia, humerus)"
       },
       {
        "subsystem": "cooling",
@@ -117051,7 +118066,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "thorium reactor implanted в body + accelerated metabolism"
       },
       {
        "subsystem": "actuators",
@@ -117460,7 +118476,8 @@
         "level_3_variable_stiffness": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 kV, PVDF-TrFE-CFE + MgO)",
         "redundancy": "Each joint has ≥2 independent actuator types with different failure mechanisms",
         "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich + IEEE"
-       }
+       },
+       "canon": "muscles и tendons assisted (sub-dermal reactive lattice)"
       },
       {
        "subsystem": "cpu",
@@ -117495,7 +118512,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "native brain + Akida 2.0 boost"
       },
       {
        "subsystem": "sensors",
@@ -117542,7 +118560,8 @@
        ],
        "total_mass_g": 2.65,
        "source": "Multi-component sensors array (anatomically/per-function distributed) — verified multi-source",
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "augmented senses"
       },
       {
        "subsystem": "covering",
@@ -117582,7 +118601,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "sub-dermal reactive lattice + native skin"
       },
       {
        "subsystem": "armament",
@@ -117607,7 +118627,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "external оружиеs, superhuman strength"
       }
      ],
      "source": "template",
@@ -117978,7 +118999,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "GRACE-S Стандартный Аугмент (Грейс Харпер class)",
+     "manufacturer": "Скайнет (Сопротивление Аугмент technology, symmetric)",
+     "first_appearance": "Терминатор: Тёмная судьба (2019) — Грейс Харпер",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_GRACE-H",
@@ -118004,7 +119029,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Ti-6Al-4V endoskeleton segments (full spine replacement, ribcage reinforcement, pelvis, long bones)"
       },
       {
        "subsystem": "cooling",
@@ -118114,7 +119140,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "dual thorium reactor (Скайнет extrapolation)"
       },
       {
        "subsystem": "actuators",
@@ -118523,7 +119550,8 @@
         "level_3_variable_stiffness": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 kV, PVDF-TrFE-CFE + MgO)",
         "redundancy": "Each joint has ≥2 independent actuator types with different failure mechanisms",
         "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich + IEEE"
-       }
+       },
+       "canon": "CNT/MnSb₂ гибрид muscles"
       },
       {
        "subsystem": "cpu",
@@ -118558,7 +119586,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "native brain + Akida 2.0"
       },
       {
        "subsystem": "sensors",
@@ -118605,7 +119634,8 @@
        ],
        "total_mass_g": 2.65,
        "source": "Multi-component sensors array (anatomically/per-function distributed) — verified multi-source",
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "augmented + IMU + FLIR"
       },
       {
        "subsystem": "covering",
@@ -118645,7 +119675,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "B₄C extensive + native skin"
       },
       {
        "subsystem": "armament",
@@ -118670,7 +119701,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "external оружиеs + superhuman strength"
       }
      ],
      "source": "template",
@@ -119041,7 +120073,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "GRACE-H Тяжёлый Штурм (augmented human)",
+     "manufacturer": "Скайнет (extrapolation из Аугмент-concept, scaled up)",
+     "first_appearance": "Extrapolation из Аугмент-concept (Dark Fate 2019, scaled)",
+     "verification_status": "не_верифицировано"
     },
     {
      "id": "lay_GRACE-X",
@@ -119067,7 +120103,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Full Ti-6Al-4V endoskeleton + B₄C броня (26 kg итого)"
       },
       {
        "subsystem": "cooling",
@@ -119177,7 +120214,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "Sr-90 РИТЭГ (или Am-241 alternative) + biological metabolism + PFC-blood"
       },
       {
        "subsystem": "actuators",
@@ -119586,7 +120624,8 @@
         "level_3_variable_stiffness": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic, 0.8-1.3 kV, PVDF-TrFE-CFE + MgO)",
         "redundancy": "Each joint has ≥2 independent actuator types with different failure mechanisms",
         "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich + IEEE"
-       }
+       },
+       "canon": "MnSb₂ nanowire actuators (full muscle replacement)"
       },
       {
        "subsystem": "cpu",
@@ -119621,7 +120660,8 @@
          "position": "",
          "count": 4
         }
-       ]
+       ],
+       "canon": "native human brain в cyberbrain cocoon + Akida 2.0 chip interface"
       },
       {
        "subsystem": "sensors",
@@ -119668,7 +120708,8 @@
        ],
        "total_mass_g": 2.65,
        "source": "Multi-component sensors array (anatomically/per-function distributed) — verified multi-source",
-       "verification_type": "multi_component_array"
+       "verification_type": "multi_component_array",
+       "canon": "FLIR + bone-conducting + IMU + BrainCo"
       },
       {
        "subsystem": "covering",
@@ -119708,7 +120749,8 @@
          "position": "",
          "count": 2
         }
-       ]
+       ],
+       "canon": "native skin pрезервныйd + sub-dermal B₄C"
       },
       {
        "subsystem": "armament",
@@ -119733,7 +120775,8 @@
          "position": "",
          "count": 1
         }
-       ]
+       ],
+       "canon": "external оружиеs + 8 kN strike force"
       }
      ],
      "source": "template",
@@ -120104,7 +121147,11 @@
        ],
        "verification_date": "2026-10-20T18:18:00.806402+00:00"
       }
-     }
+     },
+     "model_name": "GRACE-X Экстремальный Гибрид (T-950-class, Маркус Райт / I-950 canon)",
+     "manufacturer": "Кибердайн Systems (Проект Ангел) + Скайнет enhancements",
+     "first_appearance": "Терминатор: Да придёт спаситель (2009) — Маркус Райт; alt: T2: Инфильтратор (Stirling, 2001) — Серена Бёрнс (I-950)",
+     "verification_status": "не_верифицировано"
     }
    ],
    "desc": "Physical layout/packaging of subsystems within each model — dimensions, positions, mass distribution"
