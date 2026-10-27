@@ -40251,22 +40251,22 @@
      "id": "comp110",
      "name": "stirling_flexure_bearings",
      "subsystem_type": "power_source",
-     "default_dims_mm": "Ø40×2mm (3-stack flexure disc, Be-Cu or Ti-6Al-4V)",
+     "default_dims_mm": "Ø40×0.1-0.3mm (3-stack spiral disc, 720° spiral angle)",
      "default_mass_kg_each": 0.05,
-     "default_material_str": "Beryllium Copper (Be-Cu) flexure discs or Ti-6Al-4V (NASA ASC-e heritage, 62,000h life)",
+     "default_material_str": "Stirling flexure bearings (3-stack spiral disc): ORIGINAL: Inconel 625 (25 years, 60 Hz, 1.5×10^10 cycles, до 200°C) — $15,000/set; IMPROVED v4 endoskeleton: Ti-6Al-4V + ECAP (ultra-fine grain 150-300nm) + USRP (surface mechanical attrition, 570 MPa fatigue limit +7.5%, сквозные сжимающие напряжения) + spiral 720° (vs 360°) — 15-20 years, $163K cheaper than custom; ALT: Be-Cu (17200 MPa, до 200°C), SS AISI 304 (370 MPa, до 400°C). Per 1-10.html Alice v3/v4 analysis.",
      "original_material_ids": [
+      "mat052"
+     ],
+     "improved_material_ids": [
       "mat002",
       "mat023"
      ],
-     "improved_material_ids": [
-      "mat052",
-      "mat055"
-     ],
      "original_technology_ids": [
-      "tec020"
+      "tec020",
+      "tec044"
      ],
      "improved_technology_ids": [
-      "tec044"
+      "tec003"
      ]
     },
     {
@@ -40275,12 +40275,12 @@
      "subsystem_type": "power_source",
      "default_dims_mm": "Ø30×25mm (porous metal foam or wire mesh regenerator)",
      "default_mass_kg_each": 0.08,
-     "default_material_str": "Stainless steel 316L wire mesh or Fe-Cr-Al alloy foam (NASA ASC regenerator)",
+     "default_material_str": "Stirling regenerator: SS 316L wire mesh (original) → SiC ceramic foam (improved, 950°C heater head per 1-10.html v3); NASA ASC-e heritage",
      "original_material_ids": [
       "mat010"
      ],
      "improved_material_ids": [
-      "mat052"
+      "mat075"
      ],
      "original_technology_ids": [
       "tec044"
@@ -40295,11 +40295,14 @@
      "subsystem_type": "power_source",
      "default_dims_mm": "Ø50×40mm (tubular permanent magnet linear alternator)",
      "default_mass_kg_each": 0.3,
-     "default_material_str": "NdFeB permanent magnets + Cu coils + Fe-Si laminated core (NASA SP-100 design)",
+     "default_material_str": "Linear alternator: NdFeB permanent magnets + Cu coils + Be housing (NASA SP-100 design, Inconel 718 + beryllium piston, 62000h life per 1-10.html); Stator: Inconel 718",
      "original_material_ids": [
       "mat032"
      ],
-     "improved_material_ids": [],
+     "improved_material_ids": [
+      "mat052",
+      "mat055"
+     ],
      "original_technology_ids": [
       "tec044"
      ],
