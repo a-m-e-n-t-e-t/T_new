@@ -1,16 +1,16 @@
 ---
 date: 2026-10-27
-iteration_number: 641
-captured_at: 2026-10-27T08:58:44.290363+00:00
+iteration_number: 642
+captured_at: 2026-10-27T09:03:41.986608+00:00
 source: unified_pipeline
 ---
 
-# Iteration #641
+# Iteration #642
 
 ## User Request
 
-углубленно проанализируй материалы мне кажется там есть технологии
+проверь на дубликаты все реестры
 
 ## AI Response
 
-Найдено: mat035 (GR801 RISC-V SoC) и mat045 (Capacitive proximity sensor) — это ТЕХНОЛОГИИ, не материалы. Перемещены в technologies как tec035 и tec055. Категории исправлены: mat022 Nitinol actuator→smart_alloy, mat024 PHDE dielectric_elastomer→electroactive_polymer. Удалено 84 избыточных поля (used_in_models 34.9KB вычисляемое, used_in_count, sources). Materials: 45→43, Technologies: 54→56. Archive: 1.00→0.95 MB. Total: 22.14→0.95 MB (95.7%!). Commit 6fcf856.
+Полная проверка всех 4 реестров: 1) technologies — дубликат ID tec035 (Digi XBee и GR801 SoC оба tec035) → второй переименован в tec056; 2) reg_components — 4 пары одноимённых (chest/limbs/pelvis/skull в разных подсистемах) → 8 переименованы с префиксом (armor_chest, covering_chest, chassis_pelvis, etc.); 3) reg_sub_layout — 5 orphan ссылок на удалённые right-варианты HALVE pairs → заменено 120 ссылок на правильные IDs; 4) 2 неиспользуемых компонента удалены (comp071, comp072). Verification: 0 дубликатов ID, 0 orphan refs, 0 duplicate names. reg_components: 105→103. Commit 59657ea.
