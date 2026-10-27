@@ -314414,10 +314414,21 @@
       "mat002"
      ],
      "improved_material_ids": [
+      "mat027",
+      "mat029",
+      "mat030",
       "mat072"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat002"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat072"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp002",
@@ -314438,7 +314449,11 @@
      "original_technology_ids": [
       "tec030"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp003",
@@ -314457,7 +314472,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp004",
@@ -314474,11 +314493,22 @@
      "verified": true,
      "verification_type": "anatomical",
      "original_material_ids": [
+      "mat027",
+      "mat068"
+     ],
+     "improved_material_ids": [
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "original_technology_ids": [],
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
       "mat027"
      ],
-     "improved_material_ids": [],
-     "original_technology_ids": [],
-     "improved_technology_ids": []
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp005",
@@ -314495,12 +314525,23 @@
      "verified": true,
      "verification_type": "anatomical",
      "original_material_ids": [
+      "mat027",
+      "mat068"
+     ],
+     "improved_material_ids": [
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "original_technology_ids": [],
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
       "mat005",
       "mat027"
      ],
-     "improved_material_ids": [],
-     "original_technology_ids": [],
-     "improved_technology_ids": []
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp006",
@@ -314517,7 +314558,6 @@
      "verified": true,
      "verification_type": "category_specific",
      "original_material_ids": [
-      "mat002",
       "mat029"
      ],
      "improved_material_ids": [
@@ -314526,7 +314566,18 @@
       "mat072"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat002",
+      "mat029"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat027",
+      "mat030",
+      "mat072"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp007",
@@ -314543,11 +314594,22 @@
      "verified": true,
      "verification_type": "anatomical",
      "original_material_ids": [
+      "mat027",
+      "mat068"
+     ],
+     "improved_material_ids": [
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "original_technology_ids": [],
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
       "mat027"
      ],
-     "improved_material_ids": [],
-     "original_technology_ids": [],
-     "improved_technology_ids": []
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp008",
@@ -314564,15 +314626,26 @@
      "verified": true,
      "verification_type": "anatomical",
      "original_material_ids": [
-      "mat002",
-      "mat030"
+      "mat030",
+      "mat063"
      ],
      "improved_material_ids": [
       "mat027",
+      "mat029",
       "mat072"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat002",
+      "mat030"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat027",
+      "mat072"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp009",
@@ -314589,15 +314662,27 @@
      "verified": true,
      "verification_type": "anatomical",
      "original_material_ids": [
-      "mat002"
+      "mat002",
+      "mat064"
      ],
      "improved_material_ids": [
+      "mat027",
+      "mat029",
+      "mat030",
       "mat072"
      ],
      "original_technology_ids": [
       "tec050"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat002"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat072"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp010",
@@ -314617,10 +314702,21 @@
       "mat002"
      ],
      "improved_material_ids": [
+      "mat027",
+      "mat029",
+      "mat030",
       "mat072"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat002"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat072"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp011",
@@ -314636,12 +314732,16 @@
      "first_seen_in": "HK-Воздушный",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [
-      "mat031"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat031"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp012",
@@ -314657,12 +314757,16 @@
      "first_seen_in": "T-1",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [
-      "mat009"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat009"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp013",
@@ -314682,10 +314786,21 @@
       "mat002"
      ],
      "improved_material_ids": [
+      "mat027",
+      "mat029",
+      "mat030",
       "mat072"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat002"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat072"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp014",
@@ -314705,10 +314820,21 @@
       "mat002"
      ],
      "improved_material_ids": [
+      "mat027",
+      "mat029",
+      "mat030",
       "mat072"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat002"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat072"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp015",
@@ -314725,13 +314851,25 @@
      "verified": true,
      "verification_type": "anatomical",
      "original_material_ids": [
-      "mat002"
+      "mat002",
+      "mat068"
      ],
      "improved_material_ids": [
+      "mat027",
+      "mat029",
+      "mat030",
       "mat072"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat002"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat072"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp016",
@@ -314751,10 +314889,21 @@
       "mat002"
      ],
      "improved_material_ids": [
+      "mat027",
+      "mat029",
+      "mat030",
       "mat072"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat002"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat072"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp017",
@@ -314774,10 +314923,21 @@
       "mat002"
      ],
      "improved_material_ids": [
+      "mat027",
+      "mat029",
+      "mat030",
       "mat072"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat002"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat072"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp018",
@@ -314797,10 +314957,21 @@
       "mat002"
      ],
      "improved_material_ids": [
+      "mat027",
+      "mat029",
+      "mat030",
       "mat072"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat002"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat072"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp019",
@@ -314817,15 +314988,26 @@
      "verified": true,
      "verification_type": "anatomical",
      "original_material_ids": [
-      "mat002",
-      "mat030"
+      "mat030",
+      "mat063"
      ],
      "improved_material_ids": [
       "mat027",
+      "mat029",
       "mat072"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat002",
+      "mat030"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat027",
+      "mat072"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp020",
@@ -314845,10 +315027,21 @@
       "mat002"
      ],
      "improved_material_ids": [
+      "mat027",
+      "mat029",
+      "mat030",
       "mat072"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat002"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat072"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp021",
@@ -314865,7 +315058,6 @@
      "verified": true,
      "verification_type": "anatomical",
      "original_material_ids": [
-      "mat002",
       "mat029"
      ],
      "improved_material_ids": [
@@ -314874,7 +315066,18 @@
       "mat072"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat002",
+      "mat029"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat027",
+      "mat030",
+      "mat072"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp022",
@@ -314894,10 +315097,21 @@
       "mat002"
      ],
      "improved_material_ids": [
+      "mat027",
+      "mat029",
+      "mat030",
       "mat072"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat002"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat072"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp023",
@@ -314913,12 +315127,16 @@
      "first_seen_in": "T-X",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [
-      "mat009"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat009"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp024",
@@ -314934,12 +315152,16 @@
      "first_seen_in": "T-1",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [
-      "mat009"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat009"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp025",
@@ -314958,7 +315180,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp026",
@@ -314980,7 +315206,11 @@
       "tec023",
       "tec032"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp027",
@@ -315001,7 +315231,11 @@
      "original_technology_ids": [
       "tec033"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp028",
@@ -315017,12 +315251,21 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "modern_analogue",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat021"
+     ],
+     "improved_material_ids": [
+      "mat017",
+      "mat018"
+     ],
      "original_technology_ids": [
       "tec034"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp029",
@@ -315043,7 +315286,11 @@
      "original_technology_ids": [
       "tec035"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp030",
@@ -315064,7 +315311,11 @@
      "original_technology_ids": [
       "tec036"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp031",
@@ -315088,7 +315339,13 @@
       "tec037",
       "tec040"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat032"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp032",
@@ -315104,15 +315361,19 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [
-      "mat019"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec038",
       "tec041"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat019"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp033",
@@ -315129,16 +315390,22 @@
      "verified": true,
      "verification_type": "modern_analogue",
      "original_material_ids": [
-      "mat033",
       "mat031"
      ],
-     "improved_material_ids": [
-      "mat046"
-     ],
+     "improved_material_ids": [],
      "original_technology_ids": [
       "tec039"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat033",
+      "mat031"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat046"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp034",
@@ -315155,14 +315422,20 @@
      "verified": true,
      "verification_type": "category_specific",
      "original_material_ids": [
+      "mat031"
+     ],
+     "improved_material_ids": [],
+     "original_technology_ids": [],
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
       "mat033",
       "mat031"
      ],
-     "improved_material_ids": [
+     "pre_v2_5_9_improved": [
       "mat046"
      ],
-     "original_technology_ids": [],
-     "improved_technology_ids": []
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp035",
@@ -315178,14 +315451,18 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [
-      "mat028"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec040"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat028"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp036",
@@ -315207,11 +315484,21 @@
      ],
      "improved_material_ids": [
       "mat021b",
-      "mat034b",
       "mat081"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat034",
+      "mat053"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat021b",
+      "mat034b",
+      "mat081"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp037",
@@ -315231,10 +315518,19 @@
       "mat017"
      ],
      "improved_material_ids": [
-      "mat018"
+      "mat018",
+      "mat120"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat017"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat018"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp038",
@@ -315250,12 +315546,16 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [
-      "mat017"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat017"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp039",
@@ -315274,11 +315574,17 @@
      "original_material_ids": [
       "mat034"
      ],
-     "improved_material_ids": [
+     "improved_material_ids": [],
+     "original_technology_ids": [],
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat034"
+     ],
+     "pre_v2_5_9_improved": [
       "mat034b"
      ],
-     "original_technology_ids": [],
-     "improved_technology_ids": []
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp040",
@@ -315294,14 +315600,18 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [
+     "original_material_ids": [],
+     "improved_material_ids": [],
+     "original_technology_ids": [],
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
       "mat017"
      ],
-     "improved_material_ids": [
+     "pre_v2_5_9_improved": [
       "mat018"
      ],
-     "original_technology_ids": [],
-     "improved_technology_ids": []
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp041",
@@ -315321,10 +315631,19 @@
       "mat017"
      ],
      "improved_material_ids": [
-      "mat018"
+      "mat018",
+      "mat120"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat017"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat018"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp042",
@@ -315346,7 +315665,11 @@
       "tec001",
       "tec041"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp043",
@@ -315367,7 +315690,11 @@
      "original_technology_ids": [
       "tec042"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp044",
@@ -315383,15 +315710,19 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [
-      "mat035"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec002",
       "tec003"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat035"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp045",
@@ -315407,15 +315738,19 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [
-      "mat036"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec004",
       "tec013"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat036"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp046",
@@ -315431,14 +315766,18 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [
-      "mat037"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec043"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat037"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp047",
@@ -315454,9 +315793,7 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [
-      "mat038"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec012",
@@ -315464,7 +315801,13 @@
      ],
      "improved_technology_ids": [
       "tec013"
-     ]
+     ],
+     "pre_v2_5_9_original": [
+      "mat038"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp048",
@@ -315480,14 +315823,18 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [
-      "mat039"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec010"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat039"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp049",
@@ -315503,14 +315850,18 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [
-      "mat040"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec045"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat040"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp050",
@@ -315526,14 +315877,18 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [
-      "mat041"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec007"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat041"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp051",
@@ -315549,9 +315904,7 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [
-      "mat042"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec010",
@@ -315559,7 +315912,13 @@
      ],
      "improved_technology_ids": [
       "tec011"
-     ]
+     ],
+     "pre_v2_5_9_original": [
+      "mat042"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp052",
@@ -315575,14 +315934,18 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [
-      "mat043"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec047"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat043"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp053",
@@ -315598,14 +315961,18 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [
-      "mat044"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec048"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat044"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp054",
@@ -315626,7 +315993,11 @@
      "original_technology_ids": [
       "tec023"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp055",
@@ -315648,7 +316019,11 @@
       "tec021",
       "tec049"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp056",
@@ -315670,7 +316045,11 @@
       "tec022",
       "tec050"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp057",
@@ -315692,7 +316071,11 @@
       "tec020",
       "tec051"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp058",
@@ -315713,7 +316096,11 @@
      "original_technology_ids": [
       "tec052"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp059",
@@ -315729,14 +316116,18 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [
-      "mat045"
-     ],
+     "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec053"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat045"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp060",
@@ -315757,7 +316148,11 @@
      "original_technology_ids": [
       "tec054"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp061",
@@ -315777,7 +316172,6 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat002",
       "mat029",
       "mat053"
      ],
@@ -315794,7 +316188,21 @@
      "improved_technology_ids": [
       "tec005",
       "tec124"
-     ]
+     ],
+     "pre_v2_5_9_original": [
+      "mat002",
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp062",
@@ -315814,7 +316222,6 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat002",
       "mat029",
       "mat053"
      ],
@@ -315831,7 +316238,21 @@
      "improved_technology_ids": [
       "tec005",
       "tec124"
-     ]
+     ],
+     "pre_v2_5_9_original": [
+      "mat002",
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp063",
@@ -315851,7 +316272,6 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat002",
       "mat029",
       "mat053"
      ],
@@ -315868,7 +316288,21 @@
      "improved_technology_ids": [
       "tec005",
       "tec124"
-     ]
+     ],
+     "pre_v2_5_9_original": [
+      "mat002",
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp064",
@@ -315888,7 +316322,6 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat002",
       "mat029",
       "mat053"
      ],
@@ -315905,7 +316338,21 @@
      "improved_technology_ids": [
       "tec005",
       "tec124"
-     ]
+     ],
+     "pre_v2_5_9_original": [
+      "mat002",
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp065",
@@ -315925,7 +316372,6 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat002",
       "mat029",
       "mat053"
      ],
@@ -315942,7 +316388,21 @@
      "improved_technology_ids": [
       "tec005",
       "tec124"
-     ]
+     ],
+     "pre_v2_5_9_original": [
+      "mat002",
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp066",
@@ -315962,7 +316422,6 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat002",
       "mat029",
       "mat053"
      ],
@@ -315979,7 +316438,21 @@
      "improved_technology_ids": [
       "tec005",
       "tec124"
-     ]
+     ],
+     "pre_v2_5_9_original": [
+      "mat002",
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp067",
@@ -315999,7 +316472,6 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat002",
       "mat029",
       "mat053"
      ],
@@ -316016,7 +316488,21 @@
      "improved_technology_ids": [
       "tec005",
       "tec124"
-     ]
+     ],
+     "pre_v2_5_9_original": [
+      "mat002",
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp068",
@@ -316036,7 +316522,6 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat002",
       "mat029",
       "mat053"
      ],
@@ -316053,7 +316538,21 @@
      "improved_technology_ids": [
       "tec005",
       "tec124"
-     ]
+     ],
+     "pre_v2_5_9_original": [
+      "mat002",
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp069",
@@ -316073,7 +316572,6 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat002",
       "mat029",
       "mat053"
      ],
@@ -316090,7 +316588,21 @@
      "improved_technology_ids": [
       "tec005",
       "tec124"
-     ]
+     ],
+     "pre_v2_5_9_original": [
+      "mat002",
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp070",
@@ -316110,7 +316622,6 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat002",
       "mat029",
       "mat053"
      ],
@@ -316127,7 +316638,21 @@
      "improved_technology_ids": [
       "tec005",
       "tec124"
-     ]
+     ],
+     "pre_v2_5_9_original": [
+      "mat002",
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp071",
@@ -316146,7 +316671,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp072",
@@ -316165,7 +316694,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp073",
@@ -316184,7 +316717,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp074",
@@ -316203,7 +316740,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp075",
@@ -316222,7 +316763,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp076",
@@ -316241,7 +316786,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp077",
@@ -316260,7 +316809,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp078",
@@ -316281,7 +316834,11 @@
      "original_technology_ids": [
       "tec030"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp079",
@@ -316300,7 +316857,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp080",
@@ -316319,7 +316880,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp081",
@@ -316338,7 +316903,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp082",
@@ -316357,7 +316926,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp083",
@@ -316376,7 +316949,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp084",
@@ -316395,7 +316972,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp085",
@@ -316414,7 +316995,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp086",
@@ -316433,7 +317018,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp087",
@@ -316452,7 +317041,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp088",
@@ -316473,7 +317066,11 @@
      "original_technology_ids": [
       "tec030"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp089",
@@ -316492,7 +317089,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp090",
@@ -316519,7 +317120,13 @@
      "original_technology_ids": [
       "tec005"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat022"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp091",
@@ -316546,7 +317153,13 @@
      "original_technology_ids": [
       "tec005"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat022"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp092",
@@ -316573,7 +317186,13 @@
      "original_technology_ids": [
       "tec005"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat022"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp093",
@@ -316600,7 +317219,13 @@
      "original_technology_ids": [
       "tec005"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat022"
+     ],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp094",
@@ -316623,7 +317248,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp095",
@@ -316646,7 +317275,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp096",
@@ -316669,7 +317302,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp097",
@@ -316692,7 +317329,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp098",
@@ -316715,7 +317356,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp099",
@@ -316738,7 +317383,11 @@
      "original_material_ids": [],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [],
+     "pre_v2_5_9_improved": [],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp100",
@@ -316774,7 +317423,15 @@
       "comp100",
       "comp101"
      ],
-     "merge_note": "Merged from comp100 (halve_knee_left) + comp101 (halve_knee_right) in v2.5.8"
+     "merge_note": "Merged from comp100 (halve_knee_left) + comp101 (halve_knee_right) in v2.5.8",
+     "pre_v2_5_9_original": [
+      "mat065"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat024"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp102",
@@ -316810,7 +317467,15 @@
       "comp102",
       "comp103"
      ],
-     "merge_note": "Merged from comp102 (halve_ankle_left) + comp103 (halve_ankle_right) in v2.5.8"
+     "merge_note": "Merged from comp102 (halve_ankle_left) + comp103 (halve_ankle_right) in v2.5.8",
+     "pre_v2_5_9_original": [
+      "mat065"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat024"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp104",
@@ -316846,7 +317511,15 @@
       "comp104",
       "comp105"
      ],
-     "merge_note": "Merged from comp104 (halve_wrist_left) + comp105 (halve_wrist_right) in v2.5.8"
+     "merge_note": "Merged from comp104 (halve_wrist_left) + comp105 (halve_wrist_right) in v2.5.8",
+     "pre_v2_5_9_original": [
+      "mat065"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat024"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp106",
@@ -316875,7 +317548,15 @@
      "original_technology_ids": [
       "tec032"
      ],
-     "improved_technology_ids": []
+     "improved_technology_ids": [],
+     "pre_v2_5_9_original": [
+      "mat065"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat024"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp107",
@@ -316911,7 +317592,15 @@
       "comp107",
       "comp108"
      ],
-     "merge_note": "Merged from comp107 (halve_shoulder_left) + comp108 (halve_shoulder_right) in v2.5.8"
+     "merge_note": "Merged from comp107 (halve_shoulder_left) + comp108 (halve_shoulder_right) in v2.5.8",
+     "pre_v2_5_9_original": [
+      "mat065"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat024"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     },
     {
      "id": "comp109",
@@ -316947,7 +317636,15 @@
       "comp109",
       "comp110"
      ],
-     "merge_note": "Merged from comp109 (halve_hip_left) + comp110 (halve_hip_right) in v2.5.8"
+     "merge_note": "Merged from comp109 (halve_hip_left) + comp110 (halve_hip_right) in v2.5.8",
+     "pre_v2_5_9_original": [
+      "mat065"
+     ],
+     "pre_v2_5_9_improved": [
+      "mat024"
+     ],
+     "fix_v2_5_9_applied": true,
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
     }
    ],
    "description": "Catalog of unique component types across all models. Each component has FK to reg_materials (material_id) and reg_technologies (technology_id).",
