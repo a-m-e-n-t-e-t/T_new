@@ -1,16 +1,16 @@
 ---
 date: 2026-10-27
-iteration_number: 633
-captured_at: 2026-10-27T05:56:42.673602+00:00
+iteration_number: 634
+captured_at: 2026-10-27T06:18:46.236088+00:00
 source: unified_pipeline
 ---
 
-# Iteration #633
+# Iteration #634
 
 ## User Request
 
-проверь все поля в архиве и обоснованность их нахождения
+выполни только HIGH IMPACT
 
 ## AI Response
 
-Полный аудит всех полей архива выявил 7 проблем: 1) РАССИНХРОНИЗАЦИЯ ВЕРСИЙ (top=v1.14, _meta=v1.80, root_block=v1.80 — СИНХРОНИЗИРОВАНО на v1.80), 2) ДУБЛИРУЮЩИЕ РЕЕСТРЫ (reg_err ↔ errors — 100% идентичны, удалён reg_err), 3) ДУБЛИРУЮЩИЕ ПОЛЯ в models (specs_count вычисляется из len(specs), content_preview — preview из specs, удалены из 162 models), 4) ПУСТЫЕ РЕЕСТРЫ (5 reg_mta/reg_ver/reg_mlg/reg_num/reg_typ — удалены), 5) _meta 59 keys с историческими метками (удалено 13 phase_* и _completed). Total registries: 23→17. Commit df798b6 запушен.
+HIGH IMPACT оптимизация применена: reg_dgp факторизован. 8 полей с дублированными данными между 158 моделями вынесены в новый реестр reg_dgp_templates (159 unique templates). 1053 field values заменены на template_id ссылки. Результат: reg_dgp 8.02 MB → 94.4 KB (только ссылки) + reg_dgp_templates 562 KB (уникальные значения) = 656 KB. Экономия: 7.38 MB (92%). Архив: 15.54 MB → 5.66 MB (64% reduction). JSON валиден, все 18 реестров intact. Commit 9e587cd запушен.
