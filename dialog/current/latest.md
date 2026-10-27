@@ -1,16 +1,16 @@
 ---
 date: 2026-10-27
-iteration_number: 636
-captured_at: 2026-10-27T07:11:32.276834+00:00
+iteration_number: 637
+captured_at: 2026-10-27T08:17:26.034175+00:00
 source: unified_pipeline
 ---
 
-# Iteration #636
+# Iteration #637
 
 ## User Request
 
-да и проверь так все реестры
+name, manufacturer, first_appearance — identity (23 KB) verification_status — 3 unique, enum (5 KB) Остальные 8 subsystem полей (actuators, cpu, power_source, etc.) — как отдельное текстовое поле каноничный в каждой подсистеме у каждой модели - описывает только подсистему в фантастике
 
 ## AI Response
 
-Глубокий аудит ВСЕХ 18 реестров: 65 optimization actions. Archive 5.66→3.82 MB (33%). Total session: 22.14→3.82 MB (83% reduction!). Крупнейшие: reg_sub_layout (удалены dims_mm + одинаковые assembly/safety/maintenance 1080 KB), subsystems (удалён used_in_models), reg_rti/tech_analogues (удалены дублирующие moved_date/verification), components (удалены name + пустые position 80% + scale_factor=1.0 76%). Commit d8d64be.
+Выполнено v2.5.18: 8 subsystem полей из models объединены в ОДНО текстовое поле 'canon' внутри каждого subsystem_layout item в reg_sub_layout. Каноничный текст описывает только подсистему в фантастической вселенной. 162 reg_sub_layout records обновлены, 399 subsystem_layout items получили canon поле. Также добавлены identity поля (model_name, manufacturer, first_appearance, verification_status). Текст обрезан до 500 символов. Теперь models можно удалить — все нужные данные в reg_sub_layout. Commit 7800a08.
