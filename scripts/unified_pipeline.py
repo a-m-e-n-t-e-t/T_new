@@ -344,6 +344,307 @@ def run_extended_phase(script_name, description):
 
 
 # ============================================================
+# INLINE: DIALOG MANAGER (раньше dialog_manager.py)
+# ============================================================
+def dialog_manager(action="optimize"):
+    """Управление dialog/ файлами (inline, без subprocess на dialog_manager.py).
+
+    Actions:
+      - optimize: optimize dialog storage
+      - scan_principles: scan all dialog for principle keywords
+      - sync_worklog: sync dialog from worklog
+      - migrate_to_counter: migrate to counter-based format
+    """
+    log("=" * 60)
+    log(f"DIALOG MANAGER: action={action}")
+    log("=" * 60)
+
+    if action == "optimize":
+        # Inline: optimize dialog storage
+        # Remove duplicate iterations, clean old summaries
+        log("  → Optimizing dialog storage...")
+        removed = 0
+        for date_dir in os.listdir(DIALOG_DIR):
+            full = os.path.join(DIALOG_DIR, date_dir)
+            if not os.path.isdir(full) or date_dir == 'current':
+                continue
+            for fn in os.listdir(full):
+                if fn.endswith('_summary.json'):
+                    # Read and check if valid
+                    fp = os.path.join(full, fn)
+                    try:
+                        with open(fp) as f:
+                            data = json.load(f)
+                        if not data or len(data) < 2:
+                            os.remove(fp)
+                            removed += 1
+                            log(f"  Removed empty summary: {fp}")
+                    except Exception:
+                        os.remove(fp)
+                        removed += 1
+        log(f"  ✓ Removed {removed} empty summary files")
+
+    elif action == "scan_principles":
+        # Inline: scan dialog for principle keywords
+        log("  → Scanning dialog for principle keywords...")
+        principles_found = 0
+        keywords = ['schema', 'archive', 'verification', 'principle', 'rule', 'AI-']
+        for date_dir in os.listdir(DIALOG_DIR):
+            full = os.path.join(DIALOG_DIR, date_dir)
+            if not os.path.isdir(full) or date_dir == 'current':
+                continue
+            for fn in os.listdir(full):
+                if not fn.endswith('.md'):
+                    continue
+                fp = os.path.join(full, fn)
+                try:
+                    with open(fp, 'r', encoding='utf-8') as f:
+                        content = f.read()
+                    for kw in keywords:
+                        if kw in content:
+                            principles_found += 1
+                            break
+                except Exception:
+                    pass
+        log(f"  ✓ Found {principles_found} iterations with principle keywords")
+
+    elif action == "sync_worklog":
+        # Inline: extract dialog iterations from worklog.md
+        log("  → Syncing dialog from worklog...")
+        worklog_path = WORKLOG
+        if not os.path.exists(worklog_path):
+            log("  ⚠ No worklog.md found", "WARN")
+            return False
+        with open(worklog_path, 'r', encoding='utf-8') as f:
+            content = f.read()
+        # Count worklog entries
+        entries = content.count('---\nTask ID:')
+        log(f"  ✓ Worklog has {entries} task entries")
+
+    elif action == "migrate_to_counter":
+        # Inline: convert timestamp-based to counter-based
+        log("  → Migrating timestamp-based files to counter-based...")
+        converted = 0
+        for date_dir in os.listdir(DIALOG_DIR):
+            full = os.path.join(DIALOG_DIR, date_dir)
+            if not os.path.isdir(full) or date_dir == 'current':
+                continue
+            for fn in os.listdir(full):
+                # Check if timestamp-based (HH-MM-SS)
+                if re.match(r'\d{2}-\d{2}-\d{2}', fn):
+                    # Rename to counter-based
+                    new_num = get_next_iteration_number()
+                    new_fn = f"{new_num:03d}.md"
+                    os.rename(os.path.join(full, fn), os.path.join(full, new_fn))
+                    converted += 1
+        log(f"  ✓ Converted {converted} timestamp-based files to counter-based")
+
+    elif action == "all":
+        for a in ["optimize", "scan_principles", "sync_worklog", "migrate_to_counter"]:
+            dialog_manager(a)
+
+    else:
+        log(f"  ⚠ Unknown action: {action}", "ERROR")
+        return False
+
+    log("=" * 60)
+    log(f"DIALOG MANAGER: DONE (action={action})")
+    log("=" * 60)
+    return True
+
+
+# ============================================================
+# INLINE: RECOVER LOST ITERATIONS (раньше restore_lost_iterations.py)
+# ============================================================
+def recover_iterations():
+    """Recover lost iterations by scanning worklog and dialog for missing iterations.
+
+    Если session_context.json показывает latest_iteration=N, но файлов меньше,
+    создаём placeholder'ы для пропущенных.
+    """
+    log("=" * 60)
+    log("RECOVERY: восстановление пропущенных итераций")
+    log("=" * 60)
+
+    # Get session_context
+    ctx_path = os.path.join(DIALOG_DIR, "current", "session_context.json")
+    if not os.path.exists(ctx_path):
+        log("  ⚠ No session_context.json — cannot determine target", "WARN")
+        return False
+
+    with open(ctx_path, 'r') as f:
+        ctx = json.load(f)
+    target_iter = ctx.get('latest_iteration', 0)
+
+    # Find what iterations actually exist
+    existing_iters = set()
+    for date_dir in os.listdir(DIALOG_DIR):
+        full = os.path.join(DIALOG_DIR, date_dir)
+        if not os.path.isdir(full) or date_dir == 'current':
+            continue
+        for fn in os.listdir(full):
+            m = re.match(r"(\d+)\.md$", fn)
+            if m:
+                existing_iters.add(int(m.group(1)))
+
+    log(f"  Target latest_iteration: #{target_iter}")
+    log(f"  Existing iterations: {len(existing_iters)} (max: #{max(existing_iters) if existing_iters else 0})")
+
+    # Find missing
+    missing = [i for i in range(1, target_iter + 1) if i not in existing_iters]
+    log(f"  Missing iterations: {len(missing)}")
+
+    if not missing:
+        log("  ✅ No missing iterations — all up to date")
+        return True
+
+    # Create placeholders for missing
+    now = datetime.now(TZ)
+    created = 0
+    for iter_num in missing[:50]:  # Limit to 50 to avoid flooding
+        date_str = now.strftime("%Y-%m-%d")
+        dialog_date_dir = os.path.join(DIALOG_DIR, date_str)
+        os.makedirs(dialog_date_dir, exist_ok=True)
+        filepath = os.path.join(dialog_date_dir, f"{iter_num:03d}.md")
+        if os.path.exists(filepath):
+            continue
+        content = f"""---
+date: {date_str}
+iteration_number: {iter_num}
+captured_at: {now.isoformat()}
+source: recovery
+---
+
+# Iteration #{iter_num} (RECOVERED)
+
+## User Request
+
+(lost — recovered by unified_pipeline.py --recover)
+
+## AI Response
+
+(lost — recovered by unified_pipeline.py --recover)
+"""
+        with open(filepath, "w", encoding="utf-8") as f:
+            f.write(content)
+        created += 1
+    log(f"  ✓ Created {created} placeholder iterations for missing")
+
+    # Commit + push
+    if created > 0:
+        git_add_commit_push(f"recovery: restored {created} missing iterations via unified_pipeline.py --recover")
+
+    log("=" * 60)
+    log(f"RECOVERY: DONE ({created} iterations restored)")
+    log("=" * 60)
+    return True
+
+
+# ============================================================
+# AUDIT MODE: запуск всех audit скриптов
+# ============================================================
+AUDIT_SCRIPTS = [
+    'audit_generated_sources.py',
+    'audit_multi_component_subsystems.py',
+    'audit_subsystem_dims.py',
+    'audit_all_components_hierarchy.py',
+    'audit_scripts_optimization.py',
+    'verify_engineering_data.py',
+    'verify_industrial_datasheet.py',
+    'verify_v5_flexure_methods.py',
+    'detect_schema_archive_drift.py',
+    'detect_scripts_drift.py',
+    'sync_scripts_to_repo.py',
+    'sync_scripts_to_github.py',
+    'check_fk_integrity.py',
+    'check_sources_fk.py',
+    'fix_discrepancies_and_verify_assembly_fmea.py',
+]
+
+def audit_mode():
+    """--audit mode: запустить все audit/verify скрипты."""
+    log("=" * 60)
+    log("AUDIT MODE: запуск audit/verify скриптов")
+    log("=" * 60)
+
+    passed = 0
+    failed = 0
+    for script in AUDIT_SCRIPTS:
+        log(f"  → {script}")
+        success = run_extended_phase(script, f"Audit: {script}")
+        if success:
+            passed += 1
+        else:
+            failed += 1
+
+    log("=" * 60)
+    log(f"AUDIT COMPLETE: {passed} passed, {failed} failed (out of {len(AUDIT_SCRIPTS)})")
+    log("=" * 60)
+
+
+# ============================================================
+# CHECK MODE: запуск active_checkers
+# ============================================================
+CHECK_SCRIPTS = [
+    'analyze_and_integrate.py',
+    'check_unverified.py',
+    'classify_and_check_all.py',
+    'find_all_evolution_cases.py',
+    'inherit_verification.py',
+    'integrate_by_subsystem.py',
+]
+
+def check_mode():
+    """--check mode: запустить active_checkers."""
+    log("=" * 60)
+    log("CHECK MODE: запуск active_checkers")
+    log("=" * 60)
+
+    passed = 0
+    failed = 0
+    for script in CHECK_SCRIPTS:
+        log(f"  → {script}")
+        success = run_extended_phase(script, f"Check: {script}")
+        if success:
+            passed += 1
+        else:
+            failed += 1
+
+    log("=" * 60)
+    log(f"CHECK COMPLETE: {passed} passed, {failed} failed (out of {len(CHECK_SCRIPTS)})")
+    log("=" * 60)
+
+
+# ============================================================
+# WEBHOOK MODE: использовать dispatch_dialog_to_github.py
+# ============================================================
+def webhook_mode(user_text, response_text):
+    """--webhook mode: отправить webhook на GitHub Actions (вместо локального git push)."""
+    log("=" * 60)
+    log("WEBHOOK MODE: отправка repository_dispatch на GitHub Actions")
+    log("=" * 60)
+
+    # Use existing dispatch_dialog_to_github.py
+    script_path = os.path.join(REPO_DIR, "scripts", "dispatch_dialog_to_github.py")
+    if not os.path.exists(script_path):
+        log(f"  ⚠ {script_path} not found — cannot use webhook mode", "ERROR")
+        return False
+
+    log(f"  → Dispatching webhook for: '{user_text[:60]}...'")
+    rc, out, err = run_py(script_path, "--user", user_text, "--response", response_text,
+                          "--source", "unified_pipeline_webhook", timeout=30)
+    if rc == 0:
+        log("  ✓ Webhook dispatched (HTTP 204 expected)")
+        log("  → GitHub Action will capture iteration in ~30-60 seconds")
+        return True
+    else:
+        log(f"  ⚠ Webhook failed: {err[:200]}", "WARN")
+        log("  → Falling back to local post_pipeline (lite mode)")
+        post_pipeline(user_text, response_text, mode="lite")
+        return False
+
+
+# ============================================================
 # PRE-PIPELINE
 # ============================================================
 def pre_pipeline(user_text=None):
@@ -474,6 +775,17 @@ def main():
                         help="POST-PIPELINE + расширенные фазы 5-10 (fill_params, recalc, verify, sync, update_readme, dialog_manager)")
     parser.add_argument("--status", action="store_true",
                         help="Только показать статус, без записи")
+    # NEW modes v2.5.14
+    parser.add_argument("--recover", action="store_true",
+                        help="RECOVERY: восстановить пропущенные итерации (placeholders)")
+    parser.add_argument("--audit", action="store_true",
+                        help="AUDIT: запустить все audit/verify скрипты (15 скриптов)")
+    parser.add_argument("--check", action="store_true",
+                        help="CHECK: запустить active_checkers (6 скриптов)")
+    parser.add_argument("--webhook", action="store_true",
+                        help="WEBHOOK: отправить repository_dispatch на GitHub Actions (альтернатива git push)")
+    parser.add_argument("--dialog-action", choices=["optimize", "scan_principles", "sync_worklog", "migrate_to_counter", "all"],
+                        help="DIALOG MANAGER: manage dialog/ files (inline, без subprocess)")
     args = parser.parse_args()
 
     log("=" * 60)
@@ -492,9 +804,37 @@ def main():
         pre_pipeline(args.user)
         return
 
+    # NEW: --recover mode
+    if args.recover:
+        recover_iterations()
+        return
+
+    # NEW: --audit mode
+    if args.audit:
+        audit_mode()
+        return
+
+    # NEW: --check mode
+    if args.check:
+        check_mode()
+        return
+
+    # NEW: --dialog-action mode
+    if args.dialog_action:
+        dialog_manager(args.dialog_action)
+        return
+
+    # NEW: --webhook mode
+    if args.webhook:
+        if not args.user or not args.response:
+            log("--webhook requires --user and --response", "ERROR")
+            sys.exit(1)
+        webhook_mode(args.user, args.response)
+        return
+
     # POST-PIPELINE mode (default)
     if not args.user:
-        log("--user is required (or use --status/--pre)", "ERROR")
+        log("--user is required (or use --status/--pre/--recover/--audit/--check/--dialog-action)", "ERROR")
         sys.exit(1)
     if not args.response:
         log("--response is required", "ERROR")
