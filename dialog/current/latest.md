@@ -1,15 +1,15 @@
 ---
 date: 2026-10-27
-iteration_number: 616
-captured_at: 2026-10-27T03:09:06.089081+00:00
+iteration_number: 617
+captured_at: 2026-10-27T03:19:02.192169+00:00
 ---
 
-# Iteration #616
+# Iteration #617
 
 ## User Request
 
-проверь конфликты и дублирование между скриптами, исправь и интегрируй исправленные скрипты в пиплайн оркестратор
+проверь есть ли компоненты с нулевой массой исправь при помощи вычислений и вебпоиска
 
 ## AI Response
 
-Pipeline.py расширен с 4 до 11 фаз. 12 дубликатов деактивированы в catalog.json (status=deprecated). Добавлены 6 новых фаз для --deep режима: fill_missing_params, recalculate_params_v3, verify, sync, update_readme_full, dialog_manager. Режимы: --lite (быстро), --full (по умолчанию), --deep (расширенный).
+Найдено 7 компонентов с нулевой массой. 5 grace_specific компонентов (Perftoran, metabolism, spleen, nasal breathing, digestion) исправлены через веб-поиск справочных данных. 129 variants comp183 (nextgen_rtg) исправлены: derived_mass=14.7 kg (использовать default_mass_kg_each=14.7, GPHS-RTG heritage Wikipedia). Commit 619e117 запушен на GitHub.
