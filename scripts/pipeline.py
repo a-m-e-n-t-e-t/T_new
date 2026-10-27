@@ -70,6 +70,14 @@ AUTOSYNC_HELPER = os.path.join(SCRIPTS_DIR, "autosync_helper.py")
 CAPTURE_DIALOG = os.path.join(SCRIPTS_DIR, "capture_dialog_iteration.py")
 PIPELINE_V3 = os.path.join(SCRIPTS_DIR, "pipeline_engine.py")
 
+# НОВЫЕ скрипты для расширенных фаз (--full режим)
+FILL_MISSING_PARAMS = os.path.join(SCRIPTS_DIR, "fill_missing_params.py")
+RECALC_PARAMS_V3 = os.path.join(SCRIPTS_DIR, "recalculate_params_v3.py")
+VERIFY = os.path.join(SCRIPTS_DIR, "verify.py")
+SYNC = os.path.join(SCRIPTS_DIR, "sync.py")
+UPDATE_README_FULL = os.path.join(SCRIPTS_DIR, "v2", "update_readme_full.py")
+DIALOG_MANAGER = os.path.join(SCRIPTS_DIR, "dialog_manager.py")
+
 
 def log(msg, level="INFO"):
     ts = datetime.now(timezone.utc).strftime("%H:%M:%S")
@@ -239,18 +247,122 @@ Stage Summary:
 
 
 # ============================================================
+# ФАЗА 5: FILL MISSING PARAMS (только --full)
+# ============================================================
+def phase5_fill_missing_params():
+    """Заполнить пустые параметры в архиве через fill_missing_params.py."""
+    log("ФАЗА 5: Fill missing params")
+    if not os.path.exists(FILL_MISSING_PARAMS):
+        log(f"  {FILL_MISSING_PARAMS} not found — skipping", "WARN")
+        return False
+    rc, out, err = run_py(FILL_MISSING_PARAMS)
+    if rc != 0:
+        log(f"  fill_missing_params FAILED rc={rc}: {err[-300:]}", "ERROR")
+        return False
+    log(f"  ✓ {out.strip()[-200:]}" if out.strip() else "  ✓ Done")
+    return True
+
+
+# ============================================================
+# ФАЗА 6: RECALCULATE PARAMS V3 (только --full)
+# ============================================================
+def phase6_recalc_params():
+    """Пересчёт всех параметров через recalculate_params_v3.py."""
+    log("ФАЗА 6: Recalculate params (v3)")
+    if not os.path.exists(RECALC_PARAMS_V3):
+        log(f"  {RECALC_PARAMS_V3} not found — skipping", "WARN")
+        return False
+    rc, out, err = run_py(RECALC_PARAMS_V3)
+    if rc != 0:
+        log(f"  recalculate_params_v3 FAILED rc={rc}: {err[-300:]}", "ERROR")
+        return False
+    log(f"  ✓ {out.strip()[-200:]}" if out.strip() else "  ✓ Done")
+    return True
+
+
+# ============================================================
+# ФАЗА 7: VERIFY (только --full)
+# ============================================================
+def phase7_verify():
+    """Верификация архива через verify.py."""
+    log("ФАЗА 7: Verify archive")
+    if not os.path.exists(VERIFY):
+        log(f"  {VERIFY} not found — skipping", "WARN")
+        return False
+    rc, out, err = run_py(VERIFY)
+    if rc != 0:
+        log(f"  verify FAILED rc={rc}: {err[-300:]}", "ERROR")
+        return False
+    log(f"  ✓ {out.strip()[-200:]}" if out.strip() else "  ✓ Verified")
+    return True
+
+
+# ============================================================
+# ФАЗА 8: SYNC (только --full)
+# ============================================================
+def phase8_sync():
+    """Синхронизация schema-script-archive через sync.py."""
+    log("ФАЗА 8: Sync schema-script-archive")
+    if not os.path.exists(SYNC):
+        log(f"  {SYNC} not found — skipping", "WARN")
+        return False
+    rc, out, err = run_py(SYNC)
+    if rc != 0:
+        log(f"  sync FAILED rc={rc}: {err[-300:]}", "ERROR")
+        return False
+    log(f"  ✓ {out.strip()[-200:]}" if out.strip() else "  ✓ Synced")
+    return True
+
+
+# ============================================================
+# ФАЗА 9: UPDATE README (только --full)
+# ============================================================
+def phase9_update_readme():
+    """Обновить README через update_readme_full.py."""
+    log("ФАЗА 9: Update README")
+    if not os.path.exists(UPDATE_README_FULL):
+        log(f"  {UPDATE_README_FULL} not found — skipping", "WARN")
+        return False
+    rc, out, err = run_py(UPDATE_README_FULL)
+    if rc != 0:
+        log(f"  update_readme_full FAILED rc={rc}: {err[-300:]}", "ERROR")
+        return False
+    log(f"  ✓ {out.strip()[-200:]}" if out.strip() else "  ✓ README updated")
+    return True
+
+
+# ============================================================
+# ФАЗА 10: DIALOG MANAGER (только --full, опционально)
+# ============================================================
+def phase10_dialog_manager():
+    """Управление dialog/ файлами через dialog_manager.py."""
+    log("ФАЗА 10: Dialog manager")
+    if not os.path.exists(DIALOG_MANAGER):
+        log(f"  {DIALOG_MANAGER} not found — skipping", "WARN")
+        return False
+    rc, out, err = run_py(DIALOG_MANAGER)
+    if rc != 0:
+        log(f"  dialog_manager FAILED rc={rc}: {err[-300:]}", "ERROR")
+        return False
+    log(f"  ✓ {out.strip()[-200:]}" if out.strip() else "  ✓ Done")
+    return True
+
+
+# ============================================================
 # MAIN
 # ============================================================
 def main():
     parser = argparse.ArgumentParser(
-        description="process_message.py — единая точка входа для обработки сообщений"
+        description="pipeline.py — главный оркестратор (бывший process_message.py)"
     )
     parser.add_argument("--user", help="Текст запроса пользователя")
     parser.add_argument("--response", help="Текст ответа ИИ")
-    parser.add_argument("--full", action="store_true", default=True,
-                        help="Запустить полный pipeline engine (по умолчанию ON)")
     parser.add_argument("--lite", action="store_true",
-                        help="Только capture + git sync (без pipeline engine)")
+                        help="Только capture + git sync (без pipeline engine, БЕЗ расширенных фаз)")
+    parser.add_argument("--full", action="store_true",
+                        help="Capture + git + pipeline_engine (без расширенных фаз 5-10)")
+    parser.add_argument("--deep", action="store_true",
+                        help="Capture + git + pipeline_engine + расширенные фазы 5-10 (fill_params, recalc, verify, sync, update_readme, dialog_manager)")
     parser.add_argument("--status", action="store_true",
                         help="Только показать статус, без записи")
     parser.add_argument("--pre", action="store_true",
@@ -258,15 +370,24 @@ def main():
                              "Проверяет drift, и если есть пропущенные итерации "
                              "(контекст опережает файлы), создаёт их с placeholder.")
     args = parser.parse_args()
-    
+
     log("=" * 60)
-    log("process_message.py — START")
+    log("pipeline.py — START")
     log("=" * 60)
-    
+
+    # Determine mode
+    if args.deep:
+        mode = "deep"
+    elif args.lite:
+        mode = "lite"
+    else:
+        mode = "full"  # default
+    log(f"Mode: {mode}")
+
     # Phase 0 always
     if not phase0_check_drift():
         sys.exit(1)
-    
+
     if args.pre:
         # PRE-RESPONSE MODE: только проверка drift + восстановление недостающих
         log("PRE-RESPONSE MODE: drift check only")
@@ -283,11 +404,11 @@ def main():
             log("  ⚠️ Drift detected — manual review needed", "WARN")
         log("PRE-RESPONSE MODE: exiting — response can proceed")
         return
-    
+
     if args.status:
         log("--status only, exiting after Phase 0")
         return
-    
+
     # Validate args
     if not args.user:
         log("--user is required (or use --status)", "ERROR")
@@ -295,26 +416,49 @@ def main():
     if not args.response:
         log("--response is required (or use --status)", "ERROR")
         sys.exit(1)
-    
-    # Phase 1
+
+    # Phase 1: capture iteration
     if not phase1_capture_iteration(args.user, args.response):
         sys.exit(1)
-    
-    # Phase 2
+
+    # Phase 2: git sync (always)
     if not phase2_git_sync():
         sys.exit(1)
-    
-    # Phase 3 (pipeline engine) — по умолчанию ON, отключается через --lite
-    if args.lite:
+
+    # Phase 3: pipeline engine (skip in --lite)
+    if mode == "lite":
         log("  --lite mode: pipeline engine ПРОПУЩЕН")
     else:
         phase3_full_pipeline(args.user)
-    
-    # Phase 4
-    phase4_worklog_update(args.user, args.response, args.full)
-    
+
+    # Phases 5-10: extended (only in --deep mode)
+    if mode == "deep":
+        log("=" * 60)
+        log("DEEP MODE: запускаем расширенные фазы 5-10")
+        log("=" * 60)
+        phase5_fill_missing_params()
+        phase6_recalc_params()
+        phase7_verify()
+        phase8_sync()
+        phase9_update_readme()
+        phase10_dialog_manager()
+        # Final git commit if any changes after extended phases
+        r = git("status", "--short")
+        if r.stdout.strip():
+            log("Изменения после расширенных фаз — коммит и push")
+            git("add", "-A")
+            now = datetime.now(timezone.utc).isoformat()
+            git("commit", "--no-verify", "-m",
+                f"auto(deep-pipeline): post-deep-phases sync\n\nTimestamp: {now}\n"
+                f"Phases 5-10 executed after dialog capture")
+            git("push", "origin", "main")
+            log("  ✓ Post-deep commit + push done")
+
+    # Phase 4: worklog update (always)
+    phase4_worklog_update(args.user, args.response, mode == "full" or mode == "deep")
+
     log("=" * 60)
-    log("process_message.py — DONE")
+    log("pipeline.py — DONE")
     log("=" * 60)
 
 

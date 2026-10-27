@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-10-27T02:22:42.953868+00:00",
+    "generated": "2026-10-27T03:06:19.591134+00:00",
     "total_scripts": 129,
     "categories": {
       "CORE_PIPELINE": 4,
@@ -27,7 +27,8 @@
     "pipeline_script": "pipeline.py",
     "pipeline_script_role": "полный pipeline engine (11 фаз, schema-driven)",
     "pipeline_engine": "pipeline_engine.py",
-    "pipeline_engine_role": "engine полного pipeline (11 фаз, schema-driven) — вызывается pipeline.py"
+    "pipeline_engine_role": "engine полного pipeline (11 фаз, schema-driven) — вызывается pipeline.py",
+    "deprecation_count": 12
   },
   "scripts": [
     {
@@ -38,7 +39,9 @@
       "lines": 1500,
       "status": "deprecated",
       "depends_on": [],
-      "note": "Legacy — заменён на process_message.py + pipeline.py"
+      "note": "Legacy — заменён на process_message.py + pipeline.py",
+      "deprecation_note": "deprecated (replaced by pipeline.py + pipeline_engine.py)",
+      "deprecated_at": "2026-10-27"
     },
     {
       "filename": "message_pipeline.py",
@@ -48,7 +51,9 @@
       "lines": 510,
       "status": "deprecated",
       "depends_on": [],
-      "note": "Legacy — заменён на process_message.py + pipeline.py"
+      "note": "Legacy — заменён на process_message.py + pipeline.py",
+      "deprecation_note": "deprecated (legacy v1, replaced by pipeline.py)",
+      "deprecated_at": "2026-10-27"
     },
     {
       "filename": "recovery_pipeline_v2.py",
@@ -404,11 +409,13 @@
       "category": "main_pipeline",
       "description": "PIPELINE v3.0 — Полный алгоритм обработки сообщений (Фаза 0 → Фаза 11)  КЛЮЧЕВОЕ ОТЛИЧИЕ от v2: - Pipeline READS schema at runtime (schema = source of truth) - V-rules are DYNAMIC (read from schema.ve",
       "lines": 937,
-      "status": "deleted",
+      "status": "deprecated",
       "depends_on": [],
       "added_in": "catalog_v1.9.0",
       "added_date": "2026-10-21",
-      "note": "Удалён — слит с pipeline_engine.py"
+      "note": "Удалён — слит с pipeline_engine.py",
+      "deprecation_note": "deprecated (renamed to pipeline_engine.py)",
+      "deprecated_at": "2026-10-27"
     },
     {
       "filename": "pre_integration_analysis.py",
@@ -712,9 +719,11 @@
       "category": "audit",
       "description": "Синхронизация Python скриптов с GitHub репозиторием.",
       "lines": 79,
-      "status": "active",
+      "status": "deprecated",
       "depends_on": [],
-      "auto_added_date": "2026-10-22"
+      "auto_added_date": "2026-10-22",
+      "deprecation_note": "deprecated (legacy/, replaced by autosync_helper.py)",
+      "deprecated_at": "2026-10-27"
     },
     {
       "filename": "check_fk_integrity.py",
@@ -752,9 +761,11 @@
       "category": "docs",
       "description": "Auto-update README.md from current archive + schema + scripts state.",
       "lines": 353,
-      "status": "active",
+      "status": "deprecated",
       "depends_on": [],
-      "auto_added_date": "2026-10-22"
+      "auto_added_date": "2026-10-22",
+      "deprecation_note": "deprecated (use update_readme_full.py in v2/)",
+      "deprecated_at": "2026-10-27"
     },
     {
       "filename": "cleanup_low_count_registries.py",
@@ -812,9 +823,11 @@
       "category": "audit",
       "description": "Sync dialog/ with worklog.md — capture ONLY real user-request-driven iterations.",
       "lines": 155,
-      "status": "active",
+      "status": "deprecated",
       "depends_on": [],
-      "auto_added_date": "2026-10-22"
+      "auto_added_date": "2026-10-22",
+      "deprecation_note": "deprecated (legacy/, replaced by autosync_helper.py)",
+      "deprecated_at": "2026-10-27"
     },
     {
       "filename": "capture_dialog_iteration.py",
@@ -842,9 +855,11 @@
       "category": "audit",
       "description": "Check article/ sync with archive.",
       "lines": 34,
-      "status": "active",
+      "status": "deprecated",
       "depends_on": [],
-      "auto_added_date": "2026-10-22"
+      "auto_added_date": "2026-10-22",
+      "deprecation_note": "deprecated (legacy/, replaced by render_article.py + audit)",
+      "deprecated_at": "2026-10-27"
     },
     {
       "filename": "check_sources_fk.py",
@@ -882,9 +897,11 @@
       "category": "audit",
       "description": "Sync real conversation with dialog/ storage.",
       "lines": 220,
-      "status": "active",
+      "status": "deprecated",
       "depends_on": [],
-      "auto_added_date": "2026-10-22"
+      "auto_added_date": "2026-10-22",
+      "deprecation_note": "deprecated (legacy/, replaced by capture_dialog_iteration.py)",
+      "deprecated_at": "2026-10-27"
     },
     {
       "filename": "migrate_dialog_to_counter.py",
@@ -892,9 +909,11 @@
       "category": "migration",
       "description": "Migrate dialog storage from timestamp-based to counter-based filenames.",
       "lines": 224,
-      "status": "active",
+      "status": "deprecated",
       "depends_on": [],
-      "auto_added_date": "2026-10-22"
+      "auto_added_date": "2026-10-22",
+      "deprecation_note": "deprecated (one-time migration already applied)",
+      "deprecated_at": "2026-10-27"
     },
     {
       "filename": "pipeline.py",
@@ -991,12 +1010,14 @@
       "category": "main_orchestrator",
       "description": "ГЛАВНЫЙ ОРКЕСТРАТОР — единая точка входа. Вызывает autosync_helper + capture_dialog_iteration + pipeline.py (при --full)",
       "lines": 315,
-      "status": "active",
+      "status": "deprecated",
       "depends_on": [
         "autosync_helper.py",
         "capture_dialog_iteration.py",
         "pipeline.py"
-      ]
+      ],
+      "deprecation_note": "deprecated (renamed to pipeline.py)",
+      "deprecated_at": "2026-10-27"
     },
     {
       "filename": "pipeline_engine.py",
@@ -1052,9 +1073,11 @@
       "category": "active_utility",
       "description": "recalculate_params.py — Пересчитать все параметры компонентов и моделей",
       "lines": 226,
-      "status": "active",
+      "status": "deprecated",
       "last_modified": "2026-10-23",
-      "depends_on": []
+      "depends_on": [],
+      "deprecation_note": "deprecated (use recalculate_params_v3.py)",
+      "deprecated_at": "2026-10-27"
     },
     {
       "filename": "recalculate_params_v2.py",
@@ -1062,9 +1085,11 @@
       "category": "active_utility",
       "description": "recalculate_params_v2.py — ИСПРАВЛЕННЫЙ пересчёт параметров.",
       "lines": 218,
-      "status": "active",
+      "status": "deprecated",
       "last_modified": "2026-10-23",
-      "depends_on": []
+      "depends_on": [],
+      "deprecation_note": "deprecated (use recalculate_params_v3.py)",
+      "deprecated_at": "2026-10-27"
     },
     {
       "filename": "recalculate_params_v3.py",
