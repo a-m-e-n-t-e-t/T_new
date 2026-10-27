@@ -329,7 +329,6 @@
        "h7_per_parameter_verification": true
       }
      },
-     "specs_count": 174,
      "specs": {
       "Параметр": "v28",
       "Масса": "8,5 кг",
@@ -731,7 +730,6 @@
       "HALVE",
       "Ti-6Al-4V"
      ],
-     "content_preview": "Кибердайн Systems Model 101 Series 800 Terminator · Версия 29 (сентябрь 2026) · Эталонная боевая платформа Скайнет Боевой гуманоид Инфильтратор Радиоизотопный v29 — улучшенные технологии 1. Общие характеристики Масса 89,5 кг Мощность 820 Вт Стоимость $4,35 млн Срок службы 120+ лет Рост 182 см Класс Инфильтратор Параметр T-800 v28 (исходный) T-800 v29 (улучшенный) Дельта Масса 93,3 кг 89,5 кг −3,8 кг (−4,1%) Мощность 771 Вт 820 Вт +49 Вт (+6,4%) Удельная мощность 8,3 Вт/кг 9,2 Вт/кг +0,9 Вт/кг (+",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -885,7 +883,9 @@
       "html_source": "sources/raw_pages/2026-09-21_44.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 16
-     }
+     },
+     "_pre_v2_5_15_specs_count": 174,
+     "_pre_v2_5_15_content_preview_preview": "Кибердайн Systems Model 101 Series 800 Terminator ..."
     },
     {
      "id": "T-1000",
@@ -995,7 +995,6 @@
      },
      "armament": "bladed оружиеs formed из polyalloy (swords, hooks, spikes); can mimic firearms but they are non-functional",
      "identity_preservation_check": "PASSED — помечен низкая_уверенность; факты в статье исключены (SCHEMA-24).",
-     "specs_count": 81,
      "specs": {
       "Параметр": "Значение",
       "Длина": "110 см",
@@ -1234,7 +1233,6 @@
       "M134",
       "STM32"
      ],
-     "content_preview": "Автономная гусеничная платформа на технологиях 2026 года Sr-90 РИТЭГ · 3 итерации · 5 ошибок исправлено · 18 источников 18 сентября 2026 · Омск 120 кг (общая) 200 Вт (эл.) 28 лет (ресурс) ~$0,15 млн Вступление T-1 — самая массовая и дешёвая единица в линейке Скайнет. Изначально это была автономная гусеничная платформа, разработанная людьми для разминирования и охраны периметра. Скайнет перепрограммировал существующие T-1 и начал собственное производство. Конструкция намеренно проста: никаких ред",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -1346,7 +1344,9 @@
       "html_source": "sources/raw_pages/2026-09-21_41.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 17
-     }
+     },
+     "_pre_v2_5_15_specs_count": 81,
+     "_pre_v2_5_15_content_preview_preview": "Автономная гусеничная платформа на технологиях 202..."
     },
     {
      "id": "T-1",
@@ -1394,7 +1394,6 @@
        "h7_per_parameter_verification": true
       }
      },
-     "specs_count": 81,
      "specs": {
       "Параметр": "Значение",
       "Длина": "110 см",
@@ -1742,7 +1741,6 @@
       "M134",
       "STM32"
      ],
-     "content_preview": "Автономная гусеничная платформа на технологиях 2026 года Sr-90 РИТЭГ · 3 итерации · 5 ошибок исправлено · 18 источников 18 сентября 2026 · Омск 120 кг (общая) 200 Вт (эл.) 28 лет (ресурс) ~$0,15 млн Вступление T-1 — самая массовая и дешёвая единица в линейке Скайнет. Изначально это была автономная гусеничная платформа, разработанная людьми для разминирования и охраны периметра. Скайнет перепрограммировал существующие T-1 и начал собственное производство. Конструкция намеренно проста: никаких ред",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -1828,7 +1826,9 @@
       "html_source": "sources/raw_pages/2026-09-21_41.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 17
-     }
+     },
+     "_pre_v2_5_15_specs_count": 81,
+     "_pre_v2_5_15_content_preview_preview": "Автономная гусеничная платформа на технологиях 202..."
     },
     {
      "id": "HK-Воздушный",
@@ -1942,7 +1942,6 @@
        "h7_per_parameter_verification": true
       }
      },
-     "specs_count": 89,
      "specs": {
       "Параметр": "Значение",
       "Изотоп": "Am-241, 30 кг (в виде AmO₂ — 33,8 кг)",
@@ -2260,7 +2259,6 @@
       "Pu-238",
       "Ti-6Al-4V"
      ],
-     "content_preview": "Воздушная платформа VTOL для штурмовой поддержки и поиска целей. 800 кг Масса 2000 Вт Энергия $8 млн Стоимость 16 недель Сборка 120+ лет Ресурс (Am-241) 120 млн Нейронов VTOL Воздушная разведка Штурмовая поддержка Am-241 Лазерное вооружение Обзор HK-Воздушный (Воздушный Охотник-Убийца) — автономный летательный аппарат вертикального взлёта и посадки. Основная воздушная платформа Скайнет для патрулирования, поиска целей Сопротивления и огневой поддержки наземных юнитов. Конструкция основана на технология",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -2350,7 +2348,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 89,
+     "_pre_v2_5_15_content_preview_preview": "Воздушная платформа VTOL для штурмовой поддержки и..."
     },
     {
      "id": "HK-Tank",
@@ -2455,7 +2455,6 @@
        "h7_per_parameter_verification": true
       }
      },
-     "specs_count": 99,
      "specs": {
       "Параметр": "Значение",
       "Изотоп": "Am-241, 100 кг (в виде AmO₂ — 113 кг)",
@@ -2773,7 +2772,6 @@
       "Pu-238",
       "Ti-6Al-4V"
      ],
-     "content_preview": "Единственная платформа, где плазменное оружие реализуемо: реактор + накопитель, 100 кВт. 5000 кг Масса 5000 Вт Энергия (РИТЭГ) 100 кВт Плазменная пушка (пик) $25 млн Стоимость 26 недель Сборка 120+ лет Ресурс Тяжёлая платформа Гусеничный Плазменное оружие Am-241 Лазерное вооружение Обзор HK-Tank (он же «Goliath») — самая мощная наземная платформа Скайнет. Гусеничный монстр с тяжёлой бронёй и единственным во всей линейке стационарным плазменным оружием, реализуемым на технологиях 2026 года. Масса",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -2857,7 +2855,9 @@
       "html_source": "sources/raw_pages/2026-09-21_53.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 18
-     }
+     },
+     "_pre_v2_5_15_specs_count": 99,
+     "_pre_v2_5_15_content_preview_preview": "Единственная платформа, где плазменное оружие реал..."
     },
     {
      "id": "T-X",
@@ -3005,8 +3005,6 @@
       "Современный analogue material": "Industrial titanium alloy + B₄C ceramic",
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. T-X Terminatrix — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -3095,7 +3093,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-X Terminatrix — bas..."
     },
     {
      "id": "Rev-9",
@@ -3252,8 +3252,6 @@
       "Современный analogue material": "Industrial titanium alloy + B₄C ceramic",
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Rev-9 — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -3347,7 +3345,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Rev-9 — basic specs (..."
     },
     {
      "id": "T-70",
@@ -3459,7 +3459,6 @@
        "h7_per_parameter_verification": true
       }
      },
-     "specs_count": 71,
      "specs": {
       "Параметр": "Значение",
       "Рост": "~200 см",
@@ -3843,7 +3842,6 @@
       "Ti-6Al-4V",
       "M134"
      ],
-     "content_preview": "Первый гуманоидный боевой робот на технологиях 2026 года Pu-238 + FPSE Стирлинг · 4 итерации · 6 ошибок исправлено · 22 источника 18 сентября 2026 · Омск 150 кг 400 Вт 50 лет ~$1,2 млн Вступление T-70 — первая гуманоидная платформа Скайнет, созданная как опытная для отработки технологий, позже использованных в T-800. Без маскировки, чисто штурмовой робот. Громоздкий, с встроенным в правую руку миниганом. Главная задача — подавление огневых точек и поддержка более лёгких юнитов. Часть I. Каркас 1",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -3936,7 +3934,9 @@
       "html_source": "sources/raw_pages/2026-09-21_42.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 16
-     }
+     },
+     "_pre_v2_5_15_specs_count": 71,
+     "_pre_v2_5_15_content_preview_preview": "Первый гуманоидный боевой робот на технологиях 202..."
     },
     {
      "id": "T-600",
@@ -4038,7 +4038,6 @@
        "h7_per_parameter_verification": true
       }
      },
-     "specs_count": 75,
      "specs": {
       "Параметр": "Значение",
       "Рост": "~190 см",
@@ -4319,7 +4318,6 @@
       "Ti-6Al-4V",
       "M134"
      ],
-     "content_preview": "Первый инфильтратор на технологиях 2026 года Pu-238 РИТЭГ · 5 итераций · 8 ошибок исправлено · 26 источников 18 сентября 2026 · Омск 180 кг (общая) 300 Вт (эл.) 30 лет (ресурс) ~$0,8 млн Вступление T-600 — первая попытка Скайнет создать робота, способного маскироваться под человека. Покрыт резиновой кожей, но из-за габаритов (рост 190 см, масса 180 кг) и неестественного внешнего вида легко распознаётся бойцами Сопротивления. На технологиях 2026 года это реалистичная промежуточная модель между де",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -4412,7 +4410,9 @@
       "html_source": "sources/raw_pages/2026-09-21_43.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 15
-     }
+     },
+     "_pre_v2_5_15_specs_count": 75,
+     "_pre_v2_5_15_content_preview_preview": "Первый инфильтратор на технологиях 2026 года Pu-23..."
     },
     {
      "id": "T-700",
@@ -4511,7 +4511,6 @@
        "h7_per_parameter_verification": true
       }
      },
-     "specs_count": 71,
      "specs": {
       "Параметр": "Значение",
       "Рост": "~200 см",
@@ -4568,7 +4567,6 @@
       "Ti-6Al-4V",
       "M134"
      ],
-     "content_preview": "Первый гуманоидный боевой робот на технологиях 2026 года Pu-238 + FPSE Стирлинг · 4 итерации · 6 ошибок исправлено · 22 источника 18 сентября 2026 · Омск 150 кг 400 Вт 50 лет ~$1,2 млн Вступление T-70 — первая гуманоидная платформа Скайнет, созданная как опытная для отработки технологий, позже использованных в T-800. Без маскировки, чисто штурмовой робот. Громоздкий, с встроенным в правую руку миниганом. Главная задача — подавление огневых точек и поддержка более лёгких юнитов. Часть I. Каркас 1",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -4658,7 +4656,9 @@
       "html_source": "sources/raw_pages/2026-09-21_42.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 16
-     }
+     },
+     "_pre_v2_5_15_specs_count": 71,
+     "_pre_v2_5_15_content_preview_preview": "Первый гуманоидный боевой робот на технологиях 202..."
     },
     {
      "id": "T-710",
@@ -4722,8 +4722,6 @@
       "Endoskeleton.verification.verification_method": "Fandom канон + web-поиск верифицирован",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 51,
-     "content_preview": "Generated из archive record. T-710 (variant  T-700) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -4813,7 +4811,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 51,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-710 (variant  T-700..."
     },
     {
      "id": "T-720",
@@ -4877,8 +4877,6 @@
       "Endoskeleton.verification.verification_method": "Fandom канон + web-поиск верифицирован",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 51,
-     "content_preview": "Generated из archive record. T-720 (Genisys timeline variant) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -4968,7 +4966,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 51,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-720 (Genisys timeli..."
     },
     {
      "id": "T-799",
@@ -5033,8 +5033,6 @@
       "Endoskeleton.verification.verification_method": "Fandom канон + web-поиск верифицирован",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 52,
-     "content_preview": "Generated из archive record. T-799 (Скайнет's World timeline variant) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -5124,7 +5122,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 52,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-799 (Скайнет's Worl..."
     },
     {
      "id": "T-808",
@@ -5134,7 +5134,6 @@
      "first_appearance": "Terminator: Сопротивление (2019 video game)",
      "armament": "flamethrower с large red fuel tank (NOT Plasma Rifles); fuel tank vulnerable",
      "identity_preservation_check": "PASSED",
-     "specs_count": 174,
      "specs": {
       "Параметр": "v28",
       "Масса": "8,5 кг",
@@ -5190,7 +5189,6 @@
       "HALVE",
       "Ti-6Al-4V"
      ],
-     "content_preview": "Кибердайн Systems Model 101 Series 800 Terminator · Версия 29 (сентябрь 2026) · Эталонная боевая платформа Скайнет Боевой гуманоид Инфильтратор Радиоизотопный v29 — улучшенные технологии 1. Общие характеристики Масса 89,5 кг Мощность 820 Вт Стоимость $4,35 млн Срок службы 120+ лет Рост 182 см Класс Инфильтратор Параметр T-800 v28 (исходный) T-800 v29 (улучшенный) Дельта Масса 93,3 кг 89,5 кг −3,8 кг (−4,1%) Мощность 771 Вт 820 Вт +49 Вт (+6,4%) Удельная мощность 8,3 Вт/кг 9,2 Вт/кг +0,9 Вт/кг (+",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -5273,7 +5271,9 @@
       "html_source": "sources/raw_pages/2026-09-21_44.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 16
-     }
+     },
+     "_pre_v2_5_15_specs_count": 174,
+     "_pre_v2_5_15_content_preview_preview": "Кибердайн Systems Model 101 Series 800 Terminator ..."
     },
     {
      "id": "T-810",
@@ -5337,8 +5337,6 @@
       "Endoskeleton.verification.verification_method": "Fandom канон + web-поиск верифицирован",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 51,
-     "content_preview": "Generated из archive record. T-810 (T-800 variant) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -5428,7 +5426,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 51,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-810 (T-800 variant)..."
     },
     {
      "id": "T-820",
@@ -5495,8 +5495,6 @@
       "Endoskeleton.verification.verification_method": "Fandom канон + web-поиск верифицирован",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 51,
-     "content_preview": "Generated из archive record. T-820 (T-800 variant) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -5586,7 +5584,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 51,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-820 (T-800 variant)..."
     },
     {
      "id": "T-831",
@@ -5650,8 +5650,6 @@
       "Endoskeleton.verification.verification_method": "Fandom канон + web-поиск верифицирован",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 51,
-     "content_preview": "Generated из archive record. T-831 (T-800 variant) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -5741,7 +5739,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 51,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-831 (T-800 variant)..."
     },
     {
      "id": "T-835",
@@ -5805,8 +5805,6 @@
       "Endoskeleton.verification.verification_method": "Fandom канон + web-поиск верифицирован",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 51,
-     "content_preview": "Generated из archive record. T-835 (T-800 variant) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -5896,7 +5894,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 51,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-835 (T-800 variant)..."
     },
     {
      "id": "T-850",
@@ -6014,7 +6014,6 @@
        "h7_per_parameter_verification": true
       }
      },
-     "specs_count": 64,
      "specs": {
       "Параметр": "Значение",
       "Масса": "~98 кг",
@@ -6309,7 +6308,6 @@
       "Akida",
       "Am-241"
      ],
-     "content_preview": "Усиленный терминатор на технологиях 2026 года Am-241 + 5× FPSE + SOFC · 6 итераций · 9 ошибок исправлено · 42 источника 18 сентября 2026 · Омск 98 кг 850 Вт 120+ лет ~$4,5 млн Вступление T-850 — прямое развитие эталонной платформы T-800 с усиленной бронёй (+1 мм B 4 C) и резервным твёрдооксидным топливным элементом на аммиаке. Увеличение массы — 4,7 кг, увеличения мощности — 79 Вт. Главные отличия от T-800: пятый модуль FPSE Стирлинга, дополнительный B 4 C слой, шестой Akida 2.0 (60 млн нейронов",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -6396,7 +6394,9 @@
       "html_source": "sources/raw_pages/2026-09-21_45.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 12
-     }
+     },
+     "_pre_v2_5_15_specs_count": 64,
+     "_pre_v2_5_15_content_preview_preview": "Усиленный терминатор на технологиях 2026 года Am-2..."
     },
     {
      "id": "T-853",
@@ -6406,7 +6406,6 @@
      "first_appearance": "Canonical mention в Series 8xx lists",
      "armament": "same как T-850",
      "identity_preservation_check": "PASSED",
-     "specs_count": 64,
      "specs": {
       "Параметр": "Значение",
       "Масса": "~98 кг",
@@ -6456,7 +6455,6 @@
       "Akida",
       "Am-241"
      ],
-     "content_preview": "Усиленный терминатор на технологиях 2026 года Am-241 + 5× FPSE + SOFC · 6 итераций · 9 ошибок исправлено · 42 источника 18 сентября 2026 · Омск 98 кг 850 Вт 120+ лет ~$4,5 млн Вступление T-850 — прямое развитие эталонной платформы T-800 с усиленной бронёй (+1 мм B 4 C) и резервным твёрдооксидным топливным элементом на аммиаке. Увеличение массы — 4,7 кг, увеличения мощности — 79 Вт. Главные отличия от T-800: пятый модуль FPSE Стирлинга, дополнительный B 4 C слой, шестой Akida 2.0 (60 млн нейронов",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -6535,7 +6533,9 @@
       "html_source": "sources/raw_pages/2026-09-21_45.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 12
-     }
+     },
+     "_pre_v2_5_15_specs_count": 64,
+     "_pre_v2_5_15_content_preview_preview": "Усиленный терминатор на технологиях 2026 года Am-2..."
     },
     {
      "id": "T-870",
@@ -6599,8 +6599,6 @@
       "Endoskeleton.verification.verification_method": "Fandom канон + web-поиск верифицирован",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 51,
-     "content_preview": "Generated из archive record. T-870 (T-800 variant) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -6690,7 +6688,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 51,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-870 (T-800 variant)..."
     },
     {
      "id": "T-882",
@@ -6754,8 +6754,6 @@
       "Endoskeleton.verification.verification_method": "Fandom канон + web-поиск верифицирован",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 51,
-     "content_preview": "Generated из archive record. T-882 (T-800 variant) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -6845,7 +6843,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 51,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-882 (T-800 variant)..."
     },
     {
      "id": "T-888",
@@ -7014,8 +7014,6 @@
       "Срок службы": "30-120+ лет",
       "Improvements vs T-800": "stronger, faster, more resilient; enhanced back броня; Thigh Blades; flexible endoskeletal sizes (stocky до petite schoolgirl)"
      },
-     "specs_count": 53,
-     "content_preview": "Generated из archive record. Кибердайн Systems Series 888 Terminator (T:SCC) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -7111,7 +7109,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 53,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Кибердайн Systems Ser..."
     },
     {
      "id": "T-900",
@@ -7227,7 +7227,6 @@
        "h7_per_parameter_verification": true
       }
      },
-     "specs_count": 74,
      "specs": {
       "Параметр": "Значение",
       "Масса": "~105 кг",
@@ -7573,7 +7572,6 @@
       "Am-241",
       "Pu-238"
      ],
-     "content_preview": "Продвинутый боец 2030-х на технологиях 2026 года Am-241 + 6× FPSE · 8 итераций · 12 ошибок исправлено · 54 источника 18 сентября 2026 · Омск 105 кг 950 Вт 120+ лет ~$5,8 млн Вступление T-900 — развитие платформы T-800/T-850 в сторону большей огневой мощи и сенсорной насыщенности. Появляется в 2030-х годах (во временной линии Salvation), заменяя T-850 в роли основной пехоты. Ключевые отличия: два лазерных комплекса ФЛ-4H v4, 3D LIDAR, акустическая линза, Si-фотоника для межчиповой связи, 8× Akida",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -7661,7 +7659,9 @@
       "html_source": "sources/raw_pages/2026-09-21_46.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 11
-     }
+     },
+     "_pre_v2_5_15_specs_count": 74,
+     "_pre_v2_5_15_content_preview_preview": "Продвинутый боец 2030-х на технологиях 2026 года A..."
     },
     {
      "id": "T-910",
@@ -7728,8 +7728,6 @@
       "Endoskeleton.verification.verification_method": "Fandom канон + web-поиск верифицирован",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 51,
-     "content_preview": "Generated из archive record. T-910 (variant  T-900) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -7819,7 +7817,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 51,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-910 (variant  T-900..."
     },
     {
      "id": "T-920",
@@ -7886,8 +7886,6 @@
       "Endoskeleton.verification.verification_method": "Fandom канон + web-поиск верифицирован",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 51,
-     "content_preview": "Generated из archive record. T-920 (variant  T-900) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -7977,7 +7975,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 51,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-920 (variant  T-900..."
     },
     {
      "id": "T-930",
@@ -8044,8 +8044,6 @@
       "Endoskeleton.verification.verification_method": "Fandom канон + web-поиск верифицирован",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 51,
-     "content_preview": "Generated из archive record. T-930 (variant  T-900) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -8135,7 +8133,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 51,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-930 (variant  T-900..."
     },
     {
      "id": "T-940",
@@ -8202,8 +8202,6 @@
       "Endoskeleton.verification.verification_method": "Fandom канон + web-поиск верифицирован",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 51,
-     "content_preview": "Generated из archive record. T-940 (variant  T-900) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -8293,7 +8291,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 51,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-940 (variant  T-900..."
     },
     {
      "id": "T-950",
@@ -8360,8 +8360,6 @@
       "Endoskeleton.verification.verification_method": "Fandom канон + web-поиск верифицирован",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 51,
-     "content_preview": "Generated из archive record. T-950 (variant  T-900) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -8451,7 +8449,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 51,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-950 (variant  T-900..."
     },
     {
      "id": "T-1001",
@@ -8550,7 +8550,6 @@
        "h7_per_parameter_verification": true
       }
      },
-     "specs_count": 81,
      "specs": {
       "Параметр": "Значение",
       "Длина": "110 см",
@@ -8601,7 +8600,6 @@
       "M134",
       "STM32"
      ],
-     "content_preview": "Автономная гусеничная платформа на технологиях 2026 года Sr-90 РИТЭГ · 3 итерации · 5 ошибок исправлено · 18 источников 18 сентября 2026 · Омск 120 кг (общая) 200 Вт (эл.) 28 лет (ресурс) ~$0,15 млн Вступление T-1 — самая массовая и дешёвая единица в линейке Скайнет. Изначально это была автономная гусеничная платформа, разработанная людьми для разминирования и охраны периметра. Скайнет перепрограммировал существующие T-1 и начал собственное производство. Конструкция намеренно проста: никаких ред",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -8694,7 +8692,9 @@
       "html_source": "sources/raw_pages/2026-09-21_41.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 17
-     }
+     },
+     "_pre_v2_5_15_specs_count": 81,
+     "_pre_v2_5_15_content_preview_preview": "Автономная гусеничная платформа на технологиях 202..."
     },
     {
      "id": "T-1000000",
@@ -8792,7 +8792,6 @@
        "h7_per_parameter_verification": true
       }
      },
-     "specs_count": 81,
      "specs": {
       "Параметр": "Значение",
       "Длина": "110 см",
@@ -8843,7 +8842,6 @@
       "M134",
       "STM32"
      ],
-     "content_preview": "Автономная гусеничная платформа на технологиях 2026 года Sr-90 РИТЭГ · 3 итерации · 5 ошибок исправлено · 18 источников 18 сентября 2026 · Омск 120 кг (общая) 200 Вт (эл.) 28 лет (ресурс) ~$0,15 млн Вступление T-1 — самая массовая и дешёвая единица в линейке Скайнет. Изначально это была автономная гусеничная платформа, разработанная людьми для разминирования и охраны периметра. Скайнет перепрограммировал существующие T-1 и начал собственное производство. Конструкция намеренно проста: никаких ред",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -8936,7 +8934,9 @@
       "html_source": "sources/raw_pages/2026-09-21_41.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 17
-     }
+     },
+     "_pre_v2_5_15_specs_count": 81,
+     "_pre_v2_5_15_content_preview_preview": "Автономная гусеничная платформа на технологиях 202..."
     },
     {
      "id": "I-950",
@@ -9089,8 +9089,6 @@
       "Скорость бега": "8-50 км/ч (БАРСТ)",
       "Срок службы": "30-120+ лет"
      },
-     "specs_count": 50,
-     "content_preview": "Generated из archive record. I-950 (Скайнет Initiate, Гибрид Soldier) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -9187,7 +9185,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 50,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. I-950 (Скайнет Initia..."
     },
     {
      "id": "T-3000",
@@ -9302,7 +9302,6 @@
        "h7_per_parameter_verification": true
       }
      },
-     "specs_count": 64,
      "specs": {
       "Параметр": "Значение",
       "Источник": "Мощность",
@@ -9527,7 +9526,6 @@
       "Am-241",
       "Akida"
      ],
-     "content_preview": "Самый дорогой и спекулятивный юнит линейки Скайнет. Нано-конверсия на 2026 — лабораторная стадия. 85 кг Масса (вес человека) 200 Вт Энергия (био + нано-ТЭГ) $15 млн Стоимость конверсии 4 недели Время конверсии 50 лет Ресурс (биопредел) 50 млн Нейронов (Akida-сопроцессор) Инфильтратор Нанотехнологии Биомиметика Спекулятивный Т-генезис Обзор T-3000 — радикальный отход от предыдущих моделей. Вместо механического эндоскелета с внешним покрытием, T-3000 — это живой человек, чьи ткани на клеточном уро",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -9616,7 +9614,9 @@
       "html_source": "sources/raw_pages/2026-09-21_49.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 6
-     }
+     },
+     "_pre_v2_5_15_specs_count": 64,
+     "_pre_v2_5_15_content_preview_preview": "Самый дорогой и спекулятивный юнит линейки Скайнет..."
     },
     {
      "id": "T-5000",
@@ -9740,8 +9740,6 @@
       "Сенсорный комплекс": "FLIR + RGB-D + акустический + IMU",
       "Nickname": "'Alex' / 'Скайнет avatar'"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. T-5000 (Скайнет physical avatar, Alex) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -9840,7 +9838,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-5000 (Скайнет physi..."
     },
     {
      "id": "T-7T",
@@ -9996,8 +9996,6 @@
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)",
       "Nickname": "'Spider' (Сопротивление designation)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. T-7T Spider — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -10091,7 +10089,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-7T Spider — basic s..."
     },
     {
      "id": "HK-Drone",
@@ -10158,8 +10158,6 @@
       "Cooling system": "Parylene C + PCM RT35 + Bi₂Te₃ TEG",
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. HK-Drone (smaller автономный HK-Воздушный) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -10241,7 +10239,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. HK-Drone (smaller авт..."
     },
     {
      "id": "Aerostat",
@@ -10340,7 +10340,6 @@
        "h7_per_parameter_verification": true
       }
      },
-     "specs_count": 71,
      "specs": {
       "Параметр": "Значение",
       "Солнечные панели": "Tandem Perovskite-Si (34% КПД, Oxford PV), 0,5 м²",
@@ -10667,7 +10666,6 @@
       "Am-241",
       "Pu-238"
      ],
-     "content_preview": "Самый дешёвый юнит линейки. Беспилотный привязной аэростат с солнечными панелями, без оружия, для длительного наблюдения. 50 кг Масса (полезная нагрузка) 50 Вт Энергия (солнце + Li-ion) $0,2 млн Стоимость 2 недели Сборка 5 лет Ресурс (расходник) 10 млн Нейронов Аэростат Наблюдение Солнечные панели Расходник Без оружия Дешёвый Обзор Aerostat — беспилотный привязной аэростат для длительного наблюдения за территорией. В отличие от всех других юнитов линейки, не имеет радиоизотопного источника, оруж",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -10751,7 +10749,9 @@
       "html_source": "sources/raw_pages/2026-09-21_52.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 9
-     }
+     },
+     "_pre_v2_5_15_specs_count": 71,
+     "_pre_v2_5_15_content_preview_preview": "Самый дешёвый юнит линейки. Беспилотный привязной ..."
     },
     {
      "id": "Mini-Hunter",
@@ -11200,8 +11200,6 @@
        "h7_per_parameter_verification": true
       }
      },
-     "specs_count": 50,
-     "content_preview": "Generated из archive record. Mini-Hunter (small HK-Воздушный variant) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -11296,7 +11294,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 50,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Mini-Hunter (small HK..."
     },
     {
      "id": "Mototerminator",
@@ -11450,8 +11450,6 @@
       "Iteration": "phase 6",
       "Model category (full)": "наземный_HK"
      },
-     "specs_count": 51,
-     "content_preview": "Generated из archive record. Moto-Terminator (motorcycle HK) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -11546,7 +11544,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 51,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Moto-Terminator (moto..."
     },
     {
      "id": "Harvester",
@@ -11697,8 +11697,6 @@
       "Iteration": "phase 6",
       "Model category (full)": "наземный_HK"
      },
-     "specs_count": 50,
-     "content_preview": "Generated из archive record. Harvester (массаive HK для human collection) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -11792,7 +11790,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 50,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Harvester (массаive H..."
     },
     {
      "id": "Spider_tank",
@@ -11943,8 +11943,6 @@
       "Iteration": "phase 6",
       "Model category (full)": "наземный_HK"
      },
-     "specs_count": 50,
-     "content_preview": "Generated из archive record. Spider Tank (multi-legged HK) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -12038,7 +12036,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 50,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Spider Tank (multi-le..."
     },
     {
      "id": "Hydrobot",
@@ -12194,8 +12194,6 @@
       "Сенсорный комплекс": "FLIR + RGB-D + акустический + IMU",
       "Nickname": "AAAHK (Автономный Водный Ambush Охотник-Убийца); 'Silverfish  water'"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Hydrobot (водный HK) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -12288,7 +12286,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Hydrobot (водный HK) ..."
     },
     {
      "id": "Serpent",
@@ -12443,8 +12443,6 @@
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)",
       "Neural processor": "Akida 2.0 SoC (BrainChip 2024)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Serpent (large водный HK) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -12537,7 +12535,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Serpent (large водный..."
     },
     {
      "id": "Rimbot",
@@ -12604,8 +12604,6 @@
       "Per-unit стоимость": "see стоимость_breakdown.итого_оценка",
       "НИОКР надбавка": "5-30%  component стоимость"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Rimbot (прочее category) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -12682,7 +12680,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Rimbot (прочее catego..."
     },
     {
      "id": "Rev-7",
@@ -12837,8 +12837,6 @@
       "Сенсорный комплекс": "FLIR + RGB-D + акустический + IMU",
       "Communication": "6G uplink 100 GHz (Stealth -45 dB)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Rev-7 (Легион predecessor  Rev-9) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -12932,7 +12930,9 @@
        }
       }
      },
-     "iteration_verification_status": "частично_верифицировано"
+     "iteration_verification_status": "частично_верифицировано",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Rev-7 (Легион predece..."
     },
     {
      "id": "T-20",
@@ -12999,8 +12999,6 @@
       "Cooling system": "Parylene C + PCM RT35 + Bi₂Te₃ TEG",
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. T-20 (ранняя_наземная_единица variant) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -13088,7 +13086,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-20 (ранняя_наземная..."
     },
     {
      "id": "T-90",
@@ -13098,7 +13098,6 @@
      "first_appearance": "Canonical mention",
      "armament": "twin Gatling guns",
      "identity_preservation_check": "PASSED",
-     "specs_count": 74,
      "specs": {
       "Параметр": "Значение",
       "Масса": "~105 кг",
@@ -13151,7 +13150,6 @@
       "Am-241",
       "Pu-238"
      ],
-     "content_preview": "Продвинутый боец 2030-х на технологиях 2026 года Am-241 + 6× FPSE · 8 итераций · 12 ошибок исправлено · 54 источника 18 сентября 2026 · Омск 105 кг 950 Вт 120+ лет ~$5,8 млн Вступление T-900 — развитие платформы T-800/T-850 в сторону большей огневой мощи и сенсорной насыщенности. Появляется в 2030-х годах (во временной линии Salvation), заменяя T-850 в роли основной пехоты. Ключевые отличия: два лазерных комплекса ФЛ-4H v4, 3D LIDAR, акустическая линза, Si-фотоника для межчиповой связи, 8× Akida",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -13230,7 +13228,9 @@
       "html_source": "sources/raw_pages/2026-09-21_46.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 11
-     }
+     },
+     "_pre_v2_5_15_specs_count": 74,
+     "_pre_v2_5_15_content_preview_preview": "Продвинутый боец 2030-х на технологиях 2026 года A..."
     },
     {
      "id": "T-200",
@@ -13297,8 +13297,6 @@
       "Cooling system": "Parylene C + PCM RT35 + Bi₂Te₃ TEG",
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. T-200 (ранняя_наземная_единица) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -13386,7 +13384,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-200 (ранняя_наземна..."
     },
     {
      "id": "T-300",
@@ -13396,7 +13396,6 @@
      "first_appearance": "Various timelines",
      "armament": "heavier Gatling, плазменная пушкаs",
      "identity_preservation_check": "PASSED",
-     "specs_count": 61,
      "specs": {
       "Параметр": "Значение",
       "Источник": "Мощность",
@@ -13465,7 +13464,6 @@
       "Am-241",
       "Akida"
      ],
-     "content_preview": "Самый дорогой и спекулятивный юнит линейки Скайнет. Нано-конверсия на 2026 — лабораторная стадия. 85 кг Масса (вес человека) 200 Вт Энергия (био + нано-ТЭГ) $15 млн Стоимость конверсии 4 недели Время конверсии 50 лет Ресурс (биопредел) 50 млн Нейронов (Akida-сопроцессор) Инфильтратор Нанотехнологии Биомиметика Спекулятивный Т-генезис Обзор T-3000 — радикальный отход от предыдущих моделей. Вместо механического эндоскелета с внешним покрытием, T-3000 — это живой человек, чьи ткани на клеточном уро",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -13546,7 +13544,9 @@
       "html_source": "sources/raw_pages/2026-09-21_49.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 6
-     }
+     },
+     "_pre_v2_5_15_specs_count": 61,
+     "_pre_v2_5_15_content_preview_preview": "Самый дорогой и спекулятивный юнит линейки Скайнет..."
     },
     {
      "id": "T-400",
@@ -13613,8 +13613,6 @@
       "Cooling system": "Parylene C + PCM RT35 + Bi₂Te₃ TEG",
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. T-400 (ранняя_наземная_единица) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -13702,7 +13700,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-400 (ранняя_наземна..."
     },
     {
      "id": "T-500",
@@ -13769,8 +13769,6 @@
       "Мощность cell type": "Ядерный (canon) / Sr-90 РИТЭГ (современный)",
       "Cooling system": "Parylene C + PCM RT35 + Bi₂Te₃ TEG"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. T-500 (ранняя_наземная_единица) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -13858,7 +13856,9 @@
        }
       }
      },
-     "iteration_verification_status": "низкая_уверенность"
+     "iteration_verification_status": "низкая_уверенность",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-500 (ранняя_наземна..."
     },
     {
      "id": "NHA-10",
@@ -13944,7 +13944,6 @@
       "canonical_ref": "Плазменная пушка 50kW (spheromak, simplified HK-Tank variant) + ФЛ-4H v4 CW laser (360W, современный M-25 replacement)"
      },
      "identity_preservation_check": "✅ canonical NHA-10 «Typhoon» designation pрезервныйd (Alice translated до «Смерч» — Russian equivalent  Typhoon, both weather phenomena)",
-     "specs_count": 83,
      "specs": {
       "Параметр": "Значение",
       "Изотоп": "Am-241, 50 кг (в виде AmO₂ — 56,5 кг)",
@@ -14041,7 +14040,6 @@
       "РИТЭГ",
       "Ti-6Al-4V"
      ],
-     "content_preview": "Линейка NHA (Non-Humanoid Штурм) — гусеничные мобильные огневые точки с поворотной рубкой и плазменным вооружением. 2000 кг Масса 3000 Вт Энергия (РИТЭГ) 50 кВт Плазменная пушка (пик) $15 млн Стоимость 20 недель Сборка 120+ лет Ресурс NHA Гусеничный Поворотная рубка Плазменное оружие Am-241 Обзор NHA-10 «Смерч» — средняя по массе огневая платформа, занимающая нишу между тяжёлым HK-Tank (5000 кг) и лёгкими наземными единицами. Рубка вращается на 360°, что даёт быстрый перенос огня без маневриро",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -14127,7 +14125,9 @@
       "html_source": "sources/raw_pages/2026-09-21_54.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 16
-     }
+     },
+     "_pre_v2_5_15_specs_count": 83,
+     "_pre_v2_5_15_content_preview_preview": "Линейка NHA (Non-Humanoid Штурм) — гусеничные моби..."
     },
     {
      "id": "FK",
@@ -14194,8 +14194,6 @@
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand",
       "Role": "Fly в и raid human camps, survey behind enemy lines. Cannot capture bases."
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. FK «Flyer Killer» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -14283,7 +14281,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. FK «Flyer Killer» — b..."
     },
     {
      "id": "T-900_Green",
@@ -14293,7 +14293,6 @@
      "first_appearance": "Terminator 3: Rise   Machines (video game, 2003)",
      "armament": "Стандартный plasma оружиеs",
      "variants_parent": "T-900",
-     "specs_count": 74,
      "specs": {
       "Параметр": "Значение",
       "Масса": "~105 кг",
@@ -14346,7 +14345,6 @@
       "Am-241",
       "Pu-238"
      ],
-     "content_preview": "Продвинутый боец 2030-х на технологиях 2026 года Am-241 + 6× FPSE · 8 итераций · 12 ошибок исправлено · 54 источника 18 сентября 2026 · Омск 105 кг 950 Вт 120+ лет ~$5,8 млн Вступление T-900 — развитие платформы T-800/T-850 в сторону большей огневой мощи и сенсорной насыщенности. Появляется в 2030-х годах (во временной линии Salvation), заменяя T-850 в роли основной пехоты. Ключевые отличия: два лазерных комплекса ФЛ-4H v4, 3D LIDAR, акустическая линза, Si-фотоника для межчиповой связи, 8× Akida",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -14425,7 +14423,9 @@
       "html_source": "sources/raw_pages/2026-09-21_46.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 11
-     }
+     },
+     "_pre_v2_5_15_specs_count": 74,
+     "_pre_v2_5_15_content_preview_preview": "Продвинутый боец 2030-х на технологиях 2026 года A..."
     },
     {
      "id": "T-900_Yellow",
@@ -14435,7 +14435,6 @@
      "first_appearance": "Terminator 3: Rise   Machines (video game, 2003)",
      "armament": "Two rifles",
      "variants_parent": "T-900",
-     "specs_count": 74,
      "specs": {
       "Параметр": "Значение",
       "Масса": "~105 кг",
@@ -14488,7 +14487,6 @@
       "Am-241",
       "Pu-238"
      ],
-     "content_preview": "Продвинутый боец 2030-х на технологиях 2026 года Am-241 + 6× FPSE · 8 итераций · 12 ошибок исправлено · 54 источника 18 сентября 2026 · Омск 105 кг 950 Вт 120+ лет ~$5,8 млн Вступление T-900 — развитие платформы T-800/T-850 в сторону большей огневой мощи и сенсорной насыщенности. Появляется в 2030-х годах (во временной линии Salvation), заменяя T-850 в роли основной пехоты. Ключевые отличия: два лазерных комплекса ФЛ-4H v4, 3D LIDAR, акустическая линза, Si-фотоника для межчиповой связи, 8× Akida",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -14567,7 +14565,9 @@
       "html_source": "sources/raw_pages/2026-09-21_46.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 11
-     }
+     },
+     "_pre_v2_5_15_specs_count": 74,
+     "_pre_v2_5_15_content_preview_preview": "Продвинутый боец 2030-х на технологиях 2026 года A..."
     },
     {
      "id": "T-900_Red",
@@ -14577,7 +14577,6 @@
      "first_appearance": "Terminator 3: Rise   Machines (video game, 2003)",
      "armament": "Скайнет Штурм Cannons",
      "variants_parent": "T-900",
-     "specs_count": 74,
      "specs": {
       "Параметр": "Значение",
       "Масса": "~105 кг",
@@ -14630,7 +14629,6 @@
       "Am-241",
       "Pu-238"
      ],
-     "content_preview": "Продвинутый боец 2030-х на технологиях 2026 года Am-241 + 6× FPSE · 8 итераций · 12 ошибок исправлено · 54 источника 18 сентября 2026 · Омск 105 кг 950 Вт 120+ лет ~$5,8 млн Вступление T-900 — развитие платформы T-800/T-850 в сторону большей огневой мощи и сенсорной насыщенности. Появляется в 2030-х годах (во временной линии Salvation), заменяя T-850 в роли основной пехоты. Ключевые отличия: два лазерных комплекса ФЛ-4H v4, 3D LIDAR, акустическая линза, Si-фотоника для межчиповой связи, 8× Akida",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -14709,7 +14707,9 @@
       "html_source": "sources/raw_pages/2026-09-21_46.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 11
-     }
+     },
+     "_pre_v2_5_15_specs_count": 74,
+     "_pre_v2_5_15_content_preview_preview": "Продвинутый боец 2030-х на технологиях 2026 года A..."
     },
     {
      "id": "T-900_Supply",
@@ -14719,7 +14719,6 @@
      "first_appearance": "Terminator 3: War   Machines (2003)",
      "armament": "Стандартный оружиеs + Terminator rejuvenation kits",
      "variants_parent": "T-900",
-     "specs_count": 74,
      "specs": {
       "Параметр": "Значение",
       "Масса": "~105 кг",
@@ -14772,7 +14771,6 @@
       "Am-241",
       "Pu-238"
      ],
-     "content_preview": "Продвинутый боец 2030-х на технологиях 2026 года Am-241 + 6× FPSE · 8 итераций · 12 ошибок исправлено · 54 источника 18 сентября 2026 · Омск 105 кг 950 Вт 120+ лет ~$5,8 млн Вступление T-900 — развитие платформы T-800/T-850 в сторону большей огневой мощи и сенсорной насыщенности. Появляется в 2030-х годах (во временной линии Salvation), заменяя T-850 в роли основной пехоты. Ключевые отличия: два лазерных комплекса ФЛ-4H v4, 3D LIDAR, акустическая линза, Si-фотоника для межчиповой связи, 8× Akida",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -14851,7 +14849,9 @@
       "html_source": "sources/raw_pages/2026-09-21_46.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 11
-     }
+     },
+     "_pre_v2_5_15_specs_count": 74,
+     "_pre_v2_5_15_content_preview_preview": "Продвинутый боец 2030-х на технологиях 2026 года A..."
     },
     {
      "id": "T-900_Тяжёлый",
@@ -14861,7 +14861,6 @@
      "first_appearance": "Terminator 3: War   Machines (2003)",
      "armament": "RSB-80 Plasma Gun, Term Cannon; can call HK-Воздушный для air support",
      "variants_parent": "T-900",
-     "specs_count": 74,
      "specs": {
       "Параметр": "Значение",
       "Масса": "~105 кг",
@@ -14914,7 +14913,6 @@
       "Am-241",
       "Pu-238"
      ],
-     "content_preview": "Продвинутый боец 2030-х на технологиях 2026 года Am-241 + 6× FPSE · 8 итераций · 12 ошибок исправлено · 54 источника 18 сентября 2026 · Омск 105 кг 950 Вт 120+ лет ~$5,8 млн Вступление T-900 — развитие платформы T-800/T-850 в сторону большей огневой мощи и сенсорной насыщенности. Появляется в 2030-х годах (во временной линии Salvation), заменяя T-850 в роли основной пехоты. Ключевые отличия: два лазерных комплекса ФЛ-4H v4, 3D LIDAR, акустическая линза, Si-фотоника для межчиповой связи, 8× Akida",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -14993,7 +14991,9 @@
       "html_source": "sources/raw_pages/2026-09-21_46.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 11
-     }
+     },
+     "_pre_v2_5_15_specs_count": 74,
+     "_pre_v2_5_15_content_preview_preview": "Продвинутый боец 2030-х на технологиях 2026 года A..."
     },
     {
      "id": "T-900_Инфильтратор",
@@ -15004,7 +15004,6 @@
      "first_appearance": "Terminator 3: War   Machines (2003)",
      "armament": "FLK Cannon, LSA Machine Gun, RSB-80 Plasma Cannon",
      "variants_parent": "T-900",
-     "specs_count": 74,
      "specs": {
       "Параметр": "Значение",
       "Масса": "~105 кг",
@@ -15057,7 +15056,6 @@
       "Am-241",
       "Pu-238"
      ],
-     "content_preview": "Продвинутый боец 2030-х на технологиях 2026 года Am-241 + 6× FPSE · 8 итераций · 12 ошибок исправлено · 54 источника 18 сентября 2026 · Омск 105 кг 950 Вт 120+ лет ~$5,8 млн Вступление T-900 — развитие платформы T-800/T-850 в сторону большей огневой мощи и сенсорной насыщенности. Появляется в 2030-х годах (во временной линии Salvation), заменяя T-850 в роли основной пехоты. Ключевые отличия: два лазерных комплекса ФЛ-4H v4, 3D LIDAR, акустическая линза, Si-фотоника для межчиповой связи, 8× Akida",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -15136,7 +15134,9 @@
       "html_source": "sources/raw_pages/2026-09-21_46.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 11
-     }
+     },
+     "_pre_v2_5_15_specs_count": 74,
+     "_pre_v2_5_15_content_preview_preview": "Продвинутый боец 2030-х на технологиях 2026 года A..."
     },
     {
      "id": "FK_Hover",
@@ -15203,8 +15203,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. FK Hover — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -15292,7 +15290,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. FK Hover — basic spec..."
     },
     {
      "id": "FK_Tank",
@@ -15359,8 +15359,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. FK Tank — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -15448,7 +15446,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. FK Tank — basic specs..."
     },
     {
      "id": "FK_Venom",
@@ -15515,8 +15515,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. FK Venom — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -15604,7 +15602,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. FK Venom — basic spec..."
     },
     {
      "id": "FK_Titan",
@@ -15671,8 +15671,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. FK Titan — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -15760,7 +15758,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. FK Titan — basic spec..."
     },
     {
      "id": "FK_Carrier",
@@ -15827,8 +15827,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. FK Carrier — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -15916,7 +15914,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. FK Carrier — basic sp..."
     },
     {
      "id": "FK_Bomber",
@@ -15983,8 +15983,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. FK Bomber — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -16072,7 +16070,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. FK Bomber — basic spe..."
     },
     {
      "id": "T-90_Stirling",
@@ -16080,7 +16080,6 @@
      "category": "гуманоидный",
      "manufacturer": "Скайнет",
      "first_appearance": "T2 Trilogy (S.M. Stirling 2001-2004): Инфильтратор, Rising Storm,  Future War",
-     "specs_count": 74,
      "specs": {
       "Параметр": "Значение",
       "Масса": "~105 кг",
@@ -16134,7 +16133,6 @@
       "Am-241",
       "Pu-238"
      ],
-     "content_preview": "Продвинутый боец 2030-х на технологиях 2026 года Am-241 + 6× FPSE · 8 итераций · 12 ошибок исправлено · 54 источника 18 сентября 2026 · Омск 105 кг 950 Вт 120+ лет ~$5,8 млн Вступление T-900 — развитие платформы T-800/T-850 в сторону большей огневой мощи и сенсорной насыщенности. Появляется в 2030-х годах (во временной линии Salvation), заменяя T-850 в роли основной пехоты. Ключевые отличия: два лазерных комплекса ФЛ-4H v4, 3D LIDAR, акустическая линза, Si-фотоника для межчиповой связи, 8× Akida",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -16207,7 +16205,9 @@
       "html_source": "sources/raw_pages/2026-09-21_46.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 11
-     }
+     },
+     "_pre_v2_5_15_specs_count": 74,
+     "_pre_v2_5_15_content_preview_preview": "Продвинутый боец 2030-х на технологиях 2026 года A..."
     },
     {
      "id": "I-950_Serena",
@@ -16277,8 +16277,6 @@
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)",
       "Note": "Серена Бёрнс is  original I-950; clones Clea Bennet и Alissa appear в sequels"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. I-950 Серена Бёрнс — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -16368,7 +16366,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. I-950 Серена Бёрнс — ..."
     },
     {
      "id": "Clea_Bennet",
@@ -16435,8 +16435,6 @@
       "Современный analogue material": "Industrial titanium alloy + B₄C ceramic",
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Clea Bennet (I-950 clone) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -16526,7 +16524,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Clea Bennet (I-950 cl..."
     },
     {
      "id": "Alissa_clone",
@@ -16593,8 +16593,6 @@
       "Современный analogue material": "Industrial titanium alloy + B₄C ceramic",
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Alissa (I-950 clone) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -16684,7 +16682,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Alissa (I-950 clone) ..."
     },
     {
      "id": "Кэмерон",
@@ -16753,8 +16753,6 @@
       "Portrayed By": "Summer Glau",
       "Alter Ego": "Allison Young (Allison из Palmdale episode)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Кэмерон Phillips (unknown модель Terminatrix) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -16844,7 +16842,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Кэмерон Phillips (unk..."
     },
     {
      "id": "Кромарти",
@@ -16911,8 +16911,6 @@
       "Современный analogue material": "Industrial titanium alloy + B₄C ceramic",
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Кромарти (T-888 variant) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -17002,7 +17000,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Кромарти (T-888 varia..."
     },
     {
      "id": "Vick_Chamberlain",
@@ -17069,8 +17069,6 @@
       "Современный analogue material": "Industrial titanium alloy + B₄C ceramic",
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Вик Чемберлен (T-888 variant) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -17160,7 +17158,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Вик Чемберлен (T-888 ..."
     },
     {
      "id": "Myron_Stark",
@@ -17227,8 +17227,6 @@
       "Современный analogue material": "Industrial titanium alloy + B₄C ceramic",
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Myron Stark (T-888 variant) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -17318,7 +17316,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Myron Stark (T-888 va..."
     },
     {
      "id": "Queeg",
@@ -17384,8 +17384,6 @@
       "Современный analogue material": "Industrial titanium alloy + B₄C ceramic",
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Queeg (T-888 variant) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -17475,7 +17473,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Queeg (T-888 variant)..."
     },
     {
      "id": "John_Henry",
@@ -17540,8 +17540,6 @@
       "Tactical role": "Infiltration, штурм, телохранитель",
       "Strategic role": "Скайнет основной force"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. John Henry (AI) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -17629,7 +17627,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. John Henry (AI) — bas..."
     },
     {
      "id": "Goliath_FutureShock",
@@ -17695,8 +17695,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Goliath (Future Shock bipedal ходок) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -17784,7 +17782,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Goliath (Future Shock..."
     },
     {
      "id": "Rev-6",
@@ -17850,8 +17850,6 @@
       "Современный analogue material": "Industrial titanium alloy + B₄C ceramic",
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Rev-6 (Легион foot soldier) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -17941,7 +17939,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Rev-6 (Легион foot so..."
     },
     {
      "id": "T-000",
@@ -18007,8 +18007,6 @@
       "Современный analogue material": "Industrial titanium alloy + B₄C ceramic",
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. T-000 (upgraded T-70 с hyperalloy battle plate) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -18098,7 +18096,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-000 (upgraded T-70 ..."
     },
     {
      "id": "HK-Ball",
@@ -18163,8 +18163,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. HK-Ball — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -18252,7 +18250,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. HK-Ball — basic specs..."
     },
     {
      "id": "HK-Crawler",
@@ -18317,8 +18317,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. HK-Crawler — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -18406,7 +18404,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. HK-Crawler — basic sp..."
     },
     {
      "id": "HK-Heat_Ray",
@@ -18471,8 +18471,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. HK-Heat Ray — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -18560,7 +18558,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. HK-Heat Ray — basic s..."
     },
     {
      "id": "HK-Hovercraft",
@@ -18625,8 +18625,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. HK-Hovercraft — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -18714,7 +18712,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. HK-Hovercraft — basic..."
     },
     {
      "id": "HK-Hydrofoil",
@@ -18779,8 +18779,6 @@
       "Survivability": "Multi-layer броня, NIJ III-IV",
       "Основнойtenance": "Скайнет factory основнойtenance"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. HK-Hydrofoil — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -18867,7 +18865,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. HK-Hydrofoil — basic ..."
     },
     {
      "id": "HK-Jet",
@@ -18932,8 +18932,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. HK-Jet — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -19021,7 +19019,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. HK-Jet — basic specs ..."
     },
     {
      "id": "HK-Ходок",
@@ -19086,8 +19086,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. HK-Ходок — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -19175,7 +19173,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. HK-Ходок — basic spec..."
     },
     {
      "id": "HK-Mini_Ходок",
@@ -19240,8 +19240,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. HK-Mini Ходок — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -19329,7 +19327,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. HK-Mini Ходок — basic..."
     },
     {
      "id": "HK-Satellite",
@@ -19337,7 +19337,6 @@
      "category": "прочее",
      "manufacturer": "Скайнет",
      "first_appearance": " Terminator RPG (2021, Nightfall Games)",
-     "specs_count": 66,
      "specs": {
       "Параметр": "Значение",
       "Изотоп": "Pu-238, 150 г",
@@ -19390,7 +19389,6 @@
       "РИТЭГ",
       "Ti-6Al-4V"
      ],
-     "content_preview": "Самый лёгкий и дешёвый юнит линейки. Коптер с изотопным питанием, способный патрулировать неделями. 25 кг Масса 100 Вт Энергия (Pu-238 ТЭГ) $0,3 млн Стоимость 2 недели Сборка 88 лет Ресурс (Pu-238) 10 млн Нейронов Разведка Коптер Pu-238 ТЭГ Дешёвый Массовый Обзор HK-Scout — миниатюрный разведывательный дрон на квадрокоптерной платформе. Дешёвый, лёгкий, способный к автономному патрулированию неделями благодаря РИТЭГ на Pu-238. Не предназначен для прямого боя — вооружён слабым лазером для самообо",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -19470,7 +19468,9 @@
       "html_source": "sources/raw_pages/2026-09-21_51.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 11
-     }
+     },
+     "_pre_v2_5_15_specs_count": 66,
+     "_pre_v2_5_15_content_preview_preview": "Самый лёгкий и дешёвый юнит линейки. Коптер с изот..."
     },
     {
      "id": "MHK-Drone",
@@ -19535,8 +19535,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. MHK-Drone — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -19624,7 +19622,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. MHK-Drone — basic spe..."
     },
     {
      "id": "RV-12_Dart",
@@ -19689,8 +19689,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. RV-12 Dart — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -19778,7 +19776,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. RV-12 Dart — basic sp..."
     },
     {
      "id": "Sea_Scorpion",
@@ -19843,8 +19843,6 @@
       "Survivability": "Multi-layer броня, NIJ III-IV",
       "Основнойtenance": "Скайнет factory основнойtenance"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Sea Scorpion — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -19931,7 +19929,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Sea Scorpion — basic ..."
     },
     {
      "id": "TQ-7",
@@ -19996,8 +19996,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. TQ-7 — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -20085,7 +20083,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. TQ-7 — basic specs (n..."
     },
     {
      "id": "HK-003",
@@ -20150,8 +20150,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. HK-003 — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -20239,7 +20237,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. HK-003 — basic specs ..."
     },
     {
      "id": "G-22",
@@ -20304,8 +20304,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. G-22 — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -20393,7 +20391,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. G-22 — basic specs (n..."
     },
     {
      "id": "NH-101",
@@ -20459,8 +20459,6 @@
       "Современный analogue material": "Industrial titanium alloy + B₄C ceramic",
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. NH-101 «Sycophant» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -20550,7 +20548,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. NH-101 «Sycophant» — ..."
     },
     {
      "id": "NH-107",
@@ -20616,8 +20616,6 @@
       "Современный analogue material": "Industrial titanium alloy + B₄C ceramic",
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. NH-107 «Demon» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -20707,7 +20705,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. NH-107 «Demon» — basi..."
     },
     {
      "id": "NH-201",
@@ -20773,8 +20773,6 @@
       "Современный analogue material": "Industrial titanium alloy + B₄C ceramic",
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. NH-201 «Inquisitor» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -20864,7 +20862,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. NH-201 «Inquisitor» —..."
     },
     {
      "id": "NH-207",
@@ -20930,8 +20930,6 @@
       "Современный analogue material": "Industrial titanium alloy + B₄C ceramic",
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. NH-207 «Chaos» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -21021,7 +21019,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. NH-207 «Chaos» — basi..."
     },
     {
      "id": "NH-301",
@@ -21087,8 +21087,6 @@
       "Современный analogue material": "Industrial titanium alloy + B₄C ceramic",
       "Cortical implant": "BrainCo 1024-channel (FDA 2024)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. NH-301 «Absolute» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -21178,7 +21176,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. NH-301 «Absolute» — b..."
     },
     {
      "id": "LAV-11",
@@ -21244,8 +21244,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. LAV-11 «Flea» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -21333,7 +21331,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. LAV-11 «Flea» — basic..."
     },
     {
      "id": "LAV-21",
@@ -21399,8 +21399,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. LAV-21 «Lycosa» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -21488,7 +21486,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. LAV-21 «Lycosa» — bas..."
     },
     {
      "id": "LAV-31",
@@ -21554,8 +21554,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. LAV-31 «Locust» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -21643,7 +21641,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. LAV-31 «Locust» — bas..."
     },
     {
      "id": "LAV-41",
@@ -21709,8 +21709,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. LAV-41 «Arachnid» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -21798,7 +21796,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. LAV-41 «Arachnid» — b..."
     },
     {
      "id": "LAV-51",
@@ -21864,8 +21864,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. LAV-51 «Insect» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -21953,7 +21951,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. LAV-51 «Insect» — bas..."
     },
     {
      "id": "AFJ-60",
@@ -22019,8 +22019,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. AFJ-60 «Blaze» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -22108,7 +22106,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. AFJ-60 «Blaze» — basi..."
     },
     {
      "id": "AFJ-70",
@@ -22174,8 +22174,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. AFJ-70 «Comet» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -22263,7 +22261,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. AFJ-70 «Comet» — basi..."
     },
     {
      "id": "AFJ-80",
@@ -22329,8 +22329,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. AFJ-80 «Curse» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -22418,7 +22416,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. AFJ-80 «Curse» — basi..."
     },
     {
      "id": "AFJ-90",
@@ -22484,8 +22484,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. AFJ-90 «Armageddon» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -22573,7 +22571,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. AFJ-90 «Armageddon» —..."
     },
     {
      "id": "AFJ-100",
@@ -22639,8 +22639,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. AFJ-100 «Quasar» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -22728,7 +22726,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. AFJ-100 «Quasar» — ba..."
     },
     {
      "id": "SD-50",
@@ -22794,8 +22794,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. SD-50 «Vulture» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -22883,7 +22881,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. SD-50 «Vulture» — bas..."
     },
     {
      "id": "SD-60",
@@ -22949,8 +22949,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. SD-60 «Xanthippe» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -23038,7 +23036,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. SD-60 «Xanthippe» — b..."
     },
     {
      "id": "SD-70",
@@ -23104,8 +23104,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. SD-70 «Phoenix» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -23193,7 +23191,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. SD-70 «Phoenix» — bas..."
     },
     {
      "id": "SD-80",
@@ -23259,8 +23259,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. SD-80 «Horus» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -23348,7 +23346,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. SD-80 «Horus» — basic..."
     },
     {
      "id": "SD-90",
@@ -23414,8 +23414,6 @@
       "Self-repair system": "Limited (canon: none; современный: PCM thermal)",
       "Боевой capabilities": "Плазменная винтовка + hand-до-hand"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. SD-90 «Orion» — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -23503,7 +23501,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_19",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. SD-90 «Orion» — basic..."
     },
     {
      "id": "NHA-17",
@@ -23512,7 +23512,6 @@
      "manufacturer": "Скайнет",
      "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
      "tier": 2,
-     "specs_count": 83,
      "specs": {
       "Параметр": "Значение",
       "Изотоп": "Am-241, 50 кг (в виде AmO₂ — 56,5 кг)",
@@ -23565,7 +23564,6 @@
       "РИТЭГ",
       "Ti-6Al-4V"
      ],
-     "content_preview": "Линейка NHA (Non-Humanoid Штурм) — гусеничные мобильные огневые точки с поворотной рубкой и плазменным вооружением. 2000 кг Масса 3000 Вт Энергия (РИТЭГ) 50 кВт Плазменная пушка (пик) $15 млн Стоимость 20 недель Сборка 120+ лет Ресурс NHA Гусеничный Поворотная рубка Плазменное оружие Am-241 Обзор NHA-10 «Смерч» — средняя по массе огневая платформа, занимающая нишу между тяжёлым HK-Tank (5000 кг) и лёгкими наземными единицами. Рубка вращается на 360°, что даёт быстрый перенос огня без маневриро",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -23645,7 +23643,9 @@
       "html_source": "sources/raw_pages/2026-09-21_54.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 16
-     }
+     },
+     "_pre_v2_5_15_specs_count": 83,
+     "_pre_v2_5_15_content_preview_preview": "Линейка NHA (Non-Humanoid Штурм) — гусеничные моби..."
     },
     {
      "id": "NHA-20",
@@ -23654,7 +23654,6 @@
      "manufacturer": "Скайнет",
      "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
      "tier": 3,
-     "specs_count": 83,
      "specs": {
       "Параметр": "Значение",
       "Изотоп": "Am-241, 50 кг (в виде AmO₂ — 56,5 кг)",
@@ -23707,7 +23706,6 @@
       "РИТЭГ",
       "Ti-6Al-4V"
      ],
-     "content_preview": "Линейка NHA (Non-Humanoid Штурм) — гусеничные мобильные огневые точки с поворотной рубкой и плазменным вооружением. 2000 кг Масса 3000 Вт Энергия (РИТЭГ) 50 кВт Плазменная пушка (пик) $15 млн Стоимость 20 недель Сборка 120+ лет Ресурс NHA Гусеничный Поворотная рубка Плазменное оружие Am-241 Обзор NHA-10 «Смерч» — средняя по массе огневая платформа, занимающая нишу между тяжёлым HK-Tank (5000 кг) и лёгкими наземными единицами. Рубка вращается на 360°, что даёт быстрый перенос огня без маневриро",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -23787,7 +23785,9 @@
       "html_source": "sources/raw_pages/2026-09-21_54.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 16
-     }
+     },
+     "_pre_v2_5_15_specs_count": 83,
+     "_pre_v2_5_15_content_preview_preview": "Линейка NHA (Non-Humanoid Штурм) — гусеничные моби..."
     },
     {
      "id": "NHA-27",
@@ -23796,7 +23796,6 @@
      "manufacturer": "Скайнет",
      "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
      "tier": 4,
-     "specs_count": 83,
      "specs": {
       "Параметр": "Значение",
       "Изотоп": "Am-241, 50 кг (в виде AmO₂ — 56,5 кг)",
@@ -23849,7 +23848,6 @@
       "РИТЭГ",
       "Ti-6Al-4V"
      ],
-     "content_preview": "Линейка NHA (Non-Humanoid Штурм) — гусеничные мобильные огневые точки с поворотной рубкой и плазменным вооружением. 2000 кг Масса 3000 Вт Энергия (РИТЭГ) 50 кВт Плазменная пушка (пик) $15 млн Стоимость 20 недель Сборка 120+ лет Ресурс NHA Гусеничный Поворотная рубка Плазменное оружие Am-241 Обзор NHA-10 «Смерч» — средняя по массе огневая платформа, занимающая нишу между тяжёлым HK-Tank (5000 кг) и лёгкими наземными единицами. Рубка вращается на 360°, что даёт быстрый перенос огня без маневриро",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -23929,7 +23927,9 @@
       "html_source": "sources/raw_pages/2026-09-21_54.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 16
-     }
+     },
+     "_pre_v2_5_15_specs_count": 83,
+     "_pre_v2_5_15_content_preview_preview": "Линейка NHA (Non-Humanoid Штурм) — гусеничные моби..."
     },
     {
      "id": "NHA-30",
@@ -23938,7 +23938,6 @@
      "manufacturer": "Скайнет",
      "first_appearance": "Terminator Genisys: Future War (2017, Plarium)",
      "tier": 5,
-     "specs_count": 83,
      "specs": {
       "Параметр": "Значение",
       "Изотоп": "Am-241, 50 кг (в виде AmO₂ — 56,5 кг)",
@@ -23991,7 +23990,6 @@
       "РИТЭГ",
       "Ti-6Al-4V"
      ],
-     "content_preview": "Линейка NHA (Non-Humanoid Штурм) — гусеничные мобильные огневые точки с поворотной рубкой и плазменным вооружением. 2000 кг Масса 3000 Вт Энергия (РИТЭГ) 50 кВт Плазменная пушка (пик) $15 млн Стоимость 20 недель Сборка 120+ лет Ресурс NHA Гусеничный Поворотная рубка Плазменное оружие Am-241 Обзор NHA-10 «Смерч» — средняя по массе огневая платформа, занимающая нишу между тяжёлым HK-Tank (5000 кг) и лёгкими наземными единицами. Рубка вращается на 360°, что даёт быстрый перенос огня без маневриро",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "physics_verification": {
@@ -24071,7 +24069,9 @@
       "html_source": "sources/raw_pages/2026-09-21_54.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 16
-     }
+     },
+     "_pre_v2_5_15_specs_count": 83,
+     "_pre_v2_5_15_content_preview_preview": "Линейка NHA (Non-Humanoid Штурм) — гусеничные моби..."
     },
     {
      "id": "M-25",
@@ -24161,8 +24161,6 @@
        "variants": "Model A1 (1990-1993), Improved Gain Model A2 (2008+), High Gain Model A3 (2011-2018), replaced  M95A1 в 2018"
       }
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Westinghouse M-25 40-watt Phased Plasma Pulse-Gun (WM-25) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -24240,7 +24238,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_20"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_20",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Westinghouse M-25 40-..."
     },
     {
      "id": "M-27",
@@ -24309,8 +24309,6 @@
       "Spec: type": "Phased Plasma Pulse Rifle",
       "Spec: manufacturer": "Westinghouse"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Westinghouse M-27 Phased Plasma Pulse Rifle — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -24393,7 +24391,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Westinghouse M-27 Pha..."
     },
     {
      "id": "R95",
@@ -24461,8 +24461,6 @@
       "НИОКР надбавка": "5-30%  component стоимость",
       "Spec: type": "Plasma Rifle"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Скайнет Plasma R95 — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -24545,7 +24543,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Скайнет Plasma R95 — ..."
     },
     {
      "id": "V96",
@@ -24615,8 +24615,6 @@
       "Spec: rate_of_fire": "350 RPM",
       "Spec: users": "T-820, T-825V"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Скайнет Plasma V96 — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -24699,7 +24697,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Скайнет Plasma V96 — ..."
     },
     {
      "id": "PLM40",
@@ -24769,8 +24769,6 @@
       "Spec: capacity": "200 rounds",
       "Spec: best_against": "T-400, T-500 (older Endos)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. PLM40 Plasma Rifle — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -24853,7 +24851,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. PLM40 Plasma Rifle — ..."
     },
     {
      "id": "X-90",
@@ -24921,8 +24921,6 @@
       "НИОКР надбавка": "5-30%  component стоимость",
       "Spec: type": "Plasma Оружие"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. X-90 — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -25005,7 +25003,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. X-90 — basic specs (n..."
     },
     {
      "id": "RBS-80",
@@ -25074,8 +25074,6 @@
       "Spec: type": "Plasma Cannon 1st-gen",
       "Spec: generation": "first"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. RBS-80 Plasma Cannon — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -25158,7 +25156,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. RBS-80 Plasma Cannon ..."
     },
     {
      "id": "RSB-80",
@@ -25228,8 +25228,6 @@
       "Spec: barrels": "6 (rotary)",
       "Spec: firing_mode": "high cyclic rate"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. RSB-80 Plasma Миниган — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -25312,7 +25310,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. RSB-80 Plasma Миниган..."
     },
     {
      "id": "VSB-90",
@@ -25381,8 +25381,6 @@
       "Spec: type": "Plasma Миниган 2nd-gen",
       "Spec: manufacturer": "General Dynamics"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. VSB-90 Plasma Миниган — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -25465,7 +25463,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. VSB-90 Plasma Миниган..."
     },
     {
      "id": "VSB-95",
@@ -25533,8 +25533,6 @@
       "НИОКР надбавка": "5-30%  component стоимость",
       "Spec: type": "Plasma Оружие"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. VSB-95 — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -25617,7 +25615,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. VSB-95 — basic specs ..."
     },
     {
      "id": "Скайнет_Штурм_Cannon",
@@ -25686,8 +25686,6 @@
       "Spec: type": "Тяжёлый Plasma Cannon",
       "Spec: alternate_name": "Term Cannon"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Скайнет Штурм Cannon (Term Cannon) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -25770,7 +25768,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Скайнет Штурм Cannon ..."
     },
     {
      "id": "M-95",
@@ -25839,8 +25839,6 @@
       "Spec: type": "Railgun",
       "Spec: replaces": "M-25 (2018)"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Westinghouse M-95 Railgun — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -25923,7 +25921,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Westinghouse M-95 Rai..."
     },
     {
      "id": "TX_Plasma_Cannon",
@@ -25990,8 +25990,6 @@
       "Per-unit стоимость": "see стоимость_breakdown.итого_оценка",
       "НИОКР надбавка": "5-30%  component стоимость"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. T-X Built-в Plasma Cannon — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -26074,7 +26072,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-X Built-в Plasma Ca..."
     },
     {
      "id": "TX_Flamethrower",
@@ -26141,8 +26141,6 @@
       "Per-unit стоимость": "see стоимость_breakdown.итого_оценка",
       "НИОКР надбавка": "5-30%  component стоимость"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. T-X Built-в Flamethrower — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -26225,7 +26223,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-X Built-в Flamethro..."
     },
     {
      "id": "TX_Grenade_Launcher",
@@ -26292,8 +26292,6 @@
       "Per-unit стоимость": "see стоимость_breakdown.итого_оценка",
       "НИОКР надбавка": "5-30%  component стоимость"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. T-X Built-в Grenade Launcher — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -26376,7 +26374,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-X Built-в Grenade L..."
     },
     {
      "id": "TX_Circular_Saw",
@@ -26443,8 +26443,6 @@
       "Per-unit стоимость": "see стоимость_breakdown.итого_оценка",
       "НИОКР надбавка": "5-30%  component стоимость"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. T-X Built-в Circular Saw — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -26527,7 +26525,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-X Built-в Circular ..."
     },
     {
      "id": "TX_Nanotech_Injectors",
@@ -26596,8 +26596,6 @@
       "Spec: type": "Nanotechnological",
       "Spec: purpose": "Anti-Terminator hacking"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. T-X Nanotechnological Injectors — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -26680,7 +26678,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-X Nanotechnological..."
     },
     {
      "id": "TX_Retractable_Claw",
@@ -26748,8 +26748,6 @@
       "НИОКР надбавка": "5-30%  component стоимость",
       "Spec: type": "Melee"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. T-X Retractable Claw — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -26832,7 +26830,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-X Retractable Claw ..."
     },
     {
      "id": "HK_Plasma_Cannon_100kW",
@@ -26904,8 +26904,6 @@
       "Spec: effective_дальность": "50-100 m",
       "Spec: muzzle_velocity": "~3 km/s"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. HK-Tank Plasma Cannon (100 kW spheromak) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -26988,7 +26986,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. HK-Tank Plasma Cannon..."
     },
     {
      "id": "NHA_Plasma_Cannon_50kW",
@@ -26998,7 +26998,6 @@
      "manufacturer": "Скайнет",
      "first_appearance": "Terminator Genisys: Future War (2017 mobile game)",
      "armament": "50 kW плазменная пушка, 30-60m effective дальность, 250 kJ per shot, ~2 km/s plasma velocity",
-     "specs_count": 83,
      "specs": {
       "Параметр": "Значение",
       "Изотоп": "Am-241, 50 кг (в виде AmO₂ — 56,5 кг)",
@@ -27056,7 +27055,6 @@
       "РИТЭГ",
       "Ti-6Al-4V"
      ],
-     "content_preview": "Линейка NHA (Non-Humanoid Штурм) — гусеничные мобильные огневые точки с поворотной рубкой и плазменным вооружением. 2000 кг Масса 3000 Вт Энергия (РИТЭГ) 50 кВт Плазменная пушка (пик) $15 млн Стоимость 20 недель Сборка 120+ лет Ресурс NHA Гусеничный Поворотная рубка Плазменное оружие Am-241 Обзор NHA-10 «Смерч» — средняя по массе огневая платформа, занимающая нишу между тяжёлым HK-Tank (5000 кг) и лёгкими наземными единицами. Рубка вращается на 360°, что даёт быстрый перенос огня без маневриро",
      "alice_imported": true,
      "alice_source": "concepts/alisa_14_модельs_specs.json",
      "verification_status": "правдоподобно",
@@ -27147,7 +27145,9 @@
       "html_source": "sources/raw_pages/2026-09-21_54.html",
       "verified_date": "2026-10-20T08:40:40.358155+00:00",
       "migrated_specs_count": 16
-     }
+     },
+     "_pre_v2_5_15_specs_count": 83,
+     "_pre_v2_5_15_content_preview_preview": "Линейка NHA (Non-Humanoid Штурм) — гусеничные моби..."
     },
     {
      "id": "Harvester_Plasma_Cannon",
@@ -27216,8 +27216,6 @@
       "Spec: type": "Plasma Cannon",
       "Spec: purpose": "Suppression"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Harvester Plasma Cannon — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -27300,7 +27298,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Harvester Plasma Cann..."
     },
     {
      "id": "FLK_Cannon",
@@ -27368,8 +27368,6 @@
       "НИОКР надбавка": "5-30%  component стоимость",
       "Spec: type": "Plasma Cannon"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. FLK Cannon (Flyer Killer Cannon) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -27452,7 +27450,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. FLK Cannon (Flyer Kil..."
     },
     {
      "id": "LSA_Machine_Gun",
@@ -27520,8 +27520,6 @@
       "НИОКР надбавка": "5-30%  component стоимость",
       "Spec: type": "Machine Gun"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. LSA Machine Gun — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -27604,7 +27602,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. LSA Machine Gun — bas..."
     },
     {
      "id": "Mimetic_Polyalloy_Оружиеs",
@@ -27673,8 +27673,6 @@
       "Spec: type": "Melee (shapeshifted)",
       "Spec: material": "Mimetic polyalloy"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Mimetic Polyalloy Melee Оружиеs (T-1000/T-1001) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -27757,7 +27755,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Mimetic Polyalloy Mel..."
     },
     {
      "id": "Spider_Bomb",
@@ -27826,8 +27826,6 @@
       "Spec: type": "Автономный Explosive",
       "Spec: platform": "Spider chassis"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Spider Bomb — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -27910,7 +27908,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Spider Bomb — basic s..."
     },
     {
      "id": "Spider_Мина",
@@ -27979,8 +27979,6 @@
       "Spec: type": "Автономный Мина",
       "Spec: platform": "Spider chassis"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Spider Мина — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -28063,7 +28061,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Spider Мина — basic s..."
     },
     {
      "id": "Seeker",
@@ -28131,8 +28131,6 @@
       "НИОКР надбавка": "5-30%  component стоимость",
       "Spec: type": "Автономный Seeker"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Seeker — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -28215,7 +28213,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Seeker — basic specs ..."
     },
     {
      "id": "ARTIE",
@@ -28283,8 +28283,6 @@
       "НИОКР надбавка": "5-30%  component стоимость",
       "Spec: type": "Автономный"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. ARTIE — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -28367,7 +28365,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. ARTIE — basic specs (..."
     },
     {
      "id": "IAD-ChemTech",
@@ -28435,8 +28435,6 @@
       "НИОКР надбавка": "5-30%  component стоимость",
       "Spec: type": "Chemical"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. IAD-ChemTech — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -28519,7 +28517,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. IAD-ChemTech — basic ..."
     },
     {
      "id": "Toxin_Coated_Spike",
@@ -28587,8 +28587,6 @@
       "НИОКР надбавка": "5-30%  component стоимость",
       "Spec: type": "Chemical Melee"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Toxin Coated Spike — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -28671,7 +28669,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Toxin Coated Spike — ..."
     },
     {
      "id": "Nurse_Hobson",
@@ -28739,8 +28739,6 @@
       "НИОКР надбавка": "5-30%  component стоимость",
       "Spec: type": "Special"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Nurse Hobson — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -28823,7 +28821,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Nurse Hobson — basic ..."
     },
     {
      "id": "Скайнет_Turret",
@@ -28891,8 +28891,6 @@
       "НИОКР надбавка": "5-30%  component стоимость",
       "Spec: type": "Stationary Turret"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Скайнет Turret — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -28975,7 +28973,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Скайнет Turret — basi..."
     },
     {
      "id": "Arm_Mounted_Gatling_Gun",
@@ -29044,8 +29044,6 @@
       "Spec: type": "Dual Gatling",
       "Spec: platform": "T-835 гусеничный variant  T-800"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Arm-Mounted Gatling Gun (T-835) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -29128,7 +29126,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Arm-Mounted Gatling G..."
     },
     {
      "id": "FN_F2000",
@@ -29198,8 +29198,6 @@
       "Spec: caliber": "5.56×45mm NATO",
       "Spec: manufacturer": "FN Herstal"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. FN F2000 (Скайнет-used prop) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -29282,7 +29280,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. FN F2000 (Скайнет-use..."
     },
     {
      "id": "Миниган_Скайнет",
@@ -29350,8 +29350,6 @@
       "НИОКР надбавка": "5-30%  component стоимость",
       "Spec: type": "Ballistic Миниган"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Миниган (Скайнет variant) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -29434,7 +29432,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Миниган (Скайнет vari..."
     },
     {
      "id": "FL-4H_v4",
@@ -29511,8 +29511,6 @@
       "Spec: срок жизни": "88+ years (Am-241 РИТЭГ мощностьed)",
       "Spec: стоимость": "~$3.5M"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. ФЛ-4H v4 (Alice's современный directed-energy оружие) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -29596,7 +29594,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. ФЛ-4H v4 (Alice's сов..."
     },
     {
      "id": "M134_Миниган_Скайнет",
@@ -29667,8 +29667,6 @@
       "Spec: rate_of_fire": "2000-6000 rpm",
       "Spec: muzzle_velocity": "853 m/s"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. M134 Миниган (Скайнет-mounted) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -29751,7 +29749,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. M134 Миниган (Скайнет..."
     },
     {
      "id": "Gatling_600rpm_T70",
@@ -29821,8 +29821,6 @@
       "Spec: rate_of_fire": "600 rpm",
       "Spec: feature": "Motion-Tracking Laser Designator"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. T-70 Gatling Gun (600 rpm с Motion-Tracking Laser Designator) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -29905,7 +29903,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. T-70 Gatling Gun (600..."
     },
     {
      "id": "Rev9_Polyalloy_Оружиеs",
@@ -29974,8 +29974,6 @@
       "Spec: type": "Гибрид (polyalloy melee + firearms)",
       "Spec: split_capability": "endoskeleton + polyalloy halves"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. Rev-9 Polyalloy Оружиеs (endoskeleton half) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -30058,7 +30056,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. Rev-9 Polyalloy Оружи..."
     },
     {
      "id": "EMP_emitter_NHA10",
@@ -30127,8 +30127,6 @@
       "Spec: type": "EMP",
       "Spec: energy": "100 kJ per pulse"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. EMP Emitter (NHA-10 variant) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -30211,7 +30209,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. EMP Emitter (NHA-10 v..."
     },
     {
      "id": "APKWS_Rockets",
@@ -30280,8 +30280,6 @@
       "Spec: type": "Guided Rockets",
       "Spec: count": "12"
      },
-     "specs_count": 54,
-     "content_preview": "Generated из archive record. APKWS Rockets (HK-Tank) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -30364,7 +30362,9 @@
        }
       }
      },
-     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21"
+     "iteration_verification_status": "верифицировано_canonical_v1_0_f_21",
+     "_pre_v2_5_15_specs_count": 54,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. APKWS Rockets (HK-Tan..."
     },
     {
      "id": "GRACE-L",
@@ -30475,8 +30475,6 @@
       "Endoskeleton.verification.verification_method": "Fandom Аугмент-concept extrapolation",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 52,
-     "content_preview": "Generated из archive record. GRACE-L Лёгкий Инфильтратор (augmented human) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -30569,7 +30567,9 @@
        "verification_method": "Fandom Аугмент-concept extrapolation",
        "h7_per_parameter_verification": true
       }
-     }
+     },
+     "_pre_v2_5_15_specs_count": 52,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. GRACE-L Лёгкий Инфиль..."
     },
     {
      "id": "GRACE-S",
@@ -30681,8 +30681,6 @@
       "Endoskeleton.verification.verification_method": "Direct canon из Dark Fate 2019",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 53,
-     "content_preview": "Generated из archive record. GRACE-S Стандартный Аугмент (Грейс Харпер class) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -30775,7 +30773,9 @@
        "verification_method": "Direct canon из Dark Fate 2019",
        "h7_per_parameter_verification": true
       }
-     }
+     },
+     "_pre_v2_5_15_specs_count": 53,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. GRACE-S Стандартный А..."
     },
     {
      "id": "GRACE-H",
@@ -30874,8 +30874,6 @@
       "Endoskeleton.verification.verification_method": "Extrapolation из Аугмент-concept",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 52,
-     "content_preview": "Generated из archive record. GRACE-H Тяжёлый Штурм (augmented human) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -30968,7 +30966,9 @@
        "verification_method": "Extrapolation из Аугмент-concept",
        "h7_per_parameter_verification": true
       }
-     }
+     },
+     "_pre_v2_5_15_specs_count": 52,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. GRACE-H Тяжёлый Штурм..."
     },
     {
      "id": "GRACE-X",
@@ -31083,8 +31083,6 @@
       "Endoskeleton.verification.verification_method": "Direct canon из Salvation 2009 (Кейт Коннор quote)",
       "Endoskeleton.verification.h7_per_parameter_verification": "True"
      },
-     "specs_count": 55,
-     "content_preview": "Generated из archive record. GRACE-X Экстремальный Гибрид (T-950-class, Маркус Райт / I-950 canon) — basic specs (not Alice-верифицировано).",
      "verification_status": "не_верифицировано",
      "web_sources": [
       {
@@ -31178,7 +31176,9 @@
        "verification_method": "Direct canon из Salvation 2009 (Кейт Коннор quote)",
        "h7_per_parameter_verification": true
       }
-     }
+     },
+     "_pre_v2_5_15_specs_count": 55,
+     "_pre_v2_5_15_content_preview_preview": "Generated из archive record. GRACE-X Экстремальный..."
     }
    ],
    "verification": {
@@ -48948,20 +48948,6 @@
    ],
    "desc": "Reality Issues — расхождения файл↔web"
   },
-  "reg_mta": {
-   "name": "_meta",
-   "prefix": "mta",
-   "count": 0,
-   "records": [],
-   "desc": "Метаданные архива (формализованный)"
-  },
-  "reg_ver": {
-   "name": "versions",
-   "prefix": "ver",
-   "count": 0,
-   "records": [],
-   "desc": "Версии архива для tracking"
-  },
   "reg_vrd": {
    "name": "verdicts",
    "prefix": "vrd",
@@ -49720,13 +49706,6 @@
     }
    ],
    "desc": "Verdicts — результаты верификации"
-  },
-  "reg_mlg": {
-   "name": "maintenance_log",
-   "prefix": "mlg",
-   "count": 0,
-   "records": [],
-   "desc": "Журнал обслуживания"
   },
   "reg_ext": {
    "name": "external_sources",
@@ -52347,20 +52326,6 @@
     }
    ],
    "desc": "Внешние web-источники"
-  },
-  "reg_num": {
-   "name": "numeric_parameters",
-   "prefix": "num",
-   "count": 0,
-   "records": [],
-   "desc": "Числовые параметры для physics"
-  },
-  "reg_typ": {
-   "name": "subsystem_types",
-   "prefix": "typ",
-   "count": 0,
-   "records": [],
-   "desc": "Типы подсистем"
   },
   "reg_cfb": {
    "name": "common_field_blocks",
@@ -64749,106 +64714,6 @@
     }
    ],
    "desc": "Verification registry"
-  },
-  "reg_err": {
-   "registry_name": "errors",
-   "schema_field": "reg_err",
-   "prefix": "err",
-   "count": 12,
-   "records": [
-    {
-     "id": "err001",
-     "error_code": "E1",
-     "description": "ТЭГ мощность 1500Вт (невозможно, max 322Вт)",
-     "status": "historical",
-     "discovered_in": "v1.0-f.9",
-     "fixed_in": null
-    },
-    {
-     "id": "err002",
-     "error_code": "E2",
-     "description": "Am-241 8.5kg→771W ERROR (max 327W)",
-     "status": "fixed",
-     "fixed_in": "v10.1 → 17.2kg→782W"
-    },
-    {
-     "id": "err003",
-     "error_code": "E10",
-     "description": "T-1 weight 120kg vs 150kg (components sum)",
-     "status": "fixed",
-     "fixed_in": "v1.42"
-    },
-    {
-     "id": "err004",
-     "error_code": "E11",
-     "description": "Akida neurons 10M/60M/80M/100M → 1.2M/7.2M/9.6M/12M",
-     "status": "fixed",
-     "fixed_in": "v1.42"
-    },
-    {
-     "id": "err005",
-     "error_code": "E12",
-     "description": "CFRP T1100G '7 ГПа' = tensile STRENGTH (modulus 324 ГПа)",
-     "status": "fixed",
-     "fixed_in": "v1.42"
-    },
-    {
-     "id": "err006",
-     "error_code": "E13",
-     "description": "Rolls-Royce LiftSystem 24 kN → 89 kN (20,000 lb)",
-     "status": "fixed",
-     "fixed_in": "v1.42"
-    },
-    {
-     "id": "err007",
-     "error_code": "E14",
-     "description": "T-3000 has NO isotope — magnetic field + machine-phase matter",
-     "status": "documented",
-     "fixed_in": "v1.42"
-    },
-    {
-     "id": "err008",
-     "error_code": "E15",
-     "description": "T-5000 has NO isotope — ionized air particles + Skynet consciousness",
-     "status": "documented",
-     "fixed_in": "v1.42"
-    },
-    {
-     "id": "err009",
-     "error_code": "E16",
-     "description": "NHA-10 misclassified as Alice-only concept — actually canonical from Future War 2017",
-     "status": "fixed",
-     "fixed_in": "v1.42"
-    },
-    {
-     "id": "err010",
-     "error_code": "E17",
-     "description": "FPSE Stirling lifetime underestimated (14y design min → 30-50+y demonstrated)",
-     "status": "fixed",
-     "fixed_in": "v1.42"
-    },
-    {
-     "id": "err011",
-     "error_code": "E18",
-     "description": "Electronics degradation ~30y → solved by 10 Alice solutions (50+y)",
-     "status": "resolved",
-     "fixed_in": "v1.42"
-    },
-    {
-     "id": "err_summary_1",
-     "type": "errors_summary",
-     "data": {
-      "E17_NEW_v24": "E17: FPSE Stirling engine lifetime was underestimated at 14+ years. The 14-year figure was NASA ASRG design MINIMUM requirement for the cancelled 2013 program, NOT the maximum achievable. Actual FPSE units demonstrate 30+ years (Sunpower M77, NASA SP-100). Corrected to 30-50+ years with maintenance (gas refill, alternator rewind at 30+ years).",
-      "E18_RESOLVED_v26": "E18 (RESOLVED): Stirling engine lifetime concerns (5 specific failure modes) — ALL 5 problems solved by Alice: gas leakage, alternator insulation, gas contamination, hot-end creep, flexure bearing fatigue. Stirling no longer a bottleneck."
-     }
-    }
-   ],
-   "verification": {
-    "source_url": "Multiple web-verified sources",
-    "authority_tier": 2,
-    "confidence": 0.9,
-    "h7_per_parameter_verification": true
-   }
   },
   "reg_dgp": {
    "name": "degradation_profiles",
@@ -319466,58 +319331,6 @@
     "content_preview"
    ]
   },
-  "phase_4_5_completed": {
-   "date": "2026-10-20",
-   "alice_enhanced_models": 31,
-   "basic_specs_generated": 0,
-   "total_models_with_specs": 162,
-   "total_models_with_cost_breakdown": 162,
-   "total_models_with_physics_verification": 162,
-   "total_models_with_verification_status": 162,
-   "total_models_with_web_sources": 162
-  },
-  "phase_6_9_completed": {
-   "date": "2026-10-20",
-   "expanded_specs": 132,
-   "cost_breakdown_added": 131,
-   "physics_verification_added": 131,
-   "web_sources_added": 162
-  },
-  "phase_6_final_padding": true,
-  "phase_10_completed": {
-   "date": "2026-10-20",
-   "models_improved": 0
-  },
-  "dedup_completed": {
-   "date": "2026-10-20",
-   "issues_found": 0,
-   "models_fixed": 0,
-   "verdict": "ARCHIVE IS CLEAN — NO DUPLICATES",
-   "checks_performed": 11
-  },
-  "phase_12_uniqification": {
-   "date": "2026-10-20",
-   "models_updated": 130,
-   "cost_breakdown_unique_before": 22,
-   "cost_breakdown_unique_after": 143,
-   "physics_verification_unique_before": 20,
-   "physics_verification_unique_after": 142
-  },
-  "phase_13_russian_translation": {
-   "date": "2026-10-20",
-   "models_translated": 162,
-   "translation_method": "comprehensive translation map + technical terms preserved"
-  },
-  "phase_13b_keys_restored": {
-   "date": "2026-10-20",
-   "records_fixed": 162,
-   "rationale": "field keys должны оставаться English (для schema compliance); только values переведены"
-  },
-  "phase_v1_8_0_template_marking": {
-   "date": "2026-10-20",
-   "models_marked": 95,
-   "suggestions": "S9 + S10"
-  },
   "archive_version": "v1.80",
   "schema_version": "1.8.0",
   "created_at": "2026-10-20T06:53:49.676187+00:00",
@@ -319954,18 +319767,6 @@
   },
   "pipeline_version": "v3.0",
   "schema_read_at_runtime": true,
-  "restructuring_completed": {
-   "date": "2026-10-20T07:24:59.596560+00:00",
-   "fields_moved": 18,
-   "from": "top-level",
-   "to": [
-    "_meta",
-    "root_block",
-    "registries.reg_vrf",
-    "registries.reg_err"
-   ],
-   "result": "top-level now has only 5 required keys per archive_contract"
-  },
   "alice_specs_verification": {
    "date": "2026-10-20T08:40:40.358155+00:00",
    "models_parsed": 14,
@@ -320030,11 +319831,6 @@
    "components": 4,
    "updated": 11
   },
-  "template_based_completed": {
-   "date": "2026-10-20T09:24:45.373910+00:00",
-   "updated": 322,
-   "concrete_pct": "72%"
-  },
   "verified_from_1_10_html": {
    "date": "2026-10-20T09:43:51.149405+00:00",
    "source_file": "sources/raw_pages/1-10.html (2.7 MB)",
@@ -320083,21 +319879,6 @@
     "T-888": "Ta-10W + WC-Co inserts (coltan hyper-alloy)"
    },
    "verification_source": "1-10.html manual read + web-verified (commit 362129f)"
-  },
-  "comprehensive_fix_v1": {
-   "date": "2026-10-20T16:40:27.579776+00:00",
-   "task1_template_based_fixed": 250,
-   "task2_proportional_estimate_fixed": 27,
-   "task3_alice_html_web_verified": 42,
-   "skipped": 147,
-   "canon_baselines_count": 40,
-   "canon_baselines_sources": "terminator.fandom.com + Wikipedia + kaiju.wikidot (2026-10-20)"
-  },
-  "comprehensive_fix_v2_extended": {
-   "date": "2026-10-20T16:41:39.610129+00:00",
-   "additional_fixed": 145,
-   "still_skipped": 2,
-   "method": "variant inheritance (T-7xx→T-700, T-9xx→T-900, T-888 variants) + category fallback"
   },
   "industrial_datasheet_verified": {
    "date": "2026-10-20T16:49:26.502971+00:00",
@@ -320538,6 +320319,6 @@
    "NOT_canon_for"
   ]
  },
- "archive_version": "v1.14",
+ "archive_version": "v1.80",
  "schema_version": "1.8.0"
 }
