@@ -193161,7 +193161,7 @@
    "registry_name": "materials",
    "schema_field": "reg_mat",
    "prefix": "mat",
-   "count": 138,
+   "count": 139,
    "records": [
     {
      "identity": {
@@ -202043,6 +202043,60 @@
      "classification": {
       "reality_status": "REAL",
       "confidence_score": 0.93,
+      "usage_status": "in_use",
+      "verification_status": "VERIFIED"
+     }
+    },
+    {
+     "identity": {
+      "id": "mat021b",
+      "name": "Zylon PBO Fiber (poly(p-phenylene-2,6-benzobisoxazole))",
+      "category": "structural_fiber"
+     },
+     "properties": {
+      "density_kg_m3": 1540,
+      "tensile_strength_gpa": 5.8,
+      "tensile_strength_mpa": 5800,
+      "youngs_modulus_gpa": 270,
+      "elongation_pct": 2.5,
+      "decomposition_temp_c": 650,
+      "limiting_oxygen_index": 68,
+      "melting_point_c": null,
+      "color": "gold/brown (PBO natural)",
+      "uv_resistance": "poor (requires coating for outdoor use)",
+      "compressive_strength": "poor (331 MPa, but tensile is 5800 MPa)",
+      "chemical_resistance": "excellent (solvent-resistant, strong acid attacks)",
+      "moisture_regain_pct": 0.6,
+      "available_forms": [
+       "continuous filament yarn",
+       "spun yarn",
+       "staple fiber",
+       "chopped fiber"
+      ],
+      "yarn_counts_dtex": "166-1992 filaments, count 273-3000 dtex",
+      "manufacturer": "Toyobo Co. (Japan)",
+      "invented": "1980s by SRI International",
+      "typical_use": "McKibben PAM outer sleeve (best tensile), ballistic vests, Mars rovers, tennis racquets",
+      "description": "PBO (Zylon) — next-generation super fiber, 1.6× stronger than Kevlar, stiffer than steel. Best McKibben sleeve material."
+     },
+     "provenance": {
+      "sources": [
+       "Wikipedia Zylon",
+       "aramid.com Zylon PBO technical sheet",
+       "cortlandinternational.com Zylon rope specs",
+       "Teijin Frontier USA Zylon product page"
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Zylon",
+      "verified": true,
+      "verification_date": "2026-10-27T04:18:50.862744+00:00",
+      "verification_source": "Wikipedia + aramid.com + Cortland + Teijin",
+      "wikipedia_summary": "Zylon (PBO) — poly(p-phenylene-2,6-benzobisoxazole) — 5.8 GPa tensile strength, 1.6× Kevlar, 270 GPa modulus (stiffer than steel), 650°C decomposition. Used in ballistic vests, Mars rovers, McKibben PAM.",
+      "description": "Zylon PBO — strongest synthetic McKibben sleeve material."
+     },
+     "classification": {
+      "reality_status": "REAL",
+      "reality_note": "Real commercial product (Toyobo Co., Japan)",
+      "confidence_score": 0.95,
       "usage_status": "in_use",
       "verification_status": "VERIFIED"
      }
@@ -486852,7 +486906,7 @@
      "core_params": {
       "default_dims_mm": "Ø70×350mm",
       "default_mass_kg_each": 0.375,
-      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Zylon PBO outer sleeve (BEST: 5.8 GPa tensile, 1.6× Kevlar; alt: Kevlar XP 600D) + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM v2.5.7",
       "scaling": "anatomical",
       "instance_count": 4,
       "first_seen_in": "T-800",
@@ -487006,7 +487060,8 @@
        "mat081",
        "mat090",
        "mat017",
-       "mat021"
+       "mat021",
+       "mat021b"
       ],
       "mckibben_components_v2_5_5": {
        "bladder_materials": [
@@ -487034,7 +487089,94 @@
        ],
        "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
        "updated_at": "2026-10-27T04:06:00.563629+00:00",
-       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study",
+       "v2_5_7_upgrade": {
+        "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+        "best_alternatives": [
+         "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+         "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+         "mat163 Nylon — 1.0 GPa, classic but weak",
+         "mat033b Polyester — 1.1 GPa, alternative to nylon"
+        ],
+        "sleeve_materials_comparison": {
+         "mat021b_Zylon_PBO": {
+          "tensile_gpa": 5.8,
+          "modulus_gpa": 270,
+          "density": 1540,
+          "temp_c": 650
+         },
+         "carbon_fiber": {
+          "tensile_gpa": 3.5,
+          "modulus_gpa": 230,
+          "density": 1760
+         },
+         "mat053_Kevlar": {
+          "tensile_gpa": 2.8,
+          "modulus_gpa": 109,
+          "density": 1440,
+          "temp_c": 550
+         },
+         "mat163_Nylon": {
+          "tensile_gpa": 1.0,
+          "modulus_gpa": 5,
+          "density": 1150
+         },
+         "mat033b_Polyester": {
+          "tensile_gpa": 1.1,
+          "modulus_gpa": 15,
+          "density": 1380
+         }
+        },
+        "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+        "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+        "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+        "updated_at": "2026-10-27T04:18:50.862784+00:00",
+        "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
+       }
+      },
+      "pre_v2_5_7_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "mckibben_layers_v2_5_7": {
+       "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+       "best_alternatives": [
+        "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+        "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+        "mat163 Nylon — 1.0 GPa, classic but weak",
+        "mat033b Polyester — 1.1 GPa, alternative to nylon"
+       ],
+       "sleeve_materials_comparison": {
+        "mat021b_Zylon_PBO": {
+         "tensile_gpa": 5.8,
+         "modulus_gpa": 270,
+         "density": 1540,
+         "temp_c": 650
+        },
+        "carbon_fiber": {
+         "tensile_gpa": 3.5,
+         "modulus_gpa": 230,
+         "density": 1760
+        },
+        "mat053_Kevlar": {
+         "tensile_gpa": 2.8,
+         "modulus_gpa": 109,
+         "density": 1440,
+         "temp_c": 550
+        },
+        "mat163_Nylon": {
+         "tensile_gpa": 1.0,
+         "modulus_gpa": 5,
+         "density": 1150
+        },
+        "mat033b_Polyester": {
+         "tensile_gpa": 1.1,
+         "modulus_gpa": 15,
+         "density": 1380
+        }
+       },
+       "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+       "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+       "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+       "updated_at": "2026-10-27T04:18:50.862784+00:00",
+       "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
       }
      },
      "inherited_params": {
@@ -487382,7 +487524,7 @@
      "core_params": {
       "default_dims_mm": "Ø60×400mm",
       "default_mass_kg_each": 0.4,
-      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Zylon PBO outer sleeve (BEST: 5.8 GPa tensile, 1.6× Kevlar; alt: Kevlar XP 600D) + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM v2.5.7",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -487535,7 +487677,8 @@
        "mat081",
        "mat090",
        "mat017",
-       "mat021"
+       "mat021",
+       "mat021b"
       ],
       "mckibben_components_v2_5_5": {
        "bladder_materials": [
@@ -487563,7 +487706,94 @@
        ],
        "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
        "updated_at": "2026-10-27T04:06:00.563708+00:00",
-       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study",
+       "v2_5_7_upgrade": {
+        "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+        "best_alternatives": [
+         "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+         "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+         "mat163 Nylon — 1.0 GPa, classic but weak",
+         "mat033b Polyester — 1.1 GPa, alternative to nylon"
+        ],
+        "sleeve_materials_comparison": {
+         "mat021b_Zylon_PBO": {
+          "tensile_gpa": 5.8,
+          "modulus_gpa": 270,
+          "density": 1540,
+          "temp_c": 650
+         },
+         "carbon_fiber": {
+          "tensile_gpa": 3.5,
+          "modulus_gpa": 230,
+          "density": 1760
+         },
+         "mat053_Kevlar": {
+          "tensile_gpa": 2.8,
+          "modulus_gpa": 109,
+          "density": 1440,
+          "temp_c": 550
+         },
+         "mat163_Nylon": {
+          "tensile_gpa": 1.0,
+          "modulus_gpa": 5,
+          "density": 1150
+         },
+         "mat033b_Polyester": {
+          "tensile_gpa": 1.1,
+          "modulus_gpa": 15,
+          "density": 1380
+         }
+        },
+        "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+        "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+        "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+        "updated_at": "2026-10-27T04:18:50.862784+00:00",
+        "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
+       }
+      },
+      "pre_v2_5_7_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "mckibben_layers_v2_5_7": {
+       "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+       "best_alternatives": [
+        "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+        "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+        "mat163 Nylon — 1.0 GPa, classic but weak",
+        "mat033b Polyester — 1.1 GPa, alternative to nylon"
+       ],
+       "sleeve_materials_comparison": {
+        "mat021b_Zylon_PBO": {
+         "tensile_gpa": 5.8,
+         "modulus_gpa": 270,
+         "density": 1540,
+         "temp_c": 650
+        },
+        "carbon_fiber": {
+         "tensile_gpa": 3.5,
+         "modulus_gpa": 230,
+         "density": 1760
+        },
+        "mat053_Kevlar": {
+         "tensile_gpa": 2.8,
+         "modulus_gpa": 109,
+         "density": 1440,
+         "temp_c": 550
+        },
+        "mat163_Nylon": {
+         "tensile_gpa": 1.0,
+         "modulus_gpa": 5,
+         "density": 1150
+        },
+        "mat033b_Polyester": {
+         "tensile_gpa": 1.1,
+         "modulus_gpa": 15,
+         "density": 1380
+        }
+       },
+       "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+       "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+       "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+       "updated_at": "2026-10-27T04:18:50.862784+00:00",
+       "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
       }
      },
      "inherited_params": {
@@ -487911,7 +488141,7 @@
      "core_params": {
       "default_dims_mm": "Ø50×200mm",
       "default_mass_kg_each": 0.3,
-      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Zylon PBO outer sleeve (BEST: 5.8 GPa tensile, 1.6× Kevlar; alt: Kevlar XP 600D) + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM v2.5.7",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -488064,7 +488294,8 @@
        "mat081",
        "mat090",
        "mat017",
-       "mat021"
+       "mat021",
+       "mat021b"
       ],
       "mckibben_components_v2_5_5": {
        "bladder_materials": [
@@ -488092,7 +488323,94 @@
        ],
        "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
        "updated_at": "2026-10-27T04:06:00.563717+00:00",
-       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study",
+       "v2_5_7_upgrade": {
+        "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+        "best_alternatives": [
+         "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+         "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+         "mat163 Nylon — 1.0 GPa, classic but weak",
+         "mat033b Polyester — 1.1 GPa, alternative to nylon"
+        ],
+        "sleeve_materials_comparison": {
+         "mat021b_Zylon_PBO": {
+          "tensile_gpa": 5.8,
+          "modulus_gpa": 270,
+          "density": 1540,
+          "temp_c": 650
+         },
+         "carbon_fiber": {
+          "tensile_gpa": 3.5,
+          "modulus_gpa": 230,
+          "density": 1760
+         },
+         "mat053_Kevlar": {
+          "tensile_gpa": 2.8,
+          "modulus_gpa": 109,
+          "density": 1440,
+          "temp_c": 550
+         },
+         "mat163_Nylon": {
+          "tensile_gpa": 1.0,
+          "modulus_gpa": 5,
+          "density": 1150
+         },
+         "mat033b_Polyester": {
+          "tensile_gpa": 1.1,
+          "modulus_gpa": 15,
+          "density": 1380
+         }
+        },
+        "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+        "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+        "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+        "updated_at": "2026-10-27T04:18:50.862784+00:00",
+        "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
+       }
+      },
+      "pre_v2_5_7_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "mckibben_layers_v2_5_7": {
+       "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+       "best_alternatives": [
+        "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+        "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+        "mat163 Nylon — 1.0 GPa, classic but weak",
+        "mat033b Polyester — 1.1 GPa, alternative to nylon"
+       ],
+       "sleeve_materials_comparison": {
+        "mat021b_Zylon_PBO": {
+         "tensile_gpa": 5.8,
+         "modulus_gpa": 270,
+         "density": 1540,
+         "temp_c": 650
+        },
+        "carbon_fiber": {
+         "tensile_gpa": 3.5,
+         "modulus_gpa": 230,
+         "density": 1760
+        },
+        "mat053_Kevlar": {
+         "tensile_gpa": 2.8,
+         "modulus_gpa": 109,
+         "density": 1440,
+         "temp_c": 550
+        },
+        "mat163_Nylon": {
+         "tensile_gpa": 1.0,
+         "modulus_gpa": 5,
+         "density": 1150
+        },
+        "mat033b_Polyester": {
+         "tensile_gpa": 1.1,
+         "modulus_gpa": 15,
+         "density": 1380
+        }
+       },
+       "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+       "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+       "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+       "updated_at": "2026-10-27T04:18:50.862784+00:00",
+       "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
       }
      },
      "inherited_params": {
@@ -488440,7 +488758,7 @@
      "core_params": {
       "default_dims_mm": "Ø50×250mm",
       "default_mass_kg_each": 0.2,
-      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Zylon PBO outer sleeve (BEST: 5.8 GPa tensile, 1.6× Kevlar; alt: Kevlar XP 600D) + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM v2.5.7",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -488595,7 +488913,8 @@
        "mat101",
        "mat104",
        "mat017",
-       "mat021"
+       "mat021",
+       "mat021b"
       ],
       "mckibben_components_v2_5_5": {
        "bladder_materials": [
@@ -488623,7 +488942,94 @@
        ],
        "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
        "updated_at": "2026-10-27T04:06:00.563722+00:00",
-       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study",
+       "v2_5_7_upgrade": {
+        "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+        "best_alternatives": [
+         "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+         "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+         "mat163 Nylon — 1.0 GPa, classic but weak",
+         "mat033b Polyester — 1.1 GPa, alternative to nylon"
+        ],
+        "sleeve_materials_comparison": {
+         "mat021b_Zylon_PBO": {
+          "tensile_gpa": 5.8,
+          "modulus_gpa": 270,
+          "density": 1540,
+          "temp_c": 650
+         },
+         "carbon_fiber": {
+          "tensile_gpa": 3.5,
+          "modulus_gpa": 230,
+          "density": 1760
+         },
+         "mat053_Kevlar": {
+          "tensile_gpa": 2.8,
+          "modulus_gpa": 109,
+          "density": 1440,
+          "temp_c": 550
+         },
+         "mat163_Nylon": {
+          "tensile_gpa": 1.0,
+          "modulus_gpa": 5,
+          "density": 1150
+         },
+         "mat033b_Polyester": {
+          "tensile_gpa": 1.1,
+          "modulus_gpa": 15,
+          "density": 1380
+         }
+        },
+        "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+        "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+        "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+        "updated_at": "2026-10-27T04:18:50.862784+00:00",
+        "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
+       }
+      },
+      "pre_v2_5_7_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "mckibben_layers_v2_5_7": {
+       "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+       "best_alternatives": [
+        "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+        "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+        "mat163 Nylon — 1.0 GPa, classic but weak",
+        "mat033b Polyester — 1.1 GPa, alternative to nylon"
+       ],
+       "sleeve_materials_comparison": {
+        "mat021b_Zylon_PBO": {
+         "tensile_gpa": 5.8,
+         "modulus_gpa": 270,
+         "density": 1540,
+         "temp_c": 650
+        },
+        "carbon_fiber": {
+         "tensile_gpa": 3.5,
+         "modulus_gpa": 230,
+         "density": 1760
+        },
+        "mat053_Kevlar": {
+         "tensile_gpa": 2.8,
+         "modulus_gpa": 109,
+         "density": 1440,
+         "temp_c": 550
+        },
+        "mat163_Nylon": {
+         "tensile_gpa": 1.0,
+         "modulus_gpa": 5,
+         "density": 1150
+        },
+        "mat033b_Polyester": {
+         "tensile_gpa": 1.1,
+         "modulus_gpa": 15,
+         "density": 1380
+        }
+       },
+       "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+       "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+       "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+       "updated_at": "2026-10-27T04:18:50.862784+00:00",
+       "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
       }
      },
      "inherited_params": {
@@ -488971,7 +489377,7 @@
      "core_params": {
       "default_dims_mm": "Ø50×150mm",
       "default_mass_kg_each": 0.2,
-      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Zylon PBO outer sleeve (BEST: 5.8 GPa tensile, 1.6× Kevlar; alt: Kevlar XP 600D) + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM v2.5.7",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -489124,7 +489530,8 @@
        "mat081",
        "mat090",
        "mat017",
-       "mat021"
+       "mat021",
+       "mat021b"
       ],
       "mckibben_components_v2_5_5": {
        "bladder_materials": [
@@ -489152,7 +489559,94 @@
        ],
        "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
        "updated_at": "2026-10-27T04:06:00.563725+00:00",
-       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study",
+       "v2_5_7_upgrade": {
+        "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+        "best_alternatives": [
+         "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+         "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+         "mat163 Nylon — 1.0 GPa, classic but weak",
+         "mat033b Polyester — 1.1 GPa, alternative to nylon"
+        ],
+        "sleeve_materials_comparison": {
+         "mat021b_Zylon_PBO": {
+          "tensile_gpa": 5.8,
+          "modulus_gpa": 270,
+          "density": 1540,
+          "temp_c": 650
+         },
+         "carbon_fiber": {
+          "tensile_gpa": 3.5,
+          "modulus_gpa": 230,
+          "density": 1760
+         },
+         "mat053_Kevlar": {
+          "tensile_gpa": 2.8,
+          "modulus_gpa": 109,
+          "density": 1440,
+          "temp_c": 550
+         },
+         "mat163_Nylon": {
+          "tensile_gpa": 1.0,
+          "modulus_gpa": 5,
+          "density": 1150
+         },
+         "mat033b_Polyester": {
+          "tensile_gpa": 1.1,
+          "modulus_gpa": 15,
+          "density": 1380
+         }
+        },
+        "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+        "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+        "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+        "updated_at": "2026-10-27T04:18:50.862784+00:00",
+        "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
+       }
+      },
+      "pre_v2_5_7_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "mckibben_layers_v2_5_7": {
+       "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+       "best_alternatives": [
+        "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+        "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+        "mat163 Nylon — 1.0 GPa, classic but weak",
+        "mat033b Polyester — 1.1 GPa, alternative to nylon"
+       ],
+       "sleeve_materials_comparison": {
+        "mat021b_Zylon_PBO": {
+         "tensile_gpa": 5.8,
+         "modulus_gpa": 270,
+         "density": 1540,
+         "temp_c": 650
+        },
+        "carbon_fiber": {
+         "tensile_gpa": 3.5,
+         "modulus_gpa": 230,
+         "density": 1760
+        },
+        "mat053_Kevlar": {
+         "tensile_gpa": 2.8,
+         "modulus_gpa": 109,
+         "density": 1440,
+         "temp_c": 550
+        },
+        "mat163_Nylon": {
+         "tensile_gpa": 1.0,
+         "modulus_gpa": 5,
+         "density": 1150
+        },
+        "mat033b_Polyester": {
+         "tensile_gpa": 1.1,
+         "modulus_gpa": 15,
+         "density": 1380
+        }
+       },
+       "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+       "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+       "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+       "updated_at": "2026-10-27T04:18:50.862784+00:00",
+       "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
       }
      },
      "inherited_params": {
@@ -489500,7 +489994,7 @@
      "core_params": {
       "default_dims_mm": "Ø40×200mm",
       "default_mass_kg_each": 0.125,
-      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Zylon PBO outer sleeve (BEST: 5.8 GPa tensile, 1.6× Kevlar; alt: Kevlar XP 600D) + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM v2.5.7",
       "scaling": "anatomical",
       "instance_count": 4,
       "first_seen_in": "T-800",
@@ -489653,7 +490147,8 @@
        "mat081",
        "mat090",
        "mat017",
-       "mat021"
+       "mat021",
+       "mat021b"
       ],
       "mckibben_components_v2_5_5": {
        "bladder_materials": [
@@ -489681,7 +490176,94 @@
        ],
        "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
        "updated_at": "2026-10-27T04:06:00.563729+00:00",
-       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study",
+       "v2_5_7_upgrade": {
+        "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+        "best_alternatives": [
+         "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+         "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+         "mat163 Nylon — 1.0 GPa, classic but weak",
+         "mat033b Polyester — 1.1 GPa, alternative to nylon"
+        ],
+        "sleeve_materials_comparison": {
+         "mat021b_Zylon_PBO": {
+          "tensile_gpa": 5.8,
+          "modulus_gpa": 270,
+          "density": 1540,
+          "temp_c": 650
+         },
+         "carbon_fiber": {
+          "tensile_gpa": 3.5,
+          "modulus_gpa": 230,
+          "density": 1760
+         },
+         "mat053_Kevlar": {
+          "tensile_gpa": 2.8,
+          "modulus_gpa": 109,
+          "density": 1440,
+          "temp_c": 550
+         },
+         "mat163_Nylon": {
+          "tensile_gpa": 1.0,
+          "modulus_gpa": 5,
+          "density": 1150
+         },
+         "mat033b_Polyester": {
+          "tensile_gpa": 1.1,
+          "modulus_gpa": 15,
+          "density": 1380
+         }
+        },
+        "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+        "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+        "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+        "updated_at": "2026-10-27T04:18:50.862784+00:00",
+        "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
+       }
+      },
+      "pre_v2_5_7_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "mckibben_layers_v2_5_7": {
+       "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+       "best_alternatives": [
+        "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+        "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+        "mat163 Nylon — 1.0 GPa, classic but weak",
+        "mat033b Polyester — 1.1 GPa, alternative to nylon"
+       ],
+       "sleeve_materials_comparison": {
+        "mat021b_Zylon_PBO": {
+         "tensile_gpa": 5.8,
+         "modulus_gpa": 270,
+         "density": 1540,
+         "temp_c": 650
+        },
+        "carbon_fiber": {
+         "tensile_gpa": 3.5,
+         "modulus_gpa": 230,
+         "density": 1760
+        },
+        "mat053_Kevlar": {
+         "tensile_gpa": 2.8,
+         "modulus_gpa": 109,
+         "density": 1440,
+         "temp_c": 550
+        },
+        "mat163_Nylon": {
+         "tensile_gpa": 1.0,
+         "modulus_gpa": 5,
+         "density": 1150
+        },
+        "mat033b_Polyester": {
+         "tensile_gpa": 1.1,
+         "modulus_gpa": 15,
+         "density": 1380
+        }
+       },
+       "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+       "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+       "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+       "updated_at": "2026-10-27T04:18:50.862784+00:00",
+       "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
       }
      },
      "inherited_params": {
@@ -490029,7 +490611,7 @@
      "core_params": {
       "default_dims_mm": "Ø25×100mm",
       "default_mass_kg_each": 0.075,
-      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Zylon PBO outer sleeve (BEST: 5.8 GPa tensile, 1.6× Kevlar; alt: Kevlar XP 600D) + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM v2.5.7",
       "scaling": "anatomical",
       "instance_count": 4,
       "first_seen_in": "T-800",
@@ -490183,7 +490765,8 @@
        "mat081",
        "mat090",
        "mat017",
-       "mat021"
+       "mat021",
+       "mat021b"
       ],
       "mckibben_components_v2_5_5": {
        "bladder_materials": [
@@ -490211,7 +490794,94 @@
        ],
        "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
        "updated_at": "2026-10-27T04:06:00.563733+00:00",
-       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study",
+       "v2_5_7_upgrade": {
+        "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+        "best_alternatives": [
+         "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+         "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+         "mat163 Nylon — 1.0 GPa, classic but weak",
+         "mat033b Polyester — 1.1 GPa, alternative to nylon"
+        ],
+        "sleeve_materials_comparison": {
+         "mat021b_Zylon_PBO": {
+          "tensile_gpa": 5.8,
+          "modulus_gpa": 270,
+          "density": 1540,
+          "temp_c": 650
+         },
+         "carbon_fiber": {
+          "tensile_gpa": 3.5,
+          "modulus_gpa": 230,
+          "density": 1760
+         },
+         "mat053_Kevlar": {
+          "tensile_gpa": 2.8,
+          "modulus_gpa": 109,
+          "density": 1440,
+          "temp_c": 550
+         },
+         "mat163_Nylon": {
+          "tensile_gpa": 1.0,
+          "modulus_gpa": 5,
+          "density": 1150
+         },
+         "mat033b_Polyester": {
+          "tensile_gpa": 1.1,
+          "modulus_gpa": 15,
+          "density": 1380
+         }
+        },
+        "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+        "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+        "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+        "updated_at": "2026-10-27T04:18:50.862784+00:00",
+        "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
+       }
+      },
+      "pre_v2_5_7_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "mckibben_layers_v2_5_7": {
+       "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+       "best_alternatives": [
+        "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+        "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+        "mat163 Nylon — 1.0 GPa, classic but weak",
+        "mat033b Polyester — 1.1 GPa, alternative to nylon"
+       ],
+       "sleeve_materials_comparison": {
+        "mat021b_Zylon_PBO": {
+         "tensile_gpa": 5.8,
+         "modulus_gpa": 270,
+         "density": 1540,
+         "temp_c": 650
+        },
+        "carbon_fiber": {
+         "tensile_gpa": 3.5,
+         "modulus_gpa": 230,
+         "density": 1760
+        },
+        "mat053_Kevlar": {
+         "tensile_gpa": 2.8,
+         "modulus_gpa": 109,
+         "density": 1440,
+         "temp_c": 550
+        },
+        "mat163_Nylon": {
+         "tensile_gpa": 1.0,
+         "modulus_gpa": 5,
+         "density": 1150
+        },
+        "mat033b_Polyester": {
+         "tensile_gpa": 1.1,
+         "modulus_gpa": 15,
+         "density": 1380
+        }
+       },
+       "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+       "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+       "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+       "updated_at": "2026-10-27T04:18:50.862784+00:00",
+       "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
       }
      },
      "inherited_params": {
@@ -490559,7 +491229,7 @@
      "core_params": {
       "default_dims_mm": "Ø40×150mm",
       "default_mass_kg_each": 0.1,
-      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Zylon PBO outer sleeve (BEST: 5.8 GPa tensile, 1.6× Kevlar; alt: Kevlar XP 600D) + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM v2.5.7",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -490713,7 +491383,8 @@
        "mat081",
        "mat090",
        "mat017",
-       "mat021"
+       "mat021",
+       "mat021b"
       ],
       "mckibben_components_v2_5_5": {
        "bladder_materials": [
@@ -490741,7 +491412,94 @@
        ],
        "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
        "updated_at": "2026-10-27T04:06:00.563737+00:00",
-       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study",
+       "v2_5_7_upgrade": {
+        "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+        "best_alternatives": [
+         "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+         "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+         "mat163 Nylon — 1.0 GPa, classic but weak",
+         "mat033b Polyester — 1.1 GPa, alternative to nylon"
+        ],
+        "sleeve_materials_comparison": {
+         "mat021b_Zylon_PBO": {
+          "tensile_gpa": 5.8,
+          "modulus_gpa": 270,
+          "density": 1540,
+          "temp_c": 650
+         },
+         "carbon_fiber": {
+          "tensile_gpa": 3.5,
+          "modulus_gpa": 230,
+          "density": 1760
+         },
+         "mat053_Kevlar": {
+          "tensile_gpa": 2.8,
+          "modulus_gpa": 109,
+          "density": 1440,
+          "temp_c": 550
+         },
+         "mat163_Nylon": {
+          "tensile_gpa": 1.0,
+          "modulus_gpa": 5,
+          "density": 1150
+         },
+         "mat033b_Polyester": {
+          "tensile_gpa": 1.1,
+          "modulus_gpa": 15,
+          "density": 1380
+         }
+        },
+        "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+        "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+        "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+        "updated_at": "2026-10-27T04:18:50.862784+00:00",
+        "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
+       }
+      },
+      "pre_v2_5_7_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "mckibben_layers_v2_5_7": {
+       "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+       "best_alternatives": [
+        "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+        "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+        "mat163 Nylon — 1.0 GPa, classic but weak",
+        "mat033b Polyester — 1.1 GPa, alternative to nylon"
+       ],
+       "sleeve_materials_comparison": {
+        "mat021b_Zylon_PBO": {
+         "tensile_gpa": 5.8,
+         "modulus_gpa": 270,
+         "density": 1540,
+         "temp_c": 650
+        },
+        "carbon_fiber": {
+         "tensile_gpa": 3.5,
+         "modulus_gpa": 230,
+         "density": 1760
+        },
+        "mat053_Kevlar": {
+         "tensile_gpa": 2.8,
+         "modulus_gpa": 109,
+         "density": 1440,
+         "temp_c": 550
+        },
+        "mat163_Nylon": {
+         "tensile_gpa": 1.0,
+         "modulus_gpa": 5,
+         "density": 1150
+        },
+        "mat033b_Polyester": {
+         "tensile_gpa": 1.1,
+         "modulus_gpa": 15,
+         "density": 1380
+        }
+       },
+       "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+       "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+       "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+       "updated_at": "2026-10-27T04:18:50.862784+00:00",
+       "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
       }
      },
      "inherited_params": {
@@ -491089,7 +491847,7 @@
      "core_params": {
       "default_dims_mm": "Ø30×100mm",
       "default_mass_kg_each": 0.075,
-      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Zylon PBO outer sleeve (BEST: 5.8 GPa tensile, 1.6× Kevlar; alt: Kevlar XP 600D) + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM v2.5.7",
       "scaling": "anatomical",
       "instance_count": 2,
       "first_seen_in": "T-800",
@@ -491242,7 +492000,8 @@
        "mat081",
        "mat090",
        "mat017",
-       "mat021"
+       "mat021",
+       "mat021b"
       ],
       "mckibben_components_v2_5_5": {
        "bladder_materials": [
@@ -491270,7 +492029,94 @@
        ],
        "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
        "updated_at": "2026-10-27T04:06:00.563740+00:00",
-       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study",
+       "v2_5_7_upgrade": {
+        "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+        "best_alternatives": [
+         "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+         "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+         "mat163 Nylon — 1.0 GPa, classic but weak",
+         "mat033b Polyester — 1.1 GPa, alternative to nylon"
+        ],
+        "sleeve_materials_comparison": {
+         "mat021b_Zylon_PBO": {
+          "tensile_gpa": 5.8,
+          "modulus_gpa": 270,
+          "density": 1540,
+          "temp_c": 650
+         },
+         "carbon_fiber": {
+          "tensile_gpa": 3.5,
+          "modulus_gpa": 230,
+          "density": 1760
+         },
+         "mat053_Kevlar": {
+          "tensile_gpa": 2.8,
+          "modulus_gpa": 109,
+          "density": 1440,
+          "temp_c": 550
+         },
+         "mat163_Nylon": {
+          "tensile_gpa": 1.0,
+          "modulus_gpa": 5,
+          "density": 1150
+         },
+         "mat033b_Polyester": {
+          "tensile_gpa": 1.1,
+          "modulus_gpa": 15,
+          "density": 1380
+         }
+        },
+        "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+        "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+        "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+        "updated_at": "2026-10-27T04:18:50.862784+00:00",
+        "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
+       }
+      },
+      "pre_v2_5_7_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "mckibben_layers_v2_5_7": {
+       "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+       "best_alternatives": [
+        "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+        "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+        "mat163 Nylon — 1.0 GPa, classic but weak",
+        "mat033b Polyester — 1.1 GPa, alternative to nylon"
+       ],
+       "sleeve_materials_comparison": {
+        "mat021b_Zylon_PBO": {
+         "tensile_gpa": 5.8,
+         "modulus_gpa": 270,
+         "density": 1540,
+         "temp_c": 650
+        },
+        "carbon_fiber": {
+         "tensile_gpa": 3.5,
+         "modulus_gpa": 230,
+         "density": 1760
+        },
+        "mat053_Kevlar": {
+         "tensile_gpa": 2.8,
+         "modulus_gpa": 109,
+         "density": 1440,
+         "temp_c": 550
+        },
+        "mat163_Nylon": {
+         "tensile_gpa": 1.0,
+         "modulus_gpa": 5,
+         "density": 1150
+        },
+        "mat033b_Polyester": {
+         "tensile_gpa": 1.1,
+         "modulus_gpa": 15,
+         "density": 1380
+        }
+       },
+       "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+       "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+       "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+       "updated_at": "2026-10-27T04:18:50.862784+00:00",
+       "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
       }
      },
      "inherited_params": {
@@ -491618,7 +492464,7 @@
      "core_params": {
       "default_dims_mm": "Ø10×50mm",
       "default_mass_kg_each": 0.015,
-      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "default_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Zylon PBO outer sleeve (BEST: 5.8 GPa tensile, 1.6× Kevlar; alt: Kevlar XP 600D) + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM v2.5.7",
       "scaling": "anatomical",
       "instance_count": 10,
       "first_seen_in": "T-800",
@@ -491773,7 +492619,8 @@
        "mat081",
        "mat090",
        "mat017",
-       "mat021"
+       "mat021",
+       "mat021b"
       ],
       "mckibben_components_v2_5_5": {
        "bladder_materials": [
@@ -491801,7 +492648,94 @@
        ],
        "added_layer": "Ti-6Al-4V+3%Ta inner reinforcement mesh (no classic equivalent)",
        "updated_at": "2026-10-27T04:06:00.563744+00:00",
-       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study"
+       "source": "Instructables.com + OpenSoftMachines.com + Chambers & Wereley 2022 inelastic braid study",
+       "v2_5_7_upgrade": {
+        "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+        "best_alternatives": [
+         "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+         "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+         "mat163 Nylon — 1.0 GPa, classic but weak",
+         "mat033b Polyester — 1.1 GPa, alternative to nylon"
+        ],
+        "sleeve_materials_comparison": {
+         "mat021b_Zylon_PBO": {
+          "tensile_gpa": 5.8,
+          "modulus_gpa": 270,
+          "density": 1540,
+          "temp_c": 650
+         },
+         "carbon_fiber": {
+          "tensile_gpa": 3.5,
+          "modulus_gpa": 230,
+          "density": 1760
+         },
+         "mat053_Kevlar": {
+          "tensile_gpa": 2.8,
+          "modulus_gpa": 109,
+          "density": 1440,
+          "temp_c": 550
+         },
+         "mat163_Nylon": {
+          "tensile_gpa": 1.0,
+          "modulus_gpa": 5,
+          "density": 1150
+         },
+         "mat033b_Polyester": {
+          "tensile_gpa": 1.1,
+          "modulus_gpa": 15,
+          "density": 1380
+         }
+        },
+        "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+        "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+        "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+        "updated_at": "2026-10-27T04:18:50.862784+00:00",
+        "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
+       }
+      },
+      "pre_v2_5_7_material_str": "Silicone/Latex bladder + Ti-6Al-4V+3%Ta inner braid (reinforcement, Skynet upgrade) + Kevlar XP outer sleeve + Ti-6Al-4V+3%Ta end fittings (replaces brass/aluminum classic) — Skynet McKibben PAM",
+      "mckibben_layers_v2_5_7": {
+       "best_outer_sleeve": "Zylon PBO (mat021b) — 5.8 GPa tensile (1.6× Kevlar, 1.6× Carbon Fiber)",
+       "best_alternatives": [
+        "mat053 Kevlar (Aramid) — 2.8 GPa, baseline",
+        "mat081 Kevlar XP 600D — 3.6 GPa, fabric form",
+        "mat163 Nylon — 1.0 GPa, classic but weak",
+        "mat033b Polyester — 1.1 GPa, alternative to nylon"
+       ],
+       "sleeve_materials_comparison": {
+        "mat021b_Zylon_PBO": {
+         "tensile_gpa": 5.8,
+         "modulus_gpa": 270,
+         "density": 1540,
+         "temp_c": 650
+        },
+        "carbon_fiber": {
+         "tensile_gpa": 3.5,
+         "modulus_gpa": 230,
+         "density": 1760
+        },
+        "mat053_Kevlar": {
+         "tensile_gpa": 2.8,
+         "modulus_gpa": 109,
+         "density": 1440,
+         "temp_c": 550
+        },
+        "mat163_Nylon": {
+         "tensile_gpa": 1.0,
+         "modulus_gpa": 5,
+         "density": 1150
+        },
+        "mat033b_Polyester": {
+         "tensile_gpa": 1.1,
+         "modulus_gpa": 15,
+         "density": 1380
+        }
+       },
+       "best_bladder": "mat017 Silicone (200°C service) OR mat018 FKM Viton (high-pressure/chem)",
+       "best_reinforcement": "mat029 Ti-6Al-4V+3%Ta (Skynet upgrade, 950 MPa)",
+       "best_end_fittings": "mat029 Ti-6Al-4V+3%Ta (replaces brass/aluminum)",
+       "updated_at": "2026-10-27T04:18:50.862784+00:00",
+       "source": "Wikipedia Zylon + aramid.com + Cortland International + Teijin Frontier"
       }
      },
      "inherited_params": {
