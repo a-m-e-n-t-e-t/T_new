@@ -113,12 +113,99 @@ def phase0_check_drift():
         log(f"  ✅ No drift — files and context in sync")
     else:
         log(f"  Status unclear, continuing...")
-    
+
     # Показать последние 3 итерации
     for line in out.splitlines()[-10:]:
         if line.strip():
             log(f"  {line}")
     return True
+
+
+# ============================================================
+# ПРЕ-PIPELINE: git fetch + pull + drift check + placeholder
+# Запускается ПЕРЕД обработкой сообщения пользователя
+# ============================================================
+def pre_pipeline(user_text=None):
+    """Pre-pipeline: синхронизировать с GitHub и создать placeholder итерации.
+
+    Workflow:
+      1. git fetch origin — получить последние изменения
+      2. git pull --rebase — синхронизировать локальные файлы
+      3. autosync_helper --check — проверить drift (контекст > файлов)
+      4. Если есть пропущенные итерации — создать placeholder
+      5. Создать placeholder для текущего сообщения (если user_text передан)
+    """
+    log("=" * 60)
+    log("PRE-PIPELINE: синхронизация ПЕРЕД обработкой сообщения")
+    log("=" * 60)
+
+    # 1. git fetch
+    log("  [1/5] git fetch origin...")
+    r = git("fetch", "origin")
+    if r.returncode != 0:
+        log(f"  ⚠ git fetch warning: {r.stderr[:200]}", "WARN")
+
+    # 2. git pull --rebase
+    log("  [2/5] git pull --rebase origin main...")
+    r = git("pull", "--rebase", "origin", "main")
+    if r.returncode == 0:
+        # Check if any files changed
+        diff_stat = git("diff", "HEAD@{1}", "--stat", "||", "true")
+        if diff_stat.stdout.strip():
+            log(f"  ✅ Updated local files from GitHub:")
+            for line in diff_stat.stdout.splitlines()[:5]:
+                if line.strip():
+                    log(f"    {line}")
+        else:
+            log("  ✅ Already up to date")
+    else:
+        log(f"  ⚠ git pull warning: {r.stderr[:200]}", "WARN")
+        # Try to recover
+        if "unstaged" in r.stderr or "would be overwritten" in r.stderr:
+            log("  Stashing local changes and retrying...")
+            git("stash")
+            git("pull", "--rebase", "origin", "main")
+            git("stash", "pop")
+
+    # 3. autosync_helper --check
+    log("  [3/5] autosync_helper --check (drift detection)...")
+    rc, out, err = run_py(AUTOSYNC_HELPER, "--status")
+    if rc == 0:
+        if "REVERSE DRIFT" in out:
+            log("  ⚠ REVERSE DRIFT — context newer than files", "WARN")
+            log("  → Creating placeholders for missing iterations...")
+            # Call autosync_helper --recover to create placeholders
+            run_py(AUTOSYNC_HELPER, "--recover")
+        elif "No drift" in out:
+            log("  ✅ No drift — files and context in sync")
+        elif "DRIFT DETECTED" in out:
+            log("  ⚠ FORWARD DRIFT — files newer than context", "WARN")
+        # Show latest iterations
+        for line in out.splitlines()[-5:]:
+            if line.strip():
+                log(f"    {line}")
+
+    # 4. Create placeholder for current message
+    if user_text:
+        log(f"  [4/5] Creating placeholder iteration for incoming message...")
+        # Truncate for safety
+        user_preview = user_text[:200] + ("..." if len(user_text) > 200 else "")
+        # Capture iteration with placeholder response
+        rc, out, err = run_py(CAPTURE_DIALOG,
+                              "--user", user_text,
+                              "--response", "(processing — placeholder, will be updated)")
+        if rc == 0:
+            log(f"  ✅ Placeholder iteration created: {out.strip()}")
+        else:
+            log(f"  ⚠ Placeholder creation failed: {err[:200]}", "WARN")
+    else:
+        log("  [4/5] (no user_text — skipping placeholder creation)")
+
+    # 5. Final status
+    log("  [5/5] Pre-pipeline complete — ready for AI response")
+    log("=" * 60)
+    log("PRE-PIPELINE: DONE — AI can proceed with response")
+    log("=" * 60)
 
 
 # ============================================================
@@ -366,9 +453,9 @@ def main():
     parser.add_argument("--status", action="store_true",
                         help="Только показать статус, без записи")
     parser.add_argument("--pre", action="store_true",
-                        help="PRE-RESPONSE CHECK: запустить в начале ответа ИИ. "
-                             "Проверяет drift, и если есть пропущенные итерации "
-                             "(контекст опережает файлы), создаёт их с placeholder.")
+                        help="PRE-PIPELINE: запускается ПЕРЕД обработкой сообщения. "
+                             "git fetch+pull, drift check, placeholder creation. "
+                             "ИИ потом обрабатывает сообщение, затем --full/--lite для финального capture.")
     args = parser.parse_args()
 
     log("=" * 60)
@@ -389,20 +476,10 @@ def main():
         sys.exit(1)
 
     if args.pre:
-        # PRE-RESPONSE MODE: только проверка drift + восстановление недостающих
-        log("PRE-RESPONSE MODE: drift check only")
-        rc, out, _ = run_py(AUTOSYNC_HELPER, "--status")
-        # Проверить reverse drift (контекст > файлов)
-        if "REVERSE DRIFT" in out:
-            log("  ⚠️ Reverse drift — context newer than files", "WARN")
-            log("  Создаю placeholder для недостающих итераций...")
-            # Здесь в будущем можно добавить логику восстановления
-            # Пока что только предупреждение
-        elif "No drift" in out:
-            log("  ✅ No drift — ready for response")
-        else:
-            log("  ⚠️ Drift detected — manual review needed", "WARN")
-        log("PRE-RESPONSE MODE: exiting — response can proceed")
+        # PRE-PIPELINE MODE: git sync + drift check + placeholder
+        # Запускается ПЕРЕД обработкой сообщения пользователя
+        user_text = args.user or ''
+        pre_pipeline(user_text)
         return
 
     if args.status:
