@@ -1,15 +1,15 @@
 ---
 date: 2026-10-27
-iteration_number: 623
-captured_at: 2026-10-27T04:38:15.685148+00:00
+iteration_number: 624
+captured_at: 2026-10-27T04:46:14.838955+00:00
 ---
 
-# Iteration #623
+# Iteration #624
 
 ## User Request
 
-возможно каждый компонент должен содержать 2 набора массивов материалы и технологии 1 оригинальные, 2 улучшенные и проведи слияние одинаковых компонентов
+под оригинальными технологиями имелось ввиду реально используемые
 
 ## AI Response
 
-Реструктуризация v2.5.8: каждый компонент теперь имеет 4 массива (original_material_ids, improved_material_ids, original_technology_ids, improved_technology_ids). Пример comp061: original=[mat002,mat029,mat053], improved=[mat021b Zylon PBO, mat027 Ti-MMC, mat030, mat072 SLM, mat081 Kevlar XP]. Слито 5 HALVE L/R пар: halve_knee_pair, halve_ankle_pair, halve_wrist_pair, halve_shoulder_pair, halve_hip_pair. Компонентов: 110→105. Commit 4c0ae41 запушен.
+Исправлено v2.5.9: original_material_ids теперь содержит только РЕАЛЬНО используемые материалы (прямо упомянутые в default_material_str), improved_material_ids — улучшенные альтернативы (НЕ в default_material_str). Пример comp061: BEFORE original=[mat002, mat029, mat053] (mat002 был лишний), AFTER original=[mat029, mat053] (только Ti-6Al-4V+3%Ta и Kevlar из str). 105 компонентов обновлены. Commit 7981388 запушен.
