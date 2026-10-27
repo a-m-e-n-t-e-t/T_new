@@ -1,0 +1,3616 @@
+{
+ "reg_ext": {
+  "name": "external_sources",
+  "prefix": "ext",
+  "count": 158,
+  "records": [
+   {
+    "id": "reg_ext_0001",
+    "model_id": "T-800",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-800",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.9
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_(character)",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.95
+     },
+     {
+      "url": "https://bostondynamics.com/products/atlas",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 1.0
+     },
+     {
+      "url": "file://concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 5,
+      "confidence": 0.7,
+      "note": "Внешний концепт от Алиса (Yandex GPT), режим Эксперт. 11 итераций, 8 исправленных ошибок, финал v10.1. Не web-источник — ожидает web-верификации перед включением фактов в статью."
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0002",
+    "model_id": "T-1000",
+    "data": [
+     {
+      "url": "https://en.wikipedia.org/wiki/T-1000",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.95
+     },
+     {
+      "url": "https://terminator.fandom.com/wiki/T-1000",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0003",
+    "model_id": "T-1",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-1",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.7
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0004",
+    "model_id": "HK-Воздушный",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/HK-Aerial",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.8
+     },
+     {
+      "url": "https://robots.fandom.com/wiki/HK-Aerial",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.75
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0005",
+    "model_id": "HK-Tank",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/HK-Tank",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.75
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0006",
+    "model_id": "T-X",
+    "data": [
+     {
+      "url": "https://en.wikipedia.org/wiki/T-X",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.8
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0007",
+    "model_id": "Rev-9",
+    "data": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator:_Dark_Fate",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.8
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0008",
+    "model_id": "T-70",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-70",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0009",
+    "model_id": "T-600",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-600",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0010",
+    "model_id": "T-700",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-700",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0011",
+    "model_id": "T-710",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-700",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.5
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0012",
+    "model_id": "T-720",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-700",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.75
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0013",
+    "model_id": "T-799",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-700",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.75
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0014",
+    "model_id": "T-808",
+    "data": [
+     {
+      "url": "https://terminator-resistance.fandom.com/wiki/T-808",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0015",
+    "model_id": "T-810",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-800",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.5
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0016",
+    "model_id": "T-820",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-800",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.5
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0017",
+    "model_id": "T-831",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-800",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.5
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0018",
+    "model_id": "T-835",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-800",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.5
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0019",
+    "model_id": "T-850",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-850",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.85
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_(character)",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     },
+     {
+      "url": "https://terminator.fandom.com/wiki/Hydrogen_fuel_cell",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.9
+     },
+     {
+      "url": "https://scifi.stackexchange.com/questions/221920/how-did-the-t-850-still-function-after-it-removed-its-second-battery",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 4,
+      "confidence": 0.75
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0020",
+    "model_id": "T-853",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-850",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.5
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0021",
+    "model_id": "T-870",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-800",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.5
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0022",
+    "model_id": "T-882",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-800",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.5
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0023",
+    "model_id": "T-888",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-888",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0024",
+    "model_id": "T-900",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-900",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0025",
+    "model_id": "T-910",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-900",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.5
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0026",
+    "model_id": "T-920",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-900",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.5
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0027",
+    "model_id": "T-930",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-900",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.5
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0028",
+    "model_id": "T-940",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-900",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.5
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0029",
+    "model_id": "T-950",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-900",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.55
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0030",
+    "model_id": "T-1001",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-1001",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0031",
+    "model_id": "T-1000000",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-1000000",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.7
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0032",
+    "model_id": "I-950",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/I-950",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0033",
+    "model_id": "T-3000",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-3000",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0034",
+    "model_id": "T-5000",
+    "data": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.75
+     },
+     {
+      "url": "https://terminator.fandom.com/wiki/SkyNet/Genisys",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.9
+     },
+     {
+      "url": "https://screenrant.com/terminator-genisys-alex-human-skynet-explained",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 4,
+      "confidence": 0.85
+     },
+     {
+      "url": "https://www.imdb.com/title/tt1340138/characters/nm1741002",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0035",
+    "model_id": "T-7T",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-7T_Spider",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.5
+     },
+     {
+      "url": "https://terminator.fandom.com/wiki/T-7T",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0036",
+    "model_id": "HK-Drone",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/HK-Drone",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.75
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0037",
+    "model_id": "Aerostat",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Aerostat",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.6
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0038",
+    "model_id": "Mini-Hunter",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/HK-Aerial",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.55
+     },
+     {
+      "url": "https://terminator.fandom.com/wiki/Mini_Hunter",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.85
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/T2-3D:_Battle_Across_Time",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0039",
+    "model_id": "Mototerminator",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Mototerminator",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0040",
+    "model_id": "Harvester",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Harvester",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.7
+     },
+     {
+      "url": "https://kaiju.wikidot.com/wiki:harvester",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 4,
+      "confidence": 0.75
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0041",
+    "model_id": "Spider_tank",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Spider_tank",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.65
+     },
+     {
+      "url": "https://terminator.fandom.com/wiki/Spider_Tank",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0042",
+    "model_id": "Hydrobot",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Hydrobot",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.65
+     },
+     {
+      "url": "https://www.fastcompany.com/1281659/terminator-salvation-making-hydrobot-photo-gallery",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 4,
+      "confidence": 0.75
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0043",
+    "model_id": "Serpent",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Serpent",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.55
+     },
+     {
+      "url": "https://terminator.fandom.com/wiki/HK-Hydrofoil",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.75
+     },
+     {
+      "url": "https://screenrant.com/terminator-every-skynet-machine-ranked-danger-quotient",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 4,
+      "confidence": 0.65
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0044",
+    "model_id": "Rimbot",
+    "data": [
+     {
+      "url": "https://d-infinity.net/posts/game-content/skynet-terminator-hunter-killer-and-weapons",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 4,
+      "confidence": 0.4
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0045",
+    "model_id": "Rev-7",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Rev-7",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0046",
+    "model_id": "T-20",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-1",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.55
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0047",
+    "model_id": "T-90",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-1",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.5
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0048",
+    "model_id": "T-200",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-1",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.55
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0049",
+    "model_id": "T-300",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-1",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.55
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0050",
+    "model_id": "T-400",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-1",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.55
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0051",
+    "model_id": "T-500",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-1",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.55
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0052",
+    "model_id": "NHA-10",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.95
+     },
+     {
+      "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA series list under 'Terminator Genisys' subsection"
+     },
+     {
+      "url": "https://terminator.fandom.com/wiki/Series",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "Confirms NHA series only appears в Terminator Genisys: Future War"
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0053",
+    "model_id": "FK",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Terminator_3:_War_of_the_Machines",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0054",
+    "model_id": "T-900_Green",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-900",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0055",
+    "model_id": "T-900_Yellow",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-900",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0056",
+    "model_id": "T-900_Red",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-900",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0057",
+    "model_id": "T-900_Supply",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Terminator_3:_War_of_the_Machines",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0058",
+    "model_id": "T-900_Тяжёлый",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Terminator_3:_War_of_the_Machines",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0059",
+    "model_id": "T-900_Инфильтратор",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Terminator_3:_War_of_the_Machines",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0060",
+    "model_id": "FK_Hover",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Terminator_3:_The_Redemption",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0061",
+    "model_id": "FK_Tank",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Terminator_3:_The_Redemption",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0062",
+    "model_id": "FK_Venom",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Terminator_3:_The_Redemption",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0063",
+    "model_id": "FK_Titan",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Terminator_3:_The_Redemption",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0064",
+    "model_id": "FK_Carrier",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Terminator_3:_The_Redemption",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0065",
+    "model_id": "FK_Bomber",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Terminator_3:_The_Redemption",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0066",
+    "model_id": "T-90_Stirling",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T2:_The_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/T2_(novel_series)",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0067",
+    "model_id": "I-950_Serena",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Serena_Burns",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9
+     },
+     {
+      "url": "https://smstirling.com/samples/t2-infiltrator-chapter-1",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0068",
+    "model_id": "Clea_Bennet",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T2:_Rising_Storm",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0069",
+    "model_id": "Alissa_clone",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T2:_Rising_Storm",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0070",
+    "model_id": "Кэмерон",
+    "data": [
+     {
+      "url": "https://en.wikipedia.org/wiki/Cameron_(Terminator)",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     },
+     {
+      "url": "https://terminator.fandom.com/wiki/Cameron",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0071",
+    "model_id": "Кромарти",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Cromartie",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/List_of_Terminator:_The_Sarah_Connor_Chronicles_characters",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0072",
+    "model_id": "Vick_Chamberlain",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Vick_Chamberlain",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0073",
+    "model_id": "Myron_Stark",
+    "data": [
+     {
+      "url": "https://en.wikipedia.org/wiki/List_of_Terminator:_The_Sarah_Connor_Chronicles_characters",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0074",
+    "model_id": "Queeg",
+    "data": [
+     {
+      "url": "https://en.wikipedia.org/wiki/List_of_Terminator:_The_Sarah_Connor_Chronicles_characters",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0075",
+    "model_id": "John_Henry",
+    "data": [
+     {
+      "url": "https://en.wikipedia.org/wiki/List_of_Terminator:_The_Sarah_Connor_Chronicles_characters",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0076",
+    "model_id": "Goliath_FutureShock",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/The_Terminator:_Future_Shock",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     },
+     {
+      "url": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TerminatorFutureShock",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.7
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0077",
+    "model_id": "Rev-6",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Legion",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator:_Dark_Fate",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0078",
+    "model_id": "T-000",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-70",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     },
+     {
+      "url": "https://terminator.fandom.com/wiki/The_Terminator_RPG",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0079",
+    "model_id": "HK-Ball",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0080",
+    "model_id": "HK-Crawler",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0081",
+    "model_id": "HK-Heat_Ray",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0082",
+    "model_id": "HK-Hovercraft",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0083",
+    "model_id": "HK-Hydrofoil",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0084",
+    "model_id": "HK-Jet",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0085",
+    "model_id": "HK-Ходок",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0086",
+    "model_id": "HK-Mini_Ходок",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0087",
+    "model_id": "HK-Satellite",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0088",
+    "model_id": "MHK-Drone",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0089",
+    "model_id": "RV-12_Dart",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0090",
+    "model_id": "Sea_Scorpion",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0091",
+    "model_id": "TQ-7",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0092",
+    "model_id": "HK-003",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0093",
+    "model_id": "G-22",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0094",
+    "model_id": "NH-101",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0095",
+    "model_id": "NH-107",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0096",
+    "model_id": "NH-201",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0097",
+    "model_id": "NH-207",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0098",
+    "model_id": "NH-301",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0099",
+    "model_id": "LAV-11",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0100",
+    "model_id": "LAV-21",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0101",
+    "model_id": "LAV-31",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0102",
+    "model_id": "LAV-41",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0103",
+    "model_id": "LAV-51",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0104",
+    "model_id": "AFJ-60",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0105",
+    "model_id": "AFJ-70",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0106",
+    "model_id": "AFJ-80",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0107",
+    "model_id": "AFJ-90",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0108",
+    "model_id": "AFJ-100",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0109",
+    "model_id": "SD-50",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0110",
+    "model_id": "SD-60",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0111",
+    "model_id": "SD-70",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0112",
+    "model_id": "SD-80",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0113",
+    "model_id": "SD-90",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0114",
+    "model_id": "NHA-17",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0115",
+    "model_id": "NHA-20",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0116",
+    "model_id": "NHA-27",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0117",
+    "model_id": "NHA-30",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "NHA-10 page lists all 24 Скайнет Future War units"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0118",
+    "model_id": "M-25",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/M-25",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.95,
+      "note": "Canonical Fandom source — Westinghouse M-25 40-watt Phased Plasma Pulse-Gun (WM-25)"
+     },
+     {
+      "url": "https://terminator.fandom.com/wiki/M-25_(The_Terminator)",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9,
+      "note": "M-25 Plasma Rifle (T1 reference)"
+     },
+     {
+      "url": "https://www.goingfaster.com/term2029/M25A1.html",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 4,
+      "confidence": 0.85,
+      "note": "Extended M-25 specifications (Westinghouse HEAD source, fan-pрезервныйd canon)"
+     },
+     {
+      "url": "https://www.imfdb.org/wiki/Terminator_2:_Judgment_Day",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.85,
+      "note": "Endo Battle Rifle built на Calico (movie prop)"
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0119",
+    "model_id": "M-27",
+    "data": [
+     {
+      "url": "https://d-infinity.net/posts/game-content/skynet-terminator-hunter-killer-and-weapons",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 4,
+      "confidence": 0.7
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0120",
+    "model_id": "R95",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/R95",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.75
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0121",
+    "model_id": "V96",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/V96",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0122",
+    "model_id": "PLM40",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/PLM40",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0123",
+    "model_id": "X-90",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.7
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0124",
+    "model_id": "RBS-80",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/RBS-80",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     },
+     {
+      "url": "https://www.reddit.com/r/Terminator/comments/it8ssl/the_plasmaminigun_in_t2",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 4,
+      "confidence": 0.75
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0125",
+    "model_id": "RSB-80",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/RSB-80",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0126",
+    "model_id": "VSB-90",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/VSB-90",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     },
+     {
+      "url": "https://d-infinity.net/posts/game-content/skynet-terminator-hunter-killer-and-weapons",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 4,
+      "confidence": 0.7
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0127",
+    "model_id": "VSB-95",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.7
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0128",
+    "model_id": "Скайнет_Штурм_Cannon",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Skynet_Assault_Cannon",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0129",
+    "model_id": "M-95",
+    "data": [
+     {
+      "url": "https://www.goingfaster.com/term2029/M25A1.html",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 4,
+      "confidence": 0.8,
+      "note": "M-25 spec mentions M95A1 replacement в 2018"
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0130",
+    "model_id": "TX_Plasma_Cannon",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-X",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.95
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0131",
+    "model_id": "TX_Flamethrower",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-X",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.95
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0132",
+    "model_id": "TX_Grenade_Launcher",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-X",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.95
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0133",
+    "model_id": "TX_Circular_Saw",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-X",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0134",
+    "model_id": "TX_Nanotech_Injectors",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-X",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.95
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0135",
+    "model_id": "TX_Retractable_Claw",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0136",
+    "model_id": "HK_Plasma_Cannon_100kW",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/HK-Tank",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0137",
+    "model_id": "NHA_Plasma_Cannon_50kW",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/NHA-10",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0138",
+    "model_id": "Harvester_Plasma_Cannon",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Harvester",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.8
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0139",
+    "model_id": "FLK_Cannon",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Terminator_3:_War_of_the_Machines",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0140",
+    "model_id": "LSA_Machine_Gun",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Terminator_3:_War_of_the_Machines",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0141",
+    "model_id": "Mimetic_Polyalloy_Оружиеs",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-1000",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.95
+     },
+     {
+      "url": "https://terminator.fandom.com/wiki/T-1001",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0142",
+    "model_id": "Spider_Bomb",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.75
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0143",
+    "model_id": "Spider_Мина",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.75
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0144",
+    "model_id": "Seeker",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.7
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0145",
+    "model_id": "ARTIE",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.7
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0146",
+    "model_id": "IAD-ChemTech",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.7
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0147",
+    "model_id": "Toxin_Coated_Spike",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.75
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0148",
+    "model_id": "Nurse_Hobson",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.65
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0149",
+    "model_id": "Скайнет_Turret",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.8
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0150",
+    "model_id": "Arm_Mounted_Gatling_Gun",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-835",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.85
+     },
+     {
+      "url": "https://www.cardgamecollector.com/the-terminator-ccg/single/mobile-assault-unit.html",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 3,
+      "confidence": 0.8
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0151",
+    "model_id": "FN_F2000",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.8
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0152",
+    "model_id": "Миниган_Скайнет",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.8
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0153",
+    "model_id": "FL-4H_v4",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/M-25",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.95,
+      "note": "Inspiration source — canonical M-25"
+     },
+     {
+      "url": "concepts/alisa_14_модельs_specs.json",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 5,
+      "confidence": 0.85,
+      "note": "Alice's complete spec"
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0154",
+    "model_id": "M134_Миниган_Скайнет",
+    "data": [
+     {
+      "url": "https://en.wikipedia.org/wiki/M134_Minigun",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 1,
+      "confidence": 0.95
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0155",
+    "model_id": "Gatling_600rpm_T70",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/T-70",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0156",
+    "model_id": "Rev9_Polyalloy_Оружиеs",
+    "data": [
+     {
+      "url": "https://terminator.fandom.com/wiki/Rev-9",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 2,
+      "confidence": 0.9
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0157",
+    "model_id": "EMP_emitter_NHA10",
+    "data": [
+     {
+      "url": "concepts/alisa_14_модельs_specs.json",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 5,
+      "confidence": 0.8
+     }
+    ]
+   },
+   {
+    "id": "reg_ext_0158",
+    "model_id": "APKWS_Rockets",
+    "data": [
+     {
+      "url": "concepts/alisa_14_модельs_specs.json",
+      "accessed_date": "2026-10-19",
+      "authority_tier": 5,
+      "confidence": 0.8
+     }
+    ]
+   }
+  ],
+  "desc": "Внешние web-источники"
+ },
+ "model_relations": {
+  "registry_name": "model_relations",
+  "schema_field": "reg_mdl",
+  "prefix": "rel",
+  "count": 71,
+  "records": [
+   {
+    "id": "rel001",
+    "from_model": "NHA-10",
+    "to_model": "NHA series (5 tiers in Future War game)",
+    "type": "series"
+   },
+   {
+    "id": "rel002",
+    "from_model": "NHA-10",
+    "to_model": "NHA-10 «Typhoon» (this model)",
+    "type": "tier_1"
+   },
+   {
+    "id": "rel003",
+    "from_model": "NHA-10",
+    "to_model": "NHA-17 «Executioner»",
+    "type": "tier_2"
+   },
+   {
+    "id": "rel004",
+    "from_model": "NHA-10",
+    "to_model": "NHA-20 «Moloch»",
+    "type": "tier_3"
+   },
+   {
+    "id": "rel005",
+    "from_model": "NHA-10",
+    "to_model": "NHA-27 «Tyrant»",
+    "type": "tier_4"
+   },
+   {
+    "id": "rel006",
+    "from_model": "NHA-10",
+    "to_model": "NHA-30 «Dictator»",
+    "type": "tier_5"
+   },
+   {
+    "id": "rel007",
+    "from_model": "NHA-10",
+    "to_model": "Smaller than HK-Tank (2000kg vs 5000kg); larger than T-1 (2000kg vs 150kg)",
+    "type": "comparable"
+   },
+   {
+    "id": "rel008",
+    "from_model": "NHA-10",
+    "to_model": "ФЛ-4H v4 laser (one of 6 host models: T-800, T-900, T-X, HK-Aerial, HK-Tank, NHA-10)",
+    "type": "host_for"
+   },
+   {
+    "id": "rel009",
+    "from_model": "M-25",
+    "to_model": "ФЛ-4H v4 (Alice's modern directed-energy replacement)",
+    "type": "weapon_inspiration_for"
+   },
+   {
+    "id": "rel010",
+    "from_model": "M-25",
+    "to_model": "M95A1 (2018 per Skynet production records)",
+    "type": "replacement_for_by_skynet"
+   },
+   {
+    "id": "rel011",
+    "from_model": "M-25",
+    "to_model": "T-800",
+    "type": "used_by"
+   },
+   {
+    "id": "rel012",
+    "from_model": "M-25",
+    "to_model": "T-850",
+    "type": "used_by"
+   },
+   {
+    "id": "rel013",
+    "from_model": "M-25",
+    "to_model": "T-900",
+    "type": "used_by"
+   },
+   {
+    "id": "rel014",
+    "from_model": "M-25",
+    "to_model": "T-X",
+    "type": "used_by"
+   },
+   {
+    "id": "rel015",
+    "from_model": "M-25",
+    "to_model": "Resistance fighters (Kyle Reese requested 'phased plasma rifle in 40-watt range' in 1984)",
+    "type": "used_by"
+   },
+   {
+    "id": "rel016",
+    "from_model": "M-27",
+    "to_model": "M-25",
+    "type": "variant_of"
+   },
+   {
+    "id": "rel017",
+    "from_model": "M-27",
+    "to_model": "Skynet forces",
+    "type": "used_by"
+   },
+   {
+    "id": "rel018",
+    "from_model": "V96",
+    "to_model": "second (vs M-25 first-gen)",
+    "type": "generation"
+   },
+   {
+    "id": "rel019",
+    "from_model": "V96",
+    "to_model": "T-820",
+    "type": "used_by"
+   },
+   {
+    "id": "rel020",
+    "from_model": "V96",
+    "to_model": "T-825V",
+    "type": "used_by"
+   },
+   {
+    "id": "rel021",
+    "from_model": "PLM40",
+    "to_model": "M-25",
+    "type": "variant_of"
+   },
+   {
+    "id": "rel022",
+    "from_model": "PLM40",
+    "to_model": "Terminator: Dawn of Fate",
+    "type": "in_game"
+   },
+   {
+    "id": "rel023",
+    "from_model": "RBS-80",
+    "to_model": "RSB-80",
+    "type": "predecessor_of"
+   },
+   {
+    "id": "rel024",
+    "from_model": "RSB-80",
+    "to_model": "RBS-80",
+    "type": "successor_of"
+   },
+   {
+    "id": "rel025",
+    "from_model": "RSB-80",
+    "to_model": "VSB-90",
+    "type": "successor"
+   },
+   {
+    "id": "rel026",
+    "from_model": "VSB-90",
+    "to_model": "RSB-80",
+    "type": "successor_of"
+   },
+   {
+    "id": "rel027",
+    "from_model": "VSB-90",
+    "to_model": "General Dynamics (per d-Infinity)",
+    "type": "manufacturer_alt"
+   },
+   {
+    "id": "rel028",
+    "from_model": "Skynet_Assault_Cannon",
+    "to_model": "T-800 Endoskeleton",
+    "type": "used_by"
+   },
+   {
+    "id": "rel029",
+    "from_model": "Skynet_Assault_Cannon",
+    "to_model": "T-900 Red",
+    "type": "used_by"
+   },
+   {
+    "id": "rel030",
+    "from_model": "Skynet_Assault_Cannon",
+    "to_model": "T-900 Heavy",
+    "type": "used_by"
+   },
+   {
+    "id": "rel031",
+    "from_model": "M-95",
+    "to_model": "M-25",
+    "type": "successor_of"
+   },
+   {
+    "id": "rel032",
+    "from_model": "M-95",
+    "to_model": "Skynet advanced units",
+    "type": "used_by"
+   },
+   {
+    "id": "rel033",
+    "from_model": "TX_Plasma_Cannon",
+    "to_model": "T-X",
+    "type": "host_model"
+   },
+   {
+    "id": "rel034",
+    "from_model": "TX_Plasma_Cannon",
+    "to_model": "right arm",
+    "type": "transformation"
+   },
+   {
+    "id": "rel035",
+    "from_model": "TX_Flamethrower",
+    "to_model": "T-X",
+    "type": "host_model"
+   },
+   {
+    "id": "rel036",
+    "from_model": "TX_Flamethrower",
+    "to_model": "right arm",
+    "type": "transformation"
+   },
+   {
+    "id": "rel037",
+    "from_model": "TX_Grenade_Launcher",
+    "to_model": "T-X",
+    "type": "host_model"
+   },
+   {
+    "id": "rel038",
+    "from_model": "TX_Grenade_Launcher",
+    "to_model": "right arm",
+    "type": "transformation"
+   },
+   {
+    "id": "rel039",
+    "from_model": "TX_Circular_Saw",
+    "to_model": "T-X",
+    "type": "host_model"
+   },
+   {
+    "id": "rel040",
+    "from_model": "TX_Circular_Saw",
+    "to_model": "right arm",
+    "type": "transformation"
+   },
+   {
+    "id": "rel041",
+    "from_model": "TX_Circular_Saw",
+    "to_model": "melee",
+    "type": "type"
+   },
+   {
+    "id": "rel042",
+    "from_model": "TX_Nanotech_Injectors",
+    "to_model": "T-X",
+    "type": "host_model"
+   },
+   {
+    "id": "rel043",
+    "from_model": "TX_Retractable_Claw",
+    "to_model": "T-X",
+    "type": "host_model"
+   },
+   {
+    "id": "rel044",
+    "from_model": "HK_Plasma_Cannon_100kW",
+    "to_model": "HK-Tank",
+    "type": "host_model"
+   },
+   {
+    "id": "rel045",
+    "from_model": "HK_Plasma_Cannon_100kW",
+    "to_model": "NHA-10 50kW (simplified version)",
+    "type": "variant_of"
+   },
+   {
+    "id": "rel046",
+    "from_model": "NHA_Plasma_Cannon_50kW",
+    "to_model": "NHA-10",
+    "type": "host_model"
+   },
+   {
+    "id": "rel047",
+    "from_model": "NHA_Plasma_Cannon_50kW",
+    "to_model": "HK-Tank 100kW",
+    "type": "simplified_version_of"
+   },
+   {
+    "id": "rel048",
+    "from_model": "Harvester_Plasma_Cannon",
+    "to_model": "Harvester",
+    "type": "host_model"
+   },
+   {
+    "id": "rel049",
+    "from_model": "FLK_Cannon",
+    "to_model": "T-900 Infiltrator (War of the Machines)",
+    "type": "used_by"
+   },
+   {
+    "id": "rel050",
+    "from_model": "LSA_Machine_Gun",
+    "to_model": "T-900 Infiltrator",
+    "type": "used_by"
+   },
+   {
+    "id": "rel051",
+    "from_model": "Mimetic_Polyalloy_Weapons",
+    "to_model": "T-1000",
+    "type": "host_models"
+   },
+   {
+    "id": "rel052",
+    "from_model": "Mimetic_Polyalloy_Weapons",
+    "to_model": "T-1001 (Catherine Weaver)",
+    "type": "host_models"
+   },
+   {
+    "id": "rel053",
+    "from_model": "Mimetic_Polyalloy_Weapons",
+    "to_model": "Rev-9 (solid half)",
+    "type": "host_models"
+   },
+   {
+    "id": "rel054",
+    "from_model": "Mimetic_Polyalloy_Weapons",
+    "to_model": "Rev-7",
+    "type": "host_models"
+   },
+   {
+    "id": "rel055",
+    "from_model": "Arm_Mounted_Gatling_Gun",
+    "to_model": "T-835",
+    "type": "host_model"
+   },
+   {
+    "id": "rel056",
+    "from_model": "FL-4H_v4",
+    "to_model": "M-25 (9× power: 360W vs 40W)",
+    "type": "modern_replacement_for"
+   },
+   {
+    "id": "rel057",
+    "from_model": "FL-4H_v4",
+    "to_model": "Westinghouse M-25 (canonical T2 opening future war rifle)",
+    "type": "inspiration_source"
+   },
+   {
+    "id": "rel058",
+    "from_model": "FL-4H_v4",
+    "to_model": "T-800",
+    "type": "host_models"
+   },
+   {
+    "id": "rel059",
+    "from_model": "FL-4H_v4",
+    "to_model": "T-900",
+    "type": "host_models"
+   },
+   {
+    "id": "rel060",
+    "from_model": "FL-4H_v4",
+    "to_model": "T-X",
+    "type": "host_models"
+   },
+   {
+    "id": "rel061",
+    "from_model": "FL-4H_v4",
+    "to_model": "HK-Aerial",
+    "type": "host_models"
+   },
+   {
+    "id": "rel062",
+    "from_model": "FL-4H_v4",
+    "to_model": "HK-Tank",
+    "type": "host_models"
+   },
+   {
+    "id": "rel063",
+    "from_model": "FL-4H_v4",
+    "to_model": "NHA-10",
+    "type": "host_models"
+   },
+   {
+    "id": "rel064",
+    "from_model": "FL-4H_v4",
+    "to_model": "GR801 (Frontgrade Gaisler, radiation-hardened)",
+    "type": "cpu"
+   },
+   {
+    "id": "rel065",
+    "from_model": "M134_Minigun_Skynet",
+    "to_model": "T-1",
+    "type": "host_models"
+   },
+   {
+    "id": "rel066",
+    "from_model": "M134_Minigun_Skynet",
+    "to_model": "T-70",
+    "type": "host_models"
+   },
+   {
+    "id": "rel067",
+    "from_model": "Gatling_600rpm_T70",
+    "to_model": "T-70",
+    "type": "host_model"
+   },
+   {
+    "id": "rel068",
+    "from_model": "Rev9_Polyalloy_Weapons",
+    "to_model": "Rev-9",
+    "type": "host_model"
+   },
+   {
+    "id": "rel069",
+    "from_model": "Rev9_Polyalloy_Weapons",
+    "to_model": "Legion (not Skynet)",
+    "type": "manufacturer_alt"
+   },
+   {
+    "id": "rel070",
+    "from_model": "EMP_emitter_NHA10",
+    "to_model": "NHA-10",
+    "type": "host_model"
+   },
+   {
+    "id": "rel071",
+    "from_model": "APKWS_Rockets",
+    "to_model": "HK-Tank",
+    "type": "host_model"
+   }
+  ],
+  "verification": {
+   "source_url": "Multiple web-verified sources",
+   "authority_tier": 2,
+   "confidence": 0.9,
+   "h7_per_parameter_verification": true
+  }
+ },
+ "sources": {
+  "registry_name": "sources",
+  "schema_field": "reg_rsf",
+  "prefix": "rsf",
+  "count": 107,
+  "records": [
+   {
+    "id": "rsf001",
+    "url": "https://terminator.fandom.com/wiki/T-800",
+    "authority_tier": 3,
+    "confidence": 0.9,
+    "category": "endoskeleton",
+    "related_model": "T-800"
+   },
+   {
+    "id": "rsf002",
+    "url": "https://en.wikipedia.org/wiki/T-1000",
+    "authority_tier": 2,
+    "confidence": 0.95,
+    "category": "endoskeleton",
+    "related_model": "T-1000"
+   },
+   {
+    "id": "rsf003",
+    "url": "https://terminator.fandom.com/wiki/T-1000",
+    "authority_tier": 3,
+    "confidence": 0.85,
+    "category": "cpu",
+    "related_model": "T-1000"
+   },
+   {
+    "id": "rsf004",
+    "url": "https://bostondynamics.com/products/atlas",
+    "authority_tier": 1,
+    "confidence": 1.0,
+    "category": "actuators",
+    "related_model": "T-800 (modern analogue)"
+   },
+   {
+    "id": "rsf005",
+    "url": "https://lyten.com/technology/lithium-sulfur",
+    "authority_tier": 1,
+    "confidence": 0.95,
+    "category": "power",
+    "related_model": "T-800 (modern analogue)"
+   },
+   {
+    "id": "rsf006",
+    "url": "https://www.quantumscape.com/battery-technology",
+    "authority_tier": 1,
+    "confidence": 0.95,
+    "category": "power",
+    "related_model": "T-800 (modern analogue)"
+   },
+   {
+    "id": "rsf007",
+    "url": "https://en.wikipedia.org/wiki/T-X",
+    "authority_tier": 2,
+    "confidence": 0.8,
+    "category": "endoskeleton",
+    "related_model": "T-X"
+   },
+   {
+    "id": "rsf008",
+    "url": "https://en.wikipedia.org/wiki/Terminator:_Dark_Fate",
+    "authority_tier": 2,
+    "confidence": 0.8,
+    "category": "endoskeleton",
+    "related_model": "Rev-9"
+   },
+   {
+    "id": "rsf009",
+    "url": "https://terminator.fandom.com/wiki/T-1",
+    "authority_tier": 3,
+    "confidence": 0.7,
+    "category": "endoskeleton",
+    "related_model": "T-1"
+   },
+   {
+    "id": "rsf010",
+    "url": "https://terminator.fandom.com/wiki/HK-Aerial",
+    "authority_tier": 3,
+    "confidence": 0.8,
+    "category": "endoskeleton",
+    "related_model": "HK-Aerial"
+   },
+   {
+    "id": "rsf011",
+    "url": "https://terminator.fandom.com/wiki/HK-Tank",
+    "authority_tier": 3,
+    "confidence": 0.75,
+    "category": "endoskeleton",
+    "related_model": "HK-Tank"
+   },
+   {
+    "id": "rsf012",
+    "url": "https://www.energy.gov/ne/project-pele",
+    "authority_tier": 1,
+    "confidence": 0.85,
+    "category": "power",
+    "related_model": "HK-Aerial, HK-Tank (modern analogue)"
+   },
+   {
+    "id": "rsf013",
+    "url": "https://news.lockheedmartin.com/2023-09-06-Lockheed-Martin-Delivers-300-kW-HELSI-Laser-Weapon-System-to-DOD",
+    "authority_tier": 1,
+    "confidence": 0.8,
+    "category": "armament",
+    "related_model": "HK-Aerial, T-X (modern analogue)"
+   },
+   {
+    "id": "rsf014",
+    "url": "https://terminator.fandom.com/wiki/T-70",
+    "authority_tier": 3,
+    "confidence": 0.85,
+    "category": "endoskeleton",
+    "related_model": "T-70"
+   },
+   {
+    "id": "rsf015",
+    "url": "https://terminator.fandom.com/wiki/Terminator",
+    "authority_tier": 3,
+    "confidence": 0.85,
+    "category": "manufacturer",
+    "related_model": "T-70"
+   },
+   {
+    "id": "rsf016",
+    "url": "https://terminator.fandom.com/wiki/T-600/Salvation",
+    "authority_tier": 3,
+    "confidence": 0.9,
+    "category": "covering",
+    "related_model": "T-600"
+   },
+   {
+    "id": "rsf017",
+    "url": "https://terminator.fandom.com/wiki/T-700",
+    "authority_tier": 3,
+    "confidence": 0.9,
+    "category": "covering",
+    "related_model": "T-700"
+   },
+   {
+    "id": "rsf018",
+    "url": "https://www.reddit.com/r/Terminator/comments/1fzv4fk/so_was_the_t700he_dont_look_like_an_800_telling",
+    "authority_tier": 5,
+    "confidence": 0.7,
+    "category": "endoskeleton",
+    "related_model": "T-700"
+   },
+   {
+    "id": "rsf019",
+    "url": "https://terminator-resistance.fandom.com/wiki/T-808",
+    "authority_tier": 3,
+    "confidence": 0.85,
+    "category": "armament",
+    "related_model": "T-808"
+   },
+   {
+    "id": "rsf020",
+    "url": "https://www.unitree.com/h1",
+    "authority_tier": 1,
+    "confidence": 1.0,
+    "category": "actuators",
+    "related_model": "T-600 (modern analogue)"
+   },
+   {
+    "id": "rsf021",
+    "url": "https://cheatsheets.davidveksler.com/humanoid-robots.html",
+    "authority_tier": 4,
+    "confidence": 0.85,
+    "category": "sensors",
+    "related_model": "T-800 (modern analogue)"
+   },
+   {
+    "id": "rsf022",
+    "url": "https://en.wikipedia.org/wiki/Skynet_(Terminator)",
+    "authority_tier": 2,
+    "confidence": 0.95,
+    "category": "manufacturer",
+    "related_model": "ALL"
+   },
+   {
+    "id": "rsf023",
+    "url": "https://en.wikipedia.org/wiki/Atlas_(robot)",
+    "authority_tier": 2,
+    "confidence": 0.95,
+    "category": "actuators",
+    "related_model": "T-70 (modern analogue — hydraulic stage)"
+   },
+   {
+    "id": "rsf024",
+    "url": "https://terminator.fandom.com/wiki/T-850",
+    "authority_tier": 3,
+    "confidence": 0.85,
+    "category": "endoskeleton",
+    "related_model": "T-850"
+   },
+   {
+    "id": "rsf025",
+    "url": "https://terminator.fandom.com/wiki/T-888",
+    "authority_tier": 3,
+    "confidence": 0.9,
+    "category": "endoskeleton",
+    "related_model": "T-888"
+   },
+   {
+    "id": "rsf026",
+    "url": "https://terminator.fandom.com/wiki/T-900",
+    "authority_tier": 3,
+    "confidence": 0.85,
+    "category": "endoskeleton",
+    "related_model": "T-900"
+   },
+   {
+    "id": "rsf027",
+    "url": "https://terminator.fandom.com/wiki/T-1001",
+    "authority_tier": 3,
+    "confidence": 0.85,
+    "category": "endoskeleton",
+    "related_model": "T-1001"
+   },
+   {
+    "id": "rsf028",
+    "url": "https://terminator.fandom.com/wiki/T-1000000",
+    "authority_tier": 3,
+    "confidence": 0.7,
+    "category": "endoskeleton",
+    "related_model": "T-1000000"
+   },
+   {
+    "id": "rsf029",
+    "url": "https://terminator.fandom.com/wiki/I-950",
+    "authority_tier": 3,
+    "confidence": 0.8,
+    "category": "endoskeleton",
+    "related_model": "I-950"
+   },
+   {
+    "id": "rsf030",
+    "url": "https://terminator.fandom.com/wiki/T-3000",
+    "authority_tier": 3,
+    "confidence": 0.85,
+    "category": "endoskeleton",
+    "related_model": "T-3000"
+   },
+   {
+    "id": "rsf031",
+    "url": "https://en.wikipedia.org/wiki/Terminator_Genisys",
+    "authority_tier": 2,
+    "confidence": 0.75,
+    "category": "endoskeleton",
+    "related_model": "T-5000"
+   },
+   {
+    "id": "rsf032",
+    "url": "https://terminator.fandom.com/wiki/T-7T_Spider",
+    "authority_tier": 3,
+    "confidence": 0.6,
+    "category": "endoskeleton",
+    "related_model": "T-7T"
+   },
+   {
+    "id": "rsf033",
+    "url": "https://terminator.fandom.com/wiki/HK-Drone",
+    "authority_tier": 3,
+    "confidence": 0.75,
+    "category": "endoskeleton",
+    "related_model": "HK-Drone"
+   },
+   {
+    "id": "rsf034",
+    "url": "https://terminator.fandom.com/wiki/Aerostat",
+    "authority_tier": 3,
+    "confidence": 0.6,
+    "category": "endoskeleton",
+    "related_model": "Aerostat"
+   },
+   {
+    "id": "rsf035",
+    "url": "https://terminator.fandom.com/wiki/Mototerminator",
+    "authority_tier": 3,
+    "confidence": 0.85,
+    "category": "endoskeleton",
+    "related_model": "Mototerminator"
+   },
+   {
+    "id": "rsf036",
+    "url": "https://terminator.fandom.com/wiki/Harvester",
+    "authority_tier": 3,
+    "confidence": 0.7,
+    "category": "endoskeleton",
+    "related_model": "Harvester"
+   },
+   {
+    "id": "rsf037",
+    "url": "https://terminator.fandom.com/wiki/Spider_tank",
+    "authority_tier": 3,
+    "confidence": 0.65,
+    "category": "endoskeleton",
+    "related_model": "Spider_tank"
+   },
+   {
+    "id": "rsf038",
+    "url": "https://terminator.fandom.com/wiki/Hydrobot",
+    "authority_tier": 3,
+    "confidence": 0.65,
+    "category": "endoskeleton",
+    "related_model": "Hydrobot"
+   },
+   {
+    "id": "rsf039",
+    "url": "https://terminator.fandom.com/wiki/Serpent",
+    "authority_tier": 3,
+    "confidence": 0.55,
+    "category": "endoskeleton",
+    "related_model": "Serpent"
+   },
+   {
+    "id": "rsf040",
+    "url": "https://terminator.fandom.com/wiki/Rimbot",
+    "authority_tier": 3,
+    "confidence": 0.4,
+    "category": "endoskeleton",
+    "related_model": "Rimbot"
+   },
+   {
+    "id": "rsf041",
+    "url": "https://terminator.fandom.com/wiki/Rev-7",
+    "authority_tier": 3,
+    "confidence": 0.8,
+    "category": "endoskeleton",
+    "related_model": "Rev-7"
+   },
+   {
+    "id": "rsf042",
+    "url": "https://terminator.fandom.com/wiki/Hydrogen_fuel_cell",
+    "authority_tier": 3,
+    "confidence": 0.9,
+    "category": "power",
+    "related_model": "T-850"
+   },
+   {
+    "id": "rsf043",
+    "url": "https://www.reddit.com/r/plotholes/comments/e48pfo/terminator_3_rise_of_the_machines_the_t800s",
+    "authority_tier": 5,
+    "confidence": 0.75,
+    "category": "power",
+    "related_model": "T-850"
+   },
+   {
+    "id": "rsf044",
+    "url": "https://terminator.fandom.com/wiki/SkyNet/Genisys",
+    "authority_tier": 3,
+    "confidence": 0.9,
+    "category": "endoskeleton",
+    "related_model": "T-5000"
+   },
+   {
+    "id": "rsf045",
+    "url": "https://screenrant.com/terminator-genisys-alex-human-skynet-explained",
+    "authority_tier": 4,
+    "confidence": 0.85,
+    "category": "manufacturer",
+    "related_model": "T-5000"
+   },
+   {
+    "id": "rsf046",
+    "url": "https://www.imdb.com/title/tt1340138/characters/nm1741002",
+    "authority_tier": 2,
+    "confidence": 0.85,
+    "category": "behavior",
+    "related_model": "T-5000"
+   },
+   {
+    "id": "rsf047",
+    "url": "https://www.deviantart.com/faykancorrino/art/Terminator:SKYNET:Hydrobot-(Autonomous-Aquatic-Ambush-Hunter-Killer)-2-1383813808",
+    "authority_tier": 5,
+    "confidence": 0.7,
+    "category": "behavior",
+    "related_model": "Hydrobot"
+   },
+   {
+    "id": "rsf048",
+    "url": "https://www.fastcompany.com/1281659/terminator-salvation-making-hydrobot-photo-gallery",
+    "authority_tier": 4,
+    "confidence": 0.75,
+    "category": "manufacturer",
+    "related_model": "Hydrobot"
+   },
+   {
+    "id": "rsf049",
+    "url": "https://terminator.fandom.com/wiki/T-7T",
+    "authority_tier": 3,
+    "confidence": 0.9,
+    "category": "endoskeleton",
+    "related_model": "T-7T"
+   },
+   {
+    "id": "rsf050",
+    "url": "https://terminator.fandom.com/wiki/Mini_Hunter",
+    "authority_tier": 3,
+    "confidence": 0.85,
+    "category": "endoskeleton",
+    "related_model": "Mini-Hunter"
+   },
+   {
+    "id": "rsf051",
+    "url": "https://en.wikipedia.org/wiki/T2-3D:_Battle_Across_Time",
+    "authority_tier": 2,
+    "confidence": 0.85,
+    "category": "behavior",
+    "related_model": "Mini-Hunter"
+   },
+   {
+    "id": "rsf052",
+    "url": "https://terminator.fandom.com/wiki/Spider_Tank",
+    "authority_tier": 3,
+    "confidence": 0.9,
+    "category": "endoskeleton",
+    "related_model": "Spider_tank"
+   },
+   {
+    "id": "rsf053",
+    "url": "https://terminator.fandom.com/wiki/HK-Hydrofoil",
+    "authority_tier": 3,
+    "confidence": 0.75,
+    "category": "endoskeleton",
+    "related_model": "Serpent"
+   },
+   {
+    "id": "rsf054",
+    "url": "https://screenrant.com/terminator-every-skynet-machine-ranked-danger-quotient",
+    "authority_tier": 4,
+    "confidence": 0.65,
+    "category": "behavior",
+    "related_model": "Serpent, Hydrobot"
+   },
+   {
+    "id": "rsf055",
+    "url": "file://concepts/html_concepts/alisa_T-800_analysis_2026-10-19.html",
+    "authority_tier": 5,
+    "confidence": 0.7,
+    "category": "power_source",
+    "related_model": "T-800"
+   },
+   {
+    "id": "rsf056",
+    "url": "https://en.wikipedia.org/wiki/Radioisotope_thermoelectric_generator",
+    "authority_tier": 2,
+    "confidence": 0.85,
+    "category": "power_source",
+    "related_model": "T-1"
+   },
+   {
+    "id": "rsf057",
+    "url": "https://www.embedic.com/technology/details/what-is-the-most-powerful-microcontroller-stm32h7",
+    "authority_tier": 1,
+    "confidence": 0.95,
+    "category": "cpu",
+    "related_model": "T-1"
+   },
+   {
+    "id": "rsf058",
+    "url": "https://bulletproofzone.com/blogs/bullet-proof-blog/what-is-level-iv-body-armor",
+    "authority_tier": 4,
+    "confidence": 0.9,
+    "category": "armor",
+    "related_model": "T-1, T-600, T-800"
+   },
+   {
+    "id": "rsf059",
+    "url": "https://www.gaisler.com/news-events/frontgrade-gaisler-launches-new-grain-line-and-wins-snsa-contract-to-commercialize-first-energy-efficient-neuromorphic-ai-for-space-applications",
+    "authority_tier": 1,
+    "confidence": 0.95,
+    "category": "cpu",
+    "related_model": "T-800, T-850, T-900"
+   },
+   {
+    "id": "rsf060",
+    "url": "https://brainchip.com/ip",
+    "authority_tier": 1,
+    "confidence": 0.9,
+    "category": "cpu",
+    "related_model": "T-800, T-850, T-900"
+   },
+   {
+    "id": "rsf061",
+    "url": "https://www.sciencedirect.com/topics/engineering/pneumatic-artificial-muscle",
+    "authority_tier": 2,
+    "confidence": 0.85,
+    "category": "actuators",
+    "related_model": "T-800"
+   },
+   {
+    "id": "rsf062",
+    "url": "https://en.wikipedia.org/wiki/Tantalum%E2%80%93tungsten_alloys",
+    "authority_tier": 2,
+    "confidence": 0.9,
+    "category": "endoskeleton",
+    "related_model": "T-800, T-850, T-900"
+   },
+   {
+    "id": "rsf063",
+    "url": "https://srl.ethz.ch/platforms/ems/halve.html",
+    "authority_tier": 1,
+    "confidence": 0.95,
+    "category": "actuator",
+    "related_model": "T-800,T-850,T-900"
+   },
+   {
+    "id": "rsf064",
+    "url": "https://www.peekchina.com/blog/thermally-conductive-peek.html",
+    "authority_tier": 2,
+    "confidence": 0.9,
+    "category": "material",
+    "related_model": "T-800,T-900"
+   },
+   {
+    "id": "rsf065",
+    "url": "https://www.defensenews.com/digital-show-dailies/farnborough/2016/07/11/rolls-royce-grabs-216m-contract-for-f-35b-lift-systems",
+    "authority_tier": 1,
+    "confidence": 0.95,
+    "category": "propulsion",
+    "related_model": "HK-Aerial"
+   },
+   {
+    "id": "rsf066",
+    "url": "https://brainchip.com/brainchip-cash-in-neuromorphic-chip-akida",
+    "authority_tier": 1,
+    "confidence": 0.95,
+    "category": "cpu",
+    "related_model": "T-70,T-800,T-850,T-900,T-1000"
+   },
+   {
+    "id": "rsf067",
+    "url": "https://www.samaterials.com/blog/ta-w-alloys-features-and-manufacturing.html",
+    "authority_tier": 2,
+    "confidence": 0.9,
+    "category": "alloy",
+    "related_model": "ФЛ-4H"
+   },
+   {
+    "id": "rsf068",
+    "url": "https://en.wikipedia.org/wiki/Boron_carbide",
+    "authority_tier": 1,
+    "confidence": 0.95,
+    "category": "armor",
+    "related_model": "T-70,T-800,T-850,T-900"
+   },
+   {
+    "id": "rsf069",
+    "url": "https://terminator.fandom.com/wiki/M-25",
+    "authority_tier": 2,
+    "confidence": 0.9,
+    "category": "weapon",
+    "related_model": "T-900,ФЛ-4H"
+   },
+   {
+    "id": "rsf070",
+    "url": "https://en.wikipedia.org/wiki/Americium-241",
+    "authority_tier": 1,
+    "confidence": 0.95,
+    "category": "isotope",
+    "related_model": "T-800,T-850,T-900,T-3000,HK-Aerial,HK-Tank,NHA-10"
+   },
+   {
+    "id": "rsf071",
+    "url": "https://en.wikipedia.org/wiki/Railgun",
+    "authority_tier": 1,
+    "confidence": 0.9,
+    "category": "weapon",
+    "related_model": "HK-Tank"
+   },
+   {
+    "id": "rsf072",
+    "url": "https://www.qinetiq.com/en-us/what-we-do/mission-support-and-operations/persistent-surveillance",
+    "authority_tier": 2,
+    "confidence": 0.9,
+    "category": "sensors",
+    "related_model": "Aerostat"
+   },
+   {
+    "id": "rsf073",
+    "url": "https://magazine.asme.org/issues/january-2025/free-piston-stirling-engine",
+    "authority_tier": 2,
+    "confidence": 0.9,
+    "category": "power_conversion",
+    "related_model": "T-800,T-850,T-900"
+   },
+   {
+    "id": "rsf074",
+    "url": "https://terminator.fandom.com/wiki/T-5000",
+    "authority_tier": 2,
+    "confidence": 0.85,
+    "category": "specification",
+    "related_model": "T-5000,T-3000"
+   },
+   {
+    "id": "rsf075",
+    "url": "https://en.wikipedia.org/wiki/M134_Minigun",
+    "authority_tier": 1,
+    "confidence": 0.95,
+    "category": "weapon",
+    "related_model": "T-1,T-70"
+   },
+   {
+    "id": "rsf076",
+    "url": "https://www.facebook.com/groups/lavafactory/posts/1234935325133676",
+    "authority_tier": 5,
+    "confidence": 0.6,
+    "category": "cost",
+    "related_model": "T-1000"
+   },
+   {
+    "id": "rsf077",
+    "url": "https://ieeexplore.ieee.org/document/5420382",
+    "authority_tier": 2,
+    "confidence": 0.85,
+    "category": "actuator",
+    "related_model": "T-600,T-70,T-800"
+   },
+   {
+    "id": "rsf078",
+    "url": "https://terminator.fandom.com/wiki/NHA-10",
+    "authority_tier": 2,
+    "confidence": 0.95,
+    "category": "canonical_source",
+    "related_model": "NHA-10"
+   },
+   {
+    "id": "rsf079",
+    "url": "https://terminator.fandom.com/wiki/Non-Humanoid_Hunter_Killer",
+    "authority_tier": 2,
+    "confidence": 0.95,
+    "category": "series",
+    "related_model": "NHA-10,NHA-17,NHA-20,NHA-27,NHA-30"
+   },
+   {
+    "id": "rsf080",
+    "url": "https://en.wikipedia.org/wiki/Terminator_Genisys:_Future_War",
+    "authority_tier": 1,
+    "confidence": 0.95,
+    "category": "game_metadata",
+    "related_model": "NHA-10"
+   },
+   {
+    "id": "rsf081",
+    "url": "https://terminator.fandom.com/wiki/Terminator_3:_War_of_the_Machines",
+    "authority_tier": 2,
+    "confidence": 0.9,
+    "category": "canonical_source",
+    "related_model": "FK,FK_Hover,FK_Tank,FK_Venom,FK_Titan,FK_Carrier,FK_Bomber"
+   },
+   {
+    "id": "rsf082",
+    "url": "https://terminator.fandom.com/wiki/Serena_Burns",
+    "authority_tier": 2,
+    "confidence": 0.9,
+    "category": "specification",
+    "related_model": "I-950,I-950_Serena,Clea_Bennet,Alissa_clone"
+   },
+   {
+    "id": "rsf083",
+    "url": "https://terminator.fandom.com/wiki/T2:_The_Future_War",
+    "authority_tier": 2,
+    "confidence": 0.85,
+    "category": "specification",
+    "related_model": "T-90_Stirling"
+   },
+   {
+    "id": "rsf084",
+    "url": "https://en.wikipedia.org/wiki/T2_(novel_series)",
+    "authority_tier": 1,
+    "confidence": 0.9,
+    "category": "specification",
+    "related_model": "T-800"
+   },
+   {
+    "id": "rsf085",
+    "url": "https://terminator.fandom.com/wiki/T2:_Rising_Storm",
+    "authority_tier": 2,
+    "confidence": 0.85,
+    "category": "specification",
+    "related_model": "I-950_Serena,Clea_Bennet,Alissa_clone"
+   },
+   {
+    "id": "rsf086",
+    "url": "https://en.wikipedia.org/wiki/Cameron_(Terminator)",
+    "authority_tier": 1,
+    "confidence": 0.9,
+    "category": "specification",
+    "related_model": "Cameron"
+   },
+   {
+    "id": "rsf087",
+    "url": "https://en.wikipedia.org/wiki/List_of_Terminator:_The_Sarah_Connor_Chronicles_characters",
+    "authority_tier": 1,
+    "confidence": 0.9,
+    "category": "specification",
+    "related_model": "T-888,Cromartie,Vick_Chamberlain,Myron_Stark,Queeg,John_Henry"
+   },
+   {
+    "id": "rsf088",
+    "url": "https://en.wikipedia.org/wiki/Catherine_Weaver",
+    "authority_tier": 1,
+    "confidence": 0.9,
+    "category": "specification",
+    "related_model": "T-1001,Catherine_Weaver"
+   },
+   {
+    "id": "rsf089",
+    "url": "https://terminator.fandom.com/wiki/The_Terminator:_Future_Shock",
+    "authority_tier": 2,
+    "confidence": 0.85,
+    "category": "specification",
+    "related_model": "Goliath_FutureShock"
+   },
+   {
+    "id": "rsf090",
+    "url": "https://terminator.fandom.com/wiki/Legion",
+    "authority_tier": 2,
+    "confidence": 0.85,
+    "category": "specification",
+    "related_model": "Rev-6,Rev-7,Rev-9"
+   },
+   {
+    "id": "rsf091",
+    "url": "https://en.wikipedia.org/wiki/T2_3-D:_Battle_Across_Time",
+    "authority_tier": 1,
+    "confidence": 0.9,
+    "category": "canonical_source",
+    "related_model": "T-70,T-1000000"
+   },
+   {
+    "id": "rsf092",
+    "url": "https://tv.apple.com/us/show/terminator-salvation-the-machinima-series/umc.cmc.28kd2h9o5au7lcw5gfjsxd78x",
+    "authority_tier": 2,
+    "confidence": 0.9,
+    "category": "canonical_source",
+    "related_model": "T-600,Aerostat"
+   },
+   {
+    "id": "rsf093",
+    "url": "https://en.wikipedia.org/wiki/Terminator:_Resistance",
+    "authority_tier": 1,
+    "confidence": 0.9,
+    "category": "canonical_source",
+    "related_model": "T-808,T-850"
+   },
+   {
+    "id": "rsf094",
+    "url": "https://en.wikipedia.org/wiki/Terminator_3:_The_Redemption",
+    "authority_tier": 1,
+    "confidence": 0.9,
+    "category": "canonical_source",
+    "related_model": "FK,FK_Hover,FK_Tank,FK_Venom,FK_Titan,FK_Carrier,FK_Bomber"
+   },
+   {
+    "id": "rsf095",
+    "url": "https://terminator.fandom.com/wiki/The_Terminator:_Tempest",
+    "authority_tier": 2,
+    "confidence": 0.9,
+    "category": "canonical_source",
+    "related_model": "T-800"
+   },
+   {
+    "id": "rsf096",
+    "url": "https://en.wikipedia.org/wiki/Terminator:_The_Burning_Earth",
+    "authority_tier": 1,
+    "confidence": 0.9,
+    "category": "canonical_source",
+    "related_model": "T-800,T-1000"
+   },
+   {
+    "id": "rsf097",
+    "url": "https://terminator.fandom.com/wiki/Terminator_2:_Judgment_Day_-_Cybernetic_Dawn",
+    "authority_tier": 2,
+    "confidence": 0.85,
+    "category": "canonical_source",
+    "related_model": "T-800,T-1000"
+   },
+   {
+    "id": "rsf098",
+    "url": "https://terminator.fandom.com/wiki/T-835",
+    "authority_tier": 2,
+    "confidence": 0.9,
+    "category": "specification",
+    "related_model": "T-835"
+   },
+   {
+    "id": "rsf099",
+    "url": "https://en.wikipedia.org/wiki/The_Terminator:_Future_Shock",
+    "authority_tier": 1,
+    "confidence": 0.9,
+    "category": "canonical_source",
+    "related_model": "T-800,HK-Aerial,Goliath_FutureShock"
+   },
+   {
+    "id": "rsf100",
+    "url": "https://www.goingfaster.com/term2029/M25A1.html",
+    "authority_tier": 4,
+    "confidence": 0.85,
+    "category": "specification",
+    "related_model": "M-25"
+   },
+   {
+    "id": "rsf101",
+    "url": "https://www.imfdb.org/wiki/Terminator_2:_Judgment_Day",
+    "authority_tier": 3,
+    "confidence": 0.85,
+    "category": "canonical_source",
+    "related_model": "M-25,T-800"
+   },
+   {
+    "id": "rsf102",
+    "url": "https://terminator.fandom.com/wiki/Category:Skynet_weaponry",
+    "authority_tier": 2,
+    "confidence": 0.95,
+    "category": "canonical_source",
+    "related_model": "all weapons"
+   },
+   {
+    "id": "rsf103",
+    "url": "https://terminator.fandom.com/wiki/V96",
+    "authority_tier": 2,
+    "confidence": 0.9,
+    "category": "specification",
+    "related_model": "M-25,M-27,R95,V96,PLM40,X-90,M-95"
+   },
+   {
+    "id": "rsf104",
+    "url": "https://terminator.fandom.com/wiki/RSB-80",
+    "authority_tier": 2,
+    "confidence": 0.9,
+    "category": "specification",
+    "related_model": "RBS-80,RSB-80,VSB-90,VSB-95"
+   },
+   {
+    "id": "rsf105",
+    "url": "https://terminator.fandom.com/wiki/T-X",
+    "authority_tier": 2,
+    "confidence": 0.95,
+    "category": "specification",
+    "related_model": "T-X,TX_Plasma_Cannon,TX_Flamethrower,TX_Grenade_Launcher,TX_Circular_Saw,TX_Nanotech_Injectors,TX_Retractable_Claw"
+   },
+   {
+    "id": "rsf106",
+    "url": "https://terminator.fandom.com/wiki/Skynet_Assault_Cannon",
+    "authority_tier": 2,
+    "confidence": 0.9,
+    "category": "specification",
+    "related_model": "Skynet_Assault_Cannon,T-800,T-900_Red,T-900_Heavy"
+   },
+   {
+    "id": "rsf107",
+    "url": "concepts/alisa_14_models_specs.json",
+    "authority_tier": 5,
+    "confidence": 0.9,
+    "category": "specification",
+    "related_model": "FL-4H_v4,M-25"
+   }
+  ],
+  "verification": {
+   "source_url": "Multiple web-verified sources",
+   "authority_tier": 2,
+   "confidence": 0.9,
+   "h7_per_parameter_verification": true
+  }
+ }
+}
