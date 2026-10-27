@@ -1,11 +1,7 @@
 {
-  "latest_date": "2026-10-26",
-  "latest_iteration": 602,
-  "latest_file": "602.md",
-  "last_updated": "2026-10-26T16:00:00+00:00",
-  "format": "counter-based",
-  "recovered_from_html": true,
-  "total_html_messages": 75,
-  "total_saved_iterations": 75,
-  "recovery_notes": "75 user+AI pairs from uploaded HTML. All now saved to GitHub."
+  "latest_date": "2026-10-27",
+  "latest_iteration": 603,
+  "latest_file": "603.md",
+  "last_updated": "2026-10-27T02:51:58.824950+00:00",
+  "format": "counter-based"
 }
