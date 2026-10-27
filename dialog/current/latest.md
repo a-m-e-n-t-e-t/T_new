@@ -1,15 +1,15 @@
 ---
 date: 2026-10-27
-iteration_number: 620
-captured_at: 2026-10-27T03:56:17.632458+00:00
+iteration_number: 621
+captured_at: 2026-10-27T04:06:26.316709+00:00
 ---
 
-# Iteration #620
+# Iteration #621
 
 ## User Request
 
-найди в интернете какие компоненты используются и из чего сделаны для искуственных мышц маккибена и какие материалы используются в архиве
+да
 
 ## AI Response
 
-Вебпоиск McKibben PAM (Instructables + OpenSoftMachines + Wikipedia): bladder = Latex/Silicone, sleeve = Nylon/Polyester/Kevlar, end fittings = brass/aluminum, air tube = Polyurethane TPU. В архиве найдено: mat017 Silicone (есть), mat163 Nylon (есть), mat053 Kevlar (есть), но НЕ было Latex, Polyester, pure PU. Добавлено v2.5.5: mat021 Latex Rubber, mat033b Polyester Braided Mesh, mat034b Polyurethane TPU. Обновлены comp061-070 (10 гуманоидных мышц) с bladder материалами. Commit 59f7ff3 запушен.
+Обновлён material_str comp061-070 с явным указанием 3-слойной Skynet McKibben PAM архитектуры: 1) Silicone/Latex bladder (mat017/mat021), 2) Ti-6Al-4V+3%Ta inner braid reinforcement (mat029, Skynet upgrade), 3) Kevlar XP outer sleeve (mat053/081), 4) Ti-6Al-4V+3%Ta end fittings (mat029, replaces brass/aluminum). Добавлено поле mckibben_layers_v2_5_6 с детальной расшифровкой слоёв и замен классических материалов. Commit 84e093b запушен на GitHub.
