@@ -38470,11 +38470,6 @@
      "default_dims_mm": "varies per canon",
      "default_mass_kg_each": 0.5,
      "default_material_str": "Ti-6Al-4V combat knife",
-     "material_id": null,
-     "scaling": "uniform",
-     "instance_count": 112,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat010"
      ],
@@ -38484,26 +38479,7 @@
       "mat063"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat002"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat072"
-     ],
-     "pre_v2_5_10_original": [
-      "mat002"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat027",
-      "mat029",
-      "mat030",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "Industrial combat knife (S35VN steel → Ti)",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial combat knife (no tech id)"
+     "improved_technology_ids": []
     },
     {
      "id": "comp002",
@@ -38512,11 +38488,6 @@
      "default_dims_mm": "varies per canon",
      "default_mass_kg_each": 5.0,
      "default_material_str": "Westinghouse M-25 plasma rifle 40W",
-     "material_id": null,
-     "scaling": "uniform",
-     "instance_count": 112,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat010"
      ],
@@ -38530,17 +38501,7 @@
      "improved_technology_ids": [
       "tec027",
       "tec028"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial weapon housing (steel)",
-     "pre_v2_5_11_original_tech": [
-      "tec030"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Dillon Aero M134 industrial; Westinghouse M-25 plasma + ФЛ-4H laser"
+     ]
     },
     {
      "id": "comp003",
@@ -38549,11 +38510,6 @@
      "default_dims_mm": "varies per canon",
      "default_mass_kg_each": 3.0,
      "default_material_str": "12-gauge shotgun",
-     "material_id": null,
-     "scaling": "uniform",
-     "instance_count": 112,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat010"
      ],
@@ -38565,15 +38521,7 @@
      ],
      "improved_technology_ids": [
       "tec027"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial sidearm (steel)",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Dillon Aero industrial; plasma upgrade"
+     ]
     },
     {
      "id": "comp004",
@@ -38582,11 +38530,6 @@
      "default_dims_mm": "3-layer (Ti-MMC + WC-Co + CP-Ti)",
      "default_mass_kg_each": 13.5,
      "default_material_str": "Ti-MMC + WC-Co + CP-Ti",
-     "material_id": "mat027",
-     "scaling": "anatomical",
-     "instance_count": 16,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat053",
       "mat066"
@@ -38599,24 +38542,7 @@
      "original_technology_ids": [
       "tec017"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat027"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [
-      "mat027",
-      "mat068"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat029",
-      "mat030",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "NIJ Standard-0101.06 back armor",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "NIJ Standard-0101.06 body armor"
+     "improved_technology_ids": []
     },
     {
      "id": "comp005",
@@ -38625,11 +38551,6 @@
      "default_dims_mm": "3-layer (Ti-MMC 8-10mm + WC-Co 5-8mm + CP-Ti 6-10mm) + W-Ni-Fe экран",
      "default_mass_kg_each": 27.5,
      "default_material_str": "Ti-MMC + WC-Co + CP-Ti + W-Ni-Fe",
-     "material_id": "mat005",
-     "scaling": "anatomical",
-     "instance_count": 16,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat053",
       "mat066",
@@ -38643,25 +38564,7 @@
      "original_technology_ids": [
       "tec017"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat005",
-      "mat027"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [
-      "mat027",
-      "mat068"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat029",
-      "mat030",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "NIJ Standard-0101.06 chest armor",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "NIJ Standard-0101.06 body armor"
+     "improved_technology_ids": []
     },
     {
      "id": "comp006",
@@ -38670,11 +38573,6 @@
      "default_dims_mm": "Ti-6Al-4V+Ta single 3-5mm",
      "default_mass_kg_each": 5.0,
      "default_material_str": "Ti-6Al-4V+3%Ta",
-     "material_id": "mat029",
-     "scaling": "uniform",
-     "instance_count": 16,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat053",
       "mat066"
@@ -38686,28 +38584,7 @@
      "original_technology_ids": [
       "tec017"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat002",
-      "mat029"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat027",
-      "mat030",
-      "mat072"
-     ],
-     "pre_v2_5_10_original": [
-      "mat029"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat027",
-      "mat030",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "NIJ limb armor",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "NIJ limb armor"
+     "improved_technology_ids": []
     },
     {
      "id": "comp007",
@@ -38716,11 +38593,6 @@
      "default_dims_mm": "3-layer compact",
      "default_mass_kg_each": 5.0,
      "default_material_str": "Ti-MMC + WC-Co + CP-Ti",
-     "material_id": "mat027",
-     "scaling": "anatomical",
-     "instance_count": 16,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat002"
      ],
@@ -38730,24 +38602,7 @@
       "mat027"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat027"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [
-      "mat027",
-      "mat068"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat029",
-      "mat030",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "PMC10780041 pelvic implant",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Ti-6Al-4V implant"
+     "improved_technology_ids": []
     },
     {
      "id": "comp008",
@@ -38756,11 +38611,6 @@
      "default_dims_mm": "Ti-6Al-4V/TiC MMC 8mm",
      "default_mass_kg_each": 3.0,
      "default_material_str": "Ti-6Al-4V/TiC MMC",
-     "material_id": "mat030",
-     "scaling": "anatomical",
-     "instance_count": 16,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat002"
      ],
@@ -38769,28 +38619,7 @@
       "mat027"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat002",
-      "mat030"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat027",
-      "mat072"
-     ],
-     "pre_v2_5_10_original": [
-      "mat030",
-      "mat063"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat027",
-      "mat029",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "PMC10780041 cranial implant; ASTM F136",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Ti-6Al-4V implant"
+     "improved_technology_ids": []
     },
     {
      "id": "comp009",
@@ -38799,11 +38628,6 @@
      "default_dims_mm": "Ø30×25mm",
      "default_mass_kg_each": 0.2,
      "default_material_str": "Ti-6Al-4V + TiN coating",
-     "material_id": "mat002",
-     "scaling": "anatomical",
-     "instance_count": 49,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat002"
      ],
@@ -38815,29 +38639,7 @@
      "original_technology_ids": [
       "tec020"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat002"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat072"
-     ],
-     "pre_v2_5_10_original": [
-      "mat002",
-      "mat064"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat027",
-      "mat029",
-      "mat030",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "Industrial hip joint implant standards",
-     "pre_v2_5_11_original_tech": [
-      "tec050"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial hip joint flex bearings"
+     "improved_technology_ids": []
     },
     {
      "id": "comp010",
@@ -38846,11 +38648,6 @@
      "default_dims_mm": "Ø35×450mm",
      "default_mass_kg_each": 2.5,
      "default_material_str": "Ti-6Al-4V",
-     "material_id": "mat002",
-     "scaling": "anatomical",
-     "instance_count": 49,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat002"
      ],
@@ -38861,26 +38658,7 @@
       "mat027"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat002"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat072"
-     ],
-     "pre_v2_5_10_original": [
-      "mat002"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat027",
-      "mat029",
-      "mat030",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "PMC10780041 Biomedical Titanium Alloys; ASTM F136/F1472",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Ti-6Al-4V implant (no specific tech, material-based)"
+     "improved_technology_ids": []
     },
     {
      "id": "comp011",
@@ -38889,11 +38667,6 @@
      "default_dims_mm": "varies (category-specific)",
      "default_mass_kg_each": 348.84,
      "default_material_str": "varies per category",
-     "material_id": "mat031",
-     "scaling": "anatomical",
-     "instance_count": 105,
-     "first_seen_in": "HK-Воздушный",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat002"
      ],
@@ -38904,17 +38677,7 @@
       "mat027"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat031"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial structural frame",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial structural frame"
+     "improved_technology_ids": []
     },
     {
      "id": "comp012",
@@ -38923,11 +38686,6 @@
      "default_dims_mm": "180×80×60cm (steel)",
      "default_mass_kg_each": 41.86,
      "default_material_str": "Steel plate frame",
-     "material_id": "mat009",
-     "scaling": "anatomical",
-     "instance_count": 7,
-     "first_seen_in": "T-1",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat009"
      ],
@@ -38936,17 +38694,7 @@
       "mat052"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat009"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial ship hull steel",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial ship hull"
+     "improved_technology_ids": []
     },
     {
      "id": "comp013",
@@ -38955,11 +38703,6 @@
      "default_dims_mm": "Ø28×350mm",
      "default_mass_kg_each": 1.5,
      "default_material_str": "Ti-6Al-4V",
-     "material_id": "mat002",
-     "scaling": "anatomical",
-     "instance_count": 49,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat002"
      ],
@@ -38970,26 +38713,7 @@
       "mat027"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat002"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat072"
-     ],
-     "pre_v2_5_10_original": [
-      "mat002"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat027",
-      "mat029",
-      "mat030",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "PMC10780041; ASTM F136",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Ti-6Al-4V implant"
+     "improved_technology_ids": []
     },
     {
      "id": "comp014",
@@ -38998,11 +38722,6 @@
      "default_dims_mm": "180×60×40cm",
      "default_mass_kg_each": 41.86,
      "default_material_str": "Ti-6Al-4V + composite",
-     "material_id": "mat002",
-     "scaling": "anatomical",
-     "instance_count": 1,
-     "first_seen_in": "T-X",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat002"
      ],
@@ -39013,26 +38732,7 @@
       "mat027"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat002"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat072"
-     ],
-     "pre_v2_5_10_original": [
-      "mat002"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat027",
-      "mat029",
-      "mat030",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "Industrial structural frame",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial structural frame"
+     "improved_technology_ids": []
     },
     {
      "id": "comp015",
@@ -39041,11 +38741,6 @@
      "default_dims_mm": "Ø50×60mm",
      "default_mass_kg_each": 0.5,
      "default_material_str": "Ti-6Al-4V + WC-Co",
-     "material_id": "mat002",
-     "scaling": "anatomical",
-     "instance_count": 49,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat002",
       "mat068"
@@ -39058,27 +38753,7 @@
      "original_technology_ids": [
       "tec020"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat002"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat072"
-     ],
-     "pre_v2_5_10_original": [
-      "mat002",
-      "mat068"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat027",
-      "mat029",
-      "mat030",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "Industrial knee prosthesis (Ti-6Al-4V + Co-Cr)",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial knee prosthesis"
+     "improved_technology_ids": []
     },
     {
      "id": "comp016",
@@ -39087,11 +38762,6 @@
      "default_dims_mm": "250×180×120mm",
      "default_mass_kg_each": 5.0,
      "default_material_str": "Ti-6Al-4V",
-     "material_id": "mat002",
-     "scaling": "anatomical",
-     "instance_count": 49,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat002"
      ],
@@ -39101,26 +38771,7 @@
       "mat027"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat002"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat072"
-     ],
-     "pre_v2_5_10_original": [
-      "mat002"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat027",
-      "mat029",
-      "mat030",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "PMC10780041 pelvic implant",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Ti-6Al-4V implant"
+     "improved_technology_ids": []
     },
     {
      "id": "comp017",
@@ -39129,11 +38780,6 @@
      "default_dims_mm": "Ø20×270mm",
      "default_mass_kg_each": 0.8,
      "default_material_str": "Ti-6Al-4V",
-     "material_id": "mat002",
-     "scaling": "anatomical",
-     "instance_count": 49,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat002"
      ],
@@ -39144,26 +38790,7 @@
       "mat027"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat002"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat072"
-     ],
-     "pre_v2_5_10_original": [
-      "mat002"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat027",
-      "mat029",
-      "mat030",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "PMC10780041; ASTM F136",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Ti-6Al-4V implant"
+     "improved_technology_ids": []
     },
     {
      "id": "comp018",
@@ -39172,11 +38799,6 @@
      "default_dims_mm": "Ø8mm × 50-300mm curved",
      "default_mass_kg_each": 0.2,
      "default_material_str": "Ti-6Al-4V",
-     "material_id": "mat002",
-     "scaling": "anatomical",
-     "instance_count": 49,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat002"
      ],
@@ -39187,26 +38809,7 @@
       "mat027"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat002"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat072"
-     ],
-     "pre_v2_5_10_original": [
-      "mat002"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat027",
-      "mat029",
-      "mat030",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "PMC10780041; ASTM F136",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Ti-6Al-4V implant"
+     "improved_technology_ids": []
     },
     {
      "id": "comp019",
@@ -39215,11 +38818,6 @@
      "default_dims_mm": "Ø200×180×150mm",
      "default_mass_kg_each": 3.0,
      "default_material_str": "Ti-6Al-4V/TiC MMC",
-     "material_id": "mat030",
-     "scaling": "anatomical",
-     "instance_count": 49,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat002"
      ],
@@ -39228,28 +38826,7 @@
       "mat027"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat002",
-      "mat030"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat027",
-      "mat072"
-     ],
-     "pre_v2_5_10_original": [
-      "mat030",
-      "mat063"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat027",
-      "mat029",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "PMC10780041 cranial implant; ASTM F136",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Ti-6Al-4V implant"
+     "improved_technology_ids": []
     },
     {
      "id": "comp020",
@@ -39258,11 +38835,6 @@
      "default_dims_mm": "Ø25×1880mm",
      "default_mass_kg_each": 2.0,
      "default_material_str": "Ti-6Al-4V",
-     "material_id": "mat002",
-     "scaling": "anatomical",
-     "instance_count": 49,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat002"
      ],
@@ -39273,26 +38845,7 @@
       "mat027"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat002"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat072"
-     ],
-     "pre_v2_5_10_original": [
-      "mat002"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat027",
-      "mat029",
-      "mat030",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "PMC10780041 spinal implant standard",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Ti-6Al-4V implant"
+     "improved_technology_ids": []
     },
     {
      "id": "comp021",
@@ -39301,11 +38854,6 @@
      "default_dims_mm": "Ø40×30mm vertebrae",
      "default_mass_kg_each": 0.5,
      "default_material_str": "Ti-6Al-4V+3%Ta",
-     "material_id": "mat029",
-     "scaling": "anatomical",
-     "instance_count": 49,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat002"
      ],
@@ -39315,28 +38863,7 @@
       "mat027"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat002",
-      "mat029"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat027",
-      "mat030",
-      "mat072"
-     ],
-     "pre_v2_5_10_original": [
-      "mat029"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat027",
-      "mat030",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "PMC10780041 spinal implant",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Ti-6Al-4V implant"
+     "improved_technology_ids": []
     },
     {
      "id": "comp022",
@@ -39345,11 +38872,6 @@
      "default_dims_mm": "Ø30×400mm",
      "default_mass_kg_each": 2.0,
      "default_material_str": "Ti-6Al-4V",
-     "material_id": "mat002",
-     "scaling": "anatomical",
-     "instance_count": 49,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat002"
      ],
@@ -39360,26 +38882,7 @@
       "mat027"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat002"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat072"
-     ],
-     "pre_v2_5_10_original": [
-      "mat002"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat027",
-      "mat029",
-      "mat030",
-      "mat072"
-     ],
-     "industrial_source_v2_5_10": "PMC10780041; ASTM F136",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Ti-6Al-4V implant"
+     "improved_technology_ids": []
     },
     {
      "id": "comp023",
@@ -39388,11 +38891,6 @@
      "default_dims_mm": "150×40×30cm each",
      "default_mass_kg_each": 15.7,
      "default_material_str": "Steel + rubber track",
-     "material_id": "mat009",
-     "scaling": "anatomical",
-     "instance_count": 1,
-     "first_seen_in": "T-X",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat010"
      ],
@@ -39402,17 +38900,7 @@
      "original_technology_ids": [
       "tec025"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat009"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial tank suspension (M1 Abrams)",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Rolls-Royce industrial track suspension"
+     "improved_technology_ids": []
     },
     {
      "id": "comp024",
@@ -39421,11 +38909,6 @@
      "default_dims_mm": "Ø80×60cm",
      "default_mass_kg_each": 10.47,
      "default_material_str": "Steel",
-     "material_id": "mat009",
-     "scaling": "anatomical",
-     "instance_count": 7,
-     "first_seen_in": "T-1",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat010"
      ],
@@ -39433,17 +38916,7 @@
       "mat002"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat009"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial RHA turret steel",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial RHA turret"
+     "improved_technology_ids": []
     },
     {
      "id": "comp025",
@@ -39452,11 +38925,6 @@
      "default_dims_mm": "4× patch Ø40×3mm + 1× whip Ø5×150mm",
      "default_mass_kg_each": 0.005,
      "default_material_str": "Patch + whip antenna array",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 162,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue",
      "original_material_ids": [
       "mat031"
      ],
@@ -39466,15 +38934,7 @@
      ],
      "improved_technology_ids": [
       "tec015"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial phased array antenna",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "AESA radar industrial; Si-photonics"
+     ]
     },
     {
      "id": "comp026",
@@ -39483,12 +38943,6 @@
      "default_dims_mm": "16×12×2.4mm LCC",
      "default_mass_kg_each": 0.005,
      "default_material_str": "u-blox NEO-M9N (multi-GNSS, GPS+Galileo+BeiDou)",
-     "material_id": null,
-     "technology_id": "tec032",
-     "scaling": "fixed",
-     "instance_count": 162,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue",
      "original_material_ids": [
       "mat031"
      ],
@@ -39496,18 +38950,7 @@
      "original_technology_ids": [
       "tec032"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial GPS module (u-blox)",
-     "pre_v2_5_11_original_tech": [
-      "tec023",
-      "tec032"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "u-blox NEO-M9N commercial"
+     "improved_technology_ids": []
     },
     {
      "id": "comp027",
@@ -39516,12 +38959,6 @@
      "default_dims_mm": "50×30×15mm",
      "default_mass_kg_each": 0.02,
      "default_material_str": "IFF transponder (AN/APX-119 class military)",
-     "material_id": null,
-     "technology_id": "tec033",
-     "scaling": "fixed",
-     "instance_count": 162,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue",
      "original_material_ids": [
       "mat031"
      ],
@@ -39529,17 +38966,7 @@
      "original_technology_ids": [
       "tec033"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial IFF (AN/APX-119)",
-     "pre_v2_5_11_original_tech": [
-      "tec033"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "BAE Systems AN/APX-119 military IFF"
+     "improved_technology_ids": []
     },
     {
      "id": "comp028",
@@ -39548,12 +38975,6 @@
      "default_dims_mm": "31×66×11mm",
      "default_mass_kg_each": 0.075,
      "default_material_str": "Iridium SBD 9602 (1.6 GHz satellite, global)",
-     "material_id": null,
-     "technology_id": "tec034",
-     "scaling": "fixed",
-     "instance_count": 162,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue",
      "original_material_ids": [
       "mat031"
      ],
@@ -39561,22 +38982,7 @@
      "original_technology_ids": [
       "tec034"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [
-      "mat021"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat017",
-      "mat018"
-     ],
-     "industrial_source_v2_5_10": "Industrial Iridium satellite modem",
-     "pre_v2_5_11_original_tech": [
-      "tec034"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Iridium SBD 9602 commercial satellite"
+     "improved_technology_ids": []
     },
     {
      "id": "comp029",
@@ -39585,12 +38991,6 @@
      "default_dims_mm": "22×34×3mm SMT",
      "default_mass_kg_each": 0.025,
      "default_material_str": "Digi XBee S2C ZigBee (2.4 GHz mesh, 100m)",
-     "material_id": null,
-     "technology_id": "tec035",
-     "scaling": "fixed",
-     "instance_count": 162,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue",
      "original_material_ids": [
       "mat031"
      ],
@@ -39600,17 +39000,7 @@
      ],
      "improved_technology_ids": [
       "tec015"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial XBee ZigBee (Digi)",
-     "pre_v2_5_11_original_tech": [
-      "tec035"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Digi XBee commercial; Si-photonics advanced"
+     ]
     },
     {
      "id": "comp030",
@@ -39619,12 +39009,6 @@
      "default_dims_mm": "Ø40×15mm",
      "default_mass_kg_each": 0.18,
      "default_material_str": "Brushless DC fan (Maxon EC",
-     "material_id": null,
-     "technology_id": "tec036",
-     "scaling": "uniform",
-     "instance_count": 49,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat031"
      ],
@@ -39632,17 +39016,7 @@
      "original_technology_ids": [
       "tec036"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial cooling fan",
-     "pre_v2_5_11_original_tech": [
-      "tec036"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Maxon EC brushless industrial fan"
+     "improved_technology_ids": []
     },
     {
      "id": "comp031",
@@ -39651,12 +39025,6 @@
      "default_dims_mm": "Ø6.0×300mm",
      "default_mass_kg_each": 0.066,
      "default_material_str": "Copper heat pipe (water working fluid)",
-     "material_id": "mat032",
-     "technology_id": "tec037",
-     "scaling": "uniform",
-     "instance_count": 50,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat032"
      ],
@@ -39668,22 +39036,7 @@
      ],
      "improved_technology_ids": [
       "tec023"
-     ],
-     "pre_v2_5_9_original": [
-      "mat032"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [
-      "mat032"
-     ],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial copper heat pipe (Transient Systems)",
-     "pre_v2_5_11_original_tech": [
-      "tec037",
-      "tec040"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial copper heat pipe; graphene enhanced"
+     ]
     },
     {
      "id": "comp032",
@@ -39692,12 +39045,6 @@
      "default_dims_mm": "100×150×40mm",
      "default_mass_kg_each": 1.06,
      "default_material_str": "PCM RT35 paraffin (35°C phase change, 200 kJ/kg)",
-     "material_id": "mat019",
-     "technology_id": "tec038",
-     "scaling": "anatomical",
-     "instance_count": 49,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat019"
      ],
@@ -39705,20 +39052,7 @@
      "original_technology_ids": [
       "tec038"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat019"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial PCM (Rubitherm RT35)",
-     "pre_v2_5_11_original_tech": [
-      "tec038",
-      "tec041"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Rubitherm RT35 industrial PCM"
+     "improved_technology_ids": []
     },
     {
      "id": "comp033",
@@ -39727,12 +39061,6 @@
      "default_dims_mm": "300×200×40mm (Al fin)",
      "default_mass_kg_each": 5.23,
      "default_material_str": "Aluminum fin radiator (passive)",
-     "material_id": "mat033",
-     "technology_id": "tec039",
-     "scaling": "fixed",
-     "instance_count": 113,
-     "first_seen_in": "T-1",
-     "verification_type": "modern_analogue",
      "original_material_ids": [
       "mat031",
       "mat032"
@@ -39747,24 +39075,7 @@
      ],
      "improved_technology_ids": [
       "tec023"
-     ],
-     "pre_v2_5_9_original": [
-      "mat033",
-      "mat031"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat046"
-     ],
-     "pre_v2_5_10_original": [
-      "mat031"
-     ],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial cooling fin (Al 6061 + Cu)",
-     "pre_v2_5_11_original_tech": [
-      "tec039"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial Al fin + Cu heat pipe; graphene enhanced"
+     ]
     },
     {
      "id": "comp034",
@@ -39773,11 +39084,6 @@
      "default_dims_mm": "100×200×30mm",
      "default_mass_kg_each": 1.42,
      "default_material_str": "Aluminum fin radiator (Cu tubes)",
-     "material_id": "mat033",
-     "scaling": "uniform",
-     "instance_count": 49,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat031"
      ],
@@ -39789,22 +39095,7 @@
      ],
      "improved_technology_ids": [
       "tec023"
-     ],
-     "pre_v2_5_9_original": [
-      "mat033",
-      "mat031"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat046"
-     ],
-     "pre_v2_5_10_original": [
-      "mat031"
-     ],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial front radiator",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial Al fin front"
+     ]
     },
     {
      "id": "comp035",
@@ -39813,12 +39104,6 @@
      "default_dims_mm": "distributed (joints)",
      "default_mass_kg_each": 0.35,
      "default_material_str": "Arctic Silver thermal paste (8.9 W/m·K)",
-     "material_id": "mat028",
-     "technology_id": "tec040",
-     "scaling": "uniform",
-     "instance_count": 49,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat032"
      ],
@@ -39826,19 +39111,7 @@
      "original_technology_ids": [
       "tec040"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat028"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial thermal paste (Arctic Silver)",
-     "pre_v2_5_11_original_tech": [
-      "tec040"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Arctic Silver commercial thermal paste"
+     "improved_technology_ids": []
     },
     {
      "id": "comp036",
@@ -39847,11 +39120,6 @@
      "default_dims_mm": "2.0mm synthetic + 0.5mm Kevlar underlayer",
      "default_mass_kg_each": 1.0,
      "default_material_str": "Polyurethane + Kevlar (impact resistance)",
-     "material_id": "mat034",
-     "scaling": "anatomical",
-     "instance_count": 22,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat053",
       "mat066",
@@ -39865,28 +39133,7 @@
      "original_technology_ids": [
       "tec017"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat034",
-      "mat053"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat021b",
-      "mat034b",
-      "mat081"
-     ],
-     "pre_v2_5_10_original": [
-      "mat034",
-      "mat053"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat021b",
-      "mat081"
-     ],
-     "industrial_source_v2_5_10": "NIJ Standard-0101.06 chest armor",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "NIJ Standard-0101.06 body armor"
+     "improved_technology_ids": []
     },
     {
      "id": "comp037",
@@ -39895,11 +39142,6 @@
      "default_dims_mm": "1.0mm flexible silicone + 0.3mm pigmentation",
      "default_mass_kg_each": 0.3,
      "default_material_str": "Silicone elastomer (facial expressions)",
-     "material_id": "mat017",
-     "scaling": "anatomical",
-     "instance_count": 22,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat017"
      ],
@@ -39908,24 +39150,7 @@
       "mat024"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat017"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat018"
-     ],
-     "pre_v2_5_10_original": [
-      "mat017"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat018",
-      "mat120"
-     ],
-     "industrial_source_v2_5_10": "Industrial FX silicone (Smooth-On Ecoflex)",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Smooth-On Ecoflex industrial FX silicone"
+     "improved_technology_ids": []
     },
     {
      "id": "comp038",
@@ -39934,28 +39159,13 @@
      "default_dims_mm": "3.0mm high-density rubber",
      "default_mass_kg_each": 0.35,
      "default_material_str": "High-density rubber (impact absorption)",
-     "material_id": "mat017",
-     "scaling": "anatomical",
-     "instance_count": 22,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat017",
       "mat018"
      ],
      "improved_material_ids": [],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat017"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial footwear silicone",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial footwear silicone"
+     "improved_technology_ids": []
     },
     {
      "id": "comp039",
@@ -39964,11 +39174,6 @@
      "default_dims_mm": "1.5mm synthetic polyurethane (over articulated joints)",
      "default_mass_kg_each": 0.8,
      "default_material_str": "Polyurethane (flexible, abrasion-resistant)",
-     "material_id": "mat034",
-     "scaling": "uniform",
-     "instance_count": 22,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat053",
       "mat066"
@@ -39980,21 +39185,7 @@
      "original_technology_ids": [
       "tec017"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat034"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat034b"
-     ],
-     "pre_v2_5_10_original": [
-      "mat034"
-     ],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "NIJ limb armor",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "NIJ limb armor"
+     "improved_technology_ids": []
     },
     {
      "id": "comp040",
@@ -40003,11 +39194,6 @@
      "default_dims_mm": "1.5mm high-friction silicone (with fingerprints)",
      "default_mass_kg_each": 0.15,
      "default_material_str": "High-friction silicone (grip)",
-     "material_id": "mat017",
-     "scaling": "anatomical",
-     "instance_count": 22,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat017"
      ],
@@ -40015,19 +39201,7 @@
       "mat018"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat017"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat018"
-     ],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial silicone palm",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial silicone palm"
+     "improved_technology_ids": []
     },
     {
      "id": "comp041",
@@ -40036,11 +39210,6 @@
      "default_dims_mm": "1.2mm with synthetic hair follicles",
      "default_mass_kg_each": 0.4,
      "default_material_str": "Silicone + synthetic hair + capillary cooling",
-     "material_id": "mat017",
-     "scaling": "anatomical",
-     "instance_count": 22,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat017"
      ],
@@ -40048,24 +39217,7 @@
       "mat018"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat017"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat018"
-     ],
-     "pre_v2_5_10_original": [
-      "mat017"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat018",
-      "mat120"
-     ],
-     "industrial_source_v2_5_10": "Industrial silicone scalp",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial silicone scalp"
+     "improved_technology_ids": []
     },
     {
      "id": "comp042",
@@ -40074,12 +39226,6 @@
      "default_dims_mm": "15×15×1mm QFN each",
      "default_mass_kg_each": 0.01,
      "default_material_str": "BrainChip Akida 2 (1.2M neurons, ~30mW per chip)",
-     "material_id": null,
-     "technology_id": "tec041",
-     "scaling": "uniform",
-     "instance_count": 40,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat031"
      ],
@@ -40090,18 +39236,7 @@
      "improved_technology_ids": [
       "tec041",
       "tec002"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial neuromorphic chip (BrainChip Akida)",
-     "pre_v2_5_11_original_tech": [
-      "tec001",
-      "tec041"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "BrainChip Akida AKD1000 commercial; Akida 2 next-gen"
+     ]
     },
     {
      "id": "comp043",
@@ -40110,12 +39245,6 @@
      "default_dims_mm": "14×14×1.4mm BGA",
      "default_mass_kg_each": 0.01,
      "default_material_str": "ARM Cortex-A78AE (8-core 2GHz, 10W)",
-     "material_id": null,
-     "technology_id": "tec042",
-     "scaling": "anatomical",
-     "instance_count": 40,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat031"
      ],
@@ -40125,17 +39254,7 @@
      ],
      "improved_technology_ids": [
       "tec002"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial ARM Cortex (TSMC 7nm)",
-     "pre_v2_5_11_original_tech": [
-      "tec042"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "ARM Cortex-A78AE commercial; Frontgrade Gaisler rad-hard"
+     ]
     },
     {
      "id": "comp044",
@@ -40144,12 +39263,6 @@
      "default_dims_mm": "10×10×1mm BGA",
      "default_mass_kg_each": 0.005,
      "default_material_str": "GR801 RISC-V rad-hard SoC (1 GHz, 1.5W)",
-     "material_id": "mat035",
-     "technology_id": "tec002",
-     "scaling": "uniform",
-     "instance_count": 40,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat031"
      ],
@@ -40159,20 +39272,7 @@
      ],
      "improved_technology_ids": [
       "tec041"
-     ],
-     "pre_v2_5_9_original": [
-      "mat035"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial control SoC",
-     "pre_v2_5_11_original_tech": [
-      "tec002",
-      "tec003"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Frontgrade Gaisler rad-hard RISC-V"
+     ]
     },
     {
      "id": "comp045",
@@ -40181,12 +39281,6 @@
      "default_dims_mm": "8×8×0.5mm",
      "default_mass_kg_each": 0.002,
      "default_material_str": "SOT-MRAM (32 MB non-volatile, radiation-hard)",
-     "material_id": "mat036",
-     "technology_id": "tec013",
-     "scaling": "uniform",
-     "instance_count": 40,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat031"
      ],
@@ -40196,20 +39290,7 @@
      ],
      "improved_technology_ids": [
       "tec043"
-     ],
-     "pre_v2_5_9_original": [
-      "mat036"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial SOT-MRAM (IMEC 2023)",
-     "pre_v2_5_11_original_tech": [
-      "tec004",
-      "tec013"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Everspin SOT-MRAM commercial; TMR Flip-Flops advanced"
+     ]
     },
     {
      "id": "comp046",
@@ -40218,12 +39299,6 @@
      "default_dims_mm": "5×5×0.5mm",
      "default_mass_kg_each": 0.001,
      "default_material_str": "Triple Modular Redundant flip-flops (critical)",
-     "material_id": "mat037",
-     "technology_id": "tec043",
-     "scaling": "uniform",
-     "instance_count": 40,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat031"
      ],
@@ -40233,19 +39308,7 @@
      ],
      "improved_technology_ids": [
       "tec014"
-     ],
-     "pre_v2_5_9_original": [
-      "mat037"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial TMR flip-flops",
-     "pre_v2_5_11_original_tech": [
-      "tec043"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial TMR; DO-254 aerospace certified"
+     ]
     },
     {
      "id": "comp047",
@@ -40254,12 +39317,6 @@
      "default_dims_mm": "Ø80×70mm",
      "default_mass_kg_each": 1.3,
      "default_material_str": "FPSE (Free Piston Stirling Engine), 46% efficiency",
-     "material_id": "mat038",
-     "technology_id": "tec044",
-     "scaling": "uniform",
-     "instance_count": 40,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat052"
      ],
@@ -40271,22 +39328,7 @@
      ],
      "improved_technology_ids": [
       "tec003"
-     ],
-     "pre_v2_5_9_original": [
-      "mat038"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial Stirling engine (Inconel heater head)",
-     "pre_v2_5_11_original_tech": [
-      "tec012",
-      "tec044"
-     ],
-     "pre_v2_5_11_improved_tech": [
-      "tec013"
-     ],
-     "tech_source_v2_5_11": "NASA ASC-e industrial; SRSC next-gen"
+     ]
     },
     {
      "id": "comp048",
@@ -40295,12 +39337,6 @@
      "default_dims_mm": "Ø30×60mm",
      "default_mass_kg_each": 0.4,
      "default_material_str": "M-rGO supercaps (Monash 2025, 199 Wh)",
-     "material_id": "mat039",
-     "technology_id": "tec010",
-     "scaling": "uniform",
-     "instance_count": 40,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat054"
      ],
@@ -40311,19 +39347,7 @@
      "improved_technology_ids": [
       "tec022",
       "tec023"
-     ],
-     "pre_v2_5_9_original": [
-      "mat039"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial supercaps (Maxwell/Yunasko)",
-     "pre_v2_5_11_original_tech": [
-      "tec010"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "M-rGO industrial supercap; Al-graphene 250k cycles"
+     ]
     },
     {
      "id": "comp049",
@@ -40332,12 +39356,6 @@
      "default_dims_mm": "80×60×40mm",
      "default_mass_kg_each": 1.1,
      "default_material_str": "NH3 SOFC (Lyten, 500W recharge, 10 min)",
-     "material_id": "mat040",
-     "technology_id": "tec045",
-     "scaling": "uniform",
-     "instance_count": 40,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat078"
      ],
@@ -40347,19 +39365,7 @@
      ],
      "improved_technology_ids": [
       "tec045"
-     ],
-     "pre_v2_5_9_original": [
-      "mat040"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial NH3 SOFC (Bismuth Telluride)",
-     "pre_v2_5_11_original_tech": [
-      "tec045"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Ceres Power commercial SOFC; Lyten NH3 next-gen"
+     ]
     },
     {
      "id": "comp050",
@@ -40368,12 +39374,6 @@
      "default_dims_mm": "Ø25×15mm",
      "default_mass_kg_each": 0.8,
      "default_material_str": "Ni-63 betavoltaic (0.143W, 50y standby)",
-     "material_id": "mat041",
-     "technology_id": "tec007",
-     "scaling": "uniform",
-     "instance_count": 40,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat031"
      ],
@@ -40383,19 +39383,7 @@
      ],
      "improved_technology_ids": [
       "tec016"
-     ],
-     "pre_v2_5_9_original": [
-      "mat041"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial betavoltaic (Widetronix)",
-     "pre_v2_5_11_original_tech": [
-      "tec007"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Widetronix Ni-63 betavoltaic commercial; 4H-SiC advanced"
+     ]
     },
     {
      "id": "comp051",
@@ -40404,12 +39392,6 @@
      "default_dims_mm": "Ø119.9×119.9mm",
      "default_mass_kg_each": 24.7,
      "default_material_str": "Am-241 RTG capsule (14.5kg isotope + 10kg housing)",
-     "material_id": "mat042",
-     "technology_id": "tec046",
-     "scaling": "uniform",
-     "instance_count": 40,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat052",
       "mat021"
@@ -40423,22 +39405,7 @@
      ],
      "improved_technology_ids": [
       "tec048"
-     ],
-     "pre_v2_5_9_original": [
-      "mat042"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "NASA GPHS-RTG standard; Wikipedia GPHS-RTG",
-     "pre_v2_5_11_original_tech": [
-      "tec010",
-      "tec046"
-     ],
-     "pre_v2_5_11_improved_tech": [
-      "tec011"
-     ],
-     "tech_source_v2_5_11": "Am-241 RTG industrial; TPV advanced"
+     ]
     },
     {
      "id": "comp052",
@@ -40447,12 +39414,6 @@
      "default_dims_mm": "50×30×20mm",
      "default_mass_kg_each": 0.3,
      "default_material_str": "Sr-90 TEG (thermoelectric generator)",
-     "material_id": "mat043",
-     "technology_id": "tec047",
-     "scaling": "uniform",
-     "instance_count": 40,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat078"
      ],
@@ -40464,19 +39425,7 @@
      ],
      "improved_technology_ids": [
       "tec048"
-     ],
-     "pre_v2_5_9_original": [
-      "mat043"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial TEG (Tellurex)",
-     "pre_v2_5_11_original_tech": [
-      "tec047"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Sr-90 TEG industrial; TPV advanced"
+     ]
     },
     {
      "id": "comp053",
@@ -40485,12 +39434,6 @@
      "default_dims_mm": "40×30×10mm",
      "default_mass_kg_each": 0.2,
      "default_material_str": "Thermophotovoltaic backup",
-     "material_id": "mat044",
-     "technology_id": "tec048",
-     "scaling": "anatomical",
-     "instance_count": 40,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat053",
       "mat066"
@@ -40503,19 +39446,7 @@
      "original_technology_ids": [
       "tec017"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat044"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "NIJ Standard-0101.06 back armor",
-     "pre_v2_5_11_original_tech": [
-      "tec048"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "NIJ Standard-0101.06 body armor"
+     "improved_technology_ids": []
     },
     {
      "id": "comp054",
@@ -40524,11 +39455,6 @@
      "default_dims_mm": "Ø40×3mm patch",
      "default_mass_kg_each": 0.01,
      "default_material_str": "u-blox NEO-M9N GPS patch (multi-GNSS)",
-     "material_id": null,
-     "scaling": "uniform",
-     "instance_count": 19,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat031"
      ],
@@ -40536,17 +39462,7 @@
      "original_technology_ids": [
       "tec032"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial GPS antenna",
-     "pre_v2_5_11_original_tech": [
-      "tec023"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "u-blox NEO-M9N commercial GPS"
+     "improved_technology_ids": []
     },
     {
      "id": "comp055",
@@ -40555,12 +39471,6 @@
      "default_dims_mm": "20×20×5mm",
      "default_mass_kg_each": 0.005,
      "default_material_str": "BNO085 IMU (6-axis accel+gyro)",
-     "material_id": null,
-     "technology_id": "tec049",
-     "scaling": "uniform",
-     "instance_count": 19,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat031"
      ],
@@ -40570,18 +39480,7 @@
      "original_technology_ids": [
       "tec049"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial MEMS IMU (Bosch, STMicro)",
-     "pre_v2_5_11_original_tech": [
-      "tec021",
-      "tec049"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Hillcrest BNO085 commercial IMU"
+     "improved_technology_ids": []
     },
     {
      "id": "comp056",
@@ -40590,12 +39489,6 @@
      "default_dims_mm": "Ø20×15mm",
      "default_mass_kg_each": 0.005,
      "default_material_str": "FLIR Lepton 3.5 IR camera (30 fps)",
-     "material_id": null,
-     "technology_id": "tec050",
-     "scaling": "uniform",
-     "instance_count": 19,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat031"
      ],
@@ -40605,18 +39498,7 @@
      "original_technology_ids": [
       "tec050"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial IR cameras (FLIR Lepton)",
-     "pre_v2_5_11_original_tech": [
-      "tec022",
-      "tec050"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "FLIR Lepton 3.5 commercial"
+     "improved_technology_ids": []
     },
     {
      "id": "comp057",
@@ -40625,12 +39507,6 @@
      "default_dims_mm": "Ø30×60mm",
      "default_mass_kg_each": 0.16,
      "default_material_str": "Velodyne Puck LiDAR (360° horizontal, 100m range)",
-     "material_id": null,
-     "technology_id": "tec051",
-     "scaling": "uniform",
-     "instance_count": 19,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat031"
      ],
@@ -40643,18 +39519,7 @@
      ],
      "improved_technology_ids": [
       "tec030"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial LiDAR (Velodyne/Ouster)",
-     "pre_v2_5_11_original_tech": [
-      "tec020",
-      "tec051"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Velodyne Puck industrial LiDAR; advanced 3D LiDAR"
+     ]
     },
     {
      "id": "comp058",
@@ -40663,12 +39528,6 @@
      "default_dims_mm": "Ø8×4mm",
      "default_mass_kg_each": 0.002,
      "default_material_str": "MEMS microphone (20Hz-20kHz)",
-     "material_id": null,
-     "technology_id": "tec052",
-     "scaling": "uniform",
-     "instance_count": 19,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat031"
      ],
@@ -40676,17 +39535,7 @@
      "original_technology_ids": [
       "tec052"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial MEMS microphones (Knowles)",
-     "pre_v2_5_11_original_tech": [
-      "tec052"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Knowles MEMS microphone commercial"
+     "improved_technology_ids": []
     },
     {
      "id": "comp059",
@@ -40695,12 +39544,6 @@
      "default_dims_mm": "Ø15×3mm",
      "default_mass_kg_each": 0.003,
      "default_material_str": "Capacitive proximity sensor (touch)",
-     "material_id": "mat045",
-     "technology_id": "tec053",
-     "scaling": "anatomical",
-     "instance_count": 19,
-     "first_seen_in": "T-800",
-     "verification_type": "anatomical",
      "original_material_ids": [
       "mat031"
      ],
@@ -40708,19 +39551,7 @@
      "original_technology_ids": [
       "tec053"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat045"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial capacitive proximity sensor",
-     "pre_v2_5_11_original_tech": [
-      "tec053"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Capacitive proximity sensor commercial"
+     "improved_technology_ids": []
     },
     {
      "id": "comp060",
@@ -40729,12 +39560,6 @@
      "default_dims_mm": "Ø10×5mm",
      "default_mass_kg_each": 0.001,
      "default_material_str": "Maxbotix ultrasonic (40-200 kHz)",
-     "material_id": null,
-     "technology_id": "tec054",
-     "scaling": "uniform",
-     "instance_count": 19,
-     "first_seen_in": "T-800",
-     "verification_type": "category_specific",
      "original_material_ids": [
       "mat031"
      ],
@@ -40742,17 +39567,7 @@
      "original_technology_ids": [
       "tec054"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial ultrasonic (Murata)",
-     "pre_v2_5_11_original_tech": [
-      "tec054"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Maxbotix ultrasonic commercial"
+     "improved_technology_ids": []
     },
     {
      "id": "comp061",
@@ -40761,14 +39576,6 @@
      "default_dims_mm": "Ø70×350mm",
      "default_mass_kg_each": 0.375,
      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
-     "material_id": null,
-     "scaling": "anatomical",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
-     "actuator_level": 1,
-     "body_part_function": "large_muscle",
-     "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
       "mat021",
       "mat163",
@@ -40786,39 +39593,7 @@
      "improved_technology_ids": [
       "tec004",
       "tec020"
-     ],
-     "pre_v2_5_9_original": [
-      "mat002",
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "pre_v2_5_10_original": [
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com (industrial McKibben PAM)",
-     "pre_v2_5_11_original_tech": [
-      "tec076"
-     ],
-     "pre_v2_5_11_improved_tech": [
-      "tec005",
-      "tec124"
-     ],
-     "tech_source_v2_5_11": "Festo DMSP/MAS industrial PAM; ETH Zurich HALVE 2024 research"
+     ]
     },
     {
      "id": "comp062",
@@ -40827,14 +39602,6 @@
      "default_dims_mm": "Ø60×400mm",
      "default_mass_kg_each": 0.4,
      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
-     "material_id": null,
-     "scaling": "anatomical",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
-     "actuator_level": 1,
-     "body_part_function": "large_muscle",
-     "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
       "mat021",
       "mat163",
@@ -40852,39 +39619,7 @@
      "improved_technology_ids": [
       "tec004",
       "tec020"
-     ],
-     "pre_v2_5_9_original": [
-      "mat002",
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "pre_v2_5_10_original": [
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
-     "pre_v2_5_11_original_tech": [
-      "tec076"
-     ],
-     "pre_v2_5_11_improved_tech": [
-      "tec005",
-      "tec124"
-     ],
-     "tech_source_v2_5_11": "Festo industrial PAM; HALVE 2024"
+     ]
     },
     {
      "id": "comp063",
@@ -40893,14 +39628,6 @@
      "default_dims_mm": "Ø50×200mm",
      "default_mass_kg_each": 0.3,
      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
-     "material_id": null,
-     "scaling": "anatomical",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
-     "actuator_level": 1,
-     "body_part_function": "large_muscle",
-     "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
       "mat021",
       "mat163",
@@ -40918,39 +39645,7 @@
      "improved_technology_ids": [
       "tec004",
       "tec020"
-     ],
-     "pre_v2_5_9_original": [
-      "mat002",
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "pre_v2_5_10_original": [
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
-     "pre_v2_5_11_original_tech": [
-      "tec076"
-     ],
-     "pre_v2_5_11_improved_tech": [
-      "tec005",
-      "tec124"
-     ],
-     "tech_source_v2_5_11": "Festo industrial PAM; HALVE 2024"
+     ]
     },
     {
      "id": "comp064",
@@ -40959,14 +39654,6 @@
      "default_dims_mm": "Ø50×250mm",
      "default_mass_kg_each": 0.2,
      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
-     "material_id": null,
-     "scaling": "anatomical",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
-     "actuator_level": 1,
-     "body_part_function": "large_muscle",
-     "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
       "mat021",
       "mat163",
@@ -40984,39 +39671,7 @@
      "improved_technology_ids": [
       "tec004",
       "tec020"
-     ],
-     "pre_v2_5_9_original": [
-      "mat002",
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "pre_v2_5_10_original": [
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
-     "pre_v2_5_11_original_tech": [
-      "tec076"
-     ],
-     "pre_v2_5_11_improved_tech": [
-      "tec005",
-      "tec124"
-     ],
-     "tech_source_v2_5_11": "Festo industrial PAM; HALVE 2024"
+     ]
     },
     {
      "id": "comp065",
@@ -41025,14 +39680,6 @@
      "default_dims_mm": "Ø50×150mm",
      "default_mass_kg_each": 0.2,
      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
-     "material_id": null,
-     "scaling": "anatomical",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
-     "actuator_level": 1,
-     "body_part_function": "large_muscle",
-     "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
       "mat021",
       "mat163",
@@ -41050,39 +39697,7 @@
      "improved_technology_ids": [
       "tec004",
       "tec020"
-     ],
-     "pre_v2_5_9_original": [
-      "mat002",
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "pre_v2_5_10_original": [
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
-     "pre_v2_5_11_original_tech": [
-      "tec076"
-     ],
-     "pre_v2_5_11_improved_tech": [
-      "tec005",
-      "tec124"
-     ],
-     "tech_source_v2_5_11": "Festo industrial PAM; HALVE 2024"
+     ]
     },
     {
      "id": "comp066",
@@ -41091,14 +39706,6 @@
      "default_dims_mm": "Ø40×200mm",
      "default_mass_kg_each": 0.125,
      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
-     "material_id": null,
-     "scaling": "anatomical",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
-     "actuator_level": 1,
-     "body_part_function": "large_muscle",
-     "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
       "mat021",
       "mat163",
@@ -41116,39 +39723,7 @@
      "improved_technology_ids": [
       "tec004",
       "tec020"
-     ],
-     "pre_v2_5_9_original": [
-      "mat002",
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "pre_v2_5_10_original": [
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
-     "pre_v2_5_11_original_tech": [
-      "tec076"
-     ],
-     "pre_v2_5_11_improved_tech": [
-      "tec005",
-      "tec124"
-     ],
-     "tech_source_v2_5_11": "Festo industrial PAM; HALVE 2024"
+     ]
     },
     {
      "id": "comp067",
@@ -41157,14 +39732,6 @@
      "default_dims_mm": "Ø25×100mm",
      "default_mass_kg_each": 0.075,
      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
-     "material_id": null,
-     "scaling": "anatomical",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
-     "actuator_level": 1,
-     "body_part_function": "large_muscle",
-     "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
       "mat021",
       "mat163",
@@ -41182,39 +39749,7 @@
      "improved_technology_ids": [
       "tec004",
       "tec020"
-     ],
-     "pre_v2_5_9_original": [
-      "mat002",
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "pre_v2_5_10_original": [
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
-     "pre_v2_5_11_original_tech": [
-      "tec076"
-     ],
-     "pre_v2_5_11_improved_tech": [
-      "tec005",
-      "tec124"
-     ],
-     "tech_source_v2_5_11": "Festo industrial PAM; HALVE 2024"
+     ]
     },
     {
      "id": "comp068",
@@ -41223,14 +39758,6 @@
      "default_dims_mm": "Ø40×150mm",
      "default_mass_kg_each": 0.1,
      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
-     "material_id": null,
-     "scaling": "anatomical",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
-     "actuator_level": 1,
-     "body_part_function": "large_muscle",
-     "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
       "mat021",
       "mat163",
@@ -41248,39 +39775,7 @@
      "improved_technology_ids": [
       "tec004",
       "tec020"
-     ],
-     "pre_v2_5_9_original": [
-      "mat002",
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "pre_v2_5_10_original": [
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
-     "pre_v2_5_11_original_tech": [
-      "tec076"
-     ],
-     "pre_v2_5_11_improved_tech": [
-      "tec005",
-      "tec124"
-     ],
-     "tech_source_v2_5_11": "Festo industrial PAM; HALVE 2024"
+     ]
     },
     {
      "id": "comp069",
@@ -41289,14 +39784,6 @@
      "default_dims_mm": "Ø30×100mm",
      "default_mass_kg_each": 0.075,
      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
-     "material_id": null,
-     "scaling": "anatomical",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
-     "actuator_level": 1,
-     "body_part_function": "large_muscle",
-     "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
       "mat021",
       "mat163",
@@ -41314,39 +39801,7 @@
      "improved_technology_ids": [
       "tec004",
       "tec020"
-     ],
-     "pre_v2_5_9_original": [
-      "mat002",
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "pre_v2_5_10_original": [
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
-     "pre_v2_5_11_original_tech": [
-      "tec076"
-     ],
-     "pre_v2_5_11_improved_tech": [
-      "tec005",
-      "tec124"
-     ],
-     "tech_source_v2_5_11": "Festo industrial PAM; HALVE 2024"
+     ]
     },
     {
      "id": "comp070",
@@ -41355,14 +39810,6 @@
      "default_dims_mm": "Ø10×50mm",
      "default_mass_kg_each": 0.015,
      "default_material_str": "Ti-6Al-4V+3%Ta inner braided Kevlar sleeve",
-     "material_id": null,
-     "scaling": "anatomical",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
-     "actuator_level": 1,
-     "body_part_function": "large_muscle",
-     "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
       "mat021",
       "mat163",
@@ -41380,39 +39827,7 @@
      "improved_technology_ids": [
       "tec004",
       "tec020"
-     ],
-     "pre_v2_5_9_original": [
-      "mat002",
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "pre_v2_5_10_original": [
-      "mat029",
-      "mat053"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
-     ],
-     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
-     "pre_v2_5_11_original_tech": [
-      "tec076"
-     ],
-     "pre_v2_5_11_improved_tech": [
-      "tec005",
-      "tec124"
-     ],
-     "tech_source_v2_5_11": "Festo industrial PAM; HALVE 2024"
+     ]
     },
     {
      "id": "comp071",
@@ -41421,11 +39836,6 @@
      "default_dims_mm": "Ø60×300mm",
      "default_mass_kg_each": 100,
      "default_material_str": "Hydraulic cylinder ISO 6020-2 + Maxon EC-4less 200 brushless",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 0,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat010"
      ],
@@ -41437,15 +39847,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial hydraulic cylinder",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial hydraulic cylinder; HALVE"
+     ]
     },
     {
      "id": "comp072",
@@ -41454,11 +39856,6 @@
      "default_dims_mm": "Ø200×400mm",
      "default_mass_kg_each": 50,
      "default_material_str": "Maxon EC-4less 200 brushless motor",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 0,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat031"
      ],
@@ -41466,15 +39863,7 @@
      "original_technology_ids": [
       "tec036"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial BLDC motor",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Maxon industrial BLDC"
+     "improved_technology_ids": []
     },
     {
      "id": "comp073",
@@ -41483,11 +39872,6 @@
      "default_dims_mm": "Ø30×80mm",
      "default_mass_kg_each": 1,
      "default_material_str": "Industrial servo actuator",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 2,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat031"
      ],
@@ -41495,15 +39879,7 @@
      "original_technology_ids": [
       "tec036"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial servo (Hitec)",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial servo (Hitec)"
+     "improved_technology_ids": []
     },
     {
      "id": "comp074",
@@ -41512,11 +39888,6 @@
      "default_dims_mm": "Ø300×600mm",
      "default_mass_kg_each": 1500,
      "default_material_str": "Parker heavy hydraulic track drive motor",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 1,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat010"
      ],
@@ -41526,15 +39897,7 @@
      "original_technology_ids": [
       "tec036"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial track drive motor",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial track drive motor"
+     "improved_technology_ids": []
     },
     {
      "id": "comp075",
@@ -41543,11 +39906,6 @@
      "default_dims_mm": "Ø1500×200mm",
      "default_mass_kg_each": 500,
      "default_material_str": "Slewing ring bearing (heavy turret rotation)",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 1,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat010"
      ],
@@ -41556,15 +39914,7 @@
       "mat068"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial turret ring (Abrams)",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial turret ring (Abrams)"
+     "improved_technology_ids": []
     },
     {
      "id": "comp076",
@@ -41573,11 +39923,6 @@
      "default_dims_mm": "Ø100×800mm",
      "default_mass_kg_each": 100,
      "default_material_str": "Parker hydraulic arm cylinder",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 2,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat010"
      ],
@@ -41589,15 +39934,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial hydraulic cylinder",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial hydraulic cylinder; HALVE"
+     ]
     },
     {
      "id": "comp077",
@@ -41606,11 +39943,6 @@
      "default_dims_mm": "Ø200×1500mm",
      "default_mass_kg_each": 500,
      "default_material_str": "Massive hydraulic leg cylinder (Harvester-class)",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 1,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat010"
      ],
@@ -41622,15 +39954,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial leg cylinder",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial hydraulic cylinder"
+     ]
     },
     {
      "id": "comp078",
@@ -41639,11 +39963,6 @@
      "default_dims_mm": "Ø50×200mm",
      "default_mass_kg_each": 20,
      "default_material_str": "Plasma cannon actuator (heavy)",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 1,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat010"
      ],
@@ -41656,17 +39975,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial actuator",
-     "pre_v2_5_11_original_tech": [
-      "tec030"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial actuator"
+     ]
     },
     {
      "id": "comp079",
@@ -41675,11 +39984,6 @@
      "default_dims_mm": "Ø150×800mm",
      "default_mass_kg_each": 100,
      "default_material_str": "Boston Dynamics Spot-class quadrupedal hydraulic leg cylinder",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 1,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat010"
      ],
@@ -41691,15 +39995,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial quadruped cylinder",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial quadruped hydraulic"
+     ]
     },
     {
      "id": "comp080",
@@ -41708,11 +40004,6 @@
      "default_dims_mm": "Ø50×150mm",
      "default_mass_kg_each": 10,
      "default_material_str": "Hydraulic claw cylinder (T-7T crab)",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 1,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat010"
      ],
@@ -41724,15 +40015,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial claw cylinder",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial claw cylinder"
+     ]
     },
     {
      "id": "comp081",
@@ -41741,11 +40024,6 @@
      "default_dims_mm": "Ø150×200mm",
      "default_mass_kg_each": 10,
      "default_material_str": "Energica Ego+ 107 kW in-wheel hub motor",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 1,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat031"
      ],
@@ -41753,15 +40031,7 @@
      "original_technology_ids": [
       "tec036"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial hub motor (Protean)",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial hub motor (Protean)"
+     "improved_technology_ids": []
     },
     {
      "id": "comp082",
@@ -41770,11 +40040,6 @@
      "default_dims_mm": "Ø40×150mm",
      "default_mass_kg_each": 2,
      "default_material_str": "Serpentine joint cylinder IP68 (Hydrobot-class)",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 1,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat010"
      ],
@@ -41786,15 +40051,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial serpentine cylinder",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial serpentine cylinder"
+     ]
     },
     {
      "id": "comp083",
@@ -41803,11 +40060,6 @@
      "default_dims_mm": "Ø30×80mm",
      "default_mass_kg_each": 1,
      "default_material_str": "Hydraulic jaw actuator (Hydrobot-class)",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 2,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat031"
      ],
@@ -41817,15 +40069,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial jaw actuator",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial jaw actuator"
+     ]
     },
     {
      "id": "comp084",
@@ -41834,11 +40078,6 @@
      "default_dims_mm": "Ø100×300mm",
      "default_mass_kg_each": 10,
      "default_material_str": "Large propulsion pump IP68 (Serpent-class)",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 1,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat010"
      ],
@@ -41846,15 +40085,7 @@
       "mat002"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial marine propulsion pump",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial marine propulsion pump"
+     "improved_technology_ids": []
     },
     {
      "id": "comp085",
@@ -41863,11 +40094,6 @@
      "default_dims_mm": "Ø5×20mm",
      "default_mass_kg_each": 0.05,
      "default_material_str": "Sub-micro servo (Aerostat-class)",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 1,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat031"
      ],
@@ -41875,15 +40101,7 @@
      "original_technology_ids": [
       "tec036"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial micro servo (Hitec)",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Hitec industrial micro servo"
+     "improved_technology_ids": []
     },
     {
      "id": "comp086",
@@ -41892,11 +40110,6 @@
      "default_dims_mm": "Ø15×30mm",
      "default_mass_kg_each": 0.05,
      "default_material_str": "Maxon EC-4less 15 micro brushless motor",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 1,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat031"
      ],
@@ -41904,15 +40117,7 @@
      "original_technology_ids": [
       "tec036"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial micro BLDC",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Maxon industrial micro BLDC"
+     "improved_technology_ids": []
     },
     {
      "id": "comp087",
@@ -41921,11 +40126,6 @@
      "default_dims_mm": "Ø80×100mm",
      "default_mass_kg_each": 5,
      "default_material_str": "Maxon EC-4less 80 brushless motor (ducted fan)",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 1,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat031"
      ],
@@ -41933,15 +40133,7 @@
      "original_technology_ids": [
       "tec036"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial ducted fan (Hobbyking)",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial ducted fan (Hobbyking)"
+     "improved_technology_ids": []
     },
     {
      "id": "comp088",
@@ -41950,11 +40142,6 @@
      "default_dims_mm": "Ø60×150mm",
      "default_mass_kg_each": 5,
      "default_material_str": "Turret rotation servo (M-25 plasma cannon)",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 1,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat031"
      ],
@@ -41962,17 +40149,7 @@
      "original_technology_ids": [
       "tec036"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial turret servo",
-     "pre_v2_5_11_original_tech": [
-      "tec030"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial turret servo"
+     "improved_technology_ids": []
     },
     {
      "id": "comp089",
@@ -41981,11 +40158,6 @@
      "default_dims_mm": "Ø20×50mm",
      "default_mass_kg_each": 0.5,
      "default_material_str": "Trigger actuator (electric)",
-     "material_id": null,
-     "scaling": "fixed",
-     "instance_count": 1,
-     "first_seen_in": "various non-humanoid",
-     "verification_type": "modern_analogue_industrial",
      "original_material_ids": [
       "mat031"
      ],
@@ -41993,15 +40165,7 @@
      "original_technology_ids": [
       "tec036"
      ],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial trigger actuator (solenoid)",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial trigger solenoid"
+     "improved_technology_ids": []
     },
     {
      "id": "comp090",
@@ -42010,14 +40174,6 @@
      "default_dims_mm": "Ø8×150mm (Nitinol wire, 4-strand braid)",
      "default_mass_kg_each": 0.2,
      "default_material_str": "Nitinol (Ni-Ti shape memory alloy, VAR variant)",
-     "material_id": null,
-     "scaling": "anatomical",
-     "actuator_level": 1,
-     "body_part_function": "explosive_power",
-     "technology_description": "SMA Nitinol VAR — 23 MPa, +5 kN instantly when heated, 200-cycle fatigue life",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
      "original_material_ids": [
       "mat022"
      ],
@@ -42027,21 +40183,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [
-      "mat022"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [
-      "mat022"
-     ],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial Nitinol SMA (Memry Corp)",
-     "pre_v2_5_11_original_tech": [
-      "tec005"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial Nitinol SMA (Memry); HALVE ETH 2024 advanced"
+     ]
     },
     {
      "id": "comp091",
@@ -42050,14 +40192,6 @@
      "default_dims_mm": "Ø6×100mm (Nitinol wire, 3-strand braid)",
      "default_mass_kg_each": 0.1,
      "default_material_str": "Nitinol (Ni-Ti shape memory alloy, VAR variant)",
-     "material_id": null,
-     "scaling": "anatomical",
-     "actuator_level": 1,
-     "body_part_function": "explosive_power",
-     "technology_description": "SMA Nitinol VAR — elbow explosive power",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
      "original_material_ids": [
       "mat022"
      ],
@@ -42067,21 +40201,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [
-      "mat022"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [
-      "mat022"
-     ],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial Nitinol SMA (Memry Corp)",
-     "pre_v2_5_11_original_tech": [
-      "tec005"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial Nitinol SMA (Memry); HALVE ETH 2024 advanced"
+     ]
     },
     {
      "id": "comp092",
@@ -42090,14 +40210,6 @@
      "default_dims_mm": "Ø10×200mm (Nitinol wire, 5-strand braid)",
      "default_mass_kg_each": 0.3,
      "default_material_str": "Nitinol (Ni-Ti shape memory alloy, VAR variant)",
-     "material_id": null,
-     "scaling": "anatomical",
-     "actuator_level": 1,
-     "body_part_function": "explosive_power",
-     "technology_description": "SMA Nitinol VAR — hip explosive power (jump assistance)",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
      "original_material_ids": [
       "mat022"
      ],
@@ -42107,21 +40219,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [
-      "mat022"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [
-      "mat022"
-     ],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial Nitinol SMA (Memry Corp)",
-     "pre_v2_5_11_original_tech": [
-      "tec005"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial Nitinol SMA (Memry); HALVE ETH 2024 advanced"
+     ]
     },
     {
      "id": "comp093",
@@ -42130,14 +40228,6 @@
      "default_dims_mm": "Ø6×80mm (Nitinol wire, 2-strand)",
      "default_mass_kg_each": 0.08,
      "default_material_str": "Nitinol (Ni-Ti shape memory alloy, EBR variant)",
-     "material_id": null,
-     "scaling": "anatomical",
-     "actuator_level": 1,
-     "body_part_function": "explosive_power",
-     "technology_description": "SMA Nitinol EBR — shoulder explosive power (instant raise)",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
      "original_material_ids": [
       "mat022"
      ],
@@ -42147,21 +40237,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [
-      "mat022"
-     ],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [
-      "mat022"
-     ],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial Nitinol SMA (Memry Corp)",
-     "pre_v2_5_11_original_tech": [
-      "tec005"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial Nitinol SMA (Memry); HALVE ETH 2024 advanced"
+     ]
     },
     {
      "id": "comp094",
@@ -42170,14 +40246,6 @@
      "default_dims_mm": "Ø0.5×50mm (TCP coil, 8-strand PEEK fiber)",
      "default_mass_kg_each": 0.005,
      "default_material_str": "PEEK (Polyetheretherketone) + TCP coiled polymer",
-     "material_id": null,
-     "scaling": "fixed",
-     "actuator_level": 2,
-     "body_part_function": "fine_motor",
-     "technology_description": "TCP on PEEK-fiber — 27 kW/kg, ≤1V activation, fine motor for fingers",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
      "original_material_ids": [
       "mat057"
      ],
@@ -42187,15 +40255,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial TCP PEEK (UT Dallas)",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial TCP-PEEK-CF; HALVE"
+     ]
     },
     {
      "id": "comp095",
@@ -42204,14 +40264,6 @@
      "default_dims_mm": "Ø0.3×30mm (TCP coil, 4-strand PEEK)",
      "default_mass_kg_each": 0.002,
      "default_material_str": "PEEK + TCP coiled polymer",
-     "material_id": null,
-     "scaling": "fixed",
-     "actuator_level": 2,
-     "body_part_function": "fine_motor",
-     "technology_description": "TCP on PEEK-fiber — facial expression muscles (smile, frown)",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
      "original_material_ids": [
       "mat057"
      ],
@@ -42221,15 +40273,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial TCP PEEK (UT Dallas)",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial TCP-PEEK-CF; HALVE"
+     ]
     },
     {
      "id": "comp096",
@@ -42238,14 +40282,6 @@
      "default_dims_mm": "Ø0.5×40mm (TCP coil, 6-strand PEEK)",
      "default_mass_kg_each": 0.005,
      "default_material_str": "PEEK + TCP coiled polymer",
-     "material_id": null,
-     "scaling": "fixed",
-     "actuator_level": 2,
-     "body_part_function": "fine_motor",
-     "technology_description": "TCP on PEEK-fiber — jaw fine control for speech + chewing",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
      "original_material_ids": [
       "mat057"
      ],
@@ -42255,15 +40291,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial TCP PEEK (UT Dallas)",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial TCP-PEEK-CF; HALVE"
+     ]
     },
     {
      "id": "comp097",
@@ -42272,14 +40300,6 @@
      "default_dims_mm": "Ø0.2×15mm (TCP coil, 2-strand PEEK)",
      "default_mass_kg_each": 0.001,
      "default_material_str": "PEEK + TCP coiled polymer",
-     "material_id": null,
-     "scaling": "fixed",
-     "actuator_level": 2,
-     "body_part_function": "fine_motor",
-     "technology_description": "TCP on PEEK-fiber — eye movement (saccades, focus)",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
      "original_material_ids": [
       "mat057"
      ],
@@ -42289,15 +40309,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial TCP PEEK (UT Dallas)",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial TCP-PEEK-CF; HALVE"
+     ]
     },
     {
      "id": "comp098",
@@ -42306,14 +40318,6 @@
      "default_dims_mm": "Ø2×80mm (BLDC + PEEK string)",
      "default_mass_kg_each": 0.01,
      "default_material_str": "BLDC motor + PEEK string",
-     "material_id": null,
-     "scaling": "fixed",
-     "actuator_level": 2,
-     "body_part_function": "fine_motor_alternative",
-     "technology_description": "TSA (Twisted String Actuator) — alternative to TCP, BLDC-driven, redundant finger control",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
      "original_material_ids": [
       "mat057"
      ],
@@ -42323,15 +40327,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial TSA BLDC PEEK",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial TSA; HALVE"
+     ]
     },
     {
      "id": "comp099",
@@ -42340,14 +40336,6 @@
      "default_dims_mm": "Ø2×60mm (BLDC + PEEK string)",
      "default_mass_kg_each": 0.008,
      "default_material_str": "BLDC motor + PEEK string",
-     "material_id": null,
-     "scaling": "fixed",
-     "actuator_level": 2,
-     "body_part_function": "fine_motor_alternative",
-     "technology_description": "TSA — alternative jaw actuator (redundancy with TCP)",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
      "original_material_ids": [
       "mat057"
      ],
@@ -42357,15 +40345,7 @@
      ],
      "improved_technology_ids": [
       "tec004"
-     ],
-     "pre_v2_5_9_original": [],
-     "pre_v2_5_9_improved": [],
-     "pre_v2_5_10_original": [],
-     "pre_v2_5_10_improved": [],
-     "industrial_source_v2_5_10": "Industrial TSA BLDC PEEK",
-     "pre_v2_5_11_original_tech": [],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Industrial TSA; HALVE"
+     ]
     },
     {
      "id": "comp100",
@@ -42374,14 +40354,6 @@
      "default_dims_mm": "Ø80×60mm (PVDF-TrFE-CFE + MgO + edge-lamellae)",
      "default_mass_kg_each": 0.4,
      "default_material_str": "PVDF-TrFE-CFE terpolymer + MgO nanofill + edge-lamellae electrode",
-     "material_id": null,
-     "scaling": "anatomical",
-     "actuator_level": 3,
-     "body_part_function": "variable_stiffness",
-     "technology_description": "HALVE (Hydraulically Amplified Low-Voltage Electrostatic) — 0.8-1.3 kV, knee variable stiffness",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
      "original_material_ids": [
       "mat065"
      ],
@@ -42391,31 +40363,7 @@
      "original_technology_ids": [
       "tec004"
      ],
-     "improved_technology_ids": [],
-     "pair_count": 2,
-     "merged_from": [
-      "comp100",
-      "comp101"
-     ],
-     "merge_note": "Merged from comp100 (halve_knee_left) + comp101 (halve_knee_right) in v2.5.8",
-     "pre_v2_5_9_original": [
-      "mat065"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat024"
-     ],
-     "pre_v2_5_10_original": [
-      "mat065"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat024"
-     ],
-     "industrial_source_v2_5_10": "Industrial HALVE actuator",
-     "pre_v2_5_11_original_tech": [
-      "tec032"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "ETH Zurich 2024 HALVE"
+     "improved_technology_ids": []
     },
     {
      "id": "comp102",
@@ -42424,14 +40372,6 @@
      "default_dims_mm": "Ø60×50mm (PVDF-TrFE-CFE + MgO)",
      "default_mass_kg_each": 0.25,
      "default_material_str": "PVDF-TrFE-CFE + MgO",
-     "material_id": null,
-     "scaling": "anatomical",
-     "actuator_level": 3,
-     "body_part_function": "variable_stiffness",
-     "technology_description": "HALVE — left ankle variable stiffness",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
      "original_material_ids": [
       "mat065"
      ],
@@ -42441,31 +40381,7 @@
      "original_technology_ids": [
       "tec004"
      ],
-     "improved_technology_ids": [],
-     "pair_count": 2,
-     "merged_from": [
-      "comp102",
-      "comp103"
-     ],
-     "merge_note": "Merged from comp102 (halve_ankle_left) + comp103 (halve_ankle_right) in v2.5.8",
-     "pre_v2_5_9_original": [
-      "mat065"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat024"
-     ],
-     "pre_v2_5_10_original": [
-      "mat065"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat024"
-     ],
-     "industrial_source_v2_5_10": "Industrial HALVE actuator",
-     "pre_v2_5_11_original_tech": [
-      "tec032"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "ETH Zurich 2024 HALVE"
+     "improved_technology_ids": []
     },
     {
      "id": "comp104",
@@ -42474,14 +40390,6 @@
      "default_dims_mm": "Ø50×40mm (PVDF-TrFE-CFE)",
      "default_mass_kg_each": 0.15,
      "default_material_str": "PVDF-TrFE-CFE terpolymer",
-     "material_id": null,
-     "scaling": "anatomical",
-     "actuator_level": 3,
-     "body_part_function": "variable_stiffness",
-     "technology_description": "HALVE — left wrist variable stiffness",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
      "original_material_ids": [
       "mat065"
      ],
@@ -42491,31 +40399,7 @@
      "original_technology_ids": [
       "tec004"
      ],
-     "improved_technology_ids": [],
-     "pair_count": 2,
-     "merged_from": [
-      "comp104",
-      "comp105"
-     ],
-     "merge_note": "Merged from comp104 (halve_wrist_left) + comp105 (halve_wrist_right) in v2.5.8",
-     "pre_v2_5_9_original": [
-      "mat065"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat024"
-     ],
-     "pre_v2_5_10_original": [
-      "mat065"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat024"
-     ],
-     "industrial_source_v2_5_10": "Industrial HALVE actuator",
-     "pre_v2_5_11_original_tech": [
-      "tec032"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "ETH Zurich 2024 HALVE"
+     "improved_technology_ids": []
     },
     {
      "id": "comp106",
@@ -42524,14 +40408,6 @@
      "default_dims_mm": "7× Ø40×30mm (PVDF-TrFE-CFE + edge-lamellae)",
      "default_mass_kg_each": 0.3,
      "default_material_str": "PVDF-TrFE-CFE + edge-lamellae",
-     "material_id": null,
-     "scaling": "anatomical",
-     "actuator_level": 3,
-     "body_part_function": "variable_stiffness",
-     "technology_description": "HALVE — 7 spine segments for variable stiffness (posture control)",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
      "original_material_ids": [
       "mat002"
      ],
@@ -42541,25 +40417,7 @@
       "mat027"
      ],
      "original_technology_ids": [],
-     "improved_technology_ids": [],
-     "pre_v2_5_9_original": [
-      "mat065"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat024"
-     ],
-     "pre_v2_5_10_original": [
-      "mat065"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat024"
-     ],
-     "industrial_source_v2_5_10": "PMC10780041 spinal implant",
-     "pre_v2_5_11_original_tech": [
-      "tec032"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "Ti-6Al-4V implant"
+     "improved_technology_ids": []
     },
     {
      "id": "comp107",
@@ -42568,14 +40426,6 @@
      "default_dims_mm": "Ø70×50mm (PVDF-TrFE-CFE + MgO)",
      "default_mass_kg_each": 0.35,
      "default_material_str": "PVDF-TrFE-CFE + MgO",
-     "material_id": null,
-     "scaling": "anatomical",
-     "actuator_level": 3,
-     "body_part_function": "variable_stiffness",
-     "technology_description": "HALVE — left shoulder variable stiffness",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
      "original_material_ids": [
       "mat065"
      ],
@@ -42585,31 +40435,7 @@
      "original_technology_ids": [
       "tec004"
      ],
-     "improved_technology_ids": [],
-     "pair_count": 2,
-     "merged_from": [
-      "comp107",
-      "comp108"
-     ],
-     "merge_note": "Merged from comp107 (halve_shoulder_left) + comp108 (halve_shoulder_right) in v2.5.8",
-     "pre_v2_5_9_original": [
-      "mat065"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat024"
-     ],
-     "pre_v2_5_10_original": [
-      "mat065"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat024"
-     ],
-     "industrial_source_v2_5_10": "Industrial HALVE actuator",
-     "pre_v2_5_11_original_tech": [
-      "tec032"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "ETH Zurich 2024 HALVE"
+     "improved_technology_ids": []
     },
     {
      "id": "comp109",
@@ -42618,14 +40444,6 @@
      "default_dims_mm": "Ø70×50mm (PVDF-TrFE-CFE + MgO + edge-lamellae)",
      "default_mass_kg_each": 0.35,
      "default_material_str": "PVDF-TrFE-CFE + MgO + edge-lamellae",
-     "material_id": null,
-     "scaling": "anatomical",
-     "actuator_level": 3,
-     "body_part_function": "variable_stiffness",
-     "technology_description": "HALVE — left hip variable stiffness",
-     "instance_count": 24,
-     "first_seen_in": "T-800",
-     "verification_type": "modern_analogue_3_level_hybrid",
      "original_material_ids": [
       "mat065"
      ],
@@ -42635,31 +40453,7 @@
      "original_technology_ids": [
       "tec004"
      ],
-     "improved_technology_ids": [],
-     "pair_count": 2,
-     "merged_from": [
-      "comp109",
-      "comp110"
-     ],
-     "merge_note": "Merged from comp109 (halve_hip_left) + comp110 (halve_hip_right) in v2.5.8",
-     "pre_v2_5_9_original": [
-      "mat065"
-     ],
-     "pre_v2_5_9_improved": [
-      "mat024"
-     ],
-     "pre_v2_5_10_original": [
-      "mat065"
-     ],
-     "pre_v2_5_10_improved": [
-      "mat024"
-     ],
-     "industrial_source_v2_5_10": "Industrial HALVE actuator",
-     "pre_v2_5_11_original_tech": [
-      "tec032"
-     ],
-     "pre_v2_5_11_improved_tech": [],
-     "tech_source_v2_5_11": "ETH Zurich 2024 HALVE"
+     "improved_technology_ids": []
     }
    ],
    "description": "Catalog of unique component types across all models. Each component has FK to reg_materials (material_id) and reg_technologies (technology_id).",
