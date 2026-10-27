@@ -2906,6 +2906,66 @@
       "related_model": "FL-4H_v4,M-25",
       "category": "specification",
       "verification": "Alice concept + canonical inspiration (M-25)"
+    },
+    {
+      "id": "F-VER-2026-10-22-https:__en.wikipedia.org_wiki_",
+      "model_id": "T-800",
+      "source_url": "https://en.wikipedia.org/wiki/Terminator_(character)",
+      "verified": true,
+      "confidence": 0.95,
+      "verification_date": "2026-10-22",
+      "verification_source": "Wikipedia (en) + Terminator Fandom",
+      "summary": "Cyberdyne Systems Model 101 (T-800) — fictional cyborg from the Terminator franchise, portrayed by Arnold Schwarzenegger. First appeared in 'The Terminator' (1984) directed by James Cameron. Created by Skynet AI for infiltration and assassination missions. Metal endoskeleton covered with living human tissue. Designation 'Cyberdyne Systems Series 800 Model 101 Version 2.4' (per T2 HUD). Part of Series 8xx (T-800/801/803/804/.../810/820/825/831/833/835/850/860/882/883/888/897). Last appearance: Terminator Zero (2024)."
+    },
+    {
+      "id": "F-VER-2026-10-22-https:__en.wikipedia.org_wiki_",
+      "model_id": "T-1000",
+      "source_url": "https://en.wikipedia.org/wiki/T-1000",
+      "verified": true,
+      "confidence": 0.95,
+      "verification_date": "2026-10-22",
+      "verification_source": "Wikipedia (en) + Terminator Fandom",
+      "summary": "T-1000 — fictional machine in the Terminator franchise. Main antagonist in 'Terminator 2: Judgment Day' (1991), portrayed by Robert Patrick. Made of mimetic polyalloy (liquid metal), allows shapeshifting. Created by Skynet AI. Sent back in time to kill John Connor at age 10. Lee Byung-hun played T-1000 in 'Terminator Genisys' (2015). Shapeshifting abilities reused for T-X, T-1001, and Rev-9."
+    },
+    {
+      "id": "F-VER-2026-10-22-https:__en.wikipedia.org_wiki_",
+      "model_id": "T-X",
+      "source_url": "https://en.wikipedia.org/wiki/Terminator_3:_Rise_of_the_Machines",
+      "verified": true,
+      "confidence": 0.9,
+      "verification_date": "2026-10-22",
+      "verification_source": "Wikipedia (en) + Terminator Fandom",
+      "summary": "T-X (Terminatrix) — fictional cyborg from 'Terminator 3: Rise of the Machines' (2003). Portrayed by Kristanna Loken. Hybrid: T-900 endoskeleton with mimetic polyalloy covering (similar to T-1000). Built by Skynet in 2032. Sent back to 2004 to kill John Connor's future lieutenants. Features onboard weapons (plasma cannon, flamethrower). More advanced than T-1000 in terms of internal weaponry."
+    },
+    {
+      "id": "F-VER-2026-10-22-https:__terminator.fandom.com_",
+      "model_id": "?",
+      "source_url": "https://terminator.fandom.com/wiki/HK-Aerial",
+      "verified": true,
+      "confidence": 0.92,
+      "verification_date": "2026-10-22",
+      "verification_source": "Terminator Fandom + hobbyDB",
+      "summary": "HK-Aerial (Hunter Killer Aerial) — Skynet's VTOL-capable non-humanoid Hunter Killer aircraft. Also called Aerial HK, Flying HK, or Cyberdyne Systems Series A VTOL Aircraft. Equipped with under-slung and wing-mounted lasers, missiles, and plasma cannons. Variants appear in: Terminator (1984), T2 (1991), T3 (2003), Salvation (2009), Genisys (2015), Dark Fate (2019). Length ~44 ft, weight ~6 tons (estimated). The Dark Fate version includes a deployable Spider Tank. AFJ-60/70/80/100 are specific Genisys variants."
+    },
+    {
+      "id": "F-VER-2026-10-22-https:__kaiju.wikidot.com_wiki",
+      "model_id": "HK-Tank",
+      "source_url": "https://kaiju.wikidot.com/wiki:hunter-killer",
+      "verified": true,
+      "confidence": 0.9,
+      "verification_date": "2026-10-22",
+      "verification_source": "Kaijumatic + Terminator Fandom",
+      "summary": "HK-Tank (Hunter Killer Tank) — Skynet's ground-based fire support unit. Tracked vehicle with two plasma cannons. Height ~32 ft (~10 m), weight ~60 tons (estimated). Featured in Terminator (1984) and T2 (1991). Slow but heavily armored. Treads are a known vulnerability. Prototype was T-1 (assault robot with dual .50 cal miniguns)."
+    },
+    {
+      "id": "F-VER-2026-10-22-https:__en.wikipedia.org_wiki_",
+      "model_id": "Rev-9",
+      "source_url": "https://en.wikipedia.org/wiki/Terminator:_Dark_Fate",
+      "verified": true,
+      "confidence": 0.92,
+      "verification_date": "2026-10-22",
+      "verification_source": "Wikipedia (en) + Terminator Fandom",
+      "summary": "Rev-9 — fictional Terminator from 'Terminator: Dark Fate' (2019), portrayed by Gabriel Luna. Built by Legion (successor to Skynet in alternate timeline). Hybrid design: solid carbon-based endoskeleton surrounded by mimetic polyalloy outer shell (similar to T-X but more advanced). Can split into two separate units (endoskeleton + polyalloy shell) for simultaneous attack. Origin: alternate future where Legion replaced Skynet."
     }
   ],
   "summary": {

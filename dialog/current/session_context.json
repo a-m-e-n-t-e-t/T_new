@@ -1,8 +1,7 @@
 {
-  "session_id": "web-a50001aa-75e6-4841-8723-af3ff89cd85c",
-  "total_user_messages": 50,
-  "total_dialog_files": 141,
-  "session_date": "2026-10-19",
-  "last_iteration": "v1.0-f.37",
-  "all_messages_saved": true
+  "latest_date": "2026-10-27",
+  "latest_iteration": 622,
+  "latest_file": "622.md",
+  "last_updated": "2026-10-27T04:19:24.192986+00:00",
+  "format": "counter-based"
 }

@@ -1,0 +1,110 @@
+{
+  "query": "А что есть в других эволюциях",
+  "answer": "В архиве есть 5 типов эволюций (5 разных registries с evolution-related fields)",
+  "search_date": "2026-10-22",
+  "evolutions": {
+    "1_reg_evolution_per_model_timeline": {
+      "records_count": 167,
+      "description": "Per-model evolution timeline — отслеживает версию модели от v1 до v25",
+      "fields_per_model": [
+        "version_history (27 versions per model: v1 РИТЭГ → v25 Финал)",
+        "technology_replacements (9 per model: Pu-238 RTG → ASRG Stirling, etc.)",
+        "cross_model_improvements (12 borrowed features)",
+        "thermal_stealth_improvements (5)",
+        "optical_upgrades (6)",
+        "assembly_bottlenecks (22 total)",
+        "degradation_evolution_data",
+        "predecessor / successor (related models)",
+        "has_full_evolution (26 models True, 141 False)",
+        "evolution_summary (text)"
+      ],
+      "sample_T-800_versions": "v1 РИТЭГ → v2 ASRG → v3 Кастум → v4 Эндоскелетные → v5 Пятиосевая оптимизация флексур → v6 Итеративное → v7 Pu-238→Am-241 → v8 Финальная → ... → v25 Финал",
+      "sample_T-800_tech_replacements": [
+        "Pu-238 RTG (v1) → ASRG Stirling (v2) — КПД 6% → 28%",
+        "ASRG basic Inconel 718 (v2) → ASRG v3 MarM-247/SiC/DLC (v3) — T_гор 650→850°C",
+        "Pu-238 isotope (v1-v3) → Am-241 isotope (v5) — T½ 87.7→432y",
+        "PTFE piston rings (v2) → SiC monocrystalline + DLC (v3)",
+        "Steel cylinder 4340 (v2) → SiC + Nikasil + laser texturing (v3)"
+      ]
+    },
+    "2_reg_evolution_chains_component_supersession": {
+      "records_count": 1,
+      "description": "Component supersession chains (NEW — created 2026-10-22)",
+      "chains": [
+        {
+          "chain_id": "evo_chain_stirling_engine",
+          "phases_count": 4,
+          "phases": [
+            "v1_baseline (historical_reference)",
+            "v2_ASRG_hybrid (superseded+deleted, comp047 reconstructable)",
+            "v3_upgraded_ASRG (current, comp182 = single source of truth)",
+            "v5_future (planned, based_on comp182)"
+          ],
+          "transitions_count": 1,
+          "transitions": [
+            "v2_to_v3: 17 field-level changes (comp047 → comp182), reconstruction_possible=true"
+          ]
+        }
+      ]
+    },
+    "3_reg_sub_layout_evolution_per_model": {
+      "records_count": 167,
+      "description": "Per-model subsystem layout evolution (дублирует reg_evolution + restructuring history)",
+      "fields_per_model": [
+        "evolution.version_history (same as reg_evolution)",
+        "evolution.cross_model_improvements",
+        "evolution.audit_trail",
+        "evolution.version_history_source / version_history_date",
+        "_restructured (bool)",
+        "_restructure_date (e.g., 2026-10-21)",
+        "_restructure_from_version (e.g., v1.25)",
+        "_restructure_to_version (e.g., v2.0.0)"
+      ]
+    },
+    "4_reg_typ_type_hierarchy": {
+      "records_count": 68,
+      "description": "Component type hierarchy with parent_type/subfunction/status",
+      "fields": [
+        "parent_type (иерархия типов)",
+        "subfunction (подфункция)",
+        "status (production / experimental)",
+        "superseded_by (field exists, 0 records use it — reserved for future)",
+        "component_count + component_ids (links to reg_components)"
+      ]
+    },
+    "5_reg_ali_aliases_orphans": {
+      "records_count": 16,
+      "description": "Aliases for orphan models/weapons — maps to canonical_model_id",
+      "alias_types": {
+        "english_alias": 1,
+        "variant": 3,
+        "character_instance": 2,
+        "weapon_system": 6,
+        "canonical_standalone": 3,
+        "generic_term": 1
+      },
+      "canonical_assigned": 7,
+      "orphans_without_canonical": 9,
+      "sample_aliases": [
+        "ali_001: HK-Aerial (english_alias) → HK-Воздушный",
+        "ali_002: T-900_Heavy (variant) → T-900",
+        "ali_004: Cameron (character_instance) → TOK715",
+        "ali_005: Cromartie (character_instance) → T-888",
+        "ali_010: Mimetic_Polyalloy_Weapons (weapon_system) → T-1000",
+        "ali_016: melee (generic_term) → None (orphan)"
+      ]
+    }
+  },
+  "totals": {
+    "registries_with_evolution_fields": 5,
+    "total_records_in_these_registries": 419,
+    "main_evolution_registries": "reg_evolution (per-model timeline) + reg_evolution_chains (component chains)",
+    "related_registries": "reg_sub_layout (per-model layout), reg_typ (type hierarchy), reg_ali (aliases)"
+  },
+  "relationships_between_evolutions": {
+    "reg_evolution ↔ reg_sub_layout": "Both have 167 records (1 per model). reg_sub_layout.evolution.version_history duplicates reg_evolution.version_history.",
+    "reg_evolution.v3_stirling_upgrade ↔ reg_evolution_chains[stirling].phases[2]": "reg_evolution[model].v3_stirling_upgrade.component_id = reg_evolution_chains.phases[2].component_id = comp182 (for 167 models)",
+    "reg_typ.component_ids → reg_components": "Type hierarchy references components by id",
+    "reg_ali.canonical_model_id → models": "Alias resolution to canonical model"
+  }
+}

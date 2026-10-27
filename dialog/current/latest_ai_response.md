@@ -1,4 +1,4 @@
-# AI Response — 2026-10-20 09:41:27 UTC
+# AI Response — 2026-10-24 00:30:58 UTC
 
 ## Ответ ИИ (pipeline v3.0 — schema-driven)
 
@@ -8,20 +8,20 @@
 **ACCEPTED**
 
 ### Schema (read at runtime)
-- Schema version: 1.8.0
+- Schema version: 2.0.2
 - Principles: 25
 - V-rules: 28 (dynamic)
-- Field contracts: 27
-- Registries: 18
+- Field contracts: 37
+- Registries: 23
 
 ### V-rules (dynamic from schema)
-- PASS: 16
-- WARN: 0
+- PASS: 9
+- WARN: 7
 - FAIL: 0
 - Total: 16
 
 ### Archive
-- Version: v1.14
+- Version: v2.10
 - archive_contract: compliant
 
 ### Pipeline v3.0

@@ -1,0 +1,57 @@
+{
+  "query": "Проверь есть ли еще подобные случаи в архиве",
+  "search_date": "2026-10-22",
+  "archive_version": "v2.9.7-evolution-chains-registry",
+  "patterns_searched": 9,
+  "real_evolution_cases_found": 1,
+  "stirling_engine_chain": {
+    "status": "ALREADY_REGISTERED",
+    "chain_id": "evo_chain_stirling_engine",
+    "phases": [
+      "v1_baseline (historical)",
+      "v2_ASRG_hybrid (comp047, superseded)",
+      "v3_upgraded_ASRG (comp182, current)",
+      "v5_future (planned)"
+    ]
+  },
+  "other_potential_cases_checked": {
+    "tec028_ФЛ-4H_v4": {
+      "verdict": "NOT an evolution chain",
+      "reason": "Single technology with version v4 in name. No v1, v2, v3 versions exist in archive. v4 is just the model name (Alice's 3-channel DEW), not evolution marker.",
+      "recommendation": "No action needed"
+    },
+    "T-90_vs_T-90_Stirling": {
+      "verdict": "NOT an evolution chain",
+      "reason": "These are DIFFERENT MODELS in DIFFERENT CANONS. T-90=\"ранняя_наземная_единица\" (canonical), T-90_Stirling=\"гуманоидный\" (Stirling novels). Different categories, different first_appearance. ALTERNATIVE TIMELINES, not evolution.",
+      "recommendation": "No action needed"
+    },
+    "V96_Skynet_Plasma": {
+      "verdict": "NOT an evolution chain",
+      "reason": "V96 is just a model designation (plasma rifle model 96), not version 96 of something."
+    },
+    "Rev9_Polyalloy_Оружиеs": {
+      "verdict": "NOT an evolution chain",
+      "reason": "Just a weapon name mentioning Polyalloy, no version pattern"
+    }
+  },
+  "related_registries": {
+    "reg_evolution (167 records, per-model timeline)": {
+      "description": "Per-model evolution tracking: version_history, technology_replacements, v3_stirling_upgrade field",
+      "sample": "evo_T_800: version_history [v1 РИТЭГ → v2 ASRG Stirling → v3 fpse_stirling_v3_upgraded]",
+      "v3_stirling_upgrade_field": "167 records (ALL models) — references comp182 via component_id field",
+      "relationship_to_reg_evolution_chains": "reg_evolution.v3_stirling_upgrade.component_id = reg_evolution_chains.phases[2].component_id = comp182"
+    },
+    "reg_evolution_chains (1 record, component supersession)": {
+      "description": "Component-to-component supersession chains",
+      "current_chain": "stirling_engine (comp047 → comp182)",
+      "status": "complete for now"
+    }
+  },
+  "pattern_3_detailed_analysis": {
+    "initial_match_count": 28,
+    "real_evolution_indicators": 2,
+    "false_positives": 26,
+    "reason": "Most of 28 matches are just mentions of \"migrated\" or \"supersed\" in non-evolution contexts (e.g., notes, comments, descriptions). Only comp047 (usage_status_note: Migrated to comp182) and comp182 (design_phase: v3-migrated) have real evolution indicators."
+  },
+  "final_answer": "Больше НЕТ evolution chains в компонентах для регистрации. Только stirling_engine (comp047→comp182) уже зарегистрирована в reg_evolution_chains. T-90 vs T-90_Stirling — alternative timelines (НЕ эволюция, разные каноны). tec028 ФЛ-4H v4 — одиночная технология, v4 в имени не evolution marker. reg_evolution (167 records) — per-model timeline (другая концепция, version_history по версиям архива v1.0-a → v1.0-b → ... → v3), не component supersession chain. reg_evolution связан с reg_evolution_chains через поле v3_stirling_upgrade.component_id (167 моделей все ссылаются на comp182)."
+}

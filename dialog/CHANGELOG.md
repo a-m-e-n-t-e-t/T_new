@@ -1,4 +1,55 @@
 
+## [2026-10-23] — Recovery from uploaded HTML
+
+User uploaded HTML file containing 9 dialog iterations from 2026-10-23 that were never
+saved to GitHub. Parsed HTML, extracted 9 user+AI pairs, saved as iterations 528-536.
+
+### 16:30:00 — Iteration #535
+- **Topic:** Проверь имена архива
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/535.md
+
+### 17:00:00 — Iteration #536
+- **Topic:** Выполни полную нормализацию и проверь по диалогу как назывались файлы которые ты...
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/536.md
+
+### 17:30:00 — Iteration #537
+- **Topic:** Проверь реализовано ли поле скалинг типы для компонентов
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/537.md
+
+### 18:00:00 — Iteration #538
+- **Topic:** Но ранее ты говорил что разделение 79/32
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/538.md
+
+### 18:15:00 — Iteration #539
+- **Topic:** Его нельзя восстановить из гитхаб
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/539.md
+
+### 18:30:00 — Iteration #540
+- **Topic:** Проверь все коммиты и попытайся востановить
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/540.md
+
+### 19:00:00 — Iteration #541
+- **Topic:** Запусти перегенерацию и сохрани его на гитхаб
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/541.md
+
+### 19:30:00 — Iteration #542
+- **Topic:** Ты можешь восстановить все бэкапы?
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/542.md
+
+### 20:00:00 — Iteration #543
+- **Topic:** 1 Синхронизируйся с гитхаб. 2 углубленно проанализируй диалог. 3 найди как выпол...
+- **Decision:** recovered (HTML upload)
+- **Files:** dialog/2026-10-23/543.md
+
+
 
 ## [2026-10-20]
 
@@ -445,3 +496,72 @@
 - Commits made: 2 (Init v1.0-a + v1.0-b)
 
 
+
+## 2026-10-22 — Sync from worklog
+
+- Reconstructed 42 dialog iterations from worklog.md
+- These iterations were missed during the live session (dialog storage was not auto-capturing)
+
+## 2026-10-22 — Sync from worklog
+
+- Reconstructed 18 unique dialog iterations from worklog.md
+- Filtered out 33 'readme-auto-update' auto-generated entries (noise)
+- Filtered out duplicate task IDs (kept first occurrence only)
+- Filtered out tasks already in dialog/2026-10-19/ or 2026-10-20/
+
+## 2026-10-22 — Full conversation sync
+- Synced 69 real user messages from this conversation
+- Created 69 new dialog entries
+- Total dialog/2026-10-22/ now: 88 files
+
+
+## [2026-10-26]
+
+### Recovery — 5 missed iterations recovered
+
+After pipeline v3.0 stopped auto-capturing (last was #527 on 2026-10-24),
+5 dialog iterations from current session were missed. Recovered:
+
+### 03:00 — Iteration #528
+- **Topic:** переработай в таком формате все модели, для каждой модели свой набор подсистем
+- **Decision:** executed
+- **Files:** dialog/2026-10-26/528.md
+- **Commit:** 0618978 (per-model subsystem instances migration)
+
+### 03:15 — Iteration #529
+- **Topic:** проверь все ли модели имеют необходимые подсистемы а подсистемы - необходимые компоненты
+- **Decision:** executed
+- **Files:** dialog/2026-10-26/529.md
+- **Commit:** d49b797 (audit + recalc model params)
+
+### 03:30 — Iteration #530
+- **Topic:** отдельные компоненты
+- **Decision:** executed
+- **Files:** dialog/2026-10-26/530.md
+- **Commit:** 7a02cd1 (separate components for non-humanoid categories)
+
+### 03:45 — Iteration #531
+- **Topic:** проверь возможно некоторые компоненты были для негуманойдных моделей
+- **Decision:** executed
+- **Files:** dialog/2026-10-26/531.md
+- **Commit:** 457db75 (integrate existing non-humanoid components)
+
+### 04:00 — Iteration #532
+- **Topic:** проверь реестры на дублирование данных между собой
+- **Decision:** executed
+- **Files:** dialog/2026-10-26/532.md
+- **Commit:** 06b8349 (dedup registries -1,029,669 fields, -2.3MB)
+
+### 03:10 — Iteration #533
+- **Topic:** почему сообщения из диалога не сохроняются на гитхаб исправь скрипты
+- **Decision:** in progress
+- **Files:** dialog/2026-10-26/533.md
+- **Note:** Captured after scripts test + recovery of iterations 528-532
+
+
+## [2026-10-26]
+
+### 03:27:37 — Iteration #534
+- **Topic:** возможно нужно было просто доработать оркестратор
+- **Decision:** captured (pipeline.py)
+- **Files:** dialog/2026-10-26/534.md

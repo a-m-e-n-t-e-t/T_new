@@ -1,0 +1,145 @@
+{
+  "query": "Нужно ли хранить подобные компоненты или их можно выводить через эволюции",
+  "analysis_summary": {
+    "total_components": 182,
+    "multi_version_groups": 5,
+    "real_evolution_pairs": 1,
+    "different_subsystem_same_name": 4
+  },
+  "groups_analysis": {
+    "1_real_evolution_pair": {
+      "base_name": "fpse_stirling",
+      "components": [
+        {
+          "id": "comp047",
+          "name": "fpse_stirling",
+          "subsystem": "power_source",
+          "usage": "not_integrated",
+          "note": "v2 baseline, migrated"
+        },
+        {
+          "id": "comp182",
+          "name": "fpse_stirling_v3_upgraded",
+          "subsystem": "power_source",
+          "usage": "in_use",
+          "note": "v3 upgrade, active"
+        }
+      ],
+      "verdict": "ЭВОЛЮЦИЯ — comp182 происходит от comp047, comp047 usage_status=not_integrated явно говорит 'Migrated to comp182'. comp047 needed for history + v5_upgrade_available field.",
+      "should_keep_both": true,
+      "reason": "comp047 сохраняет v5_upgrade_path (5 методов оптимизации флексур) — это будущая эволюция, ещё не применённая к comp182"
+    },
+    "2_different_subsystem_same_name": [
+      {
+        "base_name": "chest",
+        "components": [
+          {
+            "id": "comp005",
+            "subsystem": "armor",
+            "material": "Ti-MMC + WC-Co + CP-Ti + W-Ni-Fe (БРОНИРОВАННЫЙ)"
+          },
+          {
+            "id": "comp036",
+            "subsystem": "covering",
+            "material": "Polyurethane + Kevlar (ВНЕШНЕЕ ПОКРЫТИЕ)"
+          }
+        ],
+        "verdict": "НЕ дубликаты, НЕ эволюция — это РАЗНЫЕ subsystems одного anatomical part (броня vs покрытие)"
+      },
+      {
+        "base_name": "limbs",
+        "components": [
+          {
+            "id": "comp006",
+            "subsystem": "armor",
+            "material": "Ti-6Al-4V+Ta (БРОНЯ limbs)"
+          },
+          {
+            "id": "comp039",
+            "subsystem": "covering",
+            "material": "Polyurethane (ПОКРЫТИЕ limbs)"
+          }
+        ],
+        "verdict": "НЕ дубликаты — разные subsystems (armor vs covering)"
+      },
+      {
+        "base_name": "pelvis",
+        "components": [
+          {
+            "id": "comp007",
+            "subsystem": "armor",
+            "material": "Ti-MMC + WC-Co + CP-Ti (БРОНЯ pelvis)"
+          },
+          {
+            "id": "comp016",
+            "subsystem": "chassis",
+            "material": "Ti-6Al-4V 250x180x120mm (ENDOSKELETON pelvis)"
+          }
+        ],
+        "verdict": "НЕ дубликаты — armor vs chassis (разные функции одной части)"
+      },
+      {
+        "base_name": "skull",
+        "components": [
+          {
+            "id": "comp008",
+            "subsystem": "armor",
+            "material": "Ti-6Al-4V/TiC MMC 8mm (БРОНЯ skull)"
+          },
+          {
+            "id": "comp019",
+            "subsystem": "chassis",
+            "material": "Ti-6Al-4V/TiC MMC O200x180x150mm (ENDOSKELETON skull)"
+          }
+        ],
+        "verdict": "НЕ дубликаты — armor vs chassis"
+      }
+    ]
+  },
+  "recommendations": {
+    "for_real_evolution_pairs (like comp047/comp182)": {
+      "keep_both": true,
+      "add_explicit_fields": [
+        "superseded_by: comp182 (для comp047) — явно указывает что comp047 устарел",
+        "supersedes: comp047 (для comp182) — явно указывает что comp182 пришёл на смену",
+        "is_current_version: true/false — булевый флаг для quick filtering",
+        "evolution_chain_id: 'stirling_engine' — общий ID для цепочки",
+        "evolution_phase: 'v2_baseline' / 'v3_upgraded' — позиция в цепочке"
+      ],
+      "reasoning": "Comp047 contains v5_upgrade_path (5 methods for flexure optimization) — this is FUTURE evolution path that hasn't been applied to comp182 yet. If we delete comp047, we lose this upgrade info. Also comp047 is REAL (NASA ASC-e space-qualified) while comp182 is SPECULATIVE (Alice's design) — both have value: comp047 for 'real world baseline' verification, comp182 for 'what-if' design exploration."
+    },
+    "for_different_subsystem_same_name (like chest)": {
+      "keep_both": true,
+      "rename_suggestion": "Optionally rename to 'chest_armor' and 'chest_covering' for clarity, but not strictly necessary since subsystem_type already disambiguates",
+      "add_field": "anatomical_part: 'chest' (if not already present)",
+      "reasoning": "These are DIFFERENT components with DIFFERENT functions. Armor protects, covering is cosmetic. They have different materials, different instances, different lifetimes. Cannot be merged."
+    },
+    "optional_archive_restructure": {
+      "create_evolution_chains_registry": "Optionally create registries/evolution_chains/ to track multi-component evolution chains in one place",
+      "example_structure": {
+        "chain_id": "stirling_engine",
+        "phases": [
+          {
+            "version": "v2_baseline",
+            "component_id": "comp047",
+            "date": "2026-10-20",
+            "status": "superseded"
+          },
+          {
+            "version": "v3_upgraded",
+            "component_id": "comp182",
+            "date": "2026-10-21",
+            "status": "current"
+          },
+          {
+            "version": "v5_future",
+            "component_id": null,
+            "planned": true,
+            "based_on": "comp182"
+          }
+        ]
+      }
+    }
+  },
+  "final_answer": "В ТЕКУЩЕМ АРХИВЕ: 5 групп выглядят как дубликаты, но реально только 1 пара (comp047/comp182) — настоящая эволюция. Другие 4 группы — разные subsystems одного anatomical part (armor vs covering vs chassis). РЕКОМЕНДАЦИЯ: 1. comp047 И comp182 ХРАНИТЬ ОБОИХ — comp047 содержит v5_upgrade_path (future evolution), REAL reality (NASA), comp182 — SPECULATIVE (Alice design).    Добавить поля superseded_by/supertes/is_current_version для явной семантики. 2. chest/limbs/pelvis/skull (по 2 компонента) — ХРАНИТЬ ВСЕ (это не дубликаты, а разные subsystems). 3. Опционально: создать evolution_chains registry для централизованного tracking цепочек. НЕЛЬЗЯ выводить эволюции на лету (dynamic) — потеряем history, v5 upgrade path, и verified=true для REAL baseline."
+}

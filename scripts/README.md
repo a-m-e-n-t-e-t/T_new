@@ -1,117 +1,85 @@
-# Python Scripts — Skynet Archive Manager v5.0
+# Scripts — Skynet Archive Manager
 
-Все Python скрипты для управления архивом Скайнет. По версии на GitHub (по запросу пользователя).
-
-## Структура
+## ОСНОВНОЙ СКРИПТ (запускается всегда):
 
 ```
-scripts/
-├── v1/                    # Версия 1 (legacy)
-│   ├── build_repo_structure.py
-│   ├── generate_grace_spectrum.py
-│   └── message_pipeline.py (legacy pipeline)
-├── v2/                    # Версия 2 (текущая)
-│   ├── pipeline_v2.py (основной pipeline, 12+1 шагов v5.0)
-│   ├── recovery_pipeline_v2.py
-│   ├── sync_full.py
-│   ├── generate_grace_archive_v2.py
-│   ├── grace_x_alice_style.py
-│   ├── schema_v1.7.0_alice_standards.py
-│   ├── schema_v1.7.1_russian_requirement.py
-│   ├── phase_4_5_cost_physics_verification.py
-│   ├── phase_6_9_expand_specs.py
-│   ├── phase_10_11_continue_dedup.py
-│   ├── phase_12_uniqify_content.py
-│   ├── phase_13_translate_to_russian.py
-│   ├── phase_13b_restore_keys.py
-│   ├── update_readme_full.py
-│   ├── motoko_concept_fix.py
-│   └── gits_move_to_concepts.py
-├── README.md (этот файл)
-└── CHANGELOG.md
+python3 scripts/pipeline.py --user "запрос" --response "ответ"
 ```
 
-## Категории скриптов
+`pipeline.py` — **главный оркестратор**, единая точка входа. По умолчанию запускает ПОЛНЫЙ режим.
 
-### Main Pipeline (Основной цикл обработки)
-- **pipeline_v2.py** (v2, 1500+ строк) — основной pipeline (12+1 шагов v5.0)
-- **message_pipeline.py** (v1, 510 строк, legacy) — старая версия pipeline
+## Архитектура (v3.1)
 
-### Recovery (Восстановление и синхронизация)
-- **recovery_pipeline_v2.py** — ретроактивная обработка прошлых запросов
-- **sync_full.py** — emergency sync tool для исправления desync
-
-### Initial Setup (Первоначальная настройка)
-- **build_repo_structure.py** — генератор структуры репозитория
-
-### GRACE-spectrum (Генерация GRACE-досье)
-- **generate_grace_spectrum.py** (v1, legacy) — первоначальный генератор
-- **generate_grace_archive_v2.py** (v2) — исправленный канон
-- **grace_x_alice_style.py** — переработка GRACE-X в стиле Alice
-
-### Schema Upgrade (Обновление схемы)
-- **schema_v1.7.0_alice_standards.py** — Schema v1.7.0 с стандартами Alice
-- **schema_v1.7.1_russian_requirement.py** — Schema v1.7.1 (русский язык)
-
-### Migration (Миграция данных)
-- **phase_4_5_cost_physics_verification.py** — Phase 4-5: cost + physics + V-rules
-- **phase_6_9_expand_specs.py** — Phase 6-9: расширение specs до ≥50
-- **phase_10_11_continue_dedup.py** — Phase 10-11: dedup check
-- **phase_12_uniqify_content.py** — Phase 12: уникализация содержимого
-- **phase_13_translate_to_russian.py** — Phase 13: перевод на русский
-- **phase_13b_restore_keys.py** — Phase 13b: восстановление field keys
-
-### Canon Fix (Исправление канона)
-- **motoko_concept_fix.py** — Motoko помечена как концепция
-- **gits_move_to_concepts.py** — GitS полностью перемещён в концепции
-
-### Docs (Документация)
-- **update_readme_full.py** — полное обновление README
-
-## Использование
-
-### Основной pipeline (для каждого запроса пользователя)
-```bash
-python3 scripts/v2/pipeline_v2.py "<user request>"
+```
+pipeline.py (ОРКЕСТРАТОР)
+    │
+    ├── 1. autosync_helper.py --status       ← drift check
+    │
+    ├── 2. capture_dialog_iteration.py      ← записать итерацию (NNN.md)
+    │
+    ├── 3. git add/commit/push              ← синхронизировать capture с GitHub
+    │
+    ├── 4. pipeline_engine.py "<user>"     ← полный pipeline (ПО УМОЛЧАНИЮ ON)
+    │       │
+    │       ├── Phase 0:  GitHub sync
+    │       ├── Phase 1:  Hypothesis creation (AI-38)
+    │       ├── Phase 2:  Hypothesis analysis (AI-40..42)
+    │       ├── Phase 3:  Web-search
+    │       ├── Phase 4:  Schema analysis → v{N+1} FIRST
+    │       ├── Phase 5:  Load schema at runtime
+    │       ├── Phase 6:  alg_in (archive fill)
+    │       ├── Phase 7:  Archive snapshot
+    │       ├── Phase 8:  V-rules (dynamic from schema)
+    │       ├── Phase 9:  alg_out (article generation)
+    │       ├── Phase 10: Dialog update + commit + push
+    │       └── Phase 11: Chat report
+    │
+    └── 5. worklog.md update
 ```
 
-### Полное обновление README
-```bash
-python3 scripts/v2/update_readme_full.py
-```
+## Режимы запуска
 
-### Emergency sync (для desync fixes)
-```bash
-python3 scripts/v2/sync_full.py
-```
+| Режим | Команда | Что делает |
+|-------|---------|------------|
+| **Full (по умолчанию)** | `pipeline.py --user "..." --response "..."` | Все фазы + pipeline_engine |
+| **Lite** | `pipeline.py --user "..." --response "..." --lite` | Только capture + git (без engine) |
+| **Pre-check** | `pipeline.py --pre` | Drift check only |
+| **Status** | `pipeline.py --status` | Показать статус |
 
-### Migration (для апгрейда архива)
-```bash
-python3 scripts/v2/phase_4_5_cost_physics_verification.py
-python3 scripts/v2/phase_6_9_expand_specs.py
-python3 scripts/v2/phase_10_11_continue_dedup.py
-python3 scripts/v2/phase_12_uniqify_content.py
-python3 scripts/v2/phase_13_translate_to_russian.py
-python3 scripts/v2/phase_13b_restore_keys.py
-```
+## Скрипты (v3.1)
 
-### Schema upgrade
-```bash
-python3 scripts/v2/schema_v1.7.0_alice_standards.py
-python3 scripts/v2/schema_v1.7.1_russian_requirement.py
-```
+### Главные
+- `pipeline.py` — **ОРКЕСТРАТОР** (бывший process_message.py) — единая точка входа
+- `pipeline_engine.py` — **ENGINE** (бывший pipeline_v3.py) — полный 11-фазный pipeline
+- `autosync_helper.py` — drift checker
+- `capture_dialog_iteration.py` — диалог capturer (counter-based NNN.md)
 
-## Зависимости
+### Вспомогательные
+- `apply_alice_rtg_formula.py` — Alice v10.1 RTG mass formula
+- `fix_passive_subsystems.py` — фикс пассивных подсистем
+- `add_scaling_type_field.py` — scaling_type классификация
+- `fix_scaling_type_v2.py` — фикс для supplement-placements
+- `restore_lost_iterations.py` — восстановление итераций
+- `verify_iterations_514_525.py` — проверка реализации
+- `convert_dialog_to_counter.py` — конвертация timestamp→counter
+- `fix_canon_marking_and_nha10.py` — канон reference_only + NHA-10
 
-- Python 3.9+
-- Библиотеки: `os`, `json`, `subprocess`, `urllib`, `re`, `hashlib`, `zipfile`, `io`, `shutil`, `datetime`, `collections`
-- Доступ к GitHub API (token в /tmp/github_token, mode 600)
-- Доступ к Яндекс.Диску Public API (для скачивания Token.docx)
+### Legacy (НЕ ИСПОЛЬЗОВАТЬ)
+- `v1/message_pipeline.py` — v1 (4 шага, deprecated)
+- `v2/pipeline_v2.py` — v2 (12+1 шагов, deprecated)
+- `v2/pipeline_v3.py` — УДАЛЁН (слит с pipeline_engine.py)
+- `legacy/` — historical one-time migrations
 
-## Текущая версия скриптов
+## Конфликты имен РЕШЕНЫ (v3.1)
 
-- **Pipeline v2**: основной (12+1 шагов v5.0-compliant)
-- **Schema**: v1.7.1 (Russian language requirement)
-- **Phases 1-13**: завершены
+| Было | Стало | Причина |
+|------|------|---------|
+| `process_message.py` | `pipeline.py` | Сделать основным (orchestrator) |
+| `pipeline.py` (бывший pipeline_v3.py) | `pipeline_engine.py` | Избежать конфликта имён с новым pipeline.py |
+| `v2/pipeline_v3.py` | УДАЛЁН | Дубликат pipeline_engine.py |
+| `--full` flag (опциональный) | По умолчанию ON | Полный режим — стандарт |
 
-Generated: 2026-10-20 (2026-10-20T06:03:52.990123+00:00)
+## Catalog
+
+See `catalog.json` для полного inventory (main_script=pipeline.py, pipeline_engine=pipeline_engine.py).
+See `concepts/algorithm_v3.md` для полного алгоритма.
