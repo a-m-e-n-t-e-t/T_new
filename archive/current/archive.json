@@ -314411,13 +314411,12 @@
      "verified": true,
      "verification_type": "category_specific",
      "original_material_ids": [
-      "mat002"
+      "mat010"
      ],
      "improved_material_ids": [
+      "mat002",
       "mat027",
-      "mat029",
-      "mat030",
-      "mat072"
+      "mat063"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -314428,7 +314427,19 @@
       "mat072"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat002"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat027",
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "Industrial combat knife (S35VN steel → Ti)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp002",
@@ -314444,8 +314455,13 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat010"
+     ],
+     "improved_material_ids": [
+      "mat002",
+      "mat027"
+     ],
      "original_technology_ids": [
       "tec030"
      ],
@@ -314453,7 +314469,12 @@
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial weapon housing (steel)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp003",
@@ -314469,14 +314490,23 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat010"
+     ],
+     "improved_material_ids": [
+      "mat002"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial sidearm (steel)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp004",
@@ -314493,13 +314523,13 @@
      "verified": true,
      "verification_type": "anatomical",
      "original_material_ids": [
-      "mat027",
-      "mat068"
+      "mat053",
+      "mat066"
      ],
      "improved_material_ids": [
-      "mat029",
-      "mat030",
-      "mat072"
+      "mat081",
+      "mat090",
+      "mat027"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -314508,7 +314538,19 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat027",
+      "mat068"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "NIJ Standard-0101.06 back armor",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp005",
@@ -314525,13 +314567,14 @@
      "verified": true,
      "verification_type": "anatomical",
      "original_material_ids": [
-      "mat027",
-      "mat068"
+      "mat053",
+      "mat066",
+      "mat001"
      ],
      "improved_material_ids": [
-      "mat029",
-      "mat030",
-      "mat072"
+      "mat081",
+      "mat090",
+      "mat027"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -314541,7 +314584,19 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat027",
+      "mat068"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "NIJ Standard-0101.06 chest armor",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp006",
@@ -314558,12 +314613,12 @@
      "verified": true,
      "verification_type": "category_specific",
      "original_material_ids": [
-      "mat029"
+      "mat053",
+      "mat066"
      ],
      "improved_material_ids": [
-      "mat027",
-      "mat030",
-      "mat072"
+      "mat081",
+      "mat090"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -314577,7 +314632,18 @@
       "mat072"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat029"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat027",
+      "mat030",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "NIJ limb armor",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp007",
@@ -314594,13 +314660,12 @@
      "verified": true,
      "verification_type": "anatomical",
      "original_material_ids": [
-      "mat027",
-      "mat068"
+      "mat002"
      ],
      "improved_material_ids": [
       "mat029",
-      "mat030",
-      "mat072"
+      "mat072",
+      "mat027"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -314609,7 +314674,19 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat027",
+      "mat068"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "PMC10780041 pelvic implant",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp008",
@@ -314626,13 +314703,11 @@
      "verified": true,
      "verification_type": "anatomical",
      "original_material_ids": [
-      "mat030",
-      "mat063"
+      "mat002"
      ],
      "improved_material_ids": [
-      "mat027",
-      "mat029",
-      "mat072"
+      "mat030",
+      "mat027"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -314645,7 +314720,19 @@
       "mat072"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat030",
+      "mat063"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat027",
+      "mat029",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "PMC10780041 cranial implant; ASTM F136",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp009",
@@ -314662,14 +314749,12 @@
      "verified": true,
      "verification_type": "anatomical",
      "original_material_ids": [
-      "mat002",
-      "mat064"
+      "mat002"
      ],
      "improved_material_ids": [
-      "mat027",
       "mat029",
-      "mat030",
-      "mat072"
+      "mat072",
+      "mat064"
      ],
      "original_technology_ids": [
       "tec050"
@@ -314682,7 +314767,20 @@
       "mat072"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat002",
+      "mat064"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat027",
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "Industrial hip joint implant standards",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp010",
@@ -314702,10 +314800,10 @@
       "mat002"
      ],
      "improved_material_ids": [
-      "mat027",
       "mat029",
-      "mat030",
-      "mat072"
+      "mat072",
+      "mat006",
+      "mat027"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -314716,7 +314814,19 @@
       "mat072"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat002"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat027",
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "PMC10780041 Biomedical Titanium Alloys; ASTM F136/F1472",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp011",
@@ -314732,8 +314842,15 @@
      "first_seen_in": "HK-Воздушный",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat002"
+     ],
+     "improved_material_ids": [
+      "mat029",
+      "mat072",
+      "mat006",
+      "mat027"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [
@@ -314741,7 +314858,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial structural frame",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp012",
@@ -314757,8 +314879,13 @@
      "first_seen_in": "T-1",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat009"
+     ],
+     "improved_material_ids": [
+      "mat046",
+      "mat052"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [
@@ -314766,7 +314893,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial ship hull steel",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp013",
@@ -314786,10 +314918,10 @@
       "mat002"
      ],
      "improved_material_ids": [
-      "mat027",
       "mat029",
-      "mat030",
-      "mat072"
+      "mat072",
+      "mat006",
+      "mat027"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -314800,7 +314932,19 @@
       "mat072"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat002"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat027",
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "PMC10780041; ASTM F136",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp014",
@@ -314820,10 +314964,10 @@
       "mat002"
      ],
      "improved_material_ids": [
-      "mat027",
       "mat029",
-      "mat030",
-      "mat072"
+      "mat072",
+      "mat006",
+      "mat027"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -314834,7 +314978,19 @@
       "mat072"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat002"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat027",
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "Industrial structural frame",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp015",
@@ -314855,10 +315011,9 @@
       "mat068"
      ],
      "improved_material_ids": [
-      "mat027",
       "mat029",
-      "mat030",
-      "mat072"
+      "mat072",
+      "mat064"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -314869,7 +315024,20 @@
       "mat072"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat002",
+      "mat068"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat027",
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "Industrial knee prosthesis (Ti-6Al-4V + Co-Cr)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp016",
@@ -314889,10 +315057,9 @@
       "mat002"
      ],
      "improved_material_ids": [
-      "mat027",
       "mat029",
-      "mat030",
-      "mat072"
+      "mat072",
+      "mat027"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -314903,7 +315070,19 @@
       "mat072"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat002"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat027",
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "PMC10780041 pelvic implant",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp017",
@@ -314923,10 +315102,10 @@
       "mat002"
      ],
      "improved_material_ids": [
-      "mat027",
       "mat029",
-      "mat030",
-      "mat072"
+      "mat072",
+      "mat006",
+      "mat027"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -314937,7 +315116,19 @@
       "mat072"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat002"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat027",
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "PMC10780041; ASTM F136",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp018",
@@ -314957,10 +315148,10 @@
       "mat002"
      ],
      "improved_material_ids": [
-      "mat027",
       "mat029",
-      "mat030",
-      "mat072"
+      "mat072",
+      "mat006",
+      "mat027"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -314971,7 +315162,19 @@
       "mat072"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat002"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat027",
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "PMC10780041; ASTM F136",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp019",
@@ -314988,13 +315191,11 @@
      "verified": true,
      "verification_type": "anatomical",
      "original_material_ids": [
-      "mat030",
-      "mat063"
+      "mat002"
      ],
      "improved_material_ids": [
-      "mat027",
-      "mat029",
-      "mat072"
+      "mat030",
+      "mat027"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -315007,7 +315208,19 @@
       "mat072"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat030",
+      "mat063"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat027",
+      "mat029",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "PMC10780041 cranial implant; ASTM F136",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp020",
@@ -315027,10 +315240,10 @@
       "mat002"
      ],
      "improved_material_ids": [
-      "mat027",
       "mat029",
-      "mat030",
-      "mat072"
+      "mat072",
+      "mat006",
+      "mat027"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -315041,7 +315254,19 @@
       "mat072"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat002"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat027",
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "PMC10780041 spinal implant standard",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp021",
@@ -315058,12 +315283,12 @@
      "verified": true,
      "verification_type": "anatomical",
      "original_material_ids": [
-      "mat029"
+      "mat002"
      ],
      "improved_material_ids": [
-      "mat027",
-      "mat030",
-      "mat072"
+      "mat029",
+      "mat072",
+      "mat027"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -315077,7 +315302,18 @@
       "mat072"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat029"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat027",
+      "mat030",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "PMC10780041 spinal implant",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp022",
@@ -315097,10 +315333,10 @@
       "mat002"
      ],
      "improved_material_ids": [
-      "mat027",
       "mat029",
-      "mat030",
-      "mat072"
+      "mat072",
+      "mat006",
+      "mat027"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -315111,7 +315347,19 @@
       "mat072"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat002"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat027",
+      "mat029",
+      "mat030",
+      "mat072"
+     ],
+     "industrial_source_v2_5_10": "PMC10780041; ASTM F136",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp023",
@@ -315127,8 +315375,12 @@
      "first_seen_in": "T-X",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat010"
+     ],
+     "improved_material_ids": [
+      "mat002"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [
@@ -315136,7 +315388,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial tank suspension (M1 Abrams)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp024",
@@ -315152,8 +315409,12 @@
      "first_seen_in": "T-1",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat010"
+     ],
+     "improved_material_ids": [
+      "mat002"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [
@@ -315161,7 +315422,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial RHA turret steel",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp025",
@@ -315177,14 +315443,21 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "modern_analogue",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial phased array antenna",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp026",
@@ -315200,7 +315473,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "modern_analogue",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec023",
@@ -315210,7 +315485,12 @@
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial GPS module (u-blox)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp027",
@@ -315226,7 +315506,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "modern_analogue",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec033"
@@ -315235,7 +315517,12 @@
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial IFF (AN/APX-119)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp028",
@@ -315252,12 +315539,9 @@
      "verified": true,
      "verification_type": "modern_analogue",
      "original_material_ids": [
-      "mat021"
+      "mat031"
      ],
-     "improved_material_ids": [
-      "mat017",
-      "mat018"
-     ],
+     "improved_material_ids": [],
      "original_technology_ids": [
       "tec034"
      ],
@@ -315265,7 +315549,17 @@
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat021"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat017",
+      "mat018"
+     ],
+     "industrial_source_v2_5_10": "Industrial Iridium satellite modem",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp029",
@@ -315281,7 +315575,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "modern_analogue",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec035"
@@ -315290,7 +315586,12 @@
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial XBee ZigBee (Digi)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp030",
@@ -315306,7 +315607,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec036"
@@ -315315,7 +315618,12 @@
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial cooling fan",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp031",
@@ -315334,7 +315642,9 @@
      "original_material_ids": [
       "mat032"
      ],
-     "improved_material_ids": [],
+     "improved_material_ids": [
+      "mat028"
+     ],
      "original_technology_ids": [
       "tec037",
       "tec040"
@@ -315345,7 +315655,14 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat032"
+     ],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial copper heat pipe (Transient Systems)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp032",
@@ -315361,7 +315678,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat019"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec038",
@@ -315373,7 +315692,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial PCM (Rubitherm RT35)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp033",
@@ -315390,9 +315714,13 @@
      "verified": true,
      "verification_type": "modern_analogue",
      "original_material_ids": [
-      "mat031"
+      "mat031",
+      "mat032"
      ],
-     "improved_material_ids": [],
+     "improved_material_ids": [
+      "mat028",
+      "mat077"
+     ],
      "original_technology_ids": [
       "tec039"
      ],
@@ -315405,7 +315733,14 @@
       "mat046"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat031"
+     ],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial cooling fin (Al 6061 + Cu)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp034",
@@ -315424,7 +315759,9 @@
      "original_material_ids": [
       "mat031"
      ],
-     "improved_material_ids": [],
+     "improved_material_ids": [
+      "mat028"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [
@@ -315435,7 +315772,14 @@
       "mat046"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat031"
+     ],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial front radiator",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp035",
@@ -315451,7 +315795,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat032"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec040"
@@ -315462,7 +315808,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial thermal paste (Arctic Silver)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp036",
@@ -315479,12 +315830,14 @@
      "verified": true,
      "verification_type": "anatomical",
      "original_material_ids": [
-      "mat034",
-      "mat053"
+      "mat053",
+      "mat066",
+      "mat001"
      ],
      "improved_material_ids": [
-      "mat021b",
-      "mat081"
+      "mat081",
+      "mat090",
+      "mat027"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -315498,7 +315851,18 @@
       "mat081"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat034",
+      "mat053"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat021b",
+      "mat081"
+     ],
+     "industrial_source_v2_5_10": "NIJ Standard-0101.06 chest armor",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp037",
@@ -315519,7 +315883,7 @@
      ],
      "improved_material_ids": [
       "mat018",
-      "mat120"
+      "mat024"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -315530,7 +315894,17 @@
       "mat018"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat017"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat018",
+      "mat120"
+     ],
+     "industrial_source_v2_5_10": "Industrial FX silicone (Smooth-On Ecoflex)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp038",
@@ -315546,7 +315920,10 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat017",
+      "mat018"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -315555,7 +315932,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial footwear silicone",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp039",
@@ -315572,9 +315954,13 @@
      "verified": true,
      "verification_type": "category_specific",
      "original_material_ids": [
-      "mat034"
+      "mat053",
+      "mat066"
      ],
-     "improved_material_ids": [],
+     "improved_material_ids": [
+      "mat081",
+      "mat090"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [
@@ -315584,7 +315970,14 @@
       "mat034b"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat034"
+     ],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "NIJ limb armor",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp040",
@@ -315600,8 +315993,12 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat017"
+     ],
+     "improved_material_ids": [
+      "mat018"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [
@@ -315611,7 +316008,12 @@
       "mat018"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial silicone palm",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp041",
@@ -315631,8 +316033,7 @@
       "mat017"
      ],
      "improved_material_ids": [
-      "mat018",
-      "mat120"
+      "mat018"
      ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
@@ -315643,7 +316044,17 @@
       "mat018"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat017"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat018",
+      "mat120"
+     ],
+     "industrial_source_v2_5_10": "Industrial silicone scalp",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp042",
@@ -315659,7 +316070,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec001",
@@ -315669,7 +316082,12 @@
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial neuromorphic chip (BrainChip Akida)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp043",
@@ -315685,7 +316103,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec042"
@@ -315694,7 +316114,12 @@
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial ARM Cortex (TSMC 7nm)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp044",
@@ -315710,7 +316135,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec002",
@@ -315722,7 +316149,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial control SoC",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp045",
@@ -315738,7 +316170,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec004",
@@ -315750,7 +316184,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial SOT-MRAM (IMEC 2023)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp046",
@@ -315766,7 +316205,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec043"
@@ -315777,7 +316218,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial TMR flip-flops",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp047",
@@ -315793,8 +316239,12 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat052"
+     ],
+     "improved_material_ids": [
+      "mat055"
+     ],
      "original_technology_ids": [
       "tec012",
       "tec044"
@@ -315807,7 +316257,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial Stirling engine (Inconel heater head)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp048",
@@ -315823,7 +316278,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat054"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec010"
@@ -315834,7 +316291,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial supercaps (Maxwell/Yunasko)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp049",
@@ -315850,7 +316312,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat078"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec045"
@@ -315861,7 +316325,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial NH3 SOFC (Bismuth Telluride)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp050",
@@ -315877,7 +316346,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec007"
@@ -315888,7 +316359,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial betavoltaic (Widetronix)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp051",
@@ -315904,8 +316380,14 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat052",
+      "mat021"
+     ],
+     "improved_material_ids": [
+      "mat029",
+      "mat003"
+     ],
      "original_technology_ids": [
       "tec010",
       "tec046"
@@ -315918,7 +316400,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "NASA GPHS-RTG standard; Wikipedia GPHS-RTG",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp052",
@@ -315934,8 +316421,12 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat078"
+     ],
+     "improved_material_ids": [
+      "mat091"
+     ],
      "original_technology_ids": [
       "tec047"
      ],
@@ -315945,7 +316436,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial TEG (Tellurex)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp053",
@@ -315961,8 +316457,15 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat053",
+      "mat066"
+     ],
+     "improved_material_ids": [
+      "mat081",
+      "mat090",
+      "mat027"
+     ],
      "original_technology_ids": [
       "tec048"
      ],
@@ -315972,7 +316475,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "NIJ Standard-0101.06 back armor",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp054",
@@ -315988,7 +316496,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec023"
@@ -315997,7 +316507,12 @@
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial GPS antenna",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp055",
@@ -316013,8 +316528,12 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
+     "improved_material_ids": [
+      "mat196"
+     ],
      "original_technology_ids": [
       "tec021",
       "tec049"
@@ -316023,7 +316542,12 @@
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial MEMS IMU (Bosch, STMicro)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp056",
@@ -316039,8 +316563,12 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
+     "improved_material_ids": [
+      "mat191"
+     ],
      "original_technology_ids": [
       "tec022",
       "tec050"
@@ -316049,7 +316577,12 @@
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial IR cameras (FLIR Lepton)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp057",
@@ -316065,8 +316598,13 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
+     "improved_material_ids": [
+      "mat192",
+      "mat193"
+     ],
      "original_technology_ids": [
       "tec020",
       "tec051"
@@ -316075,7 +316613,12 @@
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial LiDAR (Velodyne/Ouster)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp058",
@@ -316091,7 +316634,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec052"
@@ -316100,7 +316645,12 @@
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial MEMS microphones (Knowles)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp059",
@@ -316116,7 +316666,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "anatomical",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec053"
@@ -316127,7 +316679,12 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial capacitive proximity sensor",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp060",
@@ -316143,7 +316700,9 @@
      "first_seen_in": "T-800",
      "verified": true,
      "verification_type": "category_specific",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec054"
@@ -316152,7 +316711,12 @@
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial ultrasonic (Murata)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp061",
@@ -316172,15 +316736,15 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat029",
+      "mat021",
+      "mat163",
       "mat053"
      ],
      "improved_material_ids": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
+      "mat017",
+      "mat029",
+      "mat081",
+      "mat021b"
      ],
      "original_technology_ids": [
       "tec076"
@@ -316202,7 +316766,21 @@
       "mat081"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com (industrial McKibben PAM)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp062",
@@ -316222,15 +316800,15 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat029",
+      "mat021",
+      "mat163",
       "mat053"
      ],
      "improved_material_ids": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
+      "mat017",
+      "mat029",
+      "mat081",
+      "mat021b"
      ],
      "original_technology_ids": [
       "tec076"
@@ -316252,7 +316830,21 @@
       "mat081"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp063",
@@ -316272,15 +316864,15 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat029",
+      "mat021",
+      "mat163",
       "mat053"
      ],
      "improved_material_ids": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
+      "mat017",
+      "mat029",
+      "mat081",
+      "mat021b"
      ],
      "original_technology_ids": [
       "tec076"
@@ -316302,7 +316894,21 @@
       "mat081"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp064",
@@ -316322,15 +316928,15 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat029",
+      "mat021",
+      "mat163",
       "mat053"
      ],
      "improved_material_ids": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
+      "mat017",
+      "mat029",
+      "mat081",
+      "mat021b"
      ],
      "original_technology_ids": [
       "tec076"
@@ -316352,7 +316958,21 @@
       "mat081"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp065",
@@ -316372,15 +316992,15 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat029",
+      "mat021",
+      "mat163",
       "mat053"
      ],
      "improved_material_ids": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
+      "mat017",
+      "mat029",
+      "mat081",
+      "mat021b"
      ],
      "original_technology_ids": [
       "tec076"
@@ -316402,7 +317022,21 @@
       "mat081"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp066",
@@ -316422,15 +317056,15 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat029",
+      "mat021",
+      "mat163",
       "mat053"
      ],
      "improved_material_ids": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
+      "mat017",
+      "mat029",
+      "mat081",
+      "mat021b"
      ],
      "original_technology_ids": [
       "tec076"
@@ -316452,7 +317086,21 @@
       "mat081"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp067",
@@ -316472,15 +317120,15 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat029",
+      "mat021",
+      "mat163",
       "mat053"
      ],
      "improved_material_ids": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
+      "mat017",
+      "mat029",
+      "mat081",
+      "mat021b"
      ],
      "original_technology_ids": [
       "tec076"
@@ -316502,7 +317150,21 @@
       "mat081"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp068",
@@ -316522,15 +317184,15 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat029",
+      "mat021",
+      "mat163",
       "mat053"
      ],
      "improved_material_ids": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
+      "mat017",
+      "mat029",
+      "mat081",
+      "mat021b"
      ],
      "original_technology_ids": [
       "tec076"
@@ -316552,7 +317214,21 @@
       "mat081"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp069",
@@ -316572,15 +317248,15 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat029",
+      "mat021",
+      "mat163",
       "mat053"
      ],
      "improved_material_ids": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
+      "mat017",
+      "mat029",
+      "mat081",
+      "mat021b"
      ],
      "original_technology_ids": [
       "tec076"
@@ -316602,7 +317278,21 @@
       "mat081"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp070",
@@ -316622,15 +317312,15 @@
      "body_part_function": "large_muscle",
      "technology_description": "McKibben PAM (Hydraulic, oil, 7 MPa, 20 kN) — Level 1 Power",
      "original_material_ids": [
-      "mat029",
+      "mat021",
+      "mat163",
       "mat053"
      ],
      "improved_material_ids": [
-      "mat021b",
-      "mat027",
-      "mat030",
-      "mat072",
-      "mat081"
+      "mat017",
+      "mat029",
+      "mat081",
+      "mat021b"
      ],
      "original_technology_ids": [
       "tec076"
@@ -316652,7 +317342,21 @@
       "mat081"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat029",
+      "mat053"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat021b",
+      "mat027",
+      "mat030",
+      "mat072",
+      "mat081"
+     ],
+     "industrial_source_v2_5_10": "Instructables.com + OpenSoftMachines.com",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp071",
@@ -316668,14 +317372,23 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat010"
+     ],
+     "improved_material_ids": [
+      "mat002"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial hydraulic cylinder",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp072",
@@ -316691,14 +317404,21 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial BLDC motor",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp073",
@@ -316714,14 +317434,21 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial servo (Hitec)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp074",
@@ -316737,14 +317464,23 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat010"
+     ],
+     "improved_material_ids": [
+      "mat002"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial track drive motor",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp075",
@@ -316760,14 +317496,24 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat010"
+     ],
+     "improved_material_ids": [
+      "mat002",
+      "mat068"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial turret ring (Abrams)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp076",
@@ -316783,14 +317529,23 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat010"
+     ],
+     "improved_material_ids": [
+      "mat002"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial hydraulic cylinder",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp077",
@@ -316806,14 +317561,23 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat010"
+     ],
+     "improved_material_ids": [
+      "mat002"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial leg cylinder",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp078",
@@ -316829,8 +317593,13 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat010"
+     ],
+     "improved_material_ids": [
+      "mat002",
+      "mat029"
+     ],
      "original_technology_ids": [
       "tec030"
      ],
@@ -316838,7 +317607,12 @@
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial actuator",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp079",
@@ -316854,14 +317628,23 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat010"
+     ],
+     "improved_material_ids": [
+      "mat002"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial quadruped cylinder",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp080",
@@ -316877,14 +317660,23 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat010"
+     ],
+     "improved_material_ids": [
+      "mat002"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial claw cylinder",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp081",
@@ -316900,14 +317692,21 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial hub motor (Protean)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp082",
@@ -316923,14 +317722,23 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat010"
+     ],
+     "improved_material_ids": [
+      "mat002"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial serpentine cylinder",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp083",
@@ -316946,14 +317754,21 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial jaw actuator",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp084",
@@ -316969,14 +317784,23 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
-     "improved_material_ids": [],
+     "original_material_ids": [
+      "mat010"
+     ],
+     "improved_material_ids": [
+      "mat002"
+     ],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial marine propulsion pump",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp085",
@@ -316992,14 +317816,21 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial micro servo (Hitec)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp086",
@@ -317015,14 +317846,21 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial micro BLDC",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp087",
@@ -317038,14 +317876,21 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial ducted fan (Hobbyking)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp088",
@@ -317061,7 +317906,9 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [
       "tec030"
@@ -317070,7 +317917,12 @@
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial turret servo",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp089",
@@ -317086,14 +317938,21 @@
      "first_seen_in": "various non-humanoid",
      "verified": true,
      "verification_type": "modern_analogue_industrial",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat031"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial trigger actuator (solenoid)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp090",
@@ -317126,7 +317985,14 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat022"
+     ],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial Nitinol SMA (Memry Corp)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp091",
@@ -317159,7 +318025,14 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat022"
+     ],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial Nitinol SMA (Memry Corp)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp092",
@@ -317192,7 +318065,14 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat022"
+     ],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial Nitinol SMA (Memry Corp)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp093",
@@ -317225,7 +318105,14 @@
      ],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat022"
+     ],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial Nitinol SMA (Memry Corp)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp094",
@@ -317245,14 +318132,21 @@
      "verified": true,
      "verification_type": "modern_analogue_3_level_hybrid",
      "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich (HALVE) + IEEE 2009 (McKibben)",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat057"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial TCP PEEK (UT Dallas)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp095",
@@ -317272,14 +318166,21 @@
      "verified": true,
      "verification_type": "modern_analogue_3_level_hybrid",
      "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich (HALVE) + IEEE 2009 (McKibben)",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat057"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial TCP PEEK (UT Dallas)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp096",
@@ -317299,14 +318200,21 @@
      "verified": true,
      "verification_type": "modern_analogue_3_level_hybrid",
      "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich (HALVE) + IEEE 2009 (McKibben)",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat057"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial TCP PEEK (UT Dallas)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp097",
@@ -317326,14 +318234,21 @@
      "verified": true,
      "verification_type": "modern_analogue_3_level_hybrid",
      "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich (HALVE) + IEEE 2009 (McKibben)",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat057"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial TCP PEEK (UT Dallas)",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp098",
@@ -317353,14 +318268,21 @@
      "verified": true,
      "verification_type": "modern_analogue_3_level_hybrid",
      "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich (HALVE) + IEEE 2009 (McKibben)",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat057"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial TSA BLDC PEEK",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp099",
@@ -317380,14 +318302,21 @@
      "verified": true,
      "verification_type": "modern_analogue_3_level_hybrid",
      "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich (HALVE) + IEEE 2009 (McKibben)",
-     "original_material_ids": [],
+     "original_material_ids": [
+      "mat057"
+     ],
      "improved_material_ids": [],
      "original_technology_ids": [],
      "improved_technology_ids": [],
      "pre_v2_5_9_original": [],
      "pre_v2_5_9_improved": [],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [],
+     "pre_v2_5_10_improved": [],
+     "industrial_source_v2_5_10": "Industrial TSA BLDC PEEK",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp100",
@@ -317431,7 +318360,16 @@
       "mat024"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat065"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat024"
+     ],
+     "industrial_source_v2_5_10": "Industrial HALVE actuator",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp102",
@@ -317475,7 +318413,16 @@
       "mat024"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat065"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat024"
+     ],
+     "industrial_source_v2_5_10": "Industrial HALVE actuator",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp104",
@@ -317519,7 +318466,16 @@
       "mat024"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat065"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat024"
+     ],
+     "industrial_source_v2_5_10": "Industrial HALVE actuator",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp106",
@@ -317540,10 +318496,12 @@
      "verification_type": "modern_analogue_3_level_hybrid",
      "source": "T-800 современный_аналог_v2_3_level (Alice v10.1) — web-verified ETH Zurich (HALVE) + IEEE 2009 (McKibben)",
      "original_material_ids": [
-      "mat065"
+      "mat002"
      ],
      "improved_material_ids": [
-      "mat024"
+      "mat029",
+      "mat072",
+      "mat027"
      ],
      "original_technology_ids": [
       "tec032"
@@ -317556,7 +318514,16 @@
       "mat024"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat065"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat024"
+     ],
+     "industrial_source_v2_5_10": "PMC10780041 spinal implant",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp107",
@@ -317600,7 +318567,16 @@
       "mat024"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat065"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat024"
+     ],
+     "industrial_source_v2_5_10": "Industrial HALVE actuator",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     },
     {
      "id": "comp109",
@@ -317644,7 +318620,16 @@
       "mat024"
      ],
      "fix_v2_5_9_applied": true,
-     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str"
+     "fix_v2_5_9_logic": "original_material_ids = materials DIRECTLY mentioned in default_material_str; improved_material_ids = better alternatives NOT in default_material_str",
+     "pre_v2_5_10_original": [
+      "mat065"
+     ],
+     "pre_v2_5_10_improved": [
+      "mat024"
+     ],
+     "industrial_source_v2_5_10": "Industrial HALVE actuator",
+     "fix_v2_5_10_applied": true,
+     "fix_v2_5_10_logic": "original_material_ids = INDUSTRIAL PRODUCTION materials (standards used in industry for this component type); improved_material_ids = Skynet upgrades / alternatives"
     }
    ],
    "description": "Catalog of unique component types across all models. Each component has FK to reg_materials (material_id) and reg_technologies (technology_id).",
