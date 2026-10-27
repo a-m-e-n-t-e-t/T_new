@@ -51,7 +51,9 @@ GITHUB_REPO = "a-m-e-n-t-e-t/T"
 YADISK_TOKEN_URL = "https://disk.yandex.ru/i/3RiKQucdvHI2Sg"
 YADISK_API = "https://cloud-api.yandex.net/v1/disk/public/resources/download"
 TOKEN_PATH = "/tmp/github_token"
-REPO_PATH = "/tmp/T_repo"
+# v2.5.13: USE LOCAL REPO — /tmp/T_repo caused data loss (overwrote v2.5.11 with v1.15)
+REPO_PATH = "/home/z/my-project/repo_structure"
+REPO_USE_LOCAL = True  # If True: use REPO_PATH directly (no clone), else: clone to /tmp/T_repo
 LOG_FILE = "/home/z/my-project/scripts/pipeline_v3.log"
 
 

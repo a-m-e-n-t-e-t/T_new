@@ -447,9 +447,9 @@ def main():
     parser.add_argument("--lite", action="store_true",
                         help="Только capture + git sync (без pipeline engine, БЕЗ расширенных фаз)")
     parser.add_argument("--full", action="store_true",
-                        help="Capture + git + pipeline_engine (без расширенных фаз 5-10)")
+                        help="Capture + git + pipeline_engine (CAUTION: pipeline_engine has been destructive — use --deep instead for safer extended phases)")
     parser.add_argument("--deep", action="store_true",
-                        help="Capture + git + pipeline_engine + расширенные фазы 5-10 (fill_params, recalc, verify, sync, update_readme, dialog_manager)")
+                        help="Capture + git + расширенные фазы 5-10 (fill_params, recalc, verify, sync, update_readme, dialog_manager) — DOES NOT call pipeline_engine.py")
     parser.add_argument("--status", action="store_true",
                         help="Только показать статус, без записи")
     parser.add_argument("--pre", action="store_true",
